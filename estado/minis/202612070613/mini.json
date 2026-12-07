@@ -1,0 +1,126 @@
+{
+ "titulo_caso": "El Caso Montellano",
+ "epoca": "1954",
+ "lugar": "Hacienda San Jacinto, norte de México",
+ "personajes": [
+  {
+   "id": "p1",
+   "nombre": "Ramón Montellano",
+   "edad": 42,
+   "aspecto_en": "tall, broad-shouldered, graying hair at temples",
+   "ropa_en": "dark linen shirt, worn leather boots"
+  },
+  {
+   "id": "p2",
+   "nombre": "Luz del Río",
+   "edad": 28,
+   "aspecto_en": "slim, long black hair, sharp eyes",
+   "ropa_en": "white cotton dress, apron"
+  },
+  {
+   "id": "p3",
+   "nombre": "Donato Varela",
+   "edad": 55,
+   "aspecto_en": "stocky, thick mustache, scar across left cheek",
+   "ropa_en": "charro suit, wide-brimmed hat"
+  }
+ ],
+ "shorts": [
+  {
+   "texto": "En mil novecientos cincuenta y cuatro, la luz del farol parpadeó y la puerta de la hacienda se cerró sola. [SFX:puerta_cruje] Ramón Montellano, dueño de la finca, escuchó pasos en el corredor vacío, aunque sabía que nadie más estaba allí. [SFX:pasos] Luz del Río, la sirvienta, se asomó a la ventana y vio una sombra deslizarse entre los troncos de los mezquites. [SFX:cuervo] Don Donato Varela, el capataz, intentó abrir la puerta principal, pero la llave no giraba; el cerrojo resonó como un latido distante. [SFX:latido] Cada intento de salir se encontraba con una pared que no estaba allí antes, y el eco de una risa infantil se colaba entre las paredes de adobe. [SFX:risas_nino] La tensión se volvió insoportable cuando la luz se apagó y una mano helada rozó el hombro de Ramón. Parte dos en el siguiente Short.",
+   "titulo": "La puerta que no se abre en la Hacienda",
+   "planos": [
+    {
+     "personajes": [
+      "p1"
+     ],
+     "prompt_en": "vertical shot of a dimly lit hallway, wooden doors, shadows"
+    },
+    {
+     "personajes": [
+      "p2"
+     ],
+     "prompt_en": "vertical shot of a narrow window, night outside, a figure looking out"
+    },
+    {
+     "personajes": [
+      "p3"
+     ],
+     "prompt_en": "vertical shot of a heavy wooden door with an old lock, close-up"
+    },
+    {
+     "personajes": [
+      "p1"
+     ],
+     "prompt_en": "vertical shot of a man's hand reaching for a key, old metal texture"
+    },
+    {
+     "personajes": [
+      "p2"
+     ],
+     "prompt_en": "vertical shot of a silhouette moving between mesquite trees, moonlight"
+    },
+    {
+     "personajes": [
+      "p3"
+     ],
+     "prompt_en": "vertical shot of a capataz's face partially hidden by a hat, stern expression"
+    },
+    {
+     "personajes": [
+      "p1"
+     ],
+     "prompt_en": "vertical shot of a cold hand touching a shoulder in darkness, foggy atmosphere"
+    }
+   ]
+  },
+  {
+   "texto": "Retomamos la noche en la hacienda; la luz volvió y la sombra se desvaneció, pero el silencio quedó cargado. [SFX:estatica] Ramón giró la cabeza y vio una fotografía antigua colgada del muro: él, Luz y Donato, pero la imagen mostraba a una figura extraña detrás, con ojos tan negros que absorbían la luz. [SFX:reloj] Luz tembló al reconocer el mismo rostro que había visto en el espejo del baño esa madrugada. [SFX:agua_gotea] Cuando intentó destruir la foto, la hoja se volvió a pegar sola, como si una fuerza la mantuviera. [SFX:papel_pegado] De pronto, una voz susurró desde el cuarto vacío: \"No pueden escapar de lo que ya está dentro\". [SFX:susurros] El eco se repitió, y la puerta del patio se abrió sola, dejando ver el desierto sin luna, mientras una risa infantil se elevaba en la distancia, indicando que la presencia nunca se había ido. [SFX:grito_lejano] Si quieren descubrir qué oculta realmente la Hacienda San Jacinto, no se pierdan los casos largos del canal.",
+   "titulo": "La foto que no desaparece en la noche",
+   "planos": [
+    {
+     "personajes": [
+      "p1"
+     ],
+     "prompt_en": "vertical shot of a candle flickering, shadows on adobe wall"
+    },
+    {
+     "personajes": [
+      "p2"
+     ],
+     "prompt_en": "vertical shot of an old black-and-white photograph on a wooden plank"
+    },
+    {
+     "personajes": [
+      "p3"
+     ],
+     "prompt_en": "vertical shot of a rustic bathroom mirror, fogged glass"
+    },
+    {
+     "personajes": [
+      "p2"
+     ],
+     "prompt_en": "vertical shot of a hand trying to tear a photograph, torn paper"
+    },
+    {
+     "personajes": [
+      "p1"
+     ],
+     "prompt_en": "vertical shot of a doorway opening to a moonless desert, wind"
+    },
+    {
+     "personajes": [
+      "p3"
+     ],
+     "prompt_en": "vertical shot of a distant figure standing under a lone tree, silhouette"
+    },
+    {
+     "personajes": [
+      "p2"
+     ],
+     "prompt_en": "vertical shot of a faint child's laughter echoing, abstract sound visual"
+    }
+   ]
+  }
+ ]
+}
