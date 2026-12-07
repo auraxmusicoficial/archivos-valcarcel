@@ -1,0 +1,507 @@
+{
+ "dossie": {
+  "titulo": "El Caso Monteverde: El eco del campanario",
+  "apellido_caso": "Monteverde",
+  "tipo": "Criminal / Misterio de Desaparición",
+  "epoca": "1924",
+  "lugar": "San Miguel de la Cuesta, Perú",
+  "premisa": "En una ciudad colonial aislada por la niebla, el capellán de la iglesia principal desaparece la noche antes de la fiesta de la Virgen, dejando tras de sí solo una campana rota y un diario manchado de vino tinto. La investigación revela una red de deudas y secretos que se hunde en las profundidades de la cripta, donde los muertos susurran lo que los vivos callan.",
+  "caja": "Una caja de madera de nogal con herrajes de latón oxidado. Dentro: un diario de bordes quemados, una foto sepia del capellán con la cara borrosa, tres cartas de deudas firmadas con una caligrafía idéntica, un trozo de tela de saco de yute con un olor a azufre, y una campana pequeña de bronce, grieta en medio, que al sacudirla suena apagada, como si la llenaran de algodón.",
+  "ambientacion": "San Miguel de la Cuesta está clavada en una ladera escarpada, rodeada de eucaliptos que susurran en un idioma antiguo. El aire huele a humedad, a naftalina de las tiendas de ropa y a incienso barato. Los coches de motor son una rareza que hace vibrar el pavimento de piedra; el sonido dominante es el tintineo de las campanas de la iglesia, que hoy no suenan, dejando un silencio ensordecedor. La ciudad vive bajo la sombra de la minería local: los hombres tienen pulmones de carbón y miradas duras. La iglesia, con su fachada de adobo y cantera, parece inclinarse sobre el pueblo como un ojo que observa. De noche, la niebla baja de la montaña y se cuela por las ventanas, trayendo el frío de las minas abandonadas.",
+  "subtramas": [
+   "La deuda de la viuda: Doña Rosaura, viuda del minero más rico, debe una fortuna al banquero local. Su hijo, el joven sacerdote en formación, es su único activo. Si la deuda no se paga, pierde la casa y el honor.",
+   "El secreto del archivo: El archivo de la iglesia guarda no solo sacramentos, sino los registros de las minas antiguas. Allí se ocultó el título de propiedad de una veta de plata que nadie sabía que existía, y que podría salvar a la familia Monteverde de la ruina.",
+   "La obsesión del fotógrafo: El fotógrafo de la ciudad, don Isaías, está obsesionado con capturar 'el alma de la ciudad'. Tiene una cámara antigua que, según los rumores, permite ver verdades ocultas. Sus fotos recientes muestran sombras que no están ahí."
+  ],
+  "pistas_falsas": [
+   "Se sospecha de Don Isaías, el fotógrafo, porque la última foto que tomó del capellán muestra una silueta oscura detrás de él. Se desmonta revelando que la 'silueta' era la sombra del propio Isaías, proyectada por una lámpara de aceite que él mismo había encendido para la toma.",
+   "Se sospecha del banquero, Señor Peralta, porque las cartas de deuda están en su oficina. Se desmonta cuando se descubre que las cartas fueron plantadas: el papel tiene un agua filigrana exclusiva de la imprenta de la iglesia, no de la oficina bancaria."
+  ],
+  "revelacion_media": "El diario del capellán no contiene oraciones, sino coordenadas mineras y cálculos de riqueza. No era un hombre de fe, era un hombre de negocios que usaba la fe como manto. La 'mano' que lo llevaba no era la del banquero, sino la de alguien que conocía la estructura interna de la catedral mejor que el propio capellán: el sacristán.",
+  "personajes": [
+   {
+    "id": "p1",
+    "nombre": "Padre Alejandro Monteverde",
+    "edad": 45,
+    "rol": "Víctima / Desaparecido",
+    "funcion_en_trama": "Catalizador de la historia; su desaparición expone la corrupción y los secretos de la ciudad.",
+    "historia_personal": "Hijo de mineros, llegó a la curia con ambición desmedida. Creía que la religión era una herramienta para controlar a la gente. Tenía miedo a que descubrieran su falta de vocación y su afán por el dinero. Habla con frases cortas y mandatos: 'Eso no se discute', 'La fe es orden', 'Cállate y ora'.",
+    "secreto": "Robó los títulos de propiedad de la mina Monteverde y los escondió en la cripta para venderlos en secreto.",
+    "destino": "Desaparece. Su cuerpo nunca se encuentra, solo su reloj de bolsillo se halla en el pozo de la campana, parado a las 3:33 AM.",
+    "aspecto_en": "Male, 45 years old, Latino-Peruvian, gaunt face, deep-set dark eyes with a calculating glint, black hair slicked back with visible greys at the temples, thin mustache, prominent nose, average build but hunched slightly from years of standing in the pulpit.",
+    "ropa_en": "Black clerical cassock with a white collar, dark brown wool overcoat, black leather shoes polished to a shine, gold pocket watch chain visible against the white shirt."
+   },
+   {
+    "id": "p2",
+    "nombre": "Don Isaías Fuentes",
+    "edad": 52,
+    "rol": "Sospechoso / Testigo",
+    "funcion_en_trama": "El ojo que ve; su cámara documenta los hechos, pero también sus miedos. Sirve como comparsa narrativo y fuente de pistas visuales.",
+    "historia_personal": "Fotógrafo de la localidad, viudo de larga data. Es un hombre solitario, obsesionado con la perfección y la verdad. Sufre de migrañas fuertes que le ciegan temporalmente. Habla pausado, con un acento suave y melancólico: 'La luz miente a veces', 'El silencio grita fuerte', 'Espera a que la niebla baje'.",
+    "secreto": "Vio al Padre Monteverde ingresando en la cripta por la puerta trasera esa noche, pero pensó que era su propia sombra o un truco de la luz.",
+    "destino": "Sobrevive, pero queda ciego en un ojo debido a una explosión accidental en su estudio mientras intentaba revelar la última foto del capellán. Se convierte en el narrador no oficial de los sucesos posteriores.",
+    "aspecto_en": "Male, 52 years old, Latino-Peruvian, round face, pale complexion, tired eyes behind thick-rimmed glasses, receding hairline with dark curly hair on the sides, clean-shaven but with a five o'clock shadow, sturdy build, hands always stained with chemical stains from developing film.",
+    "ropa_en": "Grey tweed suit, waistcoat with a pocket square, white shirt with a loose tie, brown leather satchel over the shoulder, worn leather shoes with a scuff on the left toe."
+   },
+   {
+    "id": "p3",
+    "nombre": "Sra. Rosaura Quesada",
+    "edad": 60,
+    "rol": "Motivación oculta / Pista viviente",
+    "funcion_en_trama": "Representa la presión social y económica. Su deuda la empuja a esconder la verdad. Su hijo es la conexión emocional.",
+    "historia_personal": "Viuda del dueño de las minas 'La Esperanza'. Es una mujer de dignidad inquebrantable, pero desesperada. Mantiene la fachada de la piedad mientras protege a su hijo de los acreedores. Habla con elegancia apagada, evitando confrontar directamente: 'El destino es justo', 'No hay que apurar', 'La sangre de mi hijo es mi única riqueza'.",
+    "secreto": "Sabe que el padre de su hijo actual no era su difunto esposo, sino el Padre Monteverde, quien le prometió un futuro si ella ayudaba a esconder los títulos de la mina.",
+    "destino": "Después de la desaparición, pierde la casa por la deuda, pero su hijo se convierte en el nuevo párroco, siguiendo los pasos de su padre biológico. Ellos dos viven en una cabaña al borde de la ciudad, alejados de la política local.",
+    "aspecto_en": "Female, 60 years old, Latino-Peruvian, angular face, sharp features, deep wrinkles around the mouth, dark hair tied in a severe bun with visible streaks of white, intense brown eyes that seem to look through people, thin and frail build, always standing with a straight spine.",
+    "ropa_en": "Black high-necked dress with long sleeves, white lace glove, simple silver cross necklace, black flat shoes, a dark shawl draped over her shoulders."
+   },
+   {
+    "id": "p4",
+    "nombre": "Señor Rafael Peralta",
+    "edad": 55,
+    "rol": "Sospechoso principal / Antagonista visible",
+    "funcion_en_trama": "El villano obvio. Su arrogancia y su obsesión con el dinero lo hacen sospechoso para todos, pero es un tapón para la verdad real.",
+    "historia_personal": "Banquero local, hombre de negocios astuto y sin escrúpulos. Quiere controlar la economía de la ciudad y ve al Padre Monteverde como un obstáculo y una oportunidad. Es vanidoso y habla con gestos amplios. 'El dinero es la sangre de la ciudad', 'Los curas deben saber su lugar', 'Todo tiene un precio, incluso el alma'.",
+    "secreto": "Intentó comprar los títulos de la mina al padre, pero este le exigió un precio demasiado alto y amenazó con revelarlo. Peralta estaba dispuesto a eliminarlo, pero no actuó solo.",
+    "destino": "Descubre la verdad sobre el sacristán. Intenta delatarlo para ganar crédito, pero el sacristán ya ha huido con la evidencia. Peralta queda arruinado por las deudas que no pudieron pagar y muere de un infarto poco después, solo en su despacho.",
+    "aspecto_en": "Male, 55 years old, Latino-Peruvian, broad face, ruddy complexion, small piercing eyes, balding head with a ring of thin hair, thick mustache, heavy build, always looks stressed with sweat on his forehead, short fingers that fidget with a fountain pen.",
+    "ropa_en": "Dark brown three-piece suit, gold watch chain across the vest, white pocket square with a monogram, high-top leather boots, cufflinks with a subtle shine."
+   },
+   {
+    "id": "p5",
+    "nombre": "Mateo El Sacristán",
+    "edad": 30,
+    "rol": "Culpable / El que menos se sospecha",
+    "funcion_en_trama": "El guardián de las llaves. Su rol es humilde y silencioso, lo que lo hace invisible a la sospecha. Es el único que conoce todos los secretos de la iglesia.",
+    "historia_personal": "Hijo de un carnicero, entró a la iglesia como sacristán por necesidad. Es un hombre de pocos palabras, obediente y obsesivo con el orden. Cuida las campanas y las llaves con una devoción casi religiosa. Habla en susurros, casi siempre respondiendo con monosílabos: 'Sí, Señor', 'No, no lo sé', 'Está cerrado'.",
+    "secreto": "Él no siguió las órdenes del Padre, sino que lo manipuló. Mateo descubrió los títulos de la mina y los usó para chantajear al Padre, forzándolo a esconderlos en la cripta. Luego, pateó la puerta de la cripta para hacer correr el rumor de que el Padre cayó, y se llevó los títulos.",
+    "destino": "Desaparece con los títulos de la mina. Se rumorea que huyó al extranjero, pero la última foto del fotógrafo lo muestra subiendo al campanario, mirando hacia abajo, con una sonrisa que no le conocían. Su paradero exacto nunca se confirmó.",
+    "aspecto_en": "Male, 30 years old, Latino-Peruvian, pale and gaunt face, hollow cheeks, wide innocent-looking eyes that hide a cold calculation, short brown hair kept neat, clean-shaven, slight build, hands long and dexterous, fingers always holding a set of keys.",
+    "ropa_en": "Plain white shirt with a black vest, dark pants tucked into black socks, worn leather shoes, a long set of iron keys hanging from his belt, a small black cross on a chain under the shirt."
+   }
+  ],
+  "linea_tiempo": [
+   "1924, Octubre: La deuda de la familia Quesada vence. Don Isaías toma fotos del Padre Monteverde en la plaza.",
+   "1924, Octubre, Noche anterior a la fiesta: El Padre y el Sacristán discuten en la sacristía. El Sacristán cierra la puerta con llave.",
+   "1924, Octubre, 3:33 AM: La campana mayor suena sola. Don Isaías, de guardia en su estudio, ve una luz encenderse en la cripta.",
+   "1924, Octubre, Mañana: La iglesia está vacía. La puerta de la cripta está bloqueada por piedras desde dentro. El Padre desaparece.",
+   "1924, Octubre, Día 2: El Banquero Peralta es el primero en investigar. Encuentra las cartas de deuda en su propia oficina. La sospecha recae en él.",
+   "1924, Octubre, Día 3: Don Isaías revela su foto. La 'sombra' se explica. El Sacristán actúa con normalidad, limpiando el polvo de la cripta.",
+   "1924, Octubre, Día 4: Se encuentra el reloj del Padre en el pozo de la campana. El tiempo se detiene a las 3:33.",
+   "1924, Octubre, Día 5: Don Isaías revela la última foto: el Sacristán en el campanario, sosteniendo un sobre grueso. La verdad sale a la luz."
+  ],
+  "pistas": [
+   {
+    "pista": "El sonido de la campana a las 3:33 AM fue mecánico, no humano. Las cuerdas estaban tensas de forma artificial.",
+    "parte": 1,
+    "se_paga_en": "En la Parte 2, se revela que el Sacristán usó un sistema de poleas y pesas diseñado por él mismo para hacer sonar la campana a distancia, simulando una actividad sobrenatural o el juego del Padre."
+   },
+   {
+    "pista": "Las cartas de deuda en la oficina de Peralta tienen el olor a humedad de la cripta, no a tinta de banco.",
+    "parte": 1,
+    "se_paga_en": "En la Parte 2, se descubre que el Sacristán usó esas cartas para plantar la escena, haciendo creer que el Padre se reunió con el banquero para firmar su propia sentencia."
+   },
+   {
+    "pista": "La foto de Don Isaías muestra la sombra del Sacristán, no del banquero, en el segundo plano, aunque se creía que era del fotógrafo.",
+    "parte": 1,
+    "se_paga_en": "En la Parte 2, al analizar la luz, se ve que la sombra tiene la forma de alguien sosteniendo un objeto rectangular (el sobre de los títulos), no la sombra de un hombre de pie."
+   },
+   {
+    "pista": "El olor a azufre en la tela de yute de la caja.",
+    "parte": 1,
+    "se_paga_en": "El azufre se usaba en las minas. El Sacristán, hijo de minero, lo usó para marcar las piedras que bloquearon la cripta, dejando su huella química sin saberlo."
+   }
+  ],
+  "verdad": "El Padre Monteverde fue manipulado por el Sacristán, Mateo. Mateo descubrió los títulos de la mina y chantajeó al Padre para que los diera. Cuando el Padre intentó negarse y venderlos por su cuenta, Mateo lo encerró en la cripta, bloqueó la puerta con piedras para que pareciera un derrumbe o un acto divino, y sonó la campana para alertar. Luego, Mateo robó los títulos y huyó, dejando al Padre morir asfixiado o de terror en la oscuridad. El cuerpo nunca se encontró porque fue sepultado bajo las ruinas de una mina antigua conectada a la cripta, o simplemente se perdió en las profundidades de la tierra.",
+  "giro": "El culpable no es el banquero ambicioso ni el fotógrafo obsesivo, sino el sacristán, el hombre más silencioso y devoto de la iglesia. Su 'devoción' era en realidad una obsesión por el poder y la posesión de los secretos que custodiaba. El 'eco' del título no es fantasmal, es el eco de su propia ambición rebotando en las paredes de la cripta. La campana que suena sola es la prueba de su mecanismo oculto.",
+  "final": "abierto",
+  "imagen_final": "Una foto antigua sepia, ligeramente borrosa, tomada desde abajo mirando hacia el campanario. En el borde de la esquina, casi invisible, se ve la mano de Mateo sosteniendo un sobre de papel amarillo. Al fondo, la niebla engulle la ciudad. La campana, en primer plano, tiene una grieta que forma la forma de una boca abierta gritando.",
+  "gancho_parte1": "Don Isaías levanta la lupa sobre la foto final. Su mano tiembla. 'Mire, señora', dice con voz quebrada. 'Esa sombra no es del banquero. No es mía. Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo... no marca la hora de su muerte. Marca la hora en que el Sacristán cerró la puerta. Y la llave... la llave sigue en el bolsillo de Mateo.'",
+  "pista_lore": "Dentro de la caja, una nota a lápiz del tío Elías en el margen: 'Este también lo vi antes de que pasara.'",
+  "numero": 38
+ },
+ "partes": {
+  "1": {
+   "secoes": [
+    {
+     "titulo": "La caja de nogal y el eco de San Miguel",
+     "modo": "conversa",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián nos da la bienvenida al ático, mencionando que la neblina en Real de Ánimas hoy está tan espesa que casi no ve la casona desde la entrada.",
+      "Abre la caja número treinta y ocho: una madera de nogal pesada con herrajes que chirrían al ceder [SFX: Metal oxidado raspando].",
+      "Describe el aroma que sale de la caja: una mezcla extraña de incienso de iglesia vieja, naftalina y un toque picante de azufre.",
+      "Muestra la pequeña campana de bronce agrietada y comenta lo inquietante que es el sonido apagado que produce al agitarla.",
+      "Encuentra la nota del tío Elías en el margen del registro: 'Este también lo vi antes de que pasara'. Julián se pregunta qué tanto sabía realmente su tío sobre el futuro."
+     ],
+     "texto": "Bien, amigos, imagínense que estamos en el ático de la casona, y la niebla de Real de Ánimas se aferra a los barrotes como si quisiera esconderse. Yo, Julián, me acerco a la vieja puerta y la empujo; el sonido de la madera cruje [SFX:madera_cruje] como si la propia casa respirara. \n\nAbro la caja número treinta y ocho, de nogal pesado y con herrajes que chirrían al ceder [SFX:metal_oxidado_raspiando]. Al sacar su contenido, el aire se vuelve denso: un perfume a incienso de iglesia vieja, a naftalina de las tiendas de ropa y un ligero toque de azufre, como si los mineros del pasado todavía respiraran en el polvo. \n\nLa campana de bronce, pequeña y agrietada, me la dejo caer en el suelo. La agito y, en lugar de un tintineo alegre, escucho un eco apagado, casi como si estuviera llena de algodón [SFX:campana]. Es el tipo de sonido que hace que el pecho se apriete sin que lo note. \n\nAl mirar el registro, encuentro una nota al margen, escrita a mano por el tío Elías: “Este también lo vi antes de que pasara”. La tinta parece casi fresca, pero el mensaje resuena en mi pecho. ¿Qué habría visto el tío? ¿Qué futuro se le escapó en la caja? \n\nY aquí me quedo, con la caja entre mis manos, pensando en la neblina que se cierne sobre la casona y en el eco que, tal vez, aún susurra dentro de ella. La historia apenas comienza, y el misterio del tío se queda en la penumbra de la noche."
+    },
+    {
+     "titulo": "San Miguel de la Cuesta, 1924",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      "Presentación de San Miguel de la Cuesta: un pueblo peruano donde los eucaliptos parecen susurrar secretos y la niebla se come las calles de piedra.",
+      "Introducción del Padre Alejandro Monteverde en el púlpito: un hombre de mirada gélida y manos que siempre parecen estar contando monedas en lugar de rezar.",
+      "Escena en la plaza: Don Isaías, el fotógrafo, ajusta su cámara de fuelle mientras el Padre pasa frente a él sin saludar, con el reloj de cadena brillando al sol.",
+      "Se describe la tensión en el pueblo: las deudas de las minas 'La Esperanza' asfixian a las familias, mientras la iglesia parece cada vez más rica.",
+      "El Padre entra en la sacristía y cierra con un golpe seco [SFX: Puerta de madera pesada cerrándose], dejando a los fieles en un silencio incómodo."
+     ],
+     "texto": "San Miguel de la Cuesta no es el tipo de lugar que aparece en los folletos de viaje, de verdad. Es uno de esos pueblos que parecen haber sido tallados a golpes de frío en la ladera de los Andes peruanos, allá por 1924. Imaginen un sitio donde los eucaliptos no solo se mueven con el viento, sino que parecen murmurar secretos en una lengua que nosotros ya olvidamos. [SFX:madera_cruje] La neblina allí no baja del cielo, se materializa desde las grietas del suelo y se traga las calles de piedra hasta que lo único que alcanzas a ver es la punta de tus propios zapatos sobre el empedrado húmedo. El aire tiene un peso extraño; huele a naftalina de las tiendas de ropa vieja, a humedad de montaña y a un incienso tan barato que se te queda pegado en la garganta. [SFX:susurros]\n\nEn el centro de todo, como un ojo de piedra que nunca parpadea, se levanta la iglesia principal. Allí, el Padre Alejandro Monteverde dominaba el púlpito con una gélidez que asustaba más que el clima. No era un hombre que inspirara paz, precisamente. Tenía el rostro afilado, el cabello negro rígidamente engominado y unos ojos oscuros que, en lugar de buscar almas, parecían estar calculando el valor de las joyas que llevaban las señoras en primera fila. Sus sermones no hablaban de amor, sino de obediencia. “La fe es orden”, solía decir con voz seca, mientras sus dedos largos y pálidos rozaban la cadena de oro de su reloj de bolsillo. [SFX:reloj]\n\nAfuera, en la plaza, Don Isaías Fuentes ajustaba con paciencia el fuelle de su pesada cámara de madera. Era un hombre de gestos lentos, con las manos perpetuamente manchadas por los químicos del revelado. Vio salir al cura de la parroquia, pero no hubo saludo. El Padre Monteverde pasó a su lado ignorándolo por completo, con la mirada fija en un horizonte gris que amenazaba tormenta, mientras el sol arrancaba un destello casi violento a su reloj de cadena. [SFX:pasos] Isaías contuvo el aliento, sintiendo cómo el frío le calaba los huesos. En San Miguel, el silencio era la moneda de curso legal. Las deudas de las minas “La Esperanza” estaban asfixiando a las familias del pueblo; los hombres tenían los pulmones llenos de carbón y las miradas endurecidas por la desesperación. Pero, curiosamente, mientras el pueblo se hundía, la iglesia lucía cada vez más rica e imponente. [SFX:madera_cruje]\n\nEl Padre cruzó el umbral hacia la penumbra del templo. Sus botas resonaron con un eco hueco sobre las lápidas del suelo, un ritmo constante que parecía el latido de la propia montaña. [SFX:pasos] Se detuvo un momento ante el altar, observando las vigas del techo con una ambición que no cabía bajo su sotana negra. Luego, caminó hacia la sacristía. No hubo bendiciones para los pocos fieles que aún rezaban en los bancos. Entró en la habitación y, sin mirar atrás, cerró la puerta con un golpe seco y definitivo. [SFX:golpe_seco] Ese estruendo dejó al pueblo sumergido en un silencio incómodo, un vacío que la neblina no tardó en devorar."
+    },
+    {
+     "titulo": "La noche del silencio roto",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "iglesia",
+     "que_pasa": [
+      "Es la noche anterior a la fiesta de la Virgen; la ciudad intenta dormir bajo una capa de frío andino.",
+      "A las 3:33 AM exactas, la campana mayor de la iglesia suena un solo golpe seco y profundo que retumba en todo el valle [SFX: Campanada metálica y vibrante].",
+      "Don Isaías, despierto por una de sus migrañas, mira por la ventana de su estudio y ve un resplandor amarillento moviéndose en las ventanas de la cripta.",
+      "Mateo el Sacristán es visto por un sereno caminando hacia el campanario con un manojo de llaves que tintinean rítmicamente.",
+      "Al amanecer, la iglesia amanece con las puertas principales abiertas de par en par, pero el Padre Monteverde no aparece para la primera misa."
+     ],
+     "texto": "Imaginen por un momento ese frío que no se quita con una manta, ese que parece venir de dentro del suelo. San Miguel de la Cuesta en mil novecientos veinticuatro era exactamente así, un lugar donde el silencio pesaba más que la piedra de las minas. Pero esa noche, el silencio decidió romperse de la forma más violenta posible.\n\nLa noche cayó sobre el pueblo con un peso inusual, una oscuridad de terciopelo que parecía sofocar los suspiros de los eucaliptos. Era la víspera de la fiesta de la Virgen, pero no había alegría en el aire, solo el frío cortante que bajaba de las cumbres. Las casas de adobe crujían bajo la presión de la niebla que se filtraba por las rendijas [SFX:madera_cruje]. En el estudio de Don Isaías, el fotógrafo, el tiempo se medía por el goteo de un grifo mal cerrado [SFX:agua_gotea] y el latido punzante de su propia migraña, que le hacía ver destellos incluso con los ojos cerrados.\n\nA las tres y treinta y tres de la madrugada, ese silencio se desgarró. No fue un sonido gradual, sino una explosión metálica que hizo vibrar los vidrios de las ventanas de toda la plaza. [SFX:campana]. Un solo golpe de la campana mayor, seco, profundo, como si el bronce estuviera gritando por un dolor antiguo. El eco rebotó en las laderas escarpadas, regresando al pueblo convertido en un lamento que despertó hasta a los perros más lejanos. Don Isaías se aferró al marco de su ventana, con la respiración agitada y el corazón martilleando en sus oídos [SFX:respiracion]. A través del cristal empañado, sus ojos captaron algo que lo dejó helado. En las profundidades de la iglesia, tras los respiraderos de piedra de la cripta, una luz amarillenta se desplazaba. Era un resplandor vacilante, como el de un fósforo que alguien intentaba mantener encendido en medio de una corriente de aire viciada. [SFX:fosforo].\n\nAfuera, un sereno que recorría las calles empedradas se detuvo al escuchar un tintineo rítmico que se acercaba. [SFX:pasos]. Vio a Mateo, el sacristán, cruzando el atrio con la espalda encorvada. No llevaba linterna; se movía con una seguridad que daba escalofríos, como si pudiera ver en la oscuridad total. En su cinturón, el pesado manojo de llaves de la iglesia chocaba contra su pierna con un sonido metálico y constante. [SFX:llave_cerradura]. El sereno intentó hablarle, pero Mateo subió los escalones hacia el campanario sin inmutarse, desapareciendo en la bruma blanca.\n\nAl clarear el día, las pesadas puertas de madera de la iglesia aparecieron abiertas de par en par, gimiendo sobre sus bisagras oxidadas con cada racha de viento [SFX:puerta_cruje]. El interior era un sepulcro de sombras. El Padre Monteverde no apareció para la primera misa. La sacristía estaba desierta, pero en el suelo de la nave central, un objeto brillaba bajo la luz grisácea: el reloj de bolsillo del padre, con la cadena arrancada y el cristal hecho añicos. [SFX:vidrio_roto]."
+    },
+    {
+     "titulo": "Rastros en la sacristía",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "La policía local y el banquero Peralta entran en las estancias privadas del Padre Monteverde.",
+      "Encuentran un diario sobre el escritorio, abierto y manchado de un vino tinto que parece sangre seca; no hay oraciones, solo números y coordenadas de minas.",
+      "Don Isaías encuentra un trozo de tela de saco de yute enganchado en el marco de la puerta de la cripta; el olor a azufre es penetrante.",
+      "Mateo el Sacristán limpia el suelo con parsimonia, diciendo que el Padre seguramente salió a caminar por la montaña para meditar.",
+      "Peralta descubre que faltan los títulos de propiedad originales de la mina Monteverde, documentos que valen una fortuna en plata."
+     ],
+     "texto": "El interior era un sepulcro de sombras. El Padre Monteverde no apareció para la primera misa. La sacristía estaba desierta, pero en el suelo de la nave central, un objeto brillaba bajo la luz grisácea: el reloj de bolsillo del padre, con la cadena arrancada y el cristal hecho añicos. [SFX:vidrio_roto]\n\nLa puerta de la sacristía, un viejo tronco de cedro, se abrió con un crujido que resonó como un suspiro. [SFX:puerta_cruje] Dentro, la policía local y el banquero Peralta, con la mirada más dura que un cuchillo de sierra, comenzaron a examinar el escritorio. El polvo se levantó, como si la propia pared quisiera ocultar algo. “Mira, aquí está”, dijo Peralta, señalando una hoja con tinta roja que parecía sangre secada. “No son oraciones, son números. Coordenadas de minas.” Sus dedos temblaron al pasar por la superficie. [SFX:pasos]\n\nDon Isaías, el fotógrafo de la ciudad, se acercó al marco de la puerta de la cripta. Sus ojos, acostumbrados a la penumbra de su estudio, se dilataron al notar un trozo de tela de saco de yute adherida al marco, impregnada de un olor a azufre que le hizo fruncir el ceño. “Ese olor… es de las minas”, murmuró, casi como un confidente. La tela, como una señal de advertencia, se movía ligeramente con la brisa que se colaba por la rendija de la puerta. [SFX:agua_gotea]\n\nMientras tanto, Mateo el Sacristán, con la cara impasible, se dedicó a limpiar el suelo con una parsimonia que parecía un ritual. “El Padre seguramente salió a caminar por la montaña para meditar”, comentó, como si lo dijera a una audiencia invisible. Sus manos, cubiertas de polvo, dejaban un rastro de sudor sobre la madera crujiente. [SFX:madera_cruje]\n\nPeralta, con la mirada fría como el hierro, descubrió algo que le heló la sangre. Los títulos de propiedad de la mina Monteverde, documentos que valían una fortuna en plata, habían desaparecido de su oficina. “¿Quién se las llevó?” exclamó, mientras el eco de sus palabras se mezclaba con el clamor de la iglesia vacía. [SFX:grito_lejano]\n\nLa escena se volvió más densa cuando el reloj de bolsillo, con la cadena arrancada, comenzó a marcar un latido que parecía el pulso de la misma tierra. “3:33”, murmuró Peralta, con la voz baja. “El momento en que el Sacristán cerró la puerta.” El silencio se volvió pesado, como si la propia piedra susurrara. [SFX:latido]\n\nEl polvo se agitó, y un susurro casi imperceptible se coló entre los muros: “El Sacristán...”. Mateo, sin levantar la vista, continuó limpiando, como si la escena fuera un escenario de teatro y no la vida de un hombre. “No hay nada que ver”, replicó, con la voz tan suave como una pluma que cae sobre el suelo. [SFX:susurros]\n\nEn la penumbra, la campana mayor, aún latente, parecía latir con una fuerza propia. Su eco se mezclaba con el latido del reloj, creando una sinfonía de miedo y curiosidad. “¿Quién escuchó el eco?” preguntó el banquero, mientras la luz de la luna se filtraba a través de los vitrales. La respuesta, sin embargo, se perdió en la niebla que envolvía la ciudad, dejando una pregunta sin respuesta: ¿qué había sido realmente esa sombra que se movía en la foto de Isaías?"
+    },
+    {
+     "titulo": "La desesperación de los Quesada",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Escena en la casona de Doña Rosaura Quesada: la viuda viste de negro riguroso y sus manos tiemblan mientras sostiene una taza de té vacía.",
+      "Rosaura admite que el Padre Monteverde la visitó esa tarde para hablar sobre la deuda que ella tiene con el banco de Peralta.",
+      "Se revela que el hijo de Rosaura, el seminarista, está extrañamente ausente de la casa desde la noche del incidente.",
+      "Rosaura menciona un 'trato' que el Padre le ofreció para salvar su honor, pero se niega a dar detalles mientras mira nerviosa hacia la iglesia.",
+      "El viento silba entre los eucaliptos fuera de la casa, sonando como lamentos de mineros atrapados [SFX: Viento fuerte y agudo]."
+     ],
+     "texto": "Esa sombra en la foto de Isaías me tiene dando vueltas. Imagínense el frío de esa noche en San Miguel de la Cuesta, con la niebla metiéndose por debajo de las puertas y el silencio pesando más que la piedra. [SFX:madera_cruje] Pero para entender qué buscaba realmente el Padre Monteverde esa noche, tenemos que subir a la parte más alta del pueblo, a la casona de los Quesada. Dicen que las deudas antiguas son las que más tardan en cobrarse, y en ese salón, el aire se sentía como si alguien estuviera apretando el cuello de la familia.\n\nAl entrar, el aroma a naftalina y a cera vieja te golpea de inmediato. Doña Rosaura Quesada, la viuda del minero más rico de la región, espera sentada en un sillón de orejas, envuelta en un vestido negro que parece absorber la poca luz que entra por los ventanales. [SFX:silla_arrastre] Sus manos, delgadas y pálidas como ramas de invierno, tiemblan visiblemente mientras sostiene una taza de té vacía. “El Padre estuvo aquí”, dice ella, y su voz tiene la textura del papel seco. “Vino ayer, justo antes de que la luz se apagara entre los cerros”. Rosaura no habla de consuelo espiritual. Admite que el Padre Monteverde la visitó para tratar un asunto mucho más terrenal: la deuda masiva que ella tiene con el banco del señor Peralta.\n\nEn San Miguel, perder la casa es perder el apellido, y Rosaura está al borde del colapso. Sin embargo, hay algo más que la inquieta. El expediente anota que su hijo, el joven seminarista que debería estar allí con ella, no ha bajado a comer. La planta alta de la casona está sumida en un silencio que pone los pelos de punta. [SFX:madera_cruje] Mientras la viuda habla, el sonido del reloj de pared parece marcar el ritmo de un juicio. [SFX:reloj] Rosaura menciona que el Padre no venía a cobrar, sino a proponer. “Me ofreció un trato”, murmura, y por un segundo, su mirada se vuelve afilada. “Dijo que el honor de mi familia se podía salvar”. Pero cuando se le pregunta por los detalles, ella se queda rígida, con la mirada clavada en la silueta de la iglesia que asoma tras el cristal empañado. [SFX:susurros]\n\nAfuera, el viento comienza a azotar los eucaliptos. El sonido es agudo, casi humano, como un lamento que baja de las minas abandonadas. [SFX:pasos] Se escucha un crujido en el pasillo, pero nadie aparece. Rosaura no se inmuta, pero sus ojos no dejan de vigilar el campanario mudo. “Hay secretos que es mejor dejar enterrados”, añade en un susurro. De repente, un impacto sordo retumba en el piso superior, justo sobre sus cabezas. [SFX:golpe_seco] La taza de porcelana se le resbala de los dedos y cae sobre la alfombra, mientras ella contiene la respiración, esperando un sonido que no llega. [SFX:respiracion]"
+    },
+    {
+     "titulo": "La cripta bloqueada",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "iglesia",
+     "que_pasa": [
+      "La investigación baja a las catacumbas de la iglesia, un lugar donde el aire es denso y huele a tierra vieja.",
+      "Descubren que la puerta interior que conecta la sacristía con la cripta de los mineros ha sido bloqueada con piedras pesadas desde el lado de adentro.",
+      "Mateo intenta ayudar a remover las piedras, pero comenta que 'la voluntad de Dios a veces cierra caminos'.",
+      "Don Isaías toma una fotografía de la entrada bloqueada; nota que las cuerdas de las campanas están tensas, como si alguien las hubiera amarrado a las vigas.",
+      "Se encuentra el reloj de bolsillo de oro del Padre Monteverde tirado en el pozo de la campana; el cristal está roto y las manecillas se detuvieron a las 3:33."
+     ],
+     "texto": "Ese golpe seco que escuchamos antes... no fue una coincidencia, fue una invitación directa al sótano. Imaginen el cuadro: una iglesia antigua, neblina afuera y tres hombres que no confían el uno en el otro bajando por una escalera de piedra que parece no terminar nunca. El grupo bajó hacia las entrañas de San Miguel de la Cuesta, donde el aire en las catacumbas no se respira, se mastica. Huele a tierra removida, a humedad estancada y a ese frío mineral que se te mete en los huesos y ya no sale nunca. [SFX:pasos] El eco de sus botas sobre la piedra húmeda suena como si alguien más caminara a su lado, siempre un paso por detrás, oculto en la penumbra que las lámparas de aceite no alcanzan a herir.\n\nAl llegar a la puerta interior que conecta la sacristía con la antigua cripta de los mineros, se detuvieron en seco. No era solo que la entrada estuviera clausurada. [SFX:puerta_cruje] Estaba sellada por la fuerza. Alguien, desde el lado de adentro, había apilado piedras de cantera, pesadas y toscas, bloqueando el acceso por completo. ¿Cómo cierras una puerta por dentro y luego desapareces de una habitación sin salida? Mateo, el sacristán, se adelantó con una agilidad que no encajaba con su mirada siempre baja. Empezó a remover los escombros, sus manos largas y pálidas moviéndose con una precisión casi quirúrgica. “La voluntad de Dios a veces cierra caminos, caballeros”, susurró sin mirar a nadie, con una voz que parecía venir de un pozo muy profundo. [SFX:susurros]\n\nEl banquero Peralta bufó, limpiándose el sudor frío de la frente con un pañuelo de seda, mientras Don Isaías preparaba su pesada cámara. El flash del magnesio iluminó por un segundo las sombras profundas, revelando algo que a todos se les había pasado por alto en la oscuridad. [SFX:madera_cruje] Don Isaías señaló hacia arriba, hacia el hueco oscuro que subía al campanario. Las cuerdas de las campanas no colgaban lacias como siempre. Estaban tensas, estiradas al límite y amarradas con nudos firmes a las vigas de madera superiores. Parecían las cuerdas de un instrumento macabro a punto de romperse. ¿Quién se tomaría el trabajo de tensarlas así en medio de la noche?\n\nFue entonces cuando un brillo metálico en el fondo del pozo de la campana atrajo la vista de Mateo. Se agachó y, con dos dedos, rescató un objeto que hizo que a Peralta se le escapara un jadeo ahogado. Era el reloj de bolsillo de oro del Padre Monteverde. [SFX:golpe_seco] El cristal estaba estallado en mil pedazos, como si hubiera recibido un impacto violento. [SFX:vidrio_roto] Las manecillas de oro estaban clavadas, muertas, marcando exactamente las tres y treinta y tres. [SFX:reloj] A esa misma hora, la campana mayor había sonado sola, despertando a medio pueblo. El silencio en la cripta se volvió insoportable, solo interrumpido por el eco rítmico de una gota de agua golpeando el suelo. [SFX:agua_gotea] A las tres y treinta y tres, el tiempo se detuvo para el Padre, y el secreto quedó bajo llave... desde el lado de adentro."
+    },
+    {
+     "titulo": "La sombra en el revelado",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Don Isaías se encierra en su cuarto oscuro para revelar las placas de la tarde anterior a la desaparición [SFX: Sonido de líquido agitándose en bandejas].",
+      "Aparece la última imagen del Padre: está de pie frente al campanario, mirando hacia atrás con una expresión de terror absoluto.",
+      "Detrás del Padre, en el arco de la puerta, se ve una silueta oscura que todos asumen que es el banquero Peralta debido a la forma de la chaqueta.",
+      "Simultáneamente, aparecen tres cartas de deuda en la oficina de Peralta, pero el papel tiene la marca de agua de la propia iglesia.",
+      "La sospecha cae sobre Peralta, quien grita su inocencia mientras la policía lo rodea en la plaza principal."
+     ],
+     "texto": "Imaginen por un segundo ese cuarto oscuro, iluminado solo por una luz roja tenue, donde el olor a ácido te quema la nariz. Es ese momento de absoluta tensión en el que la verdad deja de ser un rumor y se convierte en una mancha negra sobre el papel. No sé si a ustedes les pasa, pero a mí me da una ansiedad terrible ese proceso de esperar a que la imagen aparezca; es como si el pasado estuviera decidiendo qué tanto nos quiere contar hoy. Y lo que Don Isaías estaba a punto de ver no era precisamente una bendición. [SFX:vidrio_roto]\n\nMientras el pueblo entero se persignaba ante el vacío de la cripta, el fotógrafo se encerró en el único lugar donde la luz no podía mentirle. Sus manos, manchadas de nitrato de plata, sumergieron la placa de vidrio en la bandeja de químicos. [SFX:agua_gotea] El líquido se mecía con un ritmo hipnótico mientras él agitaba la bandeja con suavidad, y poco a poco, la imagen empezó a emerger del fondo blanco como un fantasma que se materializa. Primero aparecieron los contornos del campanario, luego la sotana negra y, finalmente, el rostro del Padre Monteverde. No era el rostro de un hombre de fe; era la máscara de un hombre que acababa de ver el abismo. Sus ojos estaban desorbitados, fijos en algo que estaba justo detrás de su hombro izquierdo, una expresión de terror absoluto que congelaba la sangre.\n\nIsaías acercó la lámpara de seguridad. Detrás del capellán, recortada contra el arco de la puerta de la iglesia, se alzaba una silueta oscura. Llevaba una chaqueta de corte pesado, con hombreras anchas, inconfundible para cualquiera en el pueblo. \"Es él\", susurró el fotógrafo, con la respiración entrecortada y el corazón galopando contra sus costillas. \"Es el banquero Peralta\". [SFX:respiracion] Casi al mismo tiempo, el estruendo de unas botas pesadas resonaba sobre las piedras de la plaza principal. [SFX:pasos] El comisario, alertado por una denuncia anónima, había entrado por la fuerza en la oficina de Rafael Peralta. Sobre el escritorio de caoba, como si alguien las hubiera dejado ahí estratégicamente para que fueran encontradas, reposaban tres cartas de deuda con la firma de la viuda Quesada. [SFX:madera_cruje] Pero cuando el comisario las puso a contraluz frente al ventanal, no vio el sello del banco. Vio la filigrana delgada y elegante de la imprenta de la iglesia: un cáliz rodeado de espinas.\n\n—¡Esto es una trampa! —gritaba Peralta mientras la policía lo arrastraba fuera de su despacho, bajo la mirada inquisidora de los vecinos. [SFX:golpes_puerta] Su cara, habitualmente roja por la soberbia, estaba ahora pálida, bañada en un sudor frío de rabia y miedo. —¡Yo no puse esas cartas ahí! ¡Ese cura me debe dinero a mí, no al revés! —vociferaba, pero sus palabras se perdían entre los murmullos crecientes de la gente. [SFX:susurros] El banquero forcejeaba, mirando hacia el campanario como buscando una explicación divina, mientras el metal de las esposas crujía con un sonido seco. [SFX:cadenas] En ese momento, Don Isaías salió de su estudio con la placa aún húmeda en las manos, temblando. La luz del sol golpeó el vidrio y, por un segundo, el fotógrafo creyó notar algo que se le había escapado en la penumbra del cuarto rojo. La sombra detrás del padre no parecía estar simplemente de pie. Tenía una postura encorvada, casi servil, y sus dedos largos sostenían un sobre amarillento con una presión antinatural. [SFX:llave_cerradura]"
+    },
+    {
+     "titulo": "El detalle que lo cambia todo",
+     "modo": "cierre",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián retoma la narración, sosteniendo la foto sepia que venía en la caja y una lupa vieja del tío Elías.",
+      "Nos pide que prestemos atención al gancho de la historia: Don Isaías, años después, descubrió que la luz no coincidía con la sombra de Peralta.",
+      "Julián lee el cierre de la Parte 1: 'Esa sombra no es del banquero. Mire la mano... sostiene un sobre grueso. Y la llave... la llave que debería estar en la puerta de la cripta...'.",
+      "Julián deja la foto sobre la mesa del ático y nos mira (a cámara, pero sin mostrar el rostro).",
+      "Nos invita a teorizar: ¿Por qué el sacristán estaba tan tranquilo? ¿Qué había realmente en la cripta? ¿Dónde está el Padre Monteverde?",
+      "Cierra mencionando que en la Parte 2, el eco del campanario finalmente dirá la verdad."
+     ],
+     "texto": "¿Saben? El tío Elías solía decir que la cámara no captura la realidad, sino lo que la realidad intenta ocultar. Estoy aquí, en el ático, sosteniendo esta placa de vidrio que parece quemarme los dedos. [SFX:madera_cruje] Uso su vieja lupa, la de lente grueso, y de pronto, todo el rompecabezas de San Miguel de la Cuesta cambia de forma. No es solo una mancha de revelado, es una confesión que el tiempo no pudo borrar.\n\nDon Isaías se quedó petrificado frente al ventanal de su estudio. El sol de la tarde atravesaba el negativo, proyectando una verdad espantosa sobre la pared descascarada. [SFX:respiracion] Rosaura Quesada estaba ahí, con el aliento contenido, esperando una respuesta que salvara a su hijo. Pero lo que el fotógrafo veía no era la salvación de nadie. [SFX:latido] Sus manos empezaron a temblar tanto que el metal de la lupa golpeó el borde de la mesa. [SFX:golpe_seco] La silueta detrás del Padre Monteverde, esa forma oscura que todos juraron que era el banquero Peralta, tenía un detalle que el ojo humano ignora bajo la luz de las velas. El ángulo de la espalda, la forma en que los dedos se cerraban sobre un sobre amarillento... no coincidía con la arrogancia de un hombre rico. Era la postura de alguien que vive en las sombras de los altares, acostumbrado a agachar la cabeza para escuchar secretos prohibidos. [SFX:susurros]\n\nDon Isaías levanta la lupa sobre la foto final. Su mano tiembla. \"Mire, señora\", dice con voz quebrada. \"Esa sombra no es del banquero. No es mía. Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo... [SFX:reloj] no marca la hora de su muerte. Marca la hora en que el Sacristán cerró la puerta. [SFX:llave_cerradura] Y la llave... la llave sigue en el bolsillo de Mateo.\" [SFX:campana]\n\nAhí lo tienen. El hombre que limpiaba el polvo era el que sostenía el destino de todos. Dejo la foto aquí, sobre la mesa, porque me están sudando las manos. ¿Qué creen que pasó realmente en esa cripta? ¿Por qué Mateo estaba tan tranquilo mientras el pueblo buscaba al cura? Dejen sus teorías en los comentarios, quiero leerlos. En la segunda parte, el eco del campanario finalmente dirá la verdad."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Monteverde: El eco del campanario | Parte 1",
+    "descripcion": "La niebla de San Isidro de la Sierra esconde más que piedras; esconde deudas de sangre. El capellán desapareció llevándose su secreto a la tumba, pero las campanas rotas siguen cantando. Hoy abrimos la primera caja del archivo Monteverde para descubrir por qué los muertos susurran lo que los vivos callan.",
+    "tags": [
+     "terror",
+     "misterio",
+     "caso monteverde",
+     "historia de espanto",
+     "pueblo perdido",
+     "secreto familiar",
+     "niebla",
+     "cripta",
+     "investigación",
+     "ficción",
+     "audiolibro",
+     "los archivos valcárcel"
+    ],
+    "texto_capa": "SUSURROS EN LA CRIPTA",
+    "descricao": "En una ciudad colonial aislada por la niebla, el capellán de la iglesia principal desaparece la noche antes de la fiesta de la Virgen, dejando tras de sí solo una campana rota y un diario manchado de vino tinto. La investigación revela una red de deudas y secretos que se hunde en las profundidades de la cripta, donde los muertos susurran lo que los vivos callan."
+   }
+  },
+  "2": {
+   "secoes": [
+    {
+     "titulo": "Apertura y Teorías",
+     "modo": "conversa",
+     "intensidad": 2,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "casa de Julián",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián abre la caja y comenta el eco del campanario, pregunta a la audiencia sobre teorías",
+       "pista": "la nota de Elías en el margen del diario",
+       "sonido": "tierra vibrando bajo la puerta"
+      },
+      {
+       "lugar": "pueblo de San Miguel de la Cuesta",
+       "personajes": [
+        "Julián",
+        "voces del público"
+       ],
+       "dialogo": "Julián lee la descripción de la niebla y la campana rota",
+       "pista": "la foto de Don Isaías con sombra sospechosa",
+       "sonido": "susurro del viento entre eucaliptos"
+      }
+     ],
+     "texto": "Qué bueno que siguen aquí. Bienvenidos a la segunda parte del archivo número treinta y ocho, el Caso Monteverde. Acabo de abrir de nuevo esta caja de nogal y el olor a azufre sigue siendo pesadísimo, casi se puede masticar. [SFX:madera_cruje] Pero lo que me tiene dándole vueltas a la cabeza es una nota al margen del diario del capellán. Mi tío Elías escribió a lápiz: \"Este también lo vi antes de que pasara\". Es inquietante, ¿no creen? ¿Cómo podía Elías saber lo que ocurrió en un pueblo peruano décadas antes de que la caja llegara a sus manos? Déjenme sus teorías en los comentarios, porque esto se está poniendo denso.\n\nRegresemos a octubre de mil novecientos veinticuatro. San Miguel de la Cuesta amaneció devorada por una niebla blanca que bajaba de los cerros, ocultando los eucaliptos que crujen como si hablaran entre ellos. [SFX:susurros] El aire pesa. La campana mayor de la iglesia, esa que solía convocar a los mineros, tiene una grieta profunda que la dejó muda. [SFX:campana] Don Isaías, el fotógrafo, observa su última placa de vidrio con una lupa, ignorando el dolor punzante en sus sienes. [SFX:respiracion] Hay una sombra en la foto, una figura encorvada detrás del Padre Monteverde que nadie vio en el momento del disparo. [SFX:pasos] El pueblo está en silencio, pero bajo el suelo de piedra de la iglesia, algo vibró con fuerza, un eco seco que venía de las profundidades de la cripta, como si la tierra estuviera reclamando su espacio. [SFX:golpe_seco] La gente se persigna al pasar por la plaza. Saben que el capellán no se fue por su cuenta. [SFX:puerta_cruje]"
+    },
+    {
+     "titulo": "Revisión de la Cripta",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "cripta bajo la iglesia",
+       "personajes": [
+        "Mateo",
+        "Julián"
+       ],
+       "dialogo": "Julián describe la puerta bloqueada y la piedra que lo cerró",
+       "pista": "las cuerdas de la campana tensadas artificialmente",
+       "sonido": "eco de campana a 3:33"
+      },
+      {
+       "lugar": "cripta",
+       "personajes": [
+        "Mateo"
+       ],
+       "dialogo": "Mateo explica su sistema de poleas",
+       "pista": "mecanismo oculto de la campana",
+       "sonido": "silencio intermitente"
+      }
+     ],
+     "texto": "Ese crujido no venía de la puerta principal, sino de la entrada lateral que baja directamente hacia la oscuridad, donde el aire se vuelve espeso y difícil de tragar. La humedad en la cripta de San Miguel de la Cuesta no es solo agua filtrada; es un peso físico que se asienta en los pulmones, cargado de un rancio olor a incienso viejo, cera fría y algo más... algo químico, punzante. [SFX:pasos] Mateo, el sacristán, camina delante con esa humildad fingida que solo poseen los que guardan secretos demasiado grandes para su cuerpo menudo. Sus llaves tintinean rítmicamente contra su muslo, un sonido metálico y seco que rebota en las paredes de cantera antes de ser tragado por las sombras. [SFX:llave_cerradura]\n\nCuando llegamos al corazón de la cripta, la imagen que describe el expediente es desconcertante. La puerta que debería resguardar los restos de los antiguos párrocos no fue forzada desde fuera; fue sellada desde el interior con bloques de piedra caliza, de esas que se extraen de las minas profundas, apiladas con una precisión quirúrgica. [SFX:golpe_seco] Mateo se detiene en seco y señala el bloqueo con un dedo largo, casi traslúcido. \"El Padre decía que la tierra siempre reclama lo que es suyo\", murmura, y su voz suena como el roce de dos papeles secos en una habitación vacía. [SFX:respiracion] Al acercarse a las piedras, se percibe ese aroma que mencionaba la caja: azufre. No es el azufre de los sermones sobre el infierno, es el olor de la minería, del polvo explosivo que los hombres de este pueblo llevan incrustado bajo las uñas. [SFX:madera_cruje]\n\nPero lo más inquietante no son las piedras, sino lo que cuelga del techo abovedado. Las cuerdas que suben directamente al campanario están rígidas, tensas hasta el punto de parecer cables de acero. [SFX:cadenas] Detrás de una columna tallada con ángeles de rostros desgastados, Mateo muestra un ingenio de madera y metal. Es un sistema de poleas y pesas de plomo, oculto hábilmente entre las sombras de las vigas superiores. [SFX:silla_arrastre] \"Es un mecanismo de ayuda\", dice Mateo sin levantar la vista del suelo. \"La campana mayor es demasiado pesada para un solo hombre\". Pero al observar de cerca, se nota que las poleas han sido aceitadas y modificadas recientemente. [SFX:pasos]\n\nA las tres y treinta y tres de la mañana, cuando el pueblo dormía bajo la niebla, este mecanismo se activó solo. [SFX:campana] No fue un llamado a la fe, fue un eco mecánico, una distracción programada para que todo el pueblo mirara hacia la torre mientras, aquí abajo, el destino del Padre Monteverde quedaba sellado tras una pared de piedra. El silencio en la cripta vuelve a ser absoluto, interrumpido solo por el goteo constante de una filtración que parece contar los segundos que le quedan a la luz. [SFX:agua_gotea] Mateo acaricia la cuerda tensa con una devoción que hiela la sangre, mientras su respiración se vuelve pesada en la penumbra. [SFX:respiracion]"
+    },
+    {
+     "titulo": "La Carta de Deuda",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "oficina de Peralta",
+       "personajes": [
+        "Peralta",
+        "Julián"
+       ],
+       "dialogo": "Peralta revisa las cartas de deuda con tinta húmeda",
+       "pista": "olor a humedad de la cripta en las cartas",
+       "sonido": "tic tac de un reloj de pared"
+      },
+      {
+       "lugar": "cripta",
+       "personajes": [
+        "Mateo"
+       ],
+       "dialogo": "Mateo planta las cartas para incriminar a Peralta",
+       "pista": "huella de polvo de azufre en las cartas",
+       "sonido": "crujido de madera"
+      }
+     ],
+     "texto": "A veces, el papel tiene memoria. Y no hablo solo de lo que se escribe en él, sino de lo que absorbe del ambiente, de los secretos que se le pegan como si fuera piel. Rafael Peralta no es un hombre que crea en fantasmas, pero esa tarde, el aire en su oficina se volvió casi irrespirable. El banquero, con su traje de tres piezas impecable y el sudor frío perlado en la frente, se inclina sobre su escritorio de roble. El tic-tac del gran reloj de pared parece más fuerte que de costumbre, golpeando el silencio de la habitación como un martillo contra un yunque. [SFX:reloj]. Sobre el tapete de cuero verde, descansan las cartas de deuda de los Monteverde, esos papeles que deberían ser su triunfo final sobre la viuda. Peralta las toca con la punta de los dedos, con esa codicia que siempre lo ha definido, pero de pronto se detiene en seco. Un aroma extraño, una mezcla nauseabunda de moho y algo mineral, brota del papel de forma violenta. [SFX:respiracion]. \"Qué demonios es esto...\", susurra para sí mismo, acercando una de las hojas a la lámpara de aceite. La tinta de la firma del Padre Alejandro parece fresca, casi líquida, como si el papel estuviese sudando o llorando. [SFX:madera_cruje]. No es el olor de su oficina; es el olor de la tierra removida, de la piedra fría y olvidada de la cripta que descansa bajo la nave central de la iglesia. Peralta frunce el ceño, sintiendo por primera vez que el poder que creía tener sobre la familia Monteverde se está transformando en una soga alrededor de su propio cuello.\n\nMientras tanto, el expediente nos revela lo que ocurrió en la penumbra de la cripta apenas unas horas antes. Mateo, el sacristán que todos ignoran por su aparente mansedumbre, se mueve entre las sombras con una precisión que hiela la sangre. Sus manos largas y diestras manipulan los documentos con una frialdad absoluta. [SFX:pasos]. No hay rastro de la humildad que muestra ante los feligreses cada mañana. Mateo frota con saña los bordes de las cartas contra las paredes sudorosas del sótano sagrado, asegurándose de que el papel absorba cada gota de humedad y ese hedor a encierro eterno. [SFX:agua_gotea]. En sus dedos queda un rastro fino de polvo amarillento, azufre puro de las viejas minas, que impregna las fibras del papel como una marca de condena invisible. [SFX:madera_cruje]. Con un movimiento mecánico, coloca las cartas en un sobre que luego ocultará para que sea encontrado en el despacho del banquero. [SFX:golpe_seco]. \"Todo en su sitio\", susurra Mateo, y su voz suena como el roce de dos lápidas. [SFX:susurros]. Sabe que el pueblo no buscará a un humilde servidor cuando tenga a un banquero ambicioso con pruebas incriminatorias en la mano. Mateo gira la pesada llave, y el sonido del metal encajando parece la sentencia de muerte de Peralta. [SFX:llave_cerradura]. El sacristán sube las escaleras, desapareciendo en la niebla que ya empieza a devorar los muros de San Miguel. [SFX:puerta_cruje]."
+    },
+    {
+     "titulo": "El Foto y la Sombra",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "estudio de Isaías",
+       "personajes": [
+        "Isaías",
+        "Julián"
+       ],
+       "dialogo": "Isaías revela la foto con sombra de Mateo",
+       "pista": "sombra sostiene un sobre de papel",
+       "sonido": "cámara disparar"
+      },
+      {
+       "lugar": "pueblo",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián analiza la luz y la sombra",
+       "pista": "forma de la sombra indica objeto rectángulo",
+       "sonido": "susurro de la niebla"
+      }
+     ],
+     "texto": "La cámara de Isaías vibra bajo sus manos mientras la luz se filtra a través del humo de la lámpara de aceite. “Mira, señora, esa sombra no es del banquero. No es mía. Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo… no marca la hora de su muerte. Marca la hora en que el Sacristán cerró la puerta.” Sus palabras se hunden en el aire, y un sonido metálico interrumpe el silencio: [SFX:camara_disparo] y el leve crujido de la cámara al abrirse. La foto se proyecta en la pared de la vieja habitación, mostrando a un hombre de sombra, con una mano que alzo, sosteniendo… un sobre de papel. La luz se desvía y la silueta se alarga, revelando la forma rectangular del objeto. “Es un sobre. No un gesto de fe.” murmura Isaías, casi como si temiera que la sombra la juzgara.\n\nJulián se inclina hacia adelante, sus ojos siguiendo el contorno de la sombra. El murmullo de la niebla parece envolver la habitación, como un susurro que no se atreve a ser escuchado: [SFX:susurros]. “¿Y si la sombra es la mano del Sacristán, Mateo?” pregunta. Isaías asiente, como si ya supiera la respuesta que le cuesta decir. “Ese es el sobre que guardó. Los títulos de la mina. Los que el Padre escondió en la cripta.” La cámara hace un pequeño ruido de cristal al tocar la mesa: [SFX:vidrio_roto] y el eco de la palabra “títulos” se repite en la habitación, como un eco de la propia cripta.\n\nEl aire se torna más denso, casi como si los muros del estudio se cerraran sobre ellos. Una puerta de madera golpea el suelo con un sonido seco: [SFX:puerta_golpe]. “La puerta de la cripta está bloqueada. Mateo la cerró con piedra. Y la campana suena, pero no es el Padre quien la hizo. Es el Sacristán con su propio mecanismo.” La voz de Julián se vuelve más baja, casi un susurro, y el sonido de una llave girando en una cerradura se hace presente: [SFX:llave_cerradura]. El metal chispea como si fuera la sentencia de alguien que no puede escapar.\n\nMientras el sonido de la llave se desvanece, una sensación de peso en el aire, como si una sombra se hubiera alargado más allá de la foto. “Mateo, el hombre más silencioso, el más devoto, tiene la llave de la verdad en sus manos.” Isaías susurra, “no es la fe lo que lo mueve, es la posesión.” El silencio se rompe con un leve golpe seco, como una campana que retumba en la distancia: [SFX:golpe_seco]. “Ese golpe es la última nota de la campana. No es un eco, es la confesión.” La voz de Julián se vuelve más firme. “Y la sombra… la sombra es la mano que sostiene el sobre. La sombra es la mano que cerró la puerta. La sombra es Mateo.”\n\nEl sonido de pasos se escucha a lo lejos, como si alguien caminara por los pasillos de la iglesia: [SFX:pasos]. La niebla se hace más espesa, y el aire parece vibrar con la respiración del pueblo. “No se trata de la cámara ni del fotógrafo, ni de las deudas que se pagan con sangre. Se trata de un hombre que guardó la llave de la mina, y de una sombra que no se puede ver, pero se siente.” Una última chispa de metal, un golpe de cerradura, y la puerta se cierra con un suspiro que parece la última palabra de un secreto: [SFX:puerta_cruje]. La sombra se desvanece en la niebla, y la historia queda en el aire, como un eco que nadie puede atrapar."
+    },
+    {
+     "titulo": "El Reloj del Padre",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "pozo de la campana",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián observa el reloj detenido a 3:33",
+       "pista": "la hora marca el cierre de la puerta por Mateo",
+       "sonido": "latido de un corazón que se detiene"
+      },
+      {
+       "lugar": "cripta",
+       "personajes": [
+        "Mateo"
+       ],
+       "dialogo": "Mateo recuerda la hora que cerró la puerta",
+       "pista": "piedra bloqueada con peso de la mina",
+       "sonido": "goteo de agua"
+      }
+     ],
+     "texto": "Aquí lo tengo, entre mis dedos, y les juro que se siente más frío que el resto de los objetos de la caja. El reloj de bolsillo del Padre Monteverde es pesado, de un oro que ha perdido su brillo bajo la pátina del tiempo y la humedad de San Miguel de la Cuesta. El cristal tiene una grieta limpia que lo divide en dos, y las manecillas… bueno, las manecillas están clavadas con una terquedad absoluta en las tres con treinta y tres de la mañana. [SFX:reloj]. Durante décadas, en el pueblo se dijo que esa fue la hora en que el espíritu del capellán abandonó su cuerpo por un decreto del cielo, pero al mirar este mecanismo, uno entiende que no hubo nada divino en ese silencio. Fue una firma, un punto final puesto por una mano humana.\n\nEsa madrugada de mil novecientos veinticuatro, la niebla no solo envolvía las torres de la iglesia, sino que se arrastraba por el suelo de la cripta como un animal herido. [SFX:agua_gotea]. Mateo, el sacristán, estaba allí abajo, moviéndose con una soltura que nadie le conocía. Ya no era el muchacho callado que agachaba la cabeza ante el banquero; era el dueño de la llave. Sus manos, curtidas por el trabajo rudo, sostenían el sobre amarillento con los títulos de la mina mientras observaba al Padre Monteverde a través de los barrotes de la celda interna. El capellán, reducido a un manojo de nervios y sotana sucia, sollozaba en la penumbra.\n\n—Mateo, por lo que más quieras, abre esto —suplicó el Padre con la voz rota por el pánico.\n\nEl sacristán no dijo una sola palabra. Con una frialdad que congela la sangre, sacó el reloj del bolsillo del cura, lo observó a la luz de un fósforo y, con un movimiento seco, lo estrelló contra la esquina de un sarcófago de cantera hasta que el tic-tac se detuvo para siempre. [SFX:golpe_seco]. Fue el anuncio de su muerte en vida.\n\nMateo se dio la vuelta y comenzó a caminar hacia la salida. [SFX:pasos]. Cada una de sus pisadas resonaba en las bóvedas como un martillazo. Al llegar a la puerta exterior, giró la pesada llave de hierro. [SFX:llave_cerradura]. Pero para asegurarse de que nadie escuchara los gritos, arrastró una piedra enorme, cargada con el peso muerto de las profundidades de la mina, y la encajó contra la madera. [SFX:madera_cruje]. El olor a azufre que desprendía la roca llenó el aire, mezclándose con el incienso rancio.\n\nMientras el Padre golpeaba el metal desesperado, Mateo comenzó a subir la escalera de caracol. [SFX:pasos]. Su respiración era pausada, casi relajada. [SFX:respiracion]. Su corazón latía con una fuerza nueva, rítmica y oscura. [SFX:latido]. Al llegar arriba, tiró con fuerza del sistema de cuerdas que él mismo había preparado. La campana mayor tronó en la noche, despertando a los mineros y a las viudas. [SFX:campana]. No era un toque de oración; era el grito de triunfo de un hombre que acababa de sepultar un secreto bajo toneladas de piedra y silencio."
+    },
+    {
+     "titulo": "El Misterio del Azufre",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "caja de madera",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián huele la tela de yute con olor a azufre",
+       "pista": "azufre usado en minas para marcar piedras",
+       "sonido": "crujido de la tela"
+      },
+      {
+       "lugar": "cripta",
+       "personajes": [
+        "Mateo"
+       ],
+       "dialogo": "Mateo explica la marca química en las piedras",
+       "pista": "huella química invisible al ojo",
+       "sonido": "silencio denso"
+      }
+     ],
+     "texto": "El olor a azufre se coló en mis narices como una brisa de la mina que nunca se fue. La tela de yute, esa pieza de tela que había sido un simple saco de yute, ahora llevaba una capa de olor que se había disuelto en el aire de la caja. Cuando la sacé y la deslicé entre mis dedos, un susurro casi inaudible me recordó a las antiguas minas de la zona, donde el azufre se usaba para marcar las piedras que daban la salida de la tierra. [SFX:susurros]\n\n—¿Te has dado cuenta de eso?—pregunté a la cámara, mientras la tela crujía bajo mis dedos. [SFX:madera_cruje] —Ese olor, ese pequeño rastro de química, es la huella invisible que Mateo, el sacristán, dejó en las piedras de la cripta. Si lo miras de cerca, las piedras no son simplemente rocas; son una señal, un código que solo él entendió.\n\nMientras hablaba, un leve crujido de la madera del armario me sacó de mi reverie. [SFX:puerta_cruje] La puerta del armario, que había estado cerrada por años, parecía susurrar con la misma voz que el viento que se cuela por los muros de la iglesia. Mateo, con la mirada fría y la voz tan silenciosa como una sombra, se deslizó por la cripta y me miró.\n\n—La química es una ciencia de la invisibilidad, Julián—dijo Mateo, su voz un eco de las paredes. [SFX:respiracion]—En el polvo de la mina, el azufre no solo marca, sino que también protege. Las piedras que bloquean la entrada de la cripta llevan mi señal. Si alguien intenta abrir la puerta, la piedra se moverá como si fuera una mano invisible. \n\nYo sentí que la presión del aire se espesaba, como si la propia cripta quisiera impedir que la verdad se escapara. [SFX:agua_gotea] —Y la piedra es la guardiana, la guardiana de los secretos que el padre guardaba en su corazón—añadí, intentando mantener la calma, aunque mi voz temblaba un poco.\n\nEl silencio en la cripta era denso, un manto de polvo y recuerdos. Mateo me explicó cómo había usado el azufre, una mezcla que, al tocar la piedra, reaccionaba con el aire y dejaba una capa que, al pasar el tiempo, se convertía en una marca que solo la luz de la luna podía revelar. [SFX:grito_lejano] La luna, al reflejarse en la superficie de la piedra, mostraba un patrón que parecía un mapa, una ruta que llevaba a la cripta y a los títulos de la mina.\n\n—No era el azufre lo que buscaba, sino la señal—me dijo. —El azufre era la herramienta, y la piedra la pieza del rompecabezas. Si la piedra se mueve, el mundo lo percibe. Si el mundo lo percibe, la verdad se hace visible. \n\nYo respiré hondo, sintiendo el peso de la historia en mis manos, mientras la campana de la iglesia resonaba en la distancia, como un eco que no era de oración, sino de triunfo. [SFX:campana] Y en ese sonido, el eco del azufre se mezcló con la promesa de un secreto que, aunque oculto, siempre estaba a punto de ser descubierto."
+    },
+    {
+     "titulo": "El Eco Final",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "pueblo",
+       "personajes": [
+        "Julián",
+        "habitantes"
+       ],
+       "dialogo": "Julián recita la última foto de Mateo con el sobre",
+       "pista": "sobre de papel amarillo con títulos de la mina",
+       "sonido": "campana que suena sola a 3:33"
+      },
+      {
+       "lugar": "cripta",
+       "personajes": [
+        "Mateo"
+       ],
+       "dialogo": "Mateo se va con los títulos",
+       "pista": "piedra que bloquea la entrada",
+       "sonido": "piedra girando"
+      }
+     ],
+     "texto": "¿Saben? Siempre he pensado que los fotógrafos de antes eran como cirujanos de la realidad. Cortaban un trozo de tiempo y lo obligaban a quedarse quieto bajo el ácido. Don Isaías, con sus migrañas y sus ojos cansados, hizo exactamente eso en la penumbra de su estudio. Pero lo que encontró no fue una imagen artística, fue una sentencia de muerte revelada en plata y sombras.\n\nSan Miguel de la Cuesta, mil novecientos veinticuatro. El aire en el cuarto oscuro de Isaías es pesado, cargado de vapores químicos que pican en la garganta. [SFX:agua_gotea]. La luz roja baña la placa de vidrio mientras la imagen emerge lentamente del líquido. Entonces, lo ve. No es una mancha ni un error de la lente. Es Mateo, el sacristán, capturado en lo más alto del campanario. Sus ojos, que siempre miraban al suelo con humildad, ahora miran directo a la cámara con una frialdad que congela la sangre. En su mano derecha aprieta un sobre de papel amarillo, grueso, con el sello lacrado de la mina Monteverde. Es el botín que la viuda Quesada tanto temía perder.\n\nRetrocedamos a esa noche, a las tres y treinta y tres de la madrugada. [SFX:reloj]. El pueblo duerme bajo una niebla que parece devorar las casas de piedra, pero en la torre de la iglesia, un mecanismo de poleas y contrapesos diseñado con precisión quirúrgica comienza a moverse. [SFX:madera_cruje]. La cuerda se tensa sin que nadie la toque, movida por el peso de una bolsa de arena. De pronto, el badajo golpea el bronce frío. [SFX:campana]. El sonido no es una llamada a misa; es un cronómetro de muerte que resuena en todo el valle.\n\nMientras los vecinos se persignan en sus camas, en la profundidad de la cripta, el Padre Monteverde golpea la piedra con los nudillos en carne viva. [SFX:golpe_seco]. —¡Mateo! ¡Abre, por el amor de Dios! —grita el cura, su voz perdiéndose en el salitre de los muros. [SFX:respiracion]. Pero arriba, el sacristán no siente piedad. Con una calma aterradora, Mateo introduce la llave en la cerradura pesada del acceso exterior. [SFX:llave_cerradura]. Empuja la gran losa de cantera que ha sido preparada durante semanas. [SFX:madera_cruje]. La piedra gira sobre su eje, encajando perfectamente y sellando el destino del párroco. El olor a azufre, usado para lubricar los rieles ocultos de la piedra, inunda el pasillo como un perfume infernal.\n\nMateo se limpia las manos en su delantal negro, escuchando los últimos susurros que suben por las rendijas del suelo. [SFX:susurros]. Son súplicas de perdón, promesas de oro y maldiciones que se ahogan en la falta de oxígeno. El sacristán ajusta el sobre bajo su brazo y camina hacia la salida, sus pasos resonando en la nave vacía con una cadencia tranquila, casi rítmica. [SFX:pasos]. Al llegar al umbral, se detiene un segundo, mira hacia el altar en sombras y cierra la puerta principal con un golpe definitivo. [SFX:golpe_seco]. San Miguel se queda en un silencio absoluto, sin saber que su pastor ya no está en el púlpito, sino sepultado vivo bajo sus pies."
+    },
+    {
+     "titulo": "Cierre y Misterio del Tío",
+     "modo": "cierre",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "casa de Julián",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián menciona la nota de Elías: 'Este también lo vi antes de que pasara.'",
+       "pista": "la caja sigue llegando con sello rojo",
+       "sonido": "tocar de la puerta"
+      },
+      {
+       "lugar": "casa de Julián",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián anuncia la llegada de otra caja, invita a la audiencia a seguir",
+       "pista": "imagen final de la foto con la mano de Mateo",
+       "sonido": "campana distante"
+      }
+     ],
+     "texto": "Vaya historia, ¿verdad? A veces el silencio no es paz, es solo una forma de esconder el ruido de un crimen que nadie quiere nombrar. Me quedo pensando en esa foto, la última que tomó don Isaías antes de que el brillo del magnesio le robara la vista de un ojo. Esa mano pálida de Mateo, el sacristán, asomando en la esquina del campanario con el sobre de los títulos de la mina. Un hombre que pasó años limpiando el polvo de los santos mientras planeaba cómo enterrar vivo a su propio confesor en la oscuridad de la cripta. [SFX:madera_cruje].\n\nPero lo que más me inquieta no es la ambición de Mateo, ni el cuerpo del padre Monteverde que, según el archivo, sigue ahí abajo, en algún túnel que el tiempo borró de los mapas. Es esta nota que encontré al final del legajo, justo antes de cerrar la carpeta. El tío Elías escribió al margen, con ese pulso firme que conservó hasta los noventa años: \"Este también lo vi antes de que pasara\". [SFX:reloj]. Me pregunto si mientras el sacristán giraba la llave para dejar al padre en las sombras, mi tío ya sentía el frío desde aquí, desde esta misma silla. [SFX:susurros].\n\n¿Cómo que lo vio antes? El caso es de 1924. Mi tío apenas era un niño en esa época, y vivía aquí, en Real de Ánimas, a miles de kilómetros de San Miguel de la Cuesta. ¿Se refería a que lo vio en sus sueños? ¿O es que estas cajas no son solo registros del pasado, sino advertencias que mi familia lleva custodiando siglos? [SFX:madera_cruje]. Cada vez que creo entender quién era realmente el tío Elías, el ático me devuelve una pregunta nueva.\n\nSiento que el aire aquí arriba se ha vuelto más pesado hoy. [SFX:golpes_puerta]. Escucharon eso, ¿verdad? Es abajo, en la entrada principal. Siempre llegan a esta hora, cuando la neblina empieza a lamer las ventanas de la casona. Es el repartidor. Otra caja de madera con el mismo sello de cera roja, esperando a que rompa el lacre. [SFX:llave_cerradura]. Si les gustan estos expedientes, suscríbanse y cuéntenme qué creen que significa la nota del tío. Los leo siempre en los comentarios. La próxima caja ya está aquí, sobre el escritorio, y el nombre que leo en la etiqueta me ha dejado inquieto. [SFX:campana]."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Monteverde: El eco del campanario | Parte 2",
+    "descricao": "La niebla no oculta lo que la cripta revela. El vino tinto no era pecado, era memoria. Descubre por qué los muertos susurran lo que los vivos temen decir en silencio.",
+    "tags": [
+     "El Caso Monteverde",
+     "Misterio",
+     "Terror",
+     "Historia de miedo",
+     "Crimen",
+     "Ficción",
+     "Misterio no resuelto",
+     "Pueblo antiguo",
+     "Cripta",
+     "Secreto familiar",
+     "Narrativa",
+     "Los Archivos Valcárcel"
+    ],
+    "texto_capa": "LOS MUERTOS HABLAN"
+   }
+  }
+ },
+ "id": "20261207-monteverde"
+}
