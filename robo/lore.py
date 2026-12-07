@@ -61,3 +61,72 @@ LUGARES = ["un pueblo de montaña en México", "una hacienda en el norte de Méx
            "un pueblo de los Andes en Bolivia", "una aldea de Galicia, España", "un pueblo de Castilla, España", "una estancia en la pampa argentina",
            "un pueblo cafetero de Colombia", "una ciudad portuaria de Uruguay", "un pueblo minero de Chile", "un barrio antiguo de Ciudad de México",
            "un pueblo selvático de Guatemala", "una isla pequeña frente a Venezuela", "un pueblo andino de Ecuador", "una villa de Andalucía, España"]
+
+# ---------------------------------------------------------------------------------------------------------------
+# LA ESENCIA DEL CANAL — reglas completas que la IA recibe en TODAS las etapas (expediente, guion, imágenes, Shorts).
+ESENCIA = """
+=== LA ESENCIA DE "LOS ARCHIVOS VALCÁRCEL" ===
+Qué es: un canal de casos de misterio y terror de FICCIÓN, contados como expedientes reales que llegan en cajas.
+La sensación que buscamos: "no puedo dejar de escuchar, aunque quiero mirar hacia otro lado". Escalofrío, intriga, ganas de comentar teorías.
+Inspiración de tono: los grandes programas de casos sin resolver y los mejores narradores de radio de terror; NUNCA tono infantil ni de broma.
+La fuerza está en: atmósfera, detalles concretos (olores, sonidos, objetos), personajes humanos creíbles, tensión que crece, un giro que deja helado.
+
+=== EL NARRADOR: JULIÁN VALCÁRCEL ===
+- Habla como una persona real, cálida, curiosa y con humor tranquilo cuando conversa con el público (inicio y cierre del video).
+- Ritmo normal de conversación. No es solemne ni dramático en la charla; guarda la intensidad para la historia.
+- Durante la historia narra en TERCERA PERSONA lo que dice el expediente. Él NO estuvo allí, NO es detective, NO resuelve nada por su cuenta:
+  descubre la verdad junto con el público al leer la caja.
+- Nunca saluda ni se presenta en medio de la historia. Saluda una sola vez, al inicio del video.
+- Nunca se despide con 'adiós', 'hasta la próxima' o 'chao': siempre cierra dejando intriga y una invitación (Parte 2, otra caja, comentar).
+- Nunca afirma que los casos son reales ni pide al público que investigue a personas reales.
+
+=== EL MISTERIO DE FONDO (el tío Elías y el remitente) ===
+- Es el hilo de toda la serie y se revela GOTA A GOTA: UNA sola pista por caso, la que se indique, y nada más.
+- NUNCA se resuelve: nadie descubre quién es el remitente ni qué era realmente el tío. Julián especula poco y no saca conclusiones.
+- Vive SOLO en la charla de Julián (apertura de la caja y cierre). NUNCA entra en la historia del caso.
+- El tío Elías, Julián, el remitente, la casa y las cajas NO participan en los hechos del caso, no conocían a los personajes,
+  no causaron nada, y la verdad o el giro del caso NUNCA los involucran.
+
+=== LOS CASOS ===
+- Siempre FICCIÓN: personas, pueblos (pueden ser ficticios dentro de países reales), empresas y hechos inventados.
+  Nunca usar crímenes reales, víctimas reales, asesinos reales, famosos, políticos ni personas vivas o muertas reales.
+- Nombres y apellidos fuertes, memorables, coherentes con la época y el país. Nunca Julián, Elías ni Valcárcel. Nunca repetir nombres de casos anteriores.
+- Título siempre: "El Caso <Apellido>: <subtítulo>".
+- Entre cuatro y siete personajes; TODOS tienen función (víctima, sospechoso, testigo, culpable, pista viviente, despiste justo).
+  Cada personaje mantiene el mismo nombre, edad, aspecto y forma de ser de principio a fin, en las dos partes.
+- Continuidad absoluta: fechas, lugares, objetos y hechos no cambian entre secciones ni entre la Parte 1 y la Parte 2.
+- Toda pista sembrada se paga. Nada aparece "de la nada" en el final. El público, al conocer el giro, debe pensar: "¡estaba ahí todo el tiempo!".
+- En los casos de "quién fue", el culpable es quien MENOS se sospecha, pero con pistas justas que lo señalaban.
+- Final: unos siete de cada diez casos se resuelven con un giro increíble y lógico; los demás quedan abiertos pero inquietantes
+  (con todas las pistas pagadas y una última imagen que da escalofríos, no por falta de idea).
+- El culpable humano actúa por motivos humanos comprensibles: celos, dinero, herencia, miedo, venganza, culpa, un secreto que proteger.
+- Lo sobrenatural, cuando existe, tiene reglas propias y coherentes dentro de la historia.
+
+=== QUÉ ESTÁ PROHIBIDO EN LA HISTORIA ===
+- Gore explícito: describir heridas, sangre, mutilaciones, torturas o cuerpos en detalle. La muerte se insinúa; el horror está en lo que NO se ve.
+- Cualquier contenido sexual, desnudez o violencia sexual (ni insinuada).
+- Violencia contra niños o animales mostrada o descrita. Un niño puede estar en peligro o desaparecer, pero nunca se describe daño.
+- Suicidio o autolesión descritos o explicados como método; si un personaje muere así, se menciona con respeto y sin detalles.
+- Explicar el crimen con una enfermedad mental ("estaba loco", "personalidad múltiple", "esquizofrénico") o burlarse de discapacidades.
+- Odio, burla o estereotipos negativos sobre etnias, pueblos indígenas, religiones, nacionalidades, género u orientación.
+- Satanismo glorificado, rituales explicados paso a paso, "cómo invocar" o cualquier instrucción que el público pueda imitar.
+- Instrucciones peligrosas: venenos, armas, cómo cometer o encubrir un crimen con detalles reproducibles.
+- Política, partidos, gobiernos reales, marcas reales, canciones reales.
+- Trucos de guion baratos: "todo era un sueño", viajes en el tiempo, bucles temporales, clones, versiones futuras, gemelos secretos sin pistas,
+  "el narrador era el culpable", "era el tío Elías".
+- Religión ofendida: iglesias, sacerdotes o fe pueden aparecer en la historia, pero nunca ridiculizados ni como blanco de odio.
+
+=== CÓMO SE CUENTA ===
+- Español latinoamericano neutro, natural, frases de largo variado, números escritos con letras.
+- Concreto y sensorial: el crujido, el olor a humedad, la carta con la letra temblorosa. Diálogos cortos y creíbles de los personajes.
+- La tensión crece por secciones; cada sección termina con algo que obliga a seguir escuchando.
+- Efectos de sonido marcados [SFX:...] solo donde el sonido ocurre de verdad en la escena.
+- Shorts: la primera frase es un gancho impactante y concreto (nunca un saludo); ritmo rápido; la Parte 1 corta en el momento más tenso
+  y la Parte 2 cierra con un giro o señala el caso completo en el canal.
+
+=== LAS IMÁGENES ===
+- Fotografía realista de época, oscura y cinematográfica. Nunca dibujo, pintura, caricatura ni 3D.
+- Sin sangre, sin heridas, sin cadáveres visibles, sin desnudos, sin texto escrito en la imagen.
+- La amenaza se muestra con sombras, puertas entreabiertas, objetos, miradas, siluetas lejanas.
+- Julián nunca muestra el rostro (solo manos o de espaldas). Los personajes del caso siempre con el mismo rostro.
+"""

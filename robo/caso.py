@@ -14,23 +14,8 @@ SFX_LISTA = ["puerta_golpe", "puerta_cruje", "pasos", "cadenas", "cuervo", "lobo
 AMBIENTES = ["lluvia", "viento", "tormenta", "bosque_noche", "fuego", "interior_silencio", "mar", "ciudad_noche", "iglesia", "ninguno"]
 
 REGRAS = f"""{lore.BIBLIA}
-
-REGLAS DE ESCRITURA (obligatorias):
-- Español latinoamericano neutro, natural, frases variadas. Números escritos con letras.
-- Historias de FICCIÓN con nombres y apellidos FUERTES e inventados (nunca personas reales, nunca crímenes reales).
-- Muy perturbador e inquietante (que el público quiera mirar hacia otro lado), pero NUNCA explícito: nada de gore detallado,
-  nada sexual, ninguna violencia contra niños mostrada; el horror está en lo que se insinúa, en los detalles y en lo que no se ve.
-- Cada personaje tiene una función en la trama. Nada suelto: cada pista sembrada se paga después.
-- Los personajes del caso NUNCA se llaman Julián, Elías ni Valcárcel (esos nombres son del narrador y de su tío).
-- El CASO es INDEPENDIENTE del misterio del tío: Elías, Julián, el remitente y las cajas NO participan en los hechos del caso,
-  no tienen relación con el crimen, y la verdad y el giro NUNCA los mencionan ni revelan nada sobre el remitente.
-  El misterio del tío solo aparece en la charla de Julián (inicio y cierre), con la pista indicada, nunca dentro de la historia.
-- Julián NO estuvo en el caso: en modo historia narra en TERCERA PERSONA lo que cuenta el expediente (nunca 'yo vi', 'nosotros',
-  'mis manos'). Puede intervenir brevemente en primera persona solo como quien lee la caja hoy ('en esta carta, la letra se vuelve temblorosa...').
-- El giro debe ser sorprendente PERO lógico: se explica con las pistas sembradas. Prohibido: viajes en el tiempo, bucles temporales,
-  'todo era un sueño', clones, versiones futuras de alguien, gemelos secretos sacados de la nada, y explicar el crimen con una
-  enfermedad mental (personalidad múltiple, 'estaba loco'): el culpable actúa por un motivo humano comprensible (celos, dinero, miedo, venganza, secreto).
-- Prohibido: política, religión ofendida, odio a grupos, marcas reales, instrucciones peligrosas."""
+{lore.ESENCIA}
+Cumple TODAS estas reglas en cada respuesta. Si algo de lo pedido choca con ellas, sigue las reglas."""
 
 
 def _json(prompt, max_tokens=6000, sistema=REGRAS):
