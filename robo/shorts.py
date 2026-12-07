@@ -30,17 +30,31 @@ def legendas(texto, ini, d, total, fim_txt, saida):
     Path(saida).write_text("\n".join(L), encoding="utf-8")
 
 
-def render(short, imagens, saida, tmp, parte, semente=0):
-    """short = {"texto", ...}; imagens = lista de arquivos (7); parte = 1 ou 2."""
+def render(short, planos, base, saida, tmp, parte, semente=0):
+    """short = {"texto", ...}; planos = storyboard (img com _arquivo relativo a base, ou vid); parte = 1 ou 2."""
     import voz, trilha, profundidade
+    from longa import emendar, clipe_video
     rnd = random.Random(semente); tmp = Path(tmp); tmp.mkdir(parents=True, exist_ok=True)
     a = tmp / "voz.wav"; _, motor = voz.falar(short["texto"], "historia", a)
     dv = dur(a); ini = 0.3; total = ini + dv + 3.4
-    cada = total / len(imagens); clipes = []
-    for i, f in enumerate(imagens):
-        c = tmp / f"c{i}.mp4"; profundidade.clipe(f, c, cada + 0.6, "terror", semente=semente + i, W=W, H=H); clipes.append(c)
-    from longa import emendar
-    emendar(clipes, [cada] * len(clipes), tmp / "visual.mp4", tmp, xf=0.5, fps=FPS)
+    pesos = [max(20, len(re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or "x" * 150))) for pl in planos]
+    segs = [dv * w / sum(pesos) for w in pesos]; segs[0] += ini; segs[-1] += 3.4
+    clipes, usados = [], set()
+    for i, (pl, seg) in enumerate(zip(planos, segs)):
+        c = tmp / f"c{i:02d}.mp4"
+        try:
+            f = Path(base) / pl["_arquivo"] if pl.get("_arquivo") else None
+            if pl.get("tipo") == "img" and f and f.exists():
+                profundidade.clipe(f, c, seg + 0.6, "terror", semente=semente + i, W=W, H=H)
+            else:
+                clipe_video(pl.get("busca_en") or "candle dark", seg + 0.6, c, rnd, usados, w=W, h=H)
+        except Exception as e:
+            print("plano do Short falhou, repito o anterior:", e)
+            if not clipes:
+                raise
+            import shutil; shutil.copy(clipes[-1], c)
+        clipes.append(c)
+    emendar(clipes, segs, tmp / "visual.mp4", tmp, xf=0.5, fps=FPS)
     from longa import posicoes_sfx, VOL
     evs = [(ini + fr * dv, tag) for fr, tag in posicoes_sfx(short["texto"])]
     trilha.gerar(tmp / "trilha.wav", total, [(0, total * 0.6, 3), (total * 0.6, total, 5)], [w for w, tg in evs if tg in ("puerta_golpe", "golpe_seco", "grito")],

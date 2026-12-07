@@ -164,8 +164,10 @@ def render(caso, parte, pasta, tmp, rnd=None):
         fim = (secs_t[i + 1][0] if i + 1 < len(secs_t) else total)
         planos = s.get("planos") or [{"tipo": "vid", "busca_en": "dark old house"}]
         span = (fim if i + 1 < len(secs_t) else total) - (ini if i else 0)
-        cada = span / len(planos)
+        # cada plano dura o tempo do trecho que ele ilustra (storyboard sincronizado com a fala)
+        pesos = [max(20, len(re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or "x" * 150))) for pl in planos]
         for j, pl in enumerate(planos):
+            cada = span * pesos[j] / sum(pesos)
             c = tmp / f"c{n:03d}.mp4"; seg = cada + 0.8
             try:
                 img = pl.get("_arquivo")

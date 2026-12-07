@@ -40,8 +40,12 @@ ESQUEMA_DOSSIE = """{
  "tipo": "...", "epoca": "año exacto", "lugar": "pueblo o ciudad ficticia + país",
  "premisa": "2 frases",
  "caja": "cómo es la caja y qué objetos trae (cartas, fotos, diario...)",
+ "ambientacion": "el lugar con detalle sensorial: cómo se ve, huele y suena; costumbres de la época; por qué ese lugar da miedo",
+ "subtramas": ["2 o 3 tramas secundarias que enriquecen la historia (amores, deudas, rencores, secretos de familia) y se conectan al final"],
+ "pistas_falsas": ["2 despistes justos que hacen sospechar de otra persona, y cómo se desmontan"],
+ "revelacion_media": "un descubrimiento a mitad de la historia que cambia todo lo que creíamos",
  "personajes": [ {"id": "p1", "nombre": "Nombre Apellido", "edad": 40, "rol": "víctima/sospechoso/testigo/culpable/...",
-                  "funcion_en_trama": "por qué existe", "secreto": "...", "destino": "qué le pasa al final",
+                  "funcion_en_trama": "por qué existe", "historia_personal": "pasado, deseos, miedos, cómo habla (3 frases)", "secreto": "...", "destino": "qué le pasa al final",
                   "aspecto_en": "DESCRIPCIÓN FÍSICA EN INGLÉS para generar su retrato siempre igual: gender, exact age, ethnicity, face shape, eyes, hair style and color, facial hair, marks, build",
                   "ropa_en": "ropa de época en inglés, siempre la misma"} ],
  "linea_tiempo": ["evento 1", "..."],
@@ -111,8 +115,9 @@ def estrutura(d, parte):
                 "2 a 7) la historia continúa: investigación, nuevas pistas, el miedo aumenta, momento de máximo horror (modo historia); "
                 "8) la revelación y el giro, la imagen final, y Julián cerrando con la pista del misterio del tío y la llegada de otra caja (modo cierre).")
     p = (f"Expediente:\n{json.dumps(d, ensure_ascii=False)}\n\n{guia}\nPara cada una de las 8 secciones da: titulo, modo (conversa/historia/cierre), "
-         f"intensidad (1 a 5), ambiente (uno de: {', '.join(AMBIENTES)}), y 'que_pasa' (4-6 frases con los hechos concretos, qué personajes "
-         'aparecen y qué pistas se muestran). Responde SOLO JSON: {"secciones": [...]}')
+         f"intensidad (1 a 5), ambiente (uno de: {', '.join(AMBIENTES)}), y 'que_pasa': una ESCALETA de 4 a 6 momentos concretos "
+         "(escenas con lugar, personajes, qué se dice, qué pista aparece, qué sonido se oye), avanzando la historia con calma: pocas cosas por "
+         "sección, pero contadas en profundidad. Responde SOLO JSON: {\"secciones\": [...]}")
     return _json(p)["secciones"][:8]
 
 
@@ -126,14 +131,17 @@ def limpar_texto(t):
 
 
 def escrever_secao(d, parte, sec, i, anterior, extra=""):
-    alvo = 250 if sec.get("modo") == "conversa" else (320 if sec.get("modo") == "cierre" else 420)
+    alvo = 250 if sec.get("modo") == "conversa" else (330 if sec.get("modo") == "cierre" else 440)
     p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\nEstás escribiendo la PARTE {parte}, sección {i + 1} de 8: "
          f"\"{sec.get('titulo')}\" (modo {sec.get('modo')}, intensidad {sec.get('intensidad')}/5).\nQué pasa: {sec.get('que_pasa')}\n{extra}\n"
          f"Final del texto anterior: \"{anterior[-500:]}\"\n\n"
          "Escribe SOLO el texto que dice Julián en voz alta. En modo conversa habla directo con el público, cercano y con algo de humor. "
          "En modo historia narra como un gran narrador de radio: concreto, sensorial, diálogos cortos de los personajes citados, tensión. "
          f"Inserta efectos de sonido en el punto exacto donde ocurren con la marca [SFX:nombre] (usa solo: {', '.join(SFX_LISTA)}), "
-         "entre dos y cinco por sección en modo historia, ninguno o uno en modo conversa. "
+         "entre seis y diez por sección en modo historia (cada puerta, paso, trueno, cuervo, reloj, grito o golpe que ocurre en la escena), "
+         "uno o dos en modo conversa (la madera del ático, la caja). "
+         "PROFUNDIDAD: no resumas ni corras. Dramatiza cada momento de la escaleta como una escena: ambiente, gestos, diálogo, silencio, "
+         "lo que el personaje siente y lo que no se atreve a decir. Mejor pocos hechos bien contados que muchos hechos apurados. "
          f"ESCRIBE ENTRE {alvo - 30} Y {alvo + 40} PALABRAS. Sin títulos, sin acotaciones, sin emojis.")
     if sec.get("modo") == "historia":
         p += (" En esta sección NO menciones al tío Elías, al remitente, las cajas ni el ático: solo la historia del caso. "
@@ -155,28 +163,61 @@ def escrever_secao(d, parte, sec, i, anterior, extra=""):
     return txt
 
 
-def plano_visual(d, sec, texto, n):
-    pers = "; ".join(f"{c['id']} = {c['nombre']}" for c in d.get("personajes", []))
-    p = (f"Época y lugar del caso: {d.get('epoca')}, {d.get('lugar')}. Personajes: {pers}.\nTexto narrado de esta parte del video:\n{texto}\n\n"
-         f"Planea {n} planos visuales EN ORDEN que acompañan esta narración (uno cada ~18 segundos). Para cada uno: "
-         '{"tipo": "img" o "vid", "personajes": ["p1"] (máximo 2, vacío si no aparece nadie), '
-         '"prompt_en": "si img: descripción en inglés de la escena fotográfica (lugar, acción, encuadre, luz) sin describir caras", '
-         '"busca_en": "si vid: 2-3 palabras en inglés para video de banco atmosférico (ej.: foggy forest night, candle flame dark, rain window)"}. '
-         "Usa 'vid' en cerca de un tercio de los planos (paisajes, ambientes, detalles), 'img' para momentos con personajes o lugares concretos. "
-         + ("ESTA PARTE ES JULIÁN HOY EN EL ÁTICO: planos del ático (cajas, cartas, fotos viejas, lámpara, sello de cera, sus manos abriendo "
-            "la caja, ventana de noche). NUNCA personajes del caso (personajes vacío) y Julián NUNCA muestra el rostro (solo manos o de espaldas, "
-            "un hombre de unos treinta y cinco años con suéter oscuro). "
-            if sec.get("modo") == "conversa" else
-            "Los personajes solo aparecen en escenas de su época; fotos u objetos sin personas llevan personajes vacío. ")
-         + "Nada de sangre ni violencia gráfica en las imágenes: muestra la amenaza por sombras, puertas, objetos, expresiones. "
-         'Responde SOLO JSON: {"planos": [...]}')
+def trechos(texto, alvo=32):
+    """Corta o texto em trechos de ~alvo palavras (frases inteiras): cada trecho vira um plano do storyboard."""
+    fr = [f for f in re.split(r"(?<=[.!?…])\s+", texto.strip()) if f.strip()]
+    out, atual = [], ""
+    for f in fr:
+        if atual and len(re.sub(r"\[[^\]]*\]", "", atual + " " + f).split()) > alvo:
+            out.append(atual); atual = f
+        else:
+            atual = (atual + " " + f).strip()
+    if atual:
+        out.append(atual)
+    return out
+
+
+def storyboard(d, texto, modo, alvo=32, vertical=False):
+    """Um plano por trecho do texto, mostrando EXATAMENTE o que está sendo narrado naquele momento."""
+    tr = trechos(texto, alvo)
+    pers = "; ".join(f"{c['id']} = {c['nombre']} ({c.get('rol', '')})" for c in d.get("personajes", []))
+    lista = "\n".join(f"{i}: {re.sub(r'\[[^\]]*\]', '', t)}" for i, t in enumerate(tr))
+    guia = ("ESTA PARTE ES JULIÁN HOY EN EL ÁTICO: planos del ático (cajas, cartas, fotos viejas, lámpara, sello de cera, sus manos abriendo "
+            "la caja, ventana de noche). NUNCA personajes del caso y Julián NUNCA muestra el rostro (solo manos o de espaldas, hombre de unos "
+            "treinta y cinco años con suéter oscuro). " if modo == "conversa" else
+            "Es la historia del caso: los personajes aparecen solo en escenas de su época; fotos u objetos sin personas llevan personajes vacío. ")
+    p = (f"Época y lugar: {d.get('epoca')}, {d.get('lugar')}. Ambientación: {d.get('ambientacion', '')}\nPersonajes: {pers}\n\n"
+         f"Esta es la narración dividida en {len(tr)} trechos numerados:\n{lista}\n\n"
+         f"Crea el STORYBOARD: exactamente {len(tr)} planos, uno por trecho, en el mismo orden. Cada plano ilustra EXACTAMENTE lo que se narra "
+         "en su trecho (la acción, el objeto, el lugar o la emoción de ese momento), como en una película. " + guia +
+         "Usa 'img' cuando el trecho tiene un personaje, una acción o un objeto concreto de la historia; usa 'vid' (video real de banco) cuando "
+         "el trecho es atmósfera que un video muestra bien (lluvia, tormenta, niebla, bosque de noche, vela, fuego, mar, calle antigua de noche, "
+         "pasillo oscuro), cerca de dos de cada cinco planos, nunca dos 'vid' seguidos sin necesidad. "
+         + ("Encuadre vertical (retrato). " if vertical else "Encuadre horizontal de cine. ") +
+         "Nada de sangre, heridas ni cadáveres visibles: la amenaza se muestra con sombras, puertas, objetos, expresiones. "
+         'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), '
+         '"prompt_en": "si img: escena fotográfica en inglés, concreta (lugar, acción, encuadre, luz), sin describir caras", '
+         '"busca_en": "si vid: 2-4 palabras en inglés para buscar el video"}. Responde SOLO JSON: {"planos": [...]}')
     try:
-        pl = _json(p, max_tokens=3000).get("planos", [])
+        pl = _json(p, max_tokens=6000).get("planos", [])
     except Exception as e:
-        print("plano visual falhou:", e); pl = []
-    while len(pl) < n:
-        pl.append({"tipo": "vid", "busca_en": random.choice(["foggy forest night", "candle dark", "old house night", "rain window night", "dark corridor"])})
-    return pl[:n]
+        print("storyboard falhou:", e); pl = []
+    por_n = {}
+    for x in pl:
+        try:
+            por_n[int(x.get("n"))] = x
+        except Exception:
+            pass
+    out = []
+    for i, t in enumerate(tr):
+        x = dict(por_n.get(i) or (pl[i] if i < len(pl) else {"tipo": "vid", "busca_en": "dark old house night"}))
+        if x.get("tipo") == "img" and not x.get("prompt_en"):
+            x["tipo"] = "vid"
+        if x.get("tipo") == "vid" and not x.get("busca_en"):
+            x["busca_en"] = "candle dark room"
+        x["trecho"] = t
+        out.append(x)
+    return out
 
 
 def meta(d, parte):
@@ -220,41 +261,31 @@ def criar(rnd, usados, pista):
 def planejar_visual(caso, parte):
     d = caso["dossie"]
     for s in caso["partes"][str(parte)]["secoes"]:
-        if s.get("planos"):
-            continue
-        n = max(3, round(len(s["texto"].split()) / 45))
-        s["planos"] = plano_visual(d, s, s["texto"], n)
+        if not s.get("planos") or not s["planos"][0].get("trecho"):
+            s["planos"] = storyboard(d, s["texto"], s.get("modo", "historia"), alvo=38)
 
 
-# ---------- mini-casos para Shorts (2 partes) ----------
-def mini_caso(rnd, usados, base=None):
-    """base = dossiê do caso longo (Shorts que apontam para o vídeo longo); None = mini-caso independente ("una caja pequeña")."""
-    if base:
-        p = (f"Del expediente:\n{json.dumps(base, ensure_ascii=False)}\n\nEscribe DOS Shorts (vertical, unos 55 segundos cada uno, 140 a 160 palabras) "
-             "narrados por Julián. Short 1: gancho fuerte en la primera frase, cuenta el inicio del caso y corta en el momento más tenso diciendo "
-             "'parte dos en el siguiente Short'. Short 2: retoma, sube el miedo, y termina SIN revelar la verdad: 'el caso completo está en el canal'. "
-             "Usa los MISMOS personajes del expediente (por su id).")
-        pers_base = base["personajes"]
-    else:
-        tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
-        p = (f"Crea una historia corta NUEVA ({tipo}: {desc_tipo}; época {rnd.choice(lore.EPOCAS)}; lugar {rnd.choice(lore.LUGARES)}) que viene en "
-             "una caja pequeña del ático, para DOS Shorts (vertical, unos 55 segundos cada uno, 140 a 160 palabras) narrados por Julián. "
-             "Short 1: gancho fuerte en la primera frase, presenta y corta en el momento más tenso con 'parte dos en el siguiente Short'. "
-             "Short 2: retoma y cierra con un giro perturbador (o un final abierto que da escalofríos), y termina invitando a ver los casos largos del canal. "
-             f"2 o 3 personajes con nombres fuertes inventados (no usar: {', '.join(usados[-150:])}).")
-        pers_base = None
-    p += (" REGLAS DE LOS SHORTS: la PRIMERA frase es un gancho impactante y concreto (nunca un saludo, nunca 'hoy les traigo'), "
-          "ej.: 'En mil novecientos veintitrés, una sirvienta desapareció... y su cama seguía tibia.' Frases cortas, ritmo rápido, "
-          "una sola línea de historia clara, sin personajes que no estén en la lista, nada de sangre descrita.")
-    p += (f" Inserta 2-3 marcas [SFX:nombre] (solo de: {', '.join(SFX_LISTA)}).\nResponde SOLO JSON: "
-          '{"titulo_caso": "El Caso <Apellido>", "epoca": "año", "lugar": "...", '
-          + ('' if base else '"personajes": [{"id":"p1","nombre":"...","edad":30,"aspecto_en":"physical description in English","ropa_en":"clothes in English"}], ')
-          + '"shorts": [{"texto": "...", "titulo": "título YouTube corto con gancho (máx 70 car.)", '
-          '"planos": [{"personajes": ["p1"], "prompt_en": "escena fotográfica vertical en inglés, sin describir caras"}]  (7 planos por short)}]}')
+# ---------- Shorts do caso (3 pares por caso, sempre a partir do caso longo) ----------
+PARES = [
+    ("el comienzo del caso: quiénes son, dónde, qué pasó la primera noche", "la Parte 1 del caso completo"),
+    ("el momento más inquietante de la mitad de la historia (la revelación media), sin contar el final", "la Parte 2 del caso completo"),
+    ("un personaje clave y su secreto, o el objeto más perturbador de la caja, sin revelar al culpable", "el caso completo en el canal"),
+]
+
+
+def par_shorts(d, k):
+    foco, destino = PARES[k % len(PARES)]
+    p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\n"
+         f"Escribe DOS Shorts verticales (Parte 1 y Parte 2) narrados por Julián sobre: {foco}. Cada Short tiene entre 230 y 290 palabras "
+         "(un minuto y medio a dos minutos): NO es un resumen apurado, es un fragmento contado con calma y profundidad, con ambiente, un "
+         "diálogo corto y detalles que dan escalofríos. Short 1: la primera frase es un gancho impactante y concreto (nunca un saludo); "
+         "construye la tensión paso a paso y corta en el momento más tenso con una pregunta que obliga a ver la parte dos ('la parte dos ya "
+         "está en el canal' o 'parte dos en el siguiente Short'). Short 2: retoma en una frase, sube el miedo y cierra con una revelación "
+         f"parcial que deja con ganas, llevando a {destino} ('el caso completo está en el canal'). Usa SOLO los personajes del expediente. "
+         f"Inserta entre cinco y ocho marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
+         'Responde SOLO JSON: {"shorts": [{"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}, {...}]}')
     m = _json(p, max_tokens=5000)
-    for sh in m.get("shorts", []):
-        sh["texto"] = limpar_texto(sh.get("texto", ""))
-    if base:
-        m["personajes"] = pers_base; m.setdefault("epoca", base.get("epoca")); m.setdefault("lugar", base.get("lugar"))
-        m.setdefault("titulo_caso", base.get("titulo", "").split(":")[0])
-    return m
+    sh = m.get("shorts", [])[:2]
+    for x in sh:
+        x["texto"] = limpar_texto(x.get("texto", ""))
+    return sh

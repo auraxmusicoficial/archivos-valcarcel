@@ -1,5 +1,5 @@
 """Robô de Los Archivos Valcárcel — roda várias vezes por dia no GitHub Actions e faz o que estiver pendente:
-1) SHORT do dia (19h de Brasília = 16h no México): mini-caso em 2 partes, um Short por dia;
+1) SHORT do dia (19h de Brasília = 16h no México): sempre do caso longo atual, em pares (Parte 1 e 2), um por dia;
 2) CASO LONGO: cria o caso, gera retratos e cenas aos poucos (cota grátis diária), monta e agenda
    Parte 1 (terça 21h) e Parte 2 (sexta 21h). A Parte 2 comenta as teorias deixadas nos comentários da Parte 1.
 Uso: python3 main.py [teste]   (teste = monta 1 Short e não publica)"""
@@ -54,25 +54,19 @@ def retratos(pers, epoca, lugar, pasta):
 
 
 # ---------------------------------------------------------------- SHORTS
-def novo_par_shorts(rnd):
-    usados = ler(EST / "nomes_usados.json", [])
-    at = ler(EST / "atual.json", {})
-    base = None
-    if at.get("caso") and not at.get("shorts_do_caso"):
-        c = ler(CASOS / at["caso"] / "caso.json", None)
-        base = c["dossie"] if c else None
-    m = CASO.mini_caso(rnd, usados, base)
-    mid = agora().strftime("%Y%m%d%H%M")
-    if base:
-        at["shorts_do_caso"] = True; salvar(EST / "atual.json", at); m["retratos_de"] = at["caso"]
-    else:
-        salvar(EST / "nomes_usados.json", usados + [p["nombre"] for p in m.get("personajes", [])])
-    (MINIS / mid).mkdir(parents=True, exist_ok=True); salvar(MINIS / mid / "mini.json", m)
+def novo_par_shorts():
+    """Os Shorts sempre saem do caso longo atual: 3 pares por caso (começo, meio, personagem/objeto)."""
+    c = caso_atual(); cid = c["id"]; d = c["dossie"]
+    k = c.get("pares_feitos", 0)
+    sh = CASO.par_shorts(d, k)
+    for x in sh:
+        x["planos"] = CASO.storyboard(d, x["texto"], "historia", alvo=26, vertical=True)
+    salvar(CASOS / cid / f"shorts_{k}.json", sh)
+    c["pares_feitos"] = k + 1; salvar(CASOS / cid / "caso.json", c)
     fila = ler(EST / "shorts_fila.json", [])
-    for i, s in enumerate(m["shorts"][:2]):
-        fila.append({"mini": mid, "idx": i})
-    salvar(EST / "shorts_fila.json", fila)
-    print("novo par de Shorts:", m.get("titulo_caso"))
+    fila += [{"caso": cid, "par": k, "idx": i} for i in range(len(sh))]
+    salvar(EST / "shorts_fila.json", fila); git_salvar(f"valcarcel: Shorts do caso {cid} (par {k + 1})")
+    print("novo par de Shorts:", d.get("titulo"), "par", k + 1)
 
 
 def fazer_short(teste=False):
@@ -89,45 +83,42 @@ def fazer_short(teste=False):
                 return print("Short já está no YouTube para", alvo)
         except Exception as e:
             print("AVISO conferência YouTube:", e)
-    rnd = random.Random(agora().strftime("%Y%m%d%H"))
-    fila = ler(EST / "shorts_fila.json", [])
+    fila = [f for f in ler(EST / "shorts_fila.json", []) if "caso" in f]
     if not fila:
-        novo_par_shorts(rnd); fila = ler(EST / "shorts_fila.json", [])
-    item = fila[0]; pm = MINIS / item["mini"]; m = ler(pm / "mini.json", {})
-    s = m["shorts"][item["idx"]]
-    pers = {p["id"]: p for p in m.get("personajes", [])}
-    if m.get("retratos_de"):
-        rts = {i: CASOS / m["retratos_de"] / "retratos" / f"{i}.jpg" for i in pers}
-        rts = {i: f for i, f in rts.items() if f.exists()}
-        falta = [p for i, p in pers.items() if i not in rts]
-        rts.update(retratos(falta, m.get("epoca"), m.get("lugar"), CASOS / m["retratos_de"] / "retratos")) if falta else None
-    else:
-        rts = retratos(list(pers.values()), m.get("epoca"), m.get("lugar"), pm / "retratos")
-    imgs = []
-    for j, pl in enumerate(s.get("planos", [])[:7]):
-        f = pm / f"s{item['idx']}_{j}.jpg"
-        if not f.exists():
-            IMG.cena(pl, pers, rts, m.get("epoca"), m.get("lugar"), f, w=720, h=1280)
-        imgs.append(f)
-    salvar(pm / "mini.json", m); git_salvar("valcarcel: imagens do Short")
-    if len(imgs) < 4:
-        raise RuntimeError("poucas imagens para o Short")
+        novo_par_shorts(); fila = ler(EST / "shorts_fila.json", [])
+    item = fila[0]; pc = CASOS / item["caso"]
+    c = ler(pc / "caso.json", {}); d = c["dossie"]
+    sh = ler(pc / f"shorts_{item['par']}.json", []); s = sh[item["idx"]]
+    pers = {p["id"]: p for p in d["personajes"]}
+    rts = retratos(list(pers.values()), d.get("epoca"), d.get("lugar"), pc / "retratos")
+    (pc / "sh").mkdir(exist_ok=True)
+    for j, pl in enumerate(s["planos"]):
+        if pl.get("tipo") != "img":
+            continue
+        rel = f"sh/{item['par']}_{item['idx']}_{j}.jpg"
+        if not (pc / rel).exists():
+            try:
+                IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pc / rel, w=720, h=1280)
+            except IMG.CotaEsgotada:
+                salvar(pc / f"shorts_{item['par']}.json", sh); git_salvar("valcarcel: imagens do Short (parcial)"); raise
+            except Exception as e:
+                print("cena do Short falhou, vira vídeo:", e); pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark"); continue
+        pl["_arquivo"] = rel
+    salvar(pc / f"shorts_{item['par']}.json", sh); git_salvar("valcarcel: imagens do Short")
     import shorts
-    pasta = RAIZ / "saida" / f"short_{item['mini']}_{item['idx']}"; pasta.mkdir(parents=True, exist_ok=True)
-    video, motor = shorts.render(s, imgs, pasta / "short.mp4", pasta / "tmp", item["idx"] + 1, semente=int(item["mini"][-6:]))
+    pasta = RAIZ / "saida" / f"short_{item['caso']}_{item['par']}_{item['idx']}"; pasta.mkdir(parents=True, exist_ok=True)
+    video, motor = shorts.render(s, s["planos"], pc, pasta / "short.mp4", pasta / "tmp", item["idx"] + 1,
+                                 semente=item["par"] * 10 + item["idx"])
     print(f"Short pronto: {s.get('titulo')} ({dur(video):.0f}s, voz {motor})")
     if teste:
         return
-    tit = (s.get("titulo") or m.get("titulo_caso", "Caso"))[:80]
-    tit = f"{tit} (Parte {item['idx'] + 1}) #shorts"[:100]
-    desc = (f"{m.get('titulo_caso', '')} — Parte {item['idx'] + 1} de 2.\n🗝️ Cada noche abro una caja del ático de mi tío Elías.\n"
+    tit = f"{(s.get('titulo') or d.get('titulo', 'Caso'))[:75]} (Parte {item['idx'] + 1}) #shorts"[:100]
+    desc = (f"{d.get('titulo', '')} — Short {item['idx'] + 1} de 2.\n🗝️ Cada caso es una caja del ático de mi tío Elías. El caso completo está en el canal.\n"
             f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún caso.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
-    pub.append({"tipo": "short", "mini": item["mini"], "idx": item["idx"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
+    pub.append({"tipo": "short", "caso": item["caso"], "par": item["par"], "idx": item["idx"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
     salvar(EST / "publicados.json", pub); salvar(EST / "shorts_fila.json", fila[1:])
-    for f in imgs:
-        f.unlink(missing_ok=True)
     git_salvar("valcarcel: Short agendado"); print("Short agendado:", tit, alvo)
 
 
@@ -246,7 +237,7 @@ def fazer_longo():
     salvar(EST / "publicados.json", pub)
     if parte == 2:
         c["finalizado"] = True
-        shutil.rmtree(pasta / "img", ignore_errors=True)   # as cenas já foram usadas; ficam só os retratos
+        shutil.rmtree(pasta / "img", ignore_errors=True)   # as cenas do longo já foram usadas; ficam retratos e cenas dos Shorts
     salvar(pasta / "caso.json", c)
     git_salvar(f"valcarcel: {cid} parte {parte} agendada"); print("agendado para", slot)
 
