@@ -124,7 +124,11 @@ La fuerza está en: atmósfera, detalles concretos (olores, sonidos, objetos), p
 - Siempre FICCIÓN: personas, pueblos (pueden ser ficticios dentro de países reales), empresas y hechos inventados.
   Nunca usar crímenes reales, víctimas reales, asesinos reales, famosos, políticos ni personas vivas o muertas reales.
 - Nombres y apellidos fuertes, memorables, coherentes con la época y el país. Nunca Julián, Elías ni Valcárcel. Nunca repetir nombres de casos anteriores.
-- Título siempre: "El Caso <Apellido>: <subtítulo>".
+- Título siempre: "El Caso <Apellido>: <subtítulo>". El título es el nombre del episodio: la historia gira alrededor de ese apellido y de lo
+  que promete el subtítulo (el subtítulo nombra el elemento central del misterio). Cada video se presenta como
+  "Archivo número N, El Caso <Apellido>, Parte 1 o Parte 2".
+- Los MISMOS personajes están presentes y conectados en la Parte 1 y en la Parte 2: la Parte 2 continúa sus vidas, sus secretos y sus pistas.
+- Todo video termina dejando claro que la historia CONTINÚA (la Parte 2, la próxima caja, el próximo archivo). Nunca un final que cierre el canal.
 - Entre cuatro y siete personajes; TODOS tienen función (víctima, sospechoso, testigo, culpable, pista viviente, despiste justo).
   Cada personaje mantiene el mismo nombre, edad, aspecto y forma de ser de principio a fin, en las dos partes.
 - Continuidad absoluta: fechas, lugares, objetos y hechos no cambian entre secciones ni entre la Parte 1 y la Parte 2.

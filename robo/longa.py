@@ -84,7 +84,7 @@ def emendar(clipes, seg_list, saida, tmp, xf=0.8, fps=FPS):
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", saida])
 
 
-def ass_titulo(d, parte, t_ini, saida):
+def ass_titulo(d, parte, t_ini, saida, total=None, proximo=None):
     """Cartela com o nome do caso quando a história começa (estilo documentário)."""
     def ts(s):
         return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
@@ -101,6 +101,9 @@ def ass_titulo(d, parte, t_ini, saida):
     linhas.append(f"Dialogue: 0,{ts(t_ini + 0.6)},{ts(t_ini + 6)},S,{{\\fad(900,900)\\pos({W // 2},{H // 2 + 60})}}{sub}" + ("" if d.get("piloto") else f"  —  PARTE {parte}"))
     num = f"ARCHIVO Nº {int(d['numero']):03d} · PARTE {parte}" if d.get("numero") else ("EPISODIO PILOTO" if d.get("piloto") else f"EXPEDIENTE · PARTE {parte}")
     linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}{num}")
+    if total and proximo:   # cartela final: a história sempre continua
+        linhas.append(f"Dialogue: 0,{ts(total - 7)},{ts(total)},T,{{\\fad(800,400)\\pos({W // 2},{H // 2 - 50})}}CONTINUARÁ...")
+        linhas.append(f"Dialogue: 0,{ts(total - 6.4)},{ts(total)},S,{{\\fad(800,400)\\pos({W // 2},{H // 2 + 50})}}{proximo.upper()}")
     Path(saida).write_text("\n".join(linhas), encoding="utf-8")
 
 
@@ -158,7 +161,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
             if tag in IMPACTO and inten >= 4:
                 golpes.append(when)
         t += dd + GAP
-    total = t + 3.0
+    total = t + 6.0
     print(f"voz pronta: {total / 60:.1f} min ({', '.join(motores)})")
     # ---------- visual ----------
     clipes, segs, usados, n = [], [], set(), 0
@@ -217,7 +220,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
                f"pan=stereo|c0={l}*c0|c1={r}*c1,volume={VOL.get(tag, 0.65)},adelay={ms}|{ms}[s{k}];"); mix.append(f"[s{k}]"); k += 1
     ass = tmp / "tit.ass"
     ini_hist = secs_t[1][0] if len(secs_t) > 1 else 3
-    ass_titulo(d, parte, ini_hist, ass)
+    ass_titulo(d, parte, ini_hist, ass, total, P.get("proximo"))
     fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
            f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
     (tmp / "fc.txt").write_text(fc)

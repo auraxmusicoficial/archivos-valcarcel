@@ -146,8 +146,8 @@ def fazer_short(teste=False):
     if teste:
         return
     tit = (s.get("titulo") or "Los Archivos Valcárcel")[:85]
-    if parte:
-        tit = f"{tit[:75]} (Parte {parte})"
+    if parte:   # resumo do caso: mesmo padrão do episódio
+        tit = f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '').split(':')[0]} · Parte {parte}"
     tit = f"{tit} #shorts"[:100]
     desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas en el ático. Cada semana abro una.\n"
             f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
@@ -187,6 +187,7 @@ def fazer_piloto(c1):
         salvar(PILOTO / "caso.json", p); git_salvar("valcarcel: imagens do piloto (parcial)")
         print("cota de imagens acabou; o piloto continua na próxima rodada"); return False
     salvar(PILOTO / "caso.json", p); git_salvar("valcarcel: imagens do piloto")
+    p["partes"]["1"]["proximo"] = f"Archivo Nº {int(c1['dossie'].get('numero') or 0):03d} · {c1['dossie'].get('titulo', '').split(':')[0]}"
     import longa
     video, cp, capitulos, motores = longa.render(p, 1, PILOTO, RAIZ / "saida" / "piloto" / "tmp")
     m = p["partes"]["1"]["meta"]; slot = PILOTO_SLOT
@@ -303,6 +304,12 @@ def fazer_longo():
                 "Mantén la longitud (unas 280 palabras), sin emojis, solo el texto hablado.", sistema=CASO.REGRAS, max_tokens=2500)
             s0["texto"] = CASO.limpar_texto(s0["texto"])
             st["2_teorias"] = True; salvar(pasta / "caso.json", c)
+    nome = d.get("titulo", "").split(":")[0].strip(); sub = d.get("titulo", "").split(":", 1)[1].strip() if ":" in d.get("titulo", "") else ""
+    m0 = c["partes"][str(parte)]["meta"]
+    m0["titulo"] = f"Archivo Nº {int(d.get('numero') or 0):03d} · {nome}" + (f": {sub}" if sub else "") + f" | Parte {parte}"
+    if len(m0["titulo"]) > 100:
+        m0["titulo"] = f"Archivo Nº {int(d.get('numero') or 0):03d} · {nome} | Parte {parte}"
+    c["partes"][str(parte)]["proximo"] = (f"Parte 2 · {nome}" if parte == 1 else "Una nueva caja acaba de llegar")
     import longa
     tmp = RAIZ / "saida" / cid / f"tmp{parte}"
     video, cp, capitulos, motores = longa.render(c, parte, pasta, tmp)

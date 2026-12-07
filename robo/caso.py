@@ -113,7 +113,9 @@ def estrutura(d, parte):
     else:
         guia = ("Parte 2 (unos veintidós minutos): 1) Julián vuelve, saluda, resume en pocas frases y comenta teorías del público (modo conversa); "
                 "2 a 7) la historia continúa: investigación, nuevas pistas, el miedo aumenta, momento de máximo horror (modo historia); "
-                "8) la revelación y el giro, la imagen final, y Julián cerrando con la pista del misterio del tío y la llegada de otra caja (modo cierre).")
+                "8) la revelación y el giro, la imagen final, y Julián cerrando con la pista del misterio del tío y la llegada de otra caja (modo cierre). "
+                "USA EXACTAMENTE LOS MISMOS PERSONAJES de la Parte 1 (mismos nombres, edades, rasgos y relaciones), sin inventar personajes nuevos "
+                "importantes; retoma las pistas y los hilos que quedaron abiertos en la Parte 1 y págalos todos.")
     p = (f"Expediente:\n{json.dumps(d, ensure_ascii=False)}\n\n{guia}\nPara cada una de las 8 secciones da: titulo, modo (conversa/historia/cierre), "
          f"intensidad (1 a 5), ambiente (uno de: {', '.join(AMBIENTES)}), y 'que_pasa': una ESCALETA de 4 a 6 momentos concretos "
          "(escenas con lugar, personajes, qué se dice, qué pista aparece, qué sonido se oye), avanzando la historia con calma: pocas cosas por "
