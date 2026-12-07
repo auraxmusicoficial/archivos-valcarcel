@@ -5,18 +5,51 @@ CANAL = "Los Archivos Valcárcel"
 ARROBA = "@losarchivosvalcarcell"
 
 BIBLIA = """UNIVERSO DEL CANAL "LOS ARCHIVOS VALCÁRCEL" (todo es FICCIÓN):
-- Narrador: Julián Valcárcel, unos 35 años, hombre común, curioso, cálido y con humor tranquilo; habla con el público como con amigos
-  ("¿qué tal, cómo están?", "pónganse cómodos"). No es detective ni experto: es alguien que heredó algo que no entiende.
-- Su tío, Elías Valcárcel, vivió solo en una casona antigua a las afueras de un pueblo sin nombre. Murió hace unos meses. Le dejó la casa a Julián.
-- En el ático (y en un depósito escondido detrás de una pared falsa) Julián encontró cientos de cajas de cartón y de madera.
-  Cada caja contiene un CASO: cartas, fotografías, recortes, diarios, objetos. Algunas son de 1800 y pico; otras, de hace pocos años.
-- Todas fueron enviadas a Elías por un REMITENTE ANÓNIMO durante décadas. Sin dirección de regreso. Siempre el mismo sello de cera rojo oscuro.
-- Elías nunca fue a la policía. Nunca se lo contó a nadie. Pero las leía todas: hay notas suyas a lápiz en los márgenes.
-- Lo más perturbador: después de la muerte de Elías, las cajas SIGUEN LLEGANDO. Ahora a nombre de Julián.
-- Cada video, Julián abre una caja y cuenta el caso. Él lo cuenta con sus palabras, como quien lee el expediente en voz alta y lo vive.
-- El gran misterio ("el misterio de los misterios"): quién era realmente el tío Elías, quién es el remitente y por qué eligió a esta familia.
-  Se revela gota a gota con detalles pequeños; NUNCA se resuelve del todo. Julián no saca conclusiones definitivas.
+
+EL NARRADOR — Julián Valcárcel: unos 35 años, creció en Ciudad de México, hombre común, curioso, cálido, con humor tranquilo.
+NUNCA aparece ni se describe su rostro: el público solo conoce su voz y lo imagina. Habla con el público como con amigos.
+
+EL PUEBLO — Real de Ánimas: antiguo pueblo minero en lo alto de la sierra de San Luis Potosí, México (ficticio). Calles de piedra,
+neblina casi todas las tardes, minas de plata abandonadas, una iglesia cuyas campanas a veces suenan sin campanero. Hoy está casi vacío.
+Los viejos del pueblo no pronuncian el apellido Valcárcel en voz alta: dicen "los de la loma".
+
+LA FAMILIA VALCÁRCEL (historia oficial, con sombras que nunca se explican del todo):
+- 1612: Don Rodrigo de Valcárcel y Osorio llega de Extremadura con su esposa Doña Inés y dos hijos. Nadie supo nunca por qué dejó España
+  de un día para otro. Compra barato un valle que los indígenas llamaban "el lugar donde no cantan los pájaros". Empieza criando mulas y ganado
+  para las minas de plata (el negocio más importante de la época) y en diez años es el hombre más rico de la sierra.
+- 1631: levanta la casona de cantera sobre la loma, con un ático que, según decían, era "más grande que la casa misma". Los albañiles que
+  trabajaron en el ático se fueron del pueblo cuando terminaron... o eso se contó. Nadie volvió a verlos.
+- El retrato al óleo de Don Rodrigo (pintado hacia 1640) cuelga en la escalera principal: barba negra, golilla blanca, mirada fija; a sus pies,
+  casi escondida en la sombra del lienzo, hay una caja de madera con un sello de cera roja.
+- Siglos XVII a XIX: la Hacienda La Soledad crece con ganado, después café y mezcal. Prosperidad que nadie entiende: en las sequías sus pozos
+  nunca se secaron; en la epidemia de 1737 nadie de la casona enfermó, mientras medio pueblo moría.
+- En cada generación hubo un "guardián": un Valcárcel que nunca se casa, casi no sale de la casa y "cuida el ático". La familia no habla de eso;
+  los demás herederos se van a la ciudad.
+- 1858: incendio en el ala norte durante una pelea por la herencia entre los hermanos Gaspar y Tomás Valcárcel. Tomás desapareció esa noche.
+  El ala norte fue tapiada y sigue así.
+- Revolución (hacia 1914): los revolucionarios quemaron media sierra, pero no entraron en la casona. Uno de ellos dijo que "ya había alguien adentro".
+- EL TÍO ELÍAS VALCÁRCEL: nació en 1928, hijo menor; desde niño fue el guardián. Nunca se casó. Vivió solo en la casona casi setenta años.
+  Murió en 2026, a los noventa y siete años, sentado frente a la ventana del ático. La casa está llena de sus fotos y de álbumes familiares:
+  en casi todas las fotos de familia, Elías está al fondo, serio, mirando a la cámara. Julián lo vio una sola vez, de niño, y el tío le dijo:
+  "Un día vas a entender". Le dejó la casa en un testamento escrito a mano.
+- EL ÁTICO: detrás de un armario del último piso hay una puerta que nadie de la familia mencionó. Una escalera angosta sube a un ático enorme,
+  un "necrotorio de archivos": cientos de cajas de cartón y madera en estantes hasta el techo, numeradas, unas del siglo XIX y otras recientes;
+  el escritorio del tío con su lámpara y su lupa; un libro de registro con la fecha en que llegó cada caja; notas a lápiz en los márgenes.
+- Las cajas las mandó durante décadas un REMITENTE ANÓNIMO, siempre con el mismo sello de cera rojo oscuro. Elías nunca fue a la policía.
+  Después de su muerte, las cajas SIGUEN LLEGANDO, ahora a nombre de Julián.
+- Cada video, Julián abre una caja (un archivo numerado) y cuenta el caso. El gran misterio (quién era realmente Elías, quién es el remitente,
+  qué guarda la familia) se revela gota a gota y NUNCA se resuelve del todo.
 - Tono: conversación cercana al inicio y al final; durante el caso, narración atmosférica, intensa, con emoción, pero fluida."""
+
+# Personajes fijos del universo (siempre el mismo rostro en todos los videos)
+FIXOS = [
+    {"id": "elias", "nombre": "Elías Valcárcel", "edad": 90, "rol": "tío de Julián (aparece solo en fotos y álbumes)",
+     "aspecto_en": "very old Mexican man of Spanish descent, 90 years old, gaunt long face, deep-set pale grey eyes, hooked nose, thin white hair combed back, deep wrinkles, thin lips, no beard, slightly hunched thin build",
+     "ropa_en": "dark grey wool three-piece suit, white shirt buttoned to the collar, no tie"},
+    {"id": "rodrigo", "nombre": "Don Rodrigo de Valcárcel y Osorio", "edad": 45, "rol": "patriarca fundador, 1612 (aparece en un retrato al óleo)",
+     "aspecto_en": "Spanish nobleman, 45 years old, long pale face, thick black pointed beard and mustache, black eyes with a hard fixed stare, black hair to the ears",
+     "ropa_en": "black 17th-century Spanish doublet with a white ruff collar (golilla), gold chain"},
+]
 
 # Una pista por caso, en este orden. Julián la menciona al abrir la caja o al cerrar el video (de pasada, sin explicar demasiado).
 PISTAS = [
@@ -125,7 +158,8 @@ La fuerza está en: atmósfera, detalles concretos (olores, sonidos, objetos), p
   y la Parte 2 cierra con un giro o señala el caso completo en el canal.
 
 === LAS IMÁGENES ===
-- Fotografía realista de época, oscura y cinematográfica. Nunca dibujo, pintura, caricatura ni 3D.
+- Fotografía realista de época, oscura y cinematográfica. Nunca dibujo, caricatura ni 3D. Excepción: los retratos al óleo antiguos de la
+  familia colgados en la casona pueden aparecer, siempre fotografiados de forma realista como objetos (con su marco, en la pared).
 - Sin sangre, sin heridas, sin cadáveres visibles, sin desnudos, sin texto escrito en la imagen.
 - La amenaza se muestra con sombras, puertas entreabiertas, objetos, miradas, siluetas lejanas.
 - Julián nunca muestra el rostro (solo manos o de espaldas). Los personajes del caso siempre con el mismo rostro.

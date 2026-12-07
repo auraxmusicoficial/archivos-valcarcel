@@ -131,7 +131,7 @@ def limpar_texto(t):
 
 
 def escrever_secao(d, parte, sec, i, anterior, extra=""):
-    alvo = 250 if sec.get("modo") == "conversa" else (330 if sec.get("modo") == "cierre" else 440)
+    alvo = {"conversa": 250, "cierre": 330, "piloto": 240}.get(sec.get("modo"), 440)
     p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\nEstás escribiendo la PARTE {parte}, sección {i + 1} de 8: "
          f"\"{sec.get('titulo')}\" (modo {sec.get('modo')}, intensidad {sec.get('intensidad')}/5).\nQué pasa: {sec.get('que_pasa')}\n{extra}\n"
          f"Final del texto anterior: \"{anterior[-500:]}\"\n\n"
@@ -182,11 +182,18 @@ def storyboard(d, texto, modo, alvo=32, vertical=False):
     tr = trechos(texto, alvo)
     pers = "; ".join(f"{c['id']} = {c['nombre']} ({c.get('rol', '')})" for c in d.get("personajes", []))
     lista = "\n".join(f"{i}: {re.sub(r'\[[^\]]*\]', '', t)}" for i, t in enumerate(tr))
-    guia = ("ESTA PARTE ES JULIÁN HOY EN EL ÁTICO: planos del ático (cajas, cartas, fotos viejas, lámpara, sello de cera, sus manos abriendo "
-            "la caja, ventana de noche). NUNCA personajes del caso y Julián NUNCA muestra el rostro (solo manos o de espaldas, hombre de unos "
-            "treinta y cinco años con suéter oscuro). " if modo == "conversa" else
-            "Es la historia del caso: los personajes aparecen solo en escenas de su época; fotos u objetos sin personas llevan personajes vacío. ")
+    if modo == "conversa":
+        guia = ("ESTA PARTE ES JULIÁN HOY EN EL ÁTICO: planos del ático (cajas, cartas, fotos viejas, lámpara, sello de cera, sus manos abriendo "
+                "la caja, ventana de noche). NUNCA personajes del caso y Julián NUNCA muestra el rostro (solo manos o de espaldas, hombre de unos "
+                "treinta y cinco años con suéter oscuro). ")
+    elif modo == "conversa_short":
+        guia = ("Es Julián hoy en la casona de Real de Ánimas: ático, cajas numeradas, cartas, el libro de registro, la escalera, el retrato al óleo "
+                "de Don Rodrigo (personajes ['rodrigo']), fotografías antiguas del tío Elías (personajes ['elias']), pasillos, ventanas con neblina, "
+                "el pueblo de piedra; si se habla de un caso, pueden aparecer sus personajes en su época. Julián NUNCA muestra el rostro. ")
+    else:
+        guia = "Es la historia: los personajes aparecen solo en escenas de su época; fotos u objetos sin personas llevan personajes vacío. "
     p = (f"Época y lugar: {d.get('epoca')}, {d.get('lugar')}. Ambientación: {d.get('ambientacion', '')}\nPersonajes: {pers}\n\n"
+         + (d.get("guia_visual", "") + "\n" if d.get("guia_visual") else "") +
          f"Esta es la narración dividida en {len(tr)} trechos numerados:\n{lista}\n\n"
          f"Crea el STORYBOARD: exactamente {len(tr)} planos, uno por trecho, en el mismo orden. Cada plano ilustra EXACTAMENTE lo que se narra "
          "en su trecho (la acción, el objeto, el lugar o la emoción de ese momento), como en una película. " + guia +
@@ -305,3 +312,41 @@ def par_shorts(d, k):
         x["texto"] = abertura + t + " " + random.choice(ctas[min(i, 1)])
         x["cartela"] = {"numero": num, "nome": nome, "ano": ano}
     return sh
+
+
+# ---------- Shorts de engajamento (um só vídeo, entre os resumos do caso) ----------
+TIPOS_SHORT = {
+    "julian": ("Julián se presenta por primera vez: su tío Elías murió a los noventa y siete años y le dejó la casona de la familia en Real de "
+               "Ánimas; detrás de un armario encontró una puerta y un ático enorme con cientos de cajas que alguien mandó durante décadas; "
+               "cada semana abrirá una y contará el caso. Que el público sienta que conoce a alguien real con un secreto enorme."),
+    "familia": ("Un solo hecho oscuro de la historia de la familia Valcárcel (elige UNO de la biblia: el valle donde no cantan los pájaros, los "
+                "albañiles del ático, el retrato de Don Rodrigo con la caja a sus pies, la epidemia de 1737, el guardián de cada generación, el "
+                "incendio de 1858 y la desaparición de Tomás, los revolucionarios que no entraron, las fotos donde Elías siempre mira a la cámara). "
+                "Contado con calma, insinuando, sin explicar, terminando con una pregunta al público."),
+    "pregunta": ("Una pregunta al público sobre el caso actual, para que comenten teorías: presenta la situación sin revelar el final y "
+                 "plantea una pregunta concreta ('¿quién crees que...?', '¿qué harías tú si...?'). Nada de spoilers."),
+    "casa": ("Algo que pasó esta semana en la casona, contado por Julián como un diario: llegó otra caja sin remitente, las campanas sonaron "
+             "de madrugada, una foto del tío apareció en otro lugar, una nota a lápiz nueva en el libro de registro... UNA sola cosa pequeña "
+             "e inquietante, sin explicación, coherente con la biblia (nunca revela quién es el remitente)."),
+    "curiosidad": ("Una curiosidad del ático o del archivo actual: un objeto raro que venía en la caja, una nota del tío al margen, un detalle "
+                   "de la época del caso que da escalofríos. Todo dentro del universo del canal, sin revelar el final del caso."),
+}
+CTA_UNICO = ["Suscríbete al canal: cada semana abro una caja nueva.", "Suscríbete... y ayúdame a entender qué guardaba mi tío.",
+             "Suscríbete al canal y abramos juntos la próxima caja... si te atreves."]
+
+
+def short_unico(tipo, d=None, ja_saiu=False, historico=()):
+    ctx = ""
+    if d:
+        ctx = (f"Caso actual: {d.get('titulo')} — archivo número {d.get('numero')}, {d.get('epoca')}, {d.get('lugar')}. Premisa: {d.get('premisa')}. "
+               f"Personajes: {', '.join(p['nombre'] + ' (' + p.get('rol', '') + ')' for p in d.get('personajes', []))}. Caja: {d.get('caja')}. "
+               + ("La Parte 1 ya está en el canal. " if ja_saiu else "El caso todavía no se publicó: solo insinúa, sin spoilers. "))
+    p = (f"Escribe UN Short vertical narrado por Julián (entre 160 y 230 palabras, un minuto a un minuto y medio, con calma y ambiente). "
+         f"Tema: {TIPOS_SHORT[tipo]}\n{ctx}\nNo repitas temas de estos Shorts anteriores: {list(historico)}.\n"
+         "La primera frase es un gancho fuerte y concreto (nunca 'hola' ni 'qué tal'). NO escribas la llamada a suscribirse (el robot la añade). "
+         f"Inserta entre tres y seis marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
+         'Responde SOLO JSON: {"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}')
+    m = _json(p, max_tokens=3000)
+    t = limpar_texto(m.get("texto", ""))
+    t = re.sub(r"\s*(suscr[ií]bete)[^.]*[.!]?\s*$", "", t, flags=re.I)
+    return {"titulo": m.get("titulo") or "Lo que encontré en el ático", "texto": t + " " + random.choice(CTA_UNICO)}

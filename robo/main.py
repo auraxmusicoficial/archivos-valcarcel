@@ -11,7 +11,12 @@ import caso as CASO, imagens as IMG, lore
 
 HORA_SHORT = (19, 0)
 SLOTS_LONGO = {1: (21, 0), 4: (21, 0)}   # terça e sexta (weekday: seg=0)
-CASOS = EST / "casos"; MINIS = EST / "minis"
+CASOS = EST / "casos"; LORE_RT = EST / "lore" / "retratos"; PILOTO = EST / "piloto"
+# primeira semana (combinado com Felipe em 07/12/2026): piloto quarta, Arquivo 1 Parte 1 sexta, Parte 2 domingo — depois terça e sexta
+PILOTO_SLOT = datetime(2026, 12, 9, 21, 0, tzinfo=BRT)
+PRIMEIRO_P1 = datetime(2026, 12, 11, 21, 0, tzinfo=BRT)
+PRIMEIRO_P2 = datetime(2026, 12, 13, 21, 0, tzinfo=BRT)
+ROTACAO = ["familia", "pregunta", "casa", "curiosidad"]
 AVISO = ("⚠️ Historia de FICCIÓN. Personajes, lugares y hechos son inventados; cualquier parecido con la realidad es coincidencia. "
          "Imágenes creadas con inteligencia artificial y videos de Pixabay; efectos de sonido de Freesound (CC0).")
 
@@ -54,19 +59,44 @@ def retratos(pers, epoca, lugar, pasta):
 
 
 # ---------------------------------------------------------------- SHORTS
-def novo_par_shorts():
-    """Os Shorts sempre saem do caso longo atual: 3 pares por caso (começo, meio, personagem/objeto)."""
-    c = caso_atual(); cid = c["id"]; d = c["dossie"]
-    k = c.get("pares_feitos", 0)
-    sh = CASO.par_shorts(d, k)
-    for x in sh:
-        x["planos"] = CASO.storyboard(d, x["texto"], "historia", alvo=26, vertical=True)
-    salvar(CASOS / cid / f"shorts_{k}.json", sh)
-    c["pares_feitos"] = k + 1; salvar(CASOS / cid / "caso.json", c)
-    fila = ler(EST / "shorts_fila.json", [])
-    fila += [{"caso": cid, "par": k, "idx": i} for i in range(len(sh))]
-    salvar(EST / "shorts_fila.json", fila); git_salvar(f"valcarcel: Shorts do caso {cid} (par {k + 1})")
-    print("novo par de Shorts:", d.get("titulo"), "par", k + 1)
+def gerar_imagens(planos, pers, rts, d, pasta, prefixo, w, h):
+    """Gera as imagens que faltam do storyboard. Imagem que falha vira vídeo. Cota acabou = levanta CotaEsgotada."""
+    (pasta / prefixo.split("/")[0]).mkdir(parents=True, exist_ok=True)
+    for j, pl in enumerate(planos):
+        if pl.get("tipo") != "img":
+            continue
+        rel = f"{prefixo}{j}.jpg"
+        if not (pasta / rel).exists():
+            try:
+                IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel, w=w, h=h)
+            except IMG.CotaEsgotada:
+                raise
+            except Exception as e:
+                print("cena falhou, vira vídeo:", e); pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark room"); continue
+        pl["_arquivo"] = rel
+
+
+def retratos_todos(c):
+    d = c["dossie"]
+    pers = {p["id"]: p for p in d["personajes"]}
+    rts = retratos(list(pers.values()), d.get("epoca"), d.get("lugar"), CASOS / c["id"] / "retratos")
+    fx = {p["id"]: p for p in lore.FIXOS}
+    rts.update(retratos(lore.FIXOS, "1612 to today", "Real de Ánimas, Mexico", LORE_RT)); pers.update(fx)
+    return pers, rts
+
+
+def escolher_tipo_short(alvo, c, sh_estado):
+    """Qual Short sai nesse dia: resumo do caso quando a parte longa já saiu; senão, engajamento em rodízio."""
+    st = c.get("status", {})
+    if not sh_estado.get("julian"):
+        return "julian"
+    pub = lambda k: datetime.fromisoformat(st[k]["publica"].replace("Z", "+00:00")) if st.get(k) else None
+    if pub("2") and pub("2") <= alvo and not sh_estado.get(f"{c['id']}:resumo2") and sh_estado.get(f"{c['id']}:resumo1"):
+        return "resumo2"
+    if pub("1") and pub("1") <= alvo + timedelta(hours=3) and not sh_estado.get(f"{c['id']}:resumo1"):
+        return "resumo1"
+    i = sh_estado.get("rodizio", 0)
+    return ROTACAO[i % len(ROTACAO)]
 
 
 def fazer_short(teste=False):
@@ -83,43 +113,100 @@ def fazer_short(teste=False):
                 return print("Short já está no YouTube para", alvo)
         except Exception as e:
             print("AVISO conferência YouTube:", e)
-    fila = [f for f in ler(EST / "shorts_fila.json", []) if "caso" in f]
-    if not fila:
-        novo_par_shorts(); fila = ler(EST / "shorts_fila.json", [])
-    item = fila[0]; pc = CASOS / item["caso"]
-    c = ler(pc / "caso.json", {}); d = c["dossie"]
-    sh = ler(pc / f"shorts_{item['par']}.json", []); s = sh[item["idx"]]
-    pers = {p["id"]: p for p in d["personajes"]}
-    rts = retratos(list(pers.values()), d.get("epoca"), d.get("lugar"), pc / "retratos")
-    (pc / "sh").mkdir(exist_ok=True)
-    for j, pl in enumerate(s["planos"]):
-        if pl.get("tipo") != "img":
-            continue
-        rel = f"sh/{item['par']}_{item['idx']}_{j}.jpg"
-        if not (pc / rel).exists():
-            try:
-                IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pc / rel, w=720, h=1280)
-            except IMG.CotaEsgotada:
-                salvar(pc / f"shorts_{item['par']}.json", sh); git_salvar("valcarcel: imagens do Short (parcial)"); raise
-            except Exception as e:
-                print("cena do Short falhou, vira vídeo:", e); pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark"); continue
-        pl["_arquivo"] = rel
-    salvar(pc / f"shorts_{item['par']}.json", sh); git_salvar("valcarcel: imagens do Short")
+    c = caso_atual(); d = c["dossie"]; pc = CASOS / c["id"]
+    sh_est = ler(EST / "shorts_estado.json", {})
+    tipo = sh_est.get("pendente_tipo") or escolher_tipo_short(alvo, c, sh_est)
+    arq = pc / f"short_{tipo}_{alvo.strftime('%Y%m%d')}.json"
+    s = ler(arq, None)
+    if not s:
+        if tipo in ("resumo1", "resumo2"):
+            par = ler(pc / "shorts_resumo.json", None)
+            if not par:
+                par = CASO.par_shorts(d, 0); salvar(pc / "shorts_resumo.json", par)
+            s = par[0 if tipo == "resumo1" else 1]
+        else:
+            ctx = d if tipo in ("pregunta", "curiosidad") else None
+            ja_saiu = bool(c.get("status", {}).get("1")) and datetime.fromisoformat(c["status"]["1"]["publica"].replace("Z", "+00:00")) <= alvo
+            s = CASO.short_unico(tipo, ctx, ja_saiu, sh_est.get("historico", [])[-8:])
+        s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
+                                       "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
+                                      s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=24, vertical=True)
+        s["tipo"] = tipo; salvar(arq, s)
+        sh_est["pendente_tipo"] = tipo; salvar(EST / "shorts_estado.json", sh_est)
+    pers, rts = retratos_todos(c)
+    try:
+        gerar_imagens(s["planos"], pers, rts, d, pc, f"sh/{tipo}_{alvo.strftime('%Y%m%d')}_", 720, 1280)
+    finally:
+        salvar(arq, s); git_salvar("valcarcel: imagens do Short")
     import shorts
-    pasta = RAIZ / "saida" / f"short_{item['caso']}_{item['par']}_{item['idx']}"; pasta.mkdir(parents=True, exist_ok=True)
-    video, motor = shorts.render(s, s["planos"], pc, pasta / "short.mp4", pasta / "tmp", item["idx"] + 1,
-                                 semente=item["par"] * 10 + item["idx"])
-    print(f"Short pronto: {s.get('titulo')} ({dur(video):.0f}s, voz {motor})")
+    pasta = RAIZ / "saida" / f"short_{alvo.strftime('%Y%m%d')}"; pasta.mkdir(parents=True, exist_ok=True)
+    parte = {"resumo1": 1, "resumo2": 2}.get(tipo, 0)
+    video, motor = shorts.render(s, s["planos"], pc, pasta / "short.mp4", pasta / "tmp", parte, semente=int(alvo.strftime("%d%m")))
+    print(f"Short pronto ({tipo}): {s.get('titulo')} ({dur(video):.0f}s, voz {motor})")
     if teste:
         return
-    tit = f"{(s.get('titulo') or d.get('titulo', 'Caso'))[:75]} (Parte {item['idx'] + 1}) #shorts"[:100]
-    desc = (f"{d.get('titulo', '')} — Short {item['idx'] + 1} de 2.\n🗝️ Cada caso es una caja del ático de mi tío Elías. El caso completo está en el canal.\n"
-            f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún caso.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
+    tit = (s.get("titulo") or "Los Archivos Valcárcel")[:85]
+    if parte:
+        tit = f"{tit[:75]} (Parte {parte})"
+    tit = f"{tit} #shorts"[:100]
+    desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas en el ático. Cada semana abro una.\n"
+            f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
-    pub.append({"tipo": "short", "caso": item["caso"], "par": item["par"], "idx": item["idx"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
-    salvar(EST / "publicados.json", pub); salvar(EST / "shorts_fila.json", fila[1:])
+    pub.append({"tipo": "short", "subtipo": tipo, "caso": c["id"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
+    salvar(EST / "publicados.json", pub)
+    if tipo == "julian":
+        sh_est["julian"] = True
+    elif tipo.startswith("resumo"):
+        sh_est[f"{c['id']}:{tipo}"] = True
+    else:
+        sh_est["rodizio"] = sh_est.get("rodizio", 0) + 1
+    sh_est["historico"] = sh_est.get("historico", []) + [s.get("titulo", "")]
+    sh_est.pop("pendente_tipo", None); salvar(EST / "shorts_estado.json", sh_est)
+    shutil.rmtree(pc / "sh", ignore_errors=True)
     git_salvar("valcarcel: Short agendado"); print("Short agendado:", tit, alvo)
+
+
+# ---------------------------------------------------------------- EPISÓDIO PILOTO
+def fazer_piloto(c1):
+    import piloto
+    p = ler(PILOTO / "caso.json", None)
+    if p and p.get("status", {}).get("1"):
+        return True
+    if not p:
+        p = piloto.criar(c1); salvar(PILOTO / "caso.json", p); git_salvar("valcarcel: roteiro do piloto")
+    d = p["dossie"]
+    pers = {x["id"]: x for x in lore.FIXOS}
+    rts = retratos(lore.FIXOS, "1612 to today", "Real de Ánimas, Mexico", LORE_RT)
+    if not all(s.get("planos") for s in p["partes"]["1"]["secoes"]):
+        CASO.planejar_visual(p, 1); salvar(PILOTO / "caso.json", p)
+    try:
+        for i, s in enumerate(p["partes"]["1"]["secoes"]):
+            gerar_imagens(s["planos"], pers, rts, d, PILOTO, f"img/{i}_", 1280, 720)
+    except IMG.CotaEsgotada:
+        salvar(PILOTO / "caso.json", p); git_salvar("valcarcel: imagens do piloto (parcial)")
+        print("cota de imagens acabou; o piloto continua na próxima rodada"); return False
+    salvar(PILOTO / "caso.json", p); git_salvar("valcarcel: imagens do piloto")
+    import longa
+    video, cp, capitulos, motores = longa.render(p, 1, PILOTO, RAIZ / "saida" / "piloto" / "tmp")
+    m = p["partes"]["1"]["meta"]; slot = PILOTO_SLOT
+    if slot < agora() + timedelta(hours=2):
+        slot = agora() + timedelta(hours=2)
+    desc = (m["descricao"] + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro una caja.\n\n"
+            + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
+    from youtube import enviar, capa as enviar_capa
+    vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
+    if cp:
+        try:
+            enviar_capa(vid, cp)
+        except Exception as e:
+            print("AVISO capa (precisa do canal verificado):", e)
+    p.setdefault("status", {})["1"] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"]}
+    salvar(PILOTO / "caso.json", p)
+    pub = ler(EST / "publicados.json", []); pub.append({"tipo": "piloto", **p["status"]["1"]}); salvar(EST / "publicados.json", pub)
+    shutil.rmtree(PILOTO / "img", ignore_errors=True)
+    git_salvar("valcarcel: piloto agendado"); print("PILOTO agendado para", slot, f"({dur(video) / 60:.1f} min, voz {', '.join(motores)})")
+    return False   # a próxima rodada segue com o caso
 
 
 # ---------------------------------------------------------------- CASO LONGO
@@ -162,13 +249,14 @@ def teorias(vid):
 
 def fazer_longo():
     c = caso_atual(); cid = c["id"]; pasta = CASOS / cid; d = c["dossie"]
+    if not fazer_piloto(c):
+        return
     st = c.setdefault("status", {})
     parte = 1 if not st.get("1") else 2
     if parte == 2 and not st.get("2_slot"):
         s1 = datetime.fromisoformat(st["1"]["publica"].replace("Z", "+00:00")).astimezone(BRT)
-        st["2_slot"] = iso(proximo_slot(s1 + timedelta(hours=1)))
-    pers = {p["id"]: p for p in d["personajes"]}
-    rts = retratos(list(pers.values()), d.get("epoca"), d.get("lugar"), pasta / "retratos")
+        st["2_slot"] = iso(PRIMEIRO_P2 if abs((s1 - PRIMEIRO_P1).total_seconds()) < 3600 else proximo_slot(s1 + timedelta(hours=1)))
+    pers, rts = retratos_todos(c)
     if not all(s.get("planos") for s in c["partes"][str(parte)]["secoes"]):
         CASO.planejar_visual(c, parte); salvar(pasta / "caso.json", c)
     falta = 0
@@ -195,6 +283,8 @@ def fazer_longo():
     # quando publicar
     if parte == 1:
         slot = proximo_slot(agora() + timedelta(hours=2, minutes=30))
+        if not ler(EST / "publicados.json", []) or not any(x.get("tipo") == "longo" for x in ler(EST / "publicados.json", [])):
+            slot = max(slot, PRIMEIRO_P1)   # primeiro arquivo: sexta 11/12
     else:
         slot = datetime.fromisoformat(st["2_slot"].replace("Z", "+00:00")).astimezone(BRT)
         s1 = datetime.fromisoformat(st["1"]["publica"].replace("Z", "+00:00")).astimezone(BRT)

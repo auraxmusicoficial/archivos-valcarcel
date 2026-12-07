@@ -89,6 +89,8 @@ def ass_titulo(d, parte, t_ini, saida):
     def ts(s):
         return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
     tit = d.get("titulo", "").split(":")[0].upper(); sub = f"{d.get('epoca', '')} · {d.get('lugar', '')}".upper()
+    if d.get("piloto"):
+        tit, sub = "LOS ARCHIVOS VALCÁRCEL", "REAL DE ÁNIMAS · SAN LUIS POTOSÍ · MÉXICO"
     linhas = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "", "[V4+ Styles]",
               "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
               "Style: T,Cinzel ExtraBold,96,&H005CAAD6,&H00000000,&H96000000,0,0,1,2,3,5,80,80,0",
@@ -96,9 +98,9 @@ def ass_titulo(d, parte, t_ini, saida):
               "Style: P,Special Elite,40,&H002020C8,&H00000000,&H00000000,0,0,1,0,0,9,60,60,50", "", "[Events]",
               "Format: Layer, Start, End, Style, Text"]
     linhas.append(f"Dialogue: 0,{ts(t_ini)},{ts(t_ini + 6)},T,{{\\fad(900,900)\\pos({W // 2},{H // 2 - 40})}}{tit}")
-    linhas.append(f"Dialogue: 0,{ts(t_ini + 0.6)},{ts(t_ini + 6)},S,{{\\fad(900,900)\\pos({W // 2},{H // 2 + 60})}}{sub}  —  PARTE {parte}")
-    num = f"ARCHIVO Nº {int(d['numero']):03d} · " if d.get("numero") else "EXPEDIENTE · "
-    linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}{num}PARTE {parte}")
+    linhas.append(f"Dialogue: 0,{ts(t_ini + 0.6)},{ts(t_ini + 6)},S,{{\\fad(900,900)\\pos({W // 2},{H // 2 + 60})}}{sub}" + ("" if d.get("piloto") else f"  —  PARTE {parte}"))
+    num = f"ARCHIVO Nº {int(d['numero']):03d} · PARTE {parte}" if d.get("numero") else ("EPISODIO PILOTO" if d.get("piloto") else f"EXPEDIENTE · PARTE {parte}")
+    linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}{num}")
     Path(saida).write_text("\n".join(linhas), encoding="utf-8")
 
 
@@ -118,7 +120,7 @@ def capa(d, m, parte, imagem, saida):
     sobren = (d.get("apellido_caso") or d.get("titulo", "").split(":")[0].replace("El Caso", "")).strip().upper()
     gancho = (m.get("texto_capa") or "").upper()
     y = 150
-    f1 = ImageFont.truetype(fC, 62); d_.text((60, y), "EL CASO", font=f1, fill=(240, 236, 228), stroke_width=3, stroke_fill=(0, 0, 0)); y += 74
+    f1 = ImageFont.truetype(fC, 62); d_.text((60, y), "LOS ARCHIVOS" if d.get("piloto") else "EL CASO", font=f1, fill=(240, 236, 228), stroke_width=3, stroke_fill=(0, 0, 0)); y += 74
     tam = 150; f2 = ImageFont.truetype(fC, tam)
     while d_.textlength(sobren, font=f2) > CW * 0.58 and tam > 80:
         tam -= 8; f2 = ImageFont.truetype(fC, tam)
@@ -131,7 +133,7 @@ def capa(d, m, parte, imagem, saida):
             else:
                 linha = (linha + " " + w).strip()
         d_.text((60, y), linha, font=f3, fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0)); y += 58
-    fp = ImageFont.truetype(fE, 46); tag = f"PARTE {parte}"
+    fp = ImageFont.truetype(fE, 46); tag = "EL COMIENZO" if d.get("piloto") else f"PARTE {parte}"
     wtag = d_.textlength(tag, font=fp)
     d_.rectangle((60, y + 14, 60 + wtag + 36, y + 80), fill=(150, 20, 20)); d_.text((78, y + 20), tag, font=fp, fill=(255, 255, 255))
     fr = ImageFont.truetype(fE, 30); d_.text((60, CH - 60), "LOS ARCHIVOS VALCÁRCEL", font=fr, fill=(200, 190, 170))
