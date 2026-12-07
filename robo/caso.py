@@ -28,7 +28,8 @@ REGLAS DE ESCRITURA (obligatorias):
 - Julián NO estuvo en el caso: en modo historia narra en TERCERA PERSONA lo que cuenta el expediente (nunca 'yo vi', 'nosotros',
   'mis manos'). Puede intervenir brevemente en primera persona solo como quien lee la caja hoy ('en esta carta, la letra se vuelve temblorosa...').
 - El giro debe ser sorprendente PERO lógico: se explica con las pistas sembradas. Prohibido: viajes en el tiempo, bucles temporales,
-  'todo era un sueño', clones, versiones futuras de alguien, gemelos secretos sacados de la nada.
+  'todo era un sueño', clones, versiones futuras de alguien, gemelos secretos sacados de la nada, y explicar el crimen con una
+  enfermedad mental (personalidad múltiple, 'estaba loco'): el culpable actúa por un motivo humano comprensible (celos, dinero, miedo, venganza, secreto).
 - Prohibido: política, religión ofendida, odio a grupos, marcas reales, instrucciones peligrosas."""
 
 
@@ -69,7 +70,7 @@ ESQUEMA_DOSSIE = """{
 
 
 PROIBIDOS = re.compile(r"\b(juli[aá]n|el[ií]as|valc[aá]rcel)\b", re.I)
-LORE = re.compile(r"\b(el[ií]as|valc[aá]rcel|remitente|sobrino|juli[aá]n)\b", re.I)
+LORE = re.compile(r"\b(el[ií]as|valc[aá]rcel|remitente|sobrino)\b", re.I)
 
 
 def problemas(d):
@@ -150,10 +151,17 @@ def escrever_secao(d, parte, sec, i, anterior, extra=""):
          "entre dos y cinco por sección en modo historia, ninguno o uno en modo conversa. "
          f"ESCRIBE ENTRE {alvo - 30} Y {alvo + 40} PALABRAS. Sin títulos, sin acotaciones, sin emojis.")
     if sec.get("modo") == "historia":
-        p += " En esta sección NO menciones al tío Elías, al remitente, las cajas ni el ático: solo la historia del caso."
+        p += (" En esta sección NO menciones al tío Elías, al remitente, las cajas ni el ático: solo la historia del caso. "
+              "NO saludes, NO te presentes, NO digas 'amigos': continúa la narración directamente desde donde terminó el texto anterior.")
     txt = ""
     for t in range(3):
         txt = limpar_texto(gerar(p, sistema=REGRAS, max_tokens=3500))
+        if sec.get("modo") == "historia":   # tira saudação que escapou no começo ("¿Qué tal, amigos? Aquí Julián...")
+            while re.match(r"\s*[¿¡]?\s*(qu[eé] tal|hola|aqu[ií] (su compa )?juli[aá]n|bienvenid|amigos)", txt, re.I):
+                corte = re.search(r"[.!?…]\s", txt)
+                if not corte:
+                    break
+                txt = txt[corte.end():].lstrip()
         if sec.get("modo") == "historia" and re.search(r"\b(el[ií]as|remitente|mi t[ií]o)\b", txt, re.I) and t < 2:
             p += " ATENCIÓN: mencionaste al tío o al remitente dentro de la historia; NO lo hagas."; continue
         if len(re.sub(r"\[[^\]]*\]", "", txt).split()) >= alvo * 0.8:

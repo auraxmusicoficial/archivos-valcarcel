@@ -62,5 +62,11 @@ def arquivos(tag, n=3):
 
 
 def um(tag, rnd=random):
+    if tag not in BUSCAS:   # a IA às vezes erra o nome (ex.: "risas_nino"): usa o mais parecido
+        import difflib
+        perto = difflib.get_close_matches(tag, list(BUSCAS), n=1, cutoff=0.6)
+        if not perto:
+            return None
+        tag = perto[0]
     a = arquivos(tag)
     return rnd.choice(a) if a else None
