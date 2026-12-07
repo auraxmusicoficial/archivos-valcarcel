@@ -132,7 +132,9 @@ def caso_atual():
     usados = ler(EST / "nomes_usados.json", [])
     idx = ler(EST / "pista.json", {"i": 0})["i"]
     rnd = random.Random(agora().strftime("%Y%m%d%H%M"))
-    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)])
+    num = ler(EST / "numero.json", {"n": 31})["n"] + rnd.randint(3, 17)   # número da caixa (o ático tem centenas)
+    salvar(EST / "numero.json", {"n": num})
+    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num)
     import unicodedata
     ap = unicodedata.normalize("NFKD", c["dossie"].get("apellido_caso") or "caso").encode("ascii", "ignore").decode().lower()
     cid = agora().strftime("%Y%m%d") + "-" + ("".join(ch for ch in ap if ch.isalnum())[:20] or "caso")

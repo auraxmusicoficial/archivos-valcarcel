@@ -97,7 +97,8 @@ def ass_titulo(d, parte, t_ini, saida):
               "Format: Layer, Start, End, Style, Text"]
     linhas.append(f"Dialogue: 0,{ts(t_ini)},{ts(t_ini + 6)},T,{{\\fad(900,900)\\pos({W // 2},{H // 2 - 40})}}{tit}")
     linhas.append(f"Dialogue: 0,{ts(t_ini + 0.6)},{ts(t_ini + 6)},S,{{\\fad(900,900)\\pos({W // 2},{H // 2 + 60})}}{sub}  —  PARTE {parte}")
-    linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}EXPEDIENTE · PARTE {parte}")
+    num = f"ARCHIVO Nº {int(d['numero']):03d} · " if d.get("numero") else "EXPEDIENTE · "
+    linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}{num}PARTE {parte}")
     Path(saida).write_text("\n".join(linhas), encoding="utf-8")
 
 

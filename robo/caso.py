@@ -190,9 +190,12 @@ def storyboard(d, texto, modo, alvo=32, vertical=False):
          f"Esta es la narración dividida en {len(tr)} trechos numerados:\n{lista}\n\n"
          f"Crea el STORYBOARD: exactamente {len(tr)} planos, uno por trecho, en el mismo orden. Cada plano ilustra EXACTAMENTE lo que se narra "
          "en su trecho (la acción, el objeto, el lugar o la emoción de ese momento), como en una película. " + guia +
-         "Usa 'img' cuando el trecho tiene un personaje, una acción o un objeto concreto de la historia; usa 'vid' (video real de banco) cuando "
-         "el trecho es atmósfera que un video muestra bien (lluvia, tormenta, niebla, bosque de noche, vela, fuego, mar, calle antigua de noche, "
-         "pasillo oscuro), cerca de dos de cada cinco planos, nunca dos 'vid' seguidos sin necesidad. "
+         "Las imágenes creadas son LIMITADAS, así que aprovecha al máximo los videos reales de banco: usa 'vid' en la MAYORÍA de los planos "
+         "(unos seis de cada diez): lugares, clima, caminos, casas, interiores, manos, velas, puertas, objetos genéricos, personas de espaldas "
+         "o lejos, multitudes, animales, cualquier cosa que un video real pueda mostrar bien. Usa 'img' SOLO cuando es imprescindible: "
+         "el rostro de un personaje del caso en un momento clave, o un objeto o escena única de la historia que ningún video mostraría. "
+         "Para 'vid', 'busca_en' debe describir lo que se ve en ese trecho (ej.: 'old wooden door opening', 'woman walking dark corridor', "
+         "'oil lamp flame', 'rain on cobblestone street night', 'crows flying grey sky'). "
          + ("Encuadre vertical (retrato). " if vertical else "Encuadre horizontal de cine. ") +
          "Nada de sangre, heridas ni cadáveres visibles: la amenaza se muestra con sombras, puertas, objetos, expresiones. "
          'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), '
@@ -237,16 +240,19 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista):
+def criar(rnd, usados, pista, numero=None):
     d = dossie(rnd, usados); print("dossiê:", d.get("titulo"))
-    d = revisar(d); d["pista_lore"] = pista
+    d = revisar(d); d["pista_lore"] = pista; d["numero"] = numero
     caso = {"dossie": d, "partes": {}}
     for parte in (1, 2):
         secs = estrutura(d, parte); anterior = ""
         for i, s in enumerate(secs):
             extra = ""
             if i == 0 and parte == 1:
-                extra = "Al abrir la caja, menciona de pasada este detalle del misterio del tío: " + pista
+                extra = (f"Al abrir la caja di claramente que es el ARCHIVO NÚMERO {numero}, {d.get('titulo', '').split(':')[0]}, del año que indica el "
+                         "expediente. Y menciona de pasada este detalle del misterio del tío: " + pista)
+            if i == 0 and parte == 2:
+                extra = f"Recuerda al público que es la segunda parte del archivo número {numero}, {d.get('titulo', '').split(':')[0]}."
             if i == len(secs) - 1 and parte == 2:
                 extra = ("Termina mencionando que ya llegó otra caja, que la abrirá en el próximo video, e invita a suscribirse y comentar. "
                          "NUNCA digas 'adiós' ni 'hasta la próxima'; la última frase deja intriga.")
@@ -278,14 +284,24 @@ def par_shorts(d, k):
     p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\n"
          f"Escribe DOS Shorts verticales (Parte 1 y Parte 2) narrados por Julián sobre: {foco}. Cada Short tiene entre 230 y 290 palabras "
          "(un minuto y medio a dos minutos): NO es un resumen apurado, es un fragmento contado con calma y profundidad, con ambiente, un "
-         "diálogo corto y detalles que dan escalofríos. Short 1: la primera frase es un gancho impactante y concreto (nunca un saludo); "
-         "construye la tensión paso a paso y corta en el momento más tenso con una pregunta que obliga a ver la parte dos ('la parte dos ya "
-         "está en el canal' o 'parte dos en el siguiente Short'). Short 2: retoma en una frase, sube el miedo y cierra con una revelación "
-         f"parcial que deja con ganas, llevando a {destino} ('el caso completo está en el canal'). Usa SOLO los personajes del expediente. "
+         "diálogo corto y detalles que dan escalofríos. NO escribas la presentación del archivo (número, nombre del caso y año) ni la llamada a "
+         "suscribirse: el robot las añade solo. Short 1: la primera frase después de la presentación es un gancho impactante y concreto; "
+         "construye la tensión paso a paso y termina en el momento más tenso, con una pregunta o una frase que deja en suspenso. "
+         "Short 2: retoma en una frase, sube el miedo y termina con una revelación parcial que deja con ganas de más. "
+         "Usa SOLO los personajes del expediente. "
          f"Inserta entre cinco y ocho marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
          'Responde SOLO JSON: {"shorts": [{"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}, {...}]}')
     m = _json(p, max_tokens=5000)
     sh = m.get("shorts", [])[:2]
-    for x in sh:
-        x["texto"] = limpar_texto(x.get("texto", ""))
+    num = d.get("numero"); ano = (re.search(r"1[89]\d\d|20[0-2]\d", str(d.get("epoca", ""))) or [None])[0]
+    nome = d.get("titulo", "").split(":")[0].strip() or f"El Caso {d.get('apellido_caso', '')}"
+    abertura = f"Archivo número {num}. {nome}." + (f" Año {ano}." if ano else "") + " "
+    ctas = [["Suscríbete al canal para ver la parte dos.", "Suscríbete al canal para la parte dos... si te atreves."],
+            ["Suscríbete al canal y descubre este misterio... o no.", "Suscríbete al canal para ver el caso completo y desvelar este misterio... o no."]]
+    for i, x in enumerate(sh):
+        t = limpar_texto(x.get("texto", ""))
+        t = re.sub(r"^\s*archivo n[uú]mero[^.]*\.\s*", "", t, flags=re.I)
+        t = re.sub(r"\s*(suscr[ií]bete|la parte dos ya|parte dos en el|el caso completo est)[^.]*[.!]?\s*$", "", t, flags=re.I)
+        x["texto"] = abertura + t + " " + random.choice(ctas[min(i, 1)])
+        x["cartela"] = {"numero": num, "nome": nome, "ano": ano}
     return sh

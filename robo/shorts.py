@@ -8,7 +8,7 @@ import sfx as SFX
 W, H, FPS = 1080, 1920, 30
 
 
-def legendas(texto, ini, d, total, fim_txt, saida):
+def legendas(texto, ini, d, total, fim_txt, saida, cartela=None):
     def ts(s):
         return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
     limpo = re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", texto)).strip()
@@ -16,16 +16,21 @@ def legendas(texto, ini, d, total, fim_txt, saida):
     L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "", "[V4+ Styles]",
          "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
          "Style: L,Montserrat ExtraBold,116,&H00FFFFFF,&H00000000,&H96000000,0,0,1,6,2,5,70,70,0",
-         "Style: F,Cinzel ExtraBold,96,&H005CAAD6,&H00000000,&H96000000,0,0,1,5,3,5,70,70,0", "", "[Events]",
+         "Style: F,Cinzel ExtraBold,96,&H005CAAD6,&H00000000,&H96000000,0,0,1,5,3,5,70,70,0",
+         "Style: A,Special Elite,64,&H00E4ECF0,&H00000000,&H96000000,0,0,1,4,2,8,70,70,260", "", "[Events]",
          "Format: Layer, Start, End, Style, Text"]
     t, grupo, gi = ini, [], ini
     for k, (p, w) in enumerate(zip(pal, pesos)):
         dd = d * w / soma; grupo.append((p, t, t + dd)); t += dd
         if len(grupo) == 3 or k == len(pal) - 1 or p.endswith((".", "?", "!", ",", "…")):
             for j, (_, a, b) in enumerate(grupo):   # a palavra falada fica amarela
-                txt = " ".join((r"{\c&H3CD2FF&}" + q + r"{\c&HFFFFFF&}") if jj == j else q for jj, (q, _, _) in enumerate(grupo))
-                L.append(f"Dialogue: 0,{ts(a)},{ts(b)},L,{{\\pos({W // 2},{int(H * 0.70)})}}{txt.upper()}")
+                txt = " ".join((r"{\c&H3CD2FF&}" + q.upper() + r"{\c&HFFFFFF&}") if jj == j else q.upper() for jj, (q, _, _) in enumerate(grupo))
+                L.append(f"Dialogue: 0,{ts(a)},{ts(b)},L,{{\\pos({W // 2},{int(H * 0.70)})}}{txt}")
             grupo = []
+    if cartela and cartela.get("numero"):
+        n = int(cartela["numero"])
+        txt = f"ARCHIVO Nº {n:03d}\\N{cartela.get('nome', '').upper()}" + (f"\\N{cartela['ano']}" if cartela.get("ano") else "")
+        L.append(f"Dialogue: 1,{ts(0.2)},{ts(4.8)},A,{{\\fad(300,500)}}{txt}")
     L.append(f"Dialogue: 0,{ts(total - 3.2)},{ts(total)},F,{{\\fad(300,0)\\pos({W // 2},{H // 2})}}{fim_txt}")
     Path(saida).write_text("\n".join(L), encoding="utf-8")
 
@@ -60,7 +65,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     trilha.gerar(tmp / "trilha.wav", total, [(0, total * 0.6, 3), (total * 0.6, total, 5)], [w for w, tg in evs if tg in ("puerta_golpe", "golpe_seco", "grito")],
                  semente=semente)
     fim_txt = "PARTE 2 ➜" if parte == 1 else "CASO COMPLETO\\NEN EL CANAL"
-    ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass)
+    ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass, short.get("cartela"))
     ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav"), "-i", str(a)]
     fc = (f"[1:a]aresample=44100,volume=0.32,pan=stereo|c0=c0|c1=c0[mu];[2:a]adelay={int(ini * 1000)}|{int(ini * 1000)},pan=stereo|c0=c0|c1=c0[vz];")
     mix, k = ["[mu]", "[vz]"], 3
