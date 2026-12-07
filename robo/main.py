@@ -48,6 +48,36 @@ def proximo_slot(depois):
     raise RuntimeError("sem slot")
 
 
+def playlists_links():
+    """Links fixos que vão em toda descrição: o piloto ("empieza aquí") e a playlist com todos os arquivos em ordem."""
+    pl = ler(EST / "playlists.json", {}); pil = ler(PILOTO / "caso.json", {}).get("status", {}).get("1", {})
+    txt = ""
+    if pil.get("video_id"):
+        txt += f"\n▶️ Empieza aquí (episodio piloto): https://youtu.be/{pil['video_id']}"
+    if pl.get("todos"):
+        txt += f"\n📂 Todos los archivos, en orden: https://www.youtube.com/playlist?list={pl['todos']}"
+    return txt
+
+
+def colocar_em_playlists(vid, caso_id=None, nome_caso=None):
+    """Todo vídeo longo entra na playlist geral (em ordem) e, se for caso, na playlist do caso (Parte 1 e Parte 2)."""
+    from youtube import playlist, na_playlist
+    pl = ler(EST / "playlists.json", {})
+    try:
+        if not pl.get("todos"):
+            pl["todos"] = playlist("Los Archivos Valcárcel · Todos los archivos, en orden",
+                                   "Empieza por el episodio piloto y sigue caso por caso. Historias de FICCIÓN.")
+        na_playlist(pl["todos"], vid)
+        if caso_id:
+            casos = pl.setdefault("casos", {})
+            if not casos.get(caso_id):
+                casos[caso_id] = playlist(nome_caso[:140], f"{nome_caso} — Parte 1 y Parte 2. Historia de FICCIÓN de Los Archivos Valcárcel.")
+            na_playlist(casos[caso_id], vid)
+    except Exception as e:
+        print("AVISO playlist:", str(e)[:150])
+    salvar(EST / "playlists.json", pl)
+
+
 def retratos(pers, epoca, lugar, pasta):
     pasta.mkdir(parents=True, exist_ok=True); out = {}
     for p in pers:
@@ -150,7 +180,7 @@ def fazer_short(teste=False):
         tit = f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '').split(':')[0]} · Parte {parte}"
     tit = f"{tit} #shorts"[:100]
     desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro uno.\n"
-            f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
+            f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.{playlists_links()}\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
     pub.append({"tipo": "short", "subtipo": tipo, "caso": c["id"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
@@ -193,7 +223,7 @@ def fazer_piloto(c1):
     m = p["partes"]["1"]["meta"]; slot = PILOTO_SLOT
     if slot < agora() + timedelta(hours=2):
         slot = agora() + timedelta(hours=2)
-    desc = (m["descricao"] + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro un archivo.\n\n"
+    desc = (m["descricao"] + "\n\n📂 Todos los archivos, en orden: (lista en el canal)" + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro un archivo.\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
     from youtube import enviar, capa as enviar_capa
     vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
@@ -204,6 +234,7 @@ def fazer_piloto(c1):
             print("AVISO capa (precisa do canal verificado):", e)
     p.setdefault("status", {})["1"] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"]}
     salvar(PILOTO / "caso.json", p)
+    colocar_em_playlists(vid)
     pub = ler(EST / "publicados.json", []); pub.append({"tipo": "piloto", **p["status"]["1"]}); salvar(EST / "publicados.json", pub)
     shutil.rmtree(PILOTO / "img", ignore_errors=True)
     git_salvar("valcarcel: piloto agendado"); print("PILOTO agendado para", slot, f"({dur(video) / 60:.1f} min, voz {', '.join(motores)})")
@@ -332,7 +363,7 @@ def fazer_longo():
     link1 = f"\n▶️ Parte 1: https://youtu.be/{st['1']['video_id']}" if parte == 2 else ""
     if d.get("ligacao") and d["ligacao"].get("videos"):
         link1 += f"\n🔗 Relacionado: Archivo Nº {int(d['ligacao']['numero']):03d} · {d['ligacao']['titulo'].split(':')[0]}: https://youtu.be/{d['ligacao']['videos'][0]}"
-    desc = (f"{m.get('descricao', '')}{link1}\n\n🗝️ Mi tío Elías Valcárcel guardó cientos de cajas en su ático. Alguien se las mandó durante décadas. "
+    desc = (f"{m.get('descricao', '')}{link1}{playlists_links()}\n\n🗝️ Mi tío Elías Valcárcel guardó cientos de cajas en su ático. Alguien se las mandó durante décadas. "
             f"Ahora siguen llegando... a mi nombre.\n💬 Deja tu teoría en los comentarios.\n🔔 Suscríbete a {lore.ARROBA}\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
     vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
@@ -342,6 +373,7 @@ def fazer_longo():
         except Exception as e:
             print("AVISO capa (precisa do canal verificado):", e)
     st[str(parte)] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"]}
+    colocar_em_playlists(vid, cid, f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '')}")
     pub = ler(EST / "publicados.json", []); pub.append({"tipo": "longo", "caso": cid, "parte": parte, **st[str(parte)]})
     salvar(EST / "publicados.json", pub)
     if parte == 2:

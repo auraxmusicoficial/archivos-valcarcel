@@ -62,3 +62,21 @@ def ja_agendado(publicar_em_iso):
             if abs((pub - alvo).total_seconds()) < 40 * 60:
                 return v["snippet"]["title"]
     return None
+
+
+def _api(url, dados=None, metodo=None):
+    req = urllib.request.Request(url, json.dumps(dados).encode() if dados is not None else None,
+                                 {"Authorization": "Bearer " + token(), "Content-Type": "application/json"}, method=metodo)
+    return json.load(urllib.request.urlopen(req, timeout=60))
+
+
+def playlist(titulo, descricao):
+    """Cria uma playlist pública e devolve o id."""
+    r = _api("https://www.googleapis.com/youtube/v3/playlists?part=snippet,status",
+             {"snippet": {"title": titulo[:150], "description": descricao[:4900], "defaultLanguage": "es"}, "status": {"privacyStatus": "public"}})
+    return r["id"]
+
+
+def na_playlist(pid, vid):
+    _api("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet",
+         {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})

@@ -119,8 +119,9 @@ def ass_titulo(d, parte, t_ini, saida, total=None, proximo=None):
     num = f"ARCHIVO Nº {int(d['numero']):03d} · PARTE {parte}" if d.get("numero") else ("EPISODIO PILOTO" if d.get("piloto") else f"EXPEDIENTE · PARTE {parte}")
     linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}{num}")
     if total and proximo:   # cartela final: a história sempre continua
-        linhas.append(f"Dialogue: 0,{ts(total - 7)},{ts(total)},T,{{\\fad(800,400)\\pos({W // 2},{H // 2 - 50})}}CONTINUARÁ...")
-        linhas.append(f"Dialogue: 0,{ts(total - 6.4)},{ts(total)},S,{{\\fad(800,400)\\pos({W // 2},{H // 2 + 50})}}{proximo.upper()}")
+        a = total - 21   # aparece logo depois da última fala, na parte de cima (a tela final do YouTube ocupa o meio/baixo)
+        linhas.append(f"Dialogue: 0,{ts(a)},{ts(total)},T,{{\\fad(800,600)\\pos({W // 2},{int(H * 0.16)})}}CONTINUARÁ...")
+        linhas.append(f"Dialogue: 0,{ts(a + 0.6)},{ts(total)},S,{{\\fad(800,600)\\pos({W // 2},{int(H * 0.16) + 95})}}{proximo.upper()}")
     Path(saida).write_text("\n".join(linhas), encoding="utf-8")
 
 
@@ -178,7 +179,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
             if tag in IMPACTO and inten >= 4:
                 golpes.append(when)
         t += dd + GAP
-    total = t + 6.0
+    total = t + 22.0   # 20 s finais livres para a tela final do YouTube
     print(f"voz pronta: {total / 60:.1f} min ({', '.join(motores)})")
     # ---------- visual ----------
     clipes, segs, usados, n = [], [], set(), 0

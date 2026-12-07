@@ -209,7 +209,7 @@ def storyboard(d, texto, modo, alvo=32, vertical=False):
          "(cerca de seis de cada diez): lugares, clima, caminos, casas, interiores, manos, velas, puertas, objetos genéricos, personas de espaldas "
          "o lejos, multitudes, animales, cualquier cosa que un video real pueda mostrar bien. Usa 'img' SIEMPRE que un personaje del caso "
          "actúa, habla, reacciona o es presentado (así el público conoce sus rostros), y para objetos o escenas únicas de la historia que "
-         "ningún video mostraría. 
+         "ningún video mostraría. "
          "Para 'vid', 'busca_en' debe describir lo que se ve en ese trecho (ej.: 'old wooden door opening', 'woman walking dark corridor', "
          "'oil lamp flame', 'rain on cobblestone street night', 'crows flying grey sky'), siempre con ambiente oscuro, de noche o nublado; "
          "nunca cielo azul, sol, ciudades modernas vistas desde el aire ni cosas modernas si la época es antigua. "
