@@ -142,7 +142,9 @@ def caso_atual():
     idx = ler(EST / "pista.json", {"i": 0})["i"]
     rnd = random.Random(agora().strftime("%Y%m%d%H%M"))
     c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)])
-    cid = agora().strftime("%Y%m%d") + "-" + "".join(ch for ch in (c["dossie"].get("apellido_caso") or "caso").lower() if ch.isalnum())[:20]
+    import unicodedata
+    ap = unicodedata.normalize("NFKD", c["dossie"].get("apellido_caso") or "caso").encode("ascii", "ignore").decode().lower()
+    cid = agora().strftime("%Y%m%d") + "-" + ("".join(ch for ch in ap if ch.isalnum())[:20] or "caso")
     c["id"] = cid
     (CASOS / cid).mkdir(parents=True, exist_ok=True); salvar(CASOS / cid / "caso.json", c)
     salvar(EST / "nomes_usados.json", usados + [p["nombre"] for p in c["dossie"].get("personajes", [])])

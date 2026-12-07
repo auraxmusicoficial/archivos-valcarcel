@@ -25,4 +25,5 @@ def ler(p, padrao):
 
 
 def salvar(p, dados):
+    Path(p).parent.mkdir(parents=True, exist_ok=True)
     Path(p).write_text(json.dumps(dados, ensure_ascii=False, indent=1))

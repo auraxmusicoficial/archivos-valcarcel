@@ -22,6 +22,9 @@ REGLAS DE ESCRITURA (obligatorias):
   nada sexual, ninguna violencia contra niños mostrada; el horror está en lo que se insinúa, en los detalles y en lo que no se ve.
 - Cada personaje tiene una función en la trama. Nada suelto: cada pista sembrada se paga después.
 - Los personajes del caso NUNCA se llaman Julián, Elías ni Valcárcel (esos nombres son del narrador y de su tío).
+- El CASO es INDEPENDIENTE del misterio del tío: Elías, Julián, el remitente y las cajas NO participan en los hechos del caso,
+  no tienen relación con el crimen, y la verdad y el giro NUNCA los mencionan ni revelan nada sobre el remitente.
+  El misterio del tío solo aparece en la charla de Julián (inicio y cierre), con la pista indicada, nunca dentro de la historia.
 - Julián NO estuvo en el caso: en modo historia narra en TERCERA PERSONA lo que cuenta el expediente (nunca 'yo vi', 'nosotros',
   'mis manos'). Puede intervenir brevemente en primera persona solo como quien lee la caja hoy ('en esta carta, la letra se vuelve temblorosa...').
 - El giro debe ser sorprendente PERO lógico: se explica con las pistas sembradas. Prohibido: viajes en el tiempo, bucles temporales,
@@ -65,6 +68,20 @@ ESQUEMA_DOSSIE = """{
 }"""
 
 
+PROIBIDOS = re.compile(r"\b(juli[aá]n|el[ií]as|valc[aá]rcel)\b", re.I)
+LORE = re.compile(r"\b(el[ií]as|valc[aá]rcel|remitente|sobrino|juli[aá]n)\b", re.I)
+
+
+def problemas(d):
+    erros = [p.get("nombre") for p in d.get("personajes", []) if PROIBIDOS.search(p.get("nombre", ""))]
+    if erros:
+        return f"personajes con nombres prohibidos: {erros}"
+    for campo in ("verdad", "giro", "linea_tiempo", "pistas", "imagen_final", "gancho_parte1"):
+        if LORE.search(json.dumps(d.get(campo, ""), ensure_ascii=False)):
+            return f"el campo {campo} mezcla el caso con el tío Elías/Julián/el remitente"
+    return None
+
+
 def dossie(rnd, usados):
     tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
     epoca = rnd.choice(lore.EPOCAS); lugar = rnd.choice(lore.LUGARES)
@@ -72,7 +89,12 @@ def dossie(rnd, usados):
     p = (f"Crea el expediente de un caso NUEVO para el canal.\nTipo: {tipo} — {desc_tipo}.\nÉpoca: {epoca}.\nLugar: {lugar}.\n"
          f"Final: {final}.\nEntre 4 y 7 personajes, todos con función. Ningún nombre ni apellido de esta lista (ya usados): "
          f"{', '.join(usados[-200:]) or 'ninguno'}.\nResponde SOLO en JSON con este formato:\n{ESQUEMA_DOSSIE}")
-    d = _json(p)
+    for t in range(4):
+        d = _json(p)
+        erro = problemas(d)
+        if not erro:
+            break
+        print("dossiê rejeitado:", erro); p += f"\nATENCIÓN: el intento anterior fue rechazado ({erro}). Corrígelo."
     d["tipo"] = d.get("tipo") or tipo
     return d
 
@@ -84,7 +106,7 @@ def revisar(d):
          + json.dumps(d, ensure_ascii=False))
     try:
         n = _json(p, max_tokens=7000)
-        if n.get("personajes") and n.get("verdad"):
+        if n.get("personajes") and n.get("verdad") and not problemas(n):
             return n
     except Exception as e:
         print("revisão falhou, sigo com o original:", e)
@@ -127,9 +149,13 @@ def escrever_secao(d, parte, sec, i, anterior, extra=""):
          f"Inserta efectos de sonido en el punto exacto donde ocurren con la marca [SFX:nombre] (usa solo: {', '.join(SFX_LISTA)}), "
          "entre dos y cinco por sección en modo historia, ninguno o uno en modo conversa. "
          f"ESCRIBE ENTRE {alvo - 30} Y {alvo + 40} PALABRAS. Sin títulos, sin acotaciones, sin emojis.")
+    if sec.get("modo") == "historia":
+        p += " En esta sección NO menciones al tío Elías, al remitente, las cajas ni el ático: solo la historia del caso."
     txt = ""
     for t in range(3):
         txt = limpar_texto(gerar(p, sistema=REGRAS, max_tokens=3500))
+        if sec.get("modo") == "historia" and re.search(r"\b(el[ií]as|remitente|mi t[ií]o)\b", txt, re.I) and t < 2:
+            p += " ATENCIÓN: mencionaste al tío o al remitente dentro de la historia; NO lo hagas."; continue
         if len(re.sub(r"\[[^\]]*\]", "", txt).split()) >= alvo * 0.8:
             break
         p += f" ATENCIÓN: quedó corto; escribe al menos {alvo} palabras."
