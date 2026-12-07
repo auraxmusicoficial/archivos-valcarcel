@@ -206,11 +206,13 @@ def storyboard(d, texto, modo, alvo=32, vertical=False):
          f"Crea el STORYBOARD: exactamente {len(tr)} planos, uno por trecho, en el mismo orden. Cada plano ilustra EXACTAMENTE lo que se narra "
          "en su trecho (la acción, el objeto, el lugar o la emoción de ese momento), como en una película. " + guia +
          "Las imágenes creadas son LIMITADAS, así que aprovecha al máximo los videos reales de banco: usa 'vid' en la MAYORÍA de los planos "
-         "(unos seis de cada diez): lugares, clima, caminos, casas, interiores, manos, velas, puertas, objetos genéricos, personas de espaldas "
-         "o lejos, multitudes, animales, cualquier cosa que un video real pueda mostrar bien. Usa 'img' SOLO cuando es imprescindible: "
-         "el rostro de un personaje del caso en un momento clave, o un objeto o escena única de la historia que ningún video mostraría. "
+         "(cerca de seis de cada diez): lugares, clima, caminos, casas, interiores, manos, velas, puertas, objetos genéricos, personas de espaldas "
+         "o lejos, multitudes, animales, cualquier cosa que un video real pueda mostrar bien. Usa 'img' SIEMPRE que un personaje del caso "
+         "actúa, habla, reacciona o es presentado (así el público conoce sus rostros), y para objetos o escenas únicas de la historia que "
+         "ningún video mostraría. 
          "Para 'vid', 'busca_en' debe describir lo que se ve en ese trecho (ej.: 'old wooden door opening', 'woman walking dark corridor', "
-         "'oil lamp flame', 'rain on cobblestone street night', 'crows flying grey sky'). "
+         "'oil lamp flame', 'rain on cobblestone street night', 'crows flying grey sky'), siempre con ambiente oscuro, de noche o nublado; "
+         "nunca cielo azul, sol, ciudades modernas vistas desde el aire ni cosas modernas si la época es antigua. "
          + ("Encuadre vertical (retrato). " if vertical else "Encuadre horizontal de cine. ") +
          "Nada de sangre, heridas ni cadáveres visibles: la amenaza se muestra con sombras, puertas, objetos, expresiones. "
          'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), '
@@ -349,7 +351,7 @@ TIPOS_SHORT = {
     "curiosidad": ("Una curiosidad del ático o del archivo actual: un objeto raro que venía en la caja, una nota del tío al margen, un detalle "
                    "de la época del caso que da escalofríos. Todo dentro del universo del canal, sin revelar el final del caso."),
 }
-CTA_UNICO = ["Suscríbete al canal: cada semana abro una caja nueva.", "Suscríbete... y ayúdame a entender qué guardaba mi tío.",
+CTA_UNICO = ["Suscríbete al canal: cada semana abro un archivo nuevo.", "Suscríbete... y ayúdame a entender qué guardaba mi tío.",
              "Suscríbete al canal y abramos juntos la próxima caja... si te atreves."]
 
 

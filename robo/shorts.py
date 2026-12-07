@@ -64,7 +64,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     evs = [(ini + fr * dv, tag) for fr, tag in posicoes_sfx(short["texto"])]
     trilha.gerar(tmp / "trilha.wav", total, [(0, total * 0.6, 3), (total * 0.6, total, 5)], [w for w, tg in evs if tg in ("puerta_golpe", "golpe_seco", "grito")],
                  semente=semente)
-    fim_txt = "PARTE 2 ➜" if parte == 1 else "CASO COMPLETO\\NEN EL CANAL"
+    fim_txt = {1: "PARTE 2 ➜", 2: "CASO COMPLETO\\NEN EL CANAL"}.get(parte, "UN ARCHIVO NUEVO\\NCADA SEMANA")
     ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass, short.get("cartela"))
     ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav"), "-i", str(a)]
     fc = (f"[1:a]aresample=44100,volume=0.32,pan=stereo|c0=c0|c1=c0[mu];[2:a]adelay={int(ini * 1000)}|{int(ini * 1000)},pan=stereo|c0=c0|c1=c0[vz];")

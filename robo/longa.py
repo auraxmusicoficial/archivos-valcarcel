@@ -9,7 +9,21 @@ import sfx as SFX
 W, H, FPS = 1920, 1080, 24
 GAP = 0.9
 PROIBIDO = re.compile(r"christmas|xmas|santa|halloween|pumpkin|costume|toy|cartoon|anime|text|logo|wedding|party|smile|happy|beach|"
-                      r"sunny|flower|baby|money|flag|politic|zombie|blood|gore|skull", re.I)
+                      r"sunny|flower|baby|money|flag|politic|zombie|blood|gore|skull|aerial|drone|skyline|traffic|airplane|contrail|"
+                      r"office|computer|laptop|business|summer|tourism|travel|vacation|fashion|model|sport|fitness|food", re.I)
+ESCURO = re.compile(r"night|dark|candle|fog|mist|storm|rain|shadow|lamp|fire|moon|thunder|smoke|ghost|old|abandoned|creepy|horror", re.I)
+
+
+def escuro_ok(url_thumb):
+    """Recusa vídeo claro demais (dia de sol, céu azul): o canal é noturno e sombrio."""
+    try:
+        import io
+        from PIL import Image, ImageStat
+        dados = subprocess.run(["curl", "-sL", "--max-time", "30", url_thumb], capture_output=True).stdout
+        im = Image.open(io.BytesIO(dados)).convert("L").resize((64, 36))
+        return ImageStat.Stat(im).mean[0] < 105
+    except Exception:
+        return True
 IMPACTO = {"puerta_golpe", "golpe_seco", "grito", "vidrio_roto", "trueno", "golpes_puerta"}
 VOL = {"grito": 0.55, "grito_lejano": 0.45, "susurros": 0.5, "latido": 0.7, "respiracion": 0.5, "reloj": 0.45, "estatica": 0.4}
 
@@ -32,15 +46,18 @@ def videos_banco(q, rnd, usados):
 
 
 def clipe_video(q, seg, saida, rnd, usados, w=W, h=H):
+    if not ESCURO.search(q or ""):
+        q = f"{q} night"
     for qq in (q, "dark forest fog", "candle dark", "old house night", "rain night window"):
-        for hit in videos_banco(qq, rnd, usados)[:3]:
+        for hit in [x for x in videos_banco(qq, rnd, usados)[:8]
+                    if escuro_ok((x["videos"].get("medium") or x["videos"].get("large") or {}).get("thumbnail", ""))][:3]:
             v = hit["videos"].get("large") or hit["videos"].get("medium")
             bruto = Path(saida).with_suffix(".src.mp4")
             try:
                 baixar(v["url"], bruto)
                 run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", bruto, "-t", f"{seg:.2f}", "-an", "-vf",
                      f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},setsar=1,"
-                     "eq=brightness=-0.07:saturation=0.55:contrast=1.08,colorbalance=bs=0.06:bm=0.04:rh=-0.03",
+                     "eq=brightness=-0.10:saturation=0.45:contrast=1.10:gamma=0.92,colorbalance=bs=0.07:bm=0.05:rh=-0.04,vignette=PI/4",
                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", saida])
                 usados.add(hit["id"]); bruto.unlink(missing_ok=True)
                 return saida

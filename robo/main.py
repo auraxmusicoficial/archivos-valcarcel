@@ -116,7 +116,7 @@ def fazer_short(teste=False):
     c = caso_atual(); d = c["dossie"]; pc = CASOS / c["id"]
     sh_est = ler(EST / "shorts_estado.json", {})
     tipo = sh_est.get("pendente_tipo") or escolher_tipo_short(alvo, c, sh_est)
-    arq = pc / f"short_{tipo}_{alvo.strftime('%Y%m%d')}.json"
+    arq = Path(RAIZ / sh_est["pendente_arq"] if sh_est.get("pendente_arq") else pc / f"short_{tipo}_{alvo.strftime('%Y%m%d')}.json")
     s = ler(arq, None)
     if not s:
         if tipo in ("resumo1", "resumo2"):
@@ -132,10 +132,10 @@ def fazer_short(teste=False):
                                        "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
                                       s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=24, vertical=True)
         s["tipo"] = tipo; salvar(arq, s)
-        sh_est["pendente_tipo"] = tipo; salvar(EST / "shorts_estado.json", sh_est)
+        sh_est["pendente_tipo"] = tipo; sh_est["pendente_arq"] = str(arq.relative_to(RAIZ)); salvar(EST / "shorts_estado.json", sh_est)
     pers, rts = retratos_todos(c)
     try:
-        gerar_imagens(s["planos"], pers, rts, d, pc, f"sh/{tipo}_{alvo.strftime('%Y%m%d')}_", 720, 1280)
+        gerar_imagens(s["planos"], pers, rts, d, pc, f"sh/{arq.stem}_", 720, 1280)
     finally:
         salvar(arq, s); git_salvar("valcarcel: imagens do Short")
     import shorts
@@ -149,7 +149,7 @@ def fazer_short(teste=False):
     if parte:   # resumo do caso: mesmo padrão do episódio
         tit = f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '').split(':')[0]} · Parte {parte}"
     tit = f"{tit} #shorts"[:100]
-    desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas en el ático. Cada semana abro una.\n"
+    desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro uno.\n"
             f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
@@ -162,7 +162,7 @@ def fazer_short(teste=False):
     else:
         sh_est["rodizio"] = sh_est.get("rodizio", 0) + 1
     sh_est["historico"] = sh_est.get("historico", []) + [s.get("titulo", "")]
-    sh_est.pop("pendente_tipo", None); salvar(EST / "shorts_estado.json", sh_est)
+    sh_est.pop("pendente_tipo", None); sh_est.pop("pendente_arq", None); salvar(EST / "shorts_estado.json", sh_est)
     shutil.rmtree(pc / "sh", ignore_errors=True)
     git_salvar("valcarcel: Short agendado"); print("Short agendado:", tit, alvo)
 
@@ -193,7 +193,7 @@ def fazer_piloto(c1):
     m = p["partes"]["1"]["meta"]; slot = PILOTO_SLOT
     if slot < agora() + timedelta(hours=2):
         slot = agora() + timedelta(hours=2)
-    desc = (m["descricao"] + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro una caja.\n\n"
+    desc = (m["descricao"] + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro un archivo.\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
     from youtube import enviar, capa as enviar_capa
     vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
