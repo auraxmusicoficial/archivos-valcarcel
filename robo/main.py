@@ -1,0 +1,269 @@
+"""Robô de Los Archivos Valcárcel — roda várias vezes por dia no GitHub Actions e faz o que estiver pendente:
+1) SHORT do dia (19h de Brasília = 16h no México): mini-caso em 2 partes, um Short por dia;
+2) CASO LONGO: cria o caso, gera retratos e cenas aos poucos (cota grátis diária), monta e agenda
+   Parte 1 (terça 21h) e Parte 2 (sexta 21h). A Parte 2 comenta as teorias deixadas nos comentários da Parte 1.
+Uso: python3 main.py [teste]   (teste = monta 1 Short e não publica)"""
+import json, random, shutil, sys, traceback
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from comum import BRT, EST, RAIZ, dur, ler, salvar
+import caso as CASO, imagens as IMG, lore
+
+HORA_SHORT = (19, 0)
+SLOTS_LONGO = {1: (21, 0), 4: (21, 0)}   # terça e sexta (weekday: seg=0)
+CASOS = EST / "casos"; MINIS = EST / "minis"
+AVISO = ("⚠️ Historia de FICCIÓN. Personajes, lugares y hechos son inventados; cualquier parecido con la realidad es coincidencia. "
+         "Imágenes creadas con inteligencia artificial y videos de Pixabay; efectos de sonido de Freesound (CC0).")
+
+
+def agora():
+    return datetime.now(BRT)
+
+
+def iso(dt):
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def git_salvar(msg):
+    import subprocess
+    subprocess.run(f"git add estado sfx && git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm '{msg}' "
+                   "&& git pull -q --rebase -X theirs && git push -q", shell=True, cwd=RAIZ)
+
+
+def proximo_slot(depois):
+    d = depois
+    for i in range(15):
+        dia = (d + timedelta(days=i)).date()
+        wd = dia.weekday()
+        if wd in SLOTS_LONGO:
+            hh, mm = SLOTS_LONGO[wd]
+            s = datetime(dia.year, dia.month, dia.day, hh, mm, tzinfo=BRT)
+            if s > depois:
+                return s
+    raise RuntimeError("sem slot")
+
+
+def retratos(pers, epoca, lugar, pasta):
+    pasta.mkdir(parents=True, exist_ok=True); out = {}
+    for p in pers:
+        f = pasta / f"{p['id']}.jpg"
+        if not f.exists():
+            IMG.retrato(p, epoca, lugar, f); print("retrato:", p.get("nombre"))
+        out[p["id"]] = f
+    return out
+
+
+# ---------------------------------------------------------------- SHORTS
+def novo_par_shorts(rnd):
+    usados = ler(EST / "nomes_usados.json", [])
+    at = ler(EST / "atual.json", {})
+    base = None
+    if at.get("caso") and not at.get("shorts_do_caso"):
+        c = ler(CASOS / at["caso"] / "caso.json", None)
+        base = c["dossie"] if c else None
+    m = CASO.mini_caso(rnd, usados, base)
+    mid = agora().strftime("%Y%m%d%H%M")
+    if base:
+        at["shorts_do_caso"] = True; salvar(EST / "atual.json", at); m["retratos_de"] = at["caso"]
+    else:
+        salvar(EST / "nomes_usados.json", usados + [p["nombre"] for p in m.get("personajes", [])])
+    (MINIS / mid).mkdir(parents=True, exist_ok=True); salvar(MINIS / mid / "mini.json", m)
+    fila = ler(EST / "shorts_fila.json", [])
+    for i, s in enumerate(m["shorts"][:2]):
+        fila.append({"mini": mid, "idx": i})
+    salvar(EST / "shorts_fila.json", fila)
+    print("novo par de Shorts:", m.get("titulo_caso"))
+
+
+def fazer_short(teste=False):
+    alvo = agora().replace(hour=HORA_SHORT[0], minute=HORA_SHORT[1], second=0, microsecond=0)
+    if alvo < agora() + timedelta(hours=1, minutes=30):
+        alvo += timedelta(days=1)
+    pub = ler(EST / "publicados.json", [])
+    if not teste and any(p.get("tipo") == "short" and p.get("publica") == iso(alvo) for p in pub):
+        return print("Short de", alvo.strftime("%d/%m"), "já agendado")
+    if not teste:
+        try:
+            from youtube import ja_agendado
+            if ja_agendado(iso(alvo)):
+                return print("Short já está no YouTube para", alvo)
+        except Exception as e:
+            print("AVISO conferência YouTube:", e)
+    rnd = random.Random(agora().strftime("%Y%m%d%H"))
+    fila = ler(EST / "shorts_fila.json", [])
+    if not fila:
+        novo_par_shorts(rnd); fila = ler(EST / "shorts_fila.json", [])
+    item = fila[0]; pm = MINIS / item["mini"]; m = ler(pm / "mini.json", {})
+    s = m["shorts"][item["idx"]]
+    pers = {p["id"]: p for p in m.get("personajes", [])}
+    if m.get("retratos_de"):
+        rts = {i: CASOS / m["retratos_de"] / "retratos" / f"{i}.jpg" for i in pers}
+        rts = {i: f for i, f in rts.items() if f.exists()}
+        falta = [p for i, p in pers.items() if i not in rts]
+        rts.update(retratos(falta, m.get("epoca"), m.get("lugar"), CASOS / m["retratos_de"] / "retratos")) if falta else None
+    else:
+        rts = retratos(list(pers.values()), m.get("epoca"), m.get("lugar"), pm / "retratos")
+    imgs = []
+    for j, pl in enumerate(s.get("planos", [])[:7]):
+        f = pm / f"s{item['idx']}_{j}.jpg"
+        if not f.exists():
+            IMG.cena(pl, pers, rts, m.get("epoca"), m.get("lugar"), f, w=720, h=1280)
+        imgs.append(f)
+    salvar(pm / "mini.json", m); git_salvar("valcarcel: imagens do Short")
+    if len(imgs) < 4:
+        raise RuntimeError("poucas imagens para o Short")
+    import shorts
+    pasta = RAIZ / "saida" / f"short_{item['mini']}_{item['idx']}"; pasta.mkdir(parents=True, exist_ok=True)
+    video, motor = shorts.render(s, imgs, pasta / "short.mp4", pasta / "tmp", item["idx"] + 1, semente=int(item["mini"][-6:]))
+    print(f"Short pronto: {s.get('titulo')} ({dur(video):.0f}s, voz {motor})")
+    if teste:
+        return
+    tit = (s.get("titulo") or m.get("titulo_caso", "Caso"))[:80]
+    tit = f"{tit} (Parte {item['idx'] + 1}) #shorts"[:100]
+    desc = (f"{m.get('titulo_caso', '')} — Parte {item['idx'] + 1} de 2.\n🗝️ Cada noche abro una caja del ático de mi tío Elías.\n"
+            f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún caso.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
+    from youtube import enviar
+    vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
+    pub.append({"tipo": "short", "mini": item["mini"], "idx": item["idx"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
+    salvar(EST / "publicados.json", pub); salvar(EST / "shorts_fila.json", fila[1:])
+    for f in imgs:
+        f.unlink(missing_ok=True)
+    git_salvar("valcarcel: Short agendado"); print("Short agendado:", tit, alvo)
+
+
+# ---------------------------------------------------------------- CASO LONGO
+def caso_atual():
+    at = ler(EST / "atual.json", {})
+    if at.get("caso"):
+        c = ler(CASOS / at["caso"] / "caso.json", None)
+        if c and not c.get("finalizado"):
+            return c
+    usados = ler(EST / "nomes_usados.json", [])
+    idx = ler(EST / "pista.json", {"i": 0})["i"]
+    rnd = random.Random(agora().strftime("%Y%m%d%H%M"))
+    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)])
+    cid = agora().strftime("%Y%m%d") + "-" + "".join(ch for ch in (c["dossie"].get("apellido_caso") or "caso").lower() if ch.isalnum())[:20]
+    c["id"] = cid
+    (CASOS / cid).mkdir(parents=True, exist_ok=True); salvar(CASOS / cid / "caso.json", c)
+    salvar(EST / "nomes_usados.json", usados + [p["nombre"] for p in c["dossie"].get("personajes", [])])
+    salvar(EST / "pista.json", {"i": idx + 1}); salvar(EST / "atual.json", {"caso": cid})
+    git_salvar(f"valcarcel: novo caso {cid}")
+    return c
+
+
+def teorias(vid):
+    """Comentários da Parte 1 (para a Parte 2 comentar as teorias do público)."""
+    import urllib.request
+    from youtube import token
+    try:
+        H = {"Authorization": "Bearer " + token()}
+        u = f"https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId={vid}&maxResults=40&order=relevance&textFormat=plainText"
+        it = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60)).get("items", [])
+        return [(i["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"].lstrip("@"),
+                 i["snippet"]["topLevelComment"]["snippet"]["textDisplay"][:300]) for i in it]
+    except Exception as e:
+        print("AVISO comentários:", e); return []
+
+
+def fazer_longo():
+    c = caso_atual(); cid = c["id"]; pasta = CASOS / cid; d = c["dossie"]
+    st = c.setdefault("status", {})
+    parte = 1 if not st.get("1") else 2
+    if parte == 2 and not st.get("2_slot"):
+        s1 = datetime.fromisoformat(st["1"]["publica"].replace("Z", "+00:00")).astimezone(BRT)
+        st["2_slot"] = iso(proximo_slot(s1 + timedelta(hours=1)))
+    pers = {p["id"]: p for p in d["personajes"]}
+    rts = retratos(list(pers.values()), d.get("epoca"), d.get("lugar"), pasta / "retratos")
+    if not all(s.get("planos") for s in c["partes"][str(parte)]["secoes"]):
+        CASO.planejar_visual(c, parte); salvar(pasta / "caso.json", c)
+    falta = 0
+    try:
+        for i, s in enumerate(c["partes"][str(parte)]["secoes"]):
+            for j, pl in enumerate(s["planos"]):
+                if pl.get("tipo") != "img":
+                    continue
+                rel = f"img/p{parte}_{i}_{j}.jpg"
+                if not (pasta / rel).exists():
+                    (pasta / "img").mkdir(exist_ok=True)
+                    try:
+                        IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel)
+                    except IMG.CotaEsgotada:
+                        raise
+                    except Exception as e:
+                        print("cena falhou, vira vídeo de banco:", e); pl["tipo"] = "vid"; pl.setdefault("busca_en", "dark old room"); continue
+                pl["_arquivo"] = rel
+    except IMG.CotaEsgotada:
+        falta = sum(1 for s in c["partes"][str(parte)]["secoes"] for pl in s["planos"] if pl.get("tipo") == "img" and not pl.get("_arquivo"))
+    salvar(pasta / "caso.json", c); git_salvar(f"valcarcel: imagens {cid} parte {parte}")
+    if falta:
+        return print(f"cota de imagens do dia acabou; faltam {falta} cenas da Parte {parte} (continua na próxima rodada)")
+    # quando publicar
+    if parte == 1:
+        slot = proximo_slot(agora() + timedelta(hours=2, minutes=30))
+    else:
+        slot = datetime.fromisoformat(st["2_slot"].replace("Z", "+00:00")).astimezone(BRT)
+        s1 = datetime.fromisoformat(st["1"]["publica"].replace("Z", "+00:00")).astimezone(BRT)
+        if agora() < s1 + timedelta(hours=18) and agora() < slot - timedelta(hours=30):
+            return print("Parte 2 espera os comentários da Parte 1 (monta mais perto do horário)")
+        if slot < agora() + timedelta(hours=2, minutes=30):
+            slot = proximo_slot(agora() + timedelta(hours=2, minutes=30))
+        tt = teorias(st["1"]["video_id"])
+        if len(tt) >= 2 and not st.get("2_teorias"):
+            from ia import gerar
+            s0 = c["partes"]["2"]["secoes"][0]
+            s0["texto"] = gerar(
+                f"Reescribe este inicio de video de Julián Valcárcel (Parte 2 del caso '{d.get('titulo')}') para que, después de saludar y resumir, "
+                f"comente con cariño y humor dos o tres teorías del público, diciendo el nombre de quien la escribió (sin revelar si acertaron). "
+                f"Comentarios:\n" + "\n".join(f"- {a}: {t}" for a, t in tt[:12]) + f"\n\nTexto original:\n{s0['texto']}\n\n"
+                "Mantén la longitud (unas 280 palabras), sin emojis, solo el texto hablado.", sistema=CASO.REGRAS, max_tokens=2500)
+            s0["texto"] = CASO.limpar_texto(s0["texto"])
+            st["2_teorias"] = True; salvar(pasta / "caso.json", c)
+    import longa
+    tmp = RAIZ / "saida" / cid / f"tmp{parte}"
+    video, cp, capitulos, motores = longa.render(c, parte, pasta, tmp)
+    m = c["partes"][str(parte)]["meta"]
+    print(f"Parte {parte} pronta: {m['titulo']} ({dur(video) / 60:.1f} min, voz {', '.join(motores)})")
+    from youtube import enviar, capa as enviar_capa, ja_agendado
+    try:
+        if ja_agendado(iso(slot)):
+            print("já existe vídeo nesse horário; uso o próximo"); slot = proximo_slot(slot + timedelta(hours=1))
+    except Exception as e:
+        print("AVISO conferência:", e)
+    link1 = f"\n▶️ Parte 1: https://youtu.be/{st['1']['video_id']}" if parte == 2 else ""
+    desc = (f"{m.get('descricao', '')}{link1}\n\n🗝️ Mi tío Elías Valcárcel guardó cientos de cajas en su ático. Alguien se las mandó durante décadas. "
+            f"Ahora siguen llegando... a mi nombre.\n💬 Deja tu teoría en los comentarios.\n🔔 Suscríbete a {lore.ARROBA}\n\n"
+            + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
+    vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
+    if cp:
+        try:
+            enviar_capa(vid, cp)
+        except Exception as e:
+            print("AVISO capa (precisa do canal verificado):", e)
+    st[str(parte)] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"]}
+    pub = ler(EST / "publicados.json", []); pub.append({"tipo": "longo", "caso": cid, "parte": parte, **st[str(parte)]})
+    salvar(EST / "publicados.json", pub)
+    if parte == 2:
+        c["finalizado"] = True
+        shutil.rmtree(pasta / "img", ignore_errors=True)   # as cenas já foram usadas; ficam só os retratos
+    salvar(pasta / "caso.json", c)
+    git_salvar(f"valcarcel: {cid} parte {parte} agendada"); print("agendado para", slot)
+
+
+def main():
+    teste = "teste" in sys.argv
+    if teste:
+        return fazer_short(teste=True)
+    so = sys.argv[1] if len(sys.argv) > 1 else ""
+    for nome, f in (("short", fazer_short), ("longo", fazer_longo)):
+        if so and so != nome:
+            continue
+        try:
+            f()
+        except IMG.CotaEsgotada:
+            print("cota de imagens do dia acabou (", nome, ")")
+        except Exception:
+            traceback.print_exc(); print("ERRO em", nome)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,239 @@
+"""Monta um VÍDEO LONGO (Parte 1 ou 2) de um caso: voz do Julián por seção, imagens realistas com efeito 3D e vídeos de banco
+escuros, efeitos sonoros do Freesound no ponto exato das marcas [SFX:...], ambiente de fundo por cena e trilha de suspense que
+acompanha a intensidade. Também faz a capa. Uso pelo main.py: render(caso, parte, pasta_caso, tmp) -> (video, capa)"""
+import json, os, random, re, subprocess, urllib.parse, urllib.request
+from pathlib import Path
+from comum import FONTES, dur, run
+import sfx as SFX
+
+W, H, FPS = 1920, 1080, 24
+GAP = 0.9
+PROIBIDO = re.compile(r"christmas|xmas|santa|halloween|pumpkin|costume|toy|cartoon|anime|text|logo|wedding|party|smile|happy|beach|"
+                      r"sunny|flower|baby|money|flag|politic|zombie|blood|gore|skull", re.I)
+IMPACTO = {"puerta_golpe", "golpe_seco", "grito", "vidrio_roto", "trueno", "golpes_puerta"}
+VOL = {"grito": 0.55, "grito_lejano": 0.45, "susurros": 0.5, "latido": 0.7, "respiracion": 0.5, "reloj": 0.45, "estatica": 0.4}
+
+
+def baixar(url, saida):
+    subprocess.run(["curl", "-sL", "-A", "Mozilla/5.0", "--max-time", "180", "-o", str(saida), url], check=True)
+    return saida
+
+
+def videos_banco(q, rnd, usados):
+    url = (f"https://pixabay.com/api/videos/?key={os.environ['PIXABAY_KEY']}&q={urllib.parse.quote(q)}&per_page=40&safesearch=true")
+    try:
+        hits = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=60)).get("hits", [])
+    except Exception:
+        hits = []
+    ok = [h for h in hits if h["id"] not in usados and not PROIBIDO.search(h.get("tags", "")) and h.get("duration", 0) >= 6
+          and (h["videos"].get("large") or {}).get("width", 0) >= 1280]
+    rnd.shuffle(ok)
+    return ok
+
+
+def clipe_video(q, seg, saida, rnd, usados, w=W, h=H):
+    for qq in (q, "dark forest fog", "candle dark", "old house night", "rain night window"):
+        for hit in videos_banco(qq, rnd, usados)[:3]:
+            v = hit["videos"].get("large") or hit["videos"].get("medium")
+            bruto = Path(saida).with_suffix(".src.mp4")
+            try:
+                baixar(v["url"], bruto)
+                run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", bruto, "-t", f"{seg:.2f}", "-an", "-vf",
+                     f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},setsar=1,"
+                     "eq=brightness=-0.07:saturation=0.55:contrast=1.08,colorbalance=bs=0.06:bm=0.04:rh=-0.03",
+                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", saida])
+                usados.add(hit["id"]); bruto.unlink(missing_ok=True)
+                return saida
+            except Exception as e:
+                print("vídeo de banco falhou:", e)
+    raise RuntimeError("sem vídeo de banco para " + q)
+
+
+def posicoes_sfx(texto):
+    """[(fração do trecho falado onde o efeito entra, nome)]"""
+    limpo_total = len(re.sub(r"\[[^\]]*\]", "", texto)) or 1
+    res, pos = [], 0
+    for m in re.finditer(r"\[SFX:([a-z_ñ]+)\]|[^\[]+|\[", texto):
+        if m.group(1):
+            res.append((pos / limpo_total, m.group(1)))
+        else:
+            pos += len(m.group(0))
+    return res
+
+
+def emendar(clipes, seg_list, saida, tmp, xf=0.8, fps=FPS):
+    """Junta com fade curto, em lotes (memória), respeitando a duração de cada clipe."""
+    lotes, LOTE = [], 8
+    for b in range(0, len(clipes), LOTE):
+        grupo = clipes[b:b + LOTE]; durs = seg_list[b:b + LOTE]
+        if len(grupo) == 1:
+            lotes.append(grupo[0]); continue
+        ent, fc, ant, off = [], "", "n0", 0.0
+        for i, c in enumerate(grupo):
+            ent += ["-i", str(c)]
+            fc += f"[{i}:v]fps={fps},settb=AVTB,setpts=PTS-STARTPTS,format=yuv420p[n{i}];"
+        for i in range(1, len(grupo)):
+            off += durs[i - 1]
+            fc += f"[{ant}][n{i}]xfade=transition=fade:duration={xf}:offset={off:.2f}[x{i}];"; ant = f"x{i}"
+        fc += f"[{ant}]trim=0:{sum(durs):.2f},setpts=PTS-STARTPTS[v]"
+        sl = Path(tmp) / f"lote{b // LOTE:03d}.mp4"
+        run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex", fc, "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast",
+             "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(fps), sl])
+        lotes.append(sl)
+    lista = Path(tmp) / "lotes.txt"; lista.write_text("".join(f"file '{l}'\n" for l in lotes))
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", saida])
+
+
+def ass_titulo(d, parte, t_ini, saida):
+    """Cartela com o nome do caso quando a história começa (estilo documentário)."""
+    def ts(s):
+        return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
+    tit = d.get("titulo", "").split(":")[0].upper(); sub = f"{d.get('epoca', '')} · {d.get('lugar', '')}".upper()
+    linhas = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "", "[V4+ Styles]",
+              "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
+              "Style: T,Cinzel ExtraBold,96,&H005CAAD6,&H00000000,&H96000000,0,0,1,2,3,5,80,80,0",
+              "Style: S,Special Elite,42,&H00D0D8DC,&H00000000,&H96000000,0,0,1,1,2,5,80,80,0",
+              "Style: P,Special Elite,40,&H002020C8,&H00000000,&H00000000,0,0,1,0,0,9,60,60,50", "", "[Events]",
+              "Format: Layer, Start, End, Style, Text"]
+    linhas.append(f"Dialogue: 0,{ts(t_ini)},{ts(t_ini + 6)},T,{{\\fad(900,900)\\pos({W // 2},{H // 2 - 40})}}{tit}")
+    linhas.append(f"Dialogue: 0,{ts(t_ini + 0.6)},{ts(t_ini + 6)},S,{{\\fad(900,900)\\pos({W // 2},{H // 2 + 60})}}{sub}  —  PARTE {parte}")
+    linhas.append(f"Dialogue: 0,{ts(1)},{ts(9)},P,{{\\fad(600,900)}}EXPEDIENTE · PARTE {parte}")
+    Path(saida).write_text("\n".join(linhas), encoding="utf-8")
+
+
+def capa(d, m, parte, imagem, saida):
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    CW, CH = 1280, 720
+    im = Image.open(imagem).convert("RGB")
+    esc = max(CW / im.width, CH / im.height); im = im.resize((int(im.width * esc) + 1, int(im.height * esc) + 1))
+    im = im.crop(((im.width - CW) // 2, (im.height - CH) // 2, (im.width - CW) // 2 + CW, (im.height - CH) // 2 + CH))
+    from PIL import ImageEnhance
+    im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(0.8)).enhance(1.15).convert("RGBA")
+    sombra = Image.new("RGBA", (CW, CH)); ds = ImageDraw.Draw(sombra)
+    for x in range(CW):
+        ds.line([(x, 0), (x, CH)], fill=(0, 0, 0, int(225 * max(0, 1 - x / (CW * 0.62)) ** 1.2)))
+    im = Image.alpha_composite(im, sombra).convert("RGB"); d_ = ImageDraw.Draw(im)
+    fC = str(FONTES / "Cinzel-ExtraBold.ttf"); fE = str(FONTES / "SpecialElite.ttf")
+    sobren = (d.get("apellido_caso") or d.get("titulo", "").split(":")[0].replace("El Caso", "")).strip().upper()
+    gancho = (m.get("texto_capa") or "").upper()
+    y = 150
+    f1 = ImageFont.truetype(fC, 62); d_.text((60, y), "EL CASO", font=f1, fill=(240, 236, 228), stroke_width=3, stroke_fill=(0, 0, 0)); y += 74
+    tam = 150; f2 = ImageFont.truetype(fC, tam)
+    while d_.textlength(sobren, font=f2) > CW * 0.58 and tam > 80:
+        tam -= 8; f2 = ImageFont.truetype(fC, tam)
+    d_.text((56, y), sobren, font=f2, fill=(214, 170, 92), stroke_width=5, stroke_fill=(0, 0, 0)); y += tam + 18
+    if gancho:
+        f3 = ImageFont.truetype(fC, 48); linha = ""
+        for w in gancho.split():
+            if d_.textlength((linha + " " + w).strip(), font=f3) > CW * 0.55 and linha:
+                d_.text((60, y), linha, font=f3, fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0)); y += 58; linha = w
+            else:
+                linha = (linha + " " + w).strip()
+        d_.text((60, y), linha, font=f3, fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0)); y += 58
+    fp = ImageFont.truetype(fE, 46); tag = f"PARTE {parte}"
+    wtag = d_.textlength(tag, font=fp)
+    d_.rectangle((60, y + 14, 60 + wtag + 36, y + 80), fill=(150, 20, 20)); d_.text((78, y + 20), tag, font=fp, fill=(255, 255, 255))
+    fr = ImageFont.truetype(fE, 30); d_.text((60, CH - 60), "LOS ARCHIVOS VALCÁRCEL", font=fr, fill=(200, 190, 170))
+    im.save(saida, quality=92)
+
+
+def render(caso, parte, pasta, tmp, rnd=None):
+    import voz, trilha, profundidade
+    rnd = rnd or random.Random(f"{caso['id']}-{parte}")
+    d = caso["dossie"]; P = caso["partes"][str(parte)]; tmp = Path(tmp); tmp.mkdir(parents=True, exist_ok=True)
+    falas, t, curva, sfx_ev, golpes, secs_t = [], 0.6, [], [], [], []
+    motores = set()
+    for i, s in enumerate(P["secoes"]):
+        a = tmp / f"voz{i}.wav"
+        _, motor = voz.falar(s["texto"], s.get("modo", "historia"), a); motores.add(motor)
+        dd = dur(a); falas.append((t, a)); secs_t.append((t, dd))
+        inten = int(s.get("intensidade") or 3)
+        curva.append((t, t + dd + GAP, 1 if s.get("modo") == "conversa" else inten))
+        for frac, tag in posicoes_sfx(s["texto"]):
+            when = t + frac * dd
+            sfx_ev.append((when, tag))
+            if tag in IMPACTO and inten >= 4:
+                golpes.append(when)
+        t += dd + GAP
+    total = t + 3.0
+    print(f"voz pronta: {total / 60:.1f} min ({', '.join(motores)})")
+    # ---------- visual ----------
+    clipes, segs, usados, n = [], [], set(), 0
+    for i, s in enumerate(P["secoes"]):
+        ini, dd = secs_t[i]
+        fim = (secs_t[i + 1][0] if i + 1 < len(secs_t) else total)
+        planos = s.get("planos") or [{"tipo": "vid", "busca_en": "dark old house"}]
+        span = (fim if i + 1 < len(secs_t) else total) - (ini if i else 0)
+        cada = span / len(planos)
+        for j, pl in enumerate(planos):
+            c = tmp / f"c{n:03d}.mp4"; seg = cada + 0.8
+            try:
+                img = pl.get("_arquivo")
+                if pl.get("tipo") == "img" and img and Path(pasta / img).exists():
+                    profundidade.clipe(pasta / img, c, seg, "terror", semente=n, W=W, H=H)
+                else:
+                    clipe_video(pl.get("busca_en") or "dark forest night", seg, c, rnd, usados)
+                if dur(c) < seg - 0.1:
+                    c2 = c.with_suffix(".pad.mp4")
+                    run(["ffmpeg", "-y", "-v", "error", "-i", c, "-vf", f"tpad=stop_mode=clone:stop_duration={seg:.2f}", "-t", f"{seg:.2f}",
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", c2]); c2.replace(c)
+            except Exception as e:
+                print("plano falhou, repito o anterior:", e)
+                if not clipes:
+                    raise
+                import shutil; shutil.copy(clipes[-1], c)
+            clipes.append(c); segs.append(cada); n += 1
+    emendar(clipes, segs, tmp / "visual.mp4", tmp)
+    # ---------- áudio ----------
+    lista = tmp / "vozes.txt"
+    trilha.gerar(tmp / "trilha.wav", total, curva, golpes, semente=rnd.randint(0, 10 ** 6))
+    ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav")]
+    fc, mix, k = "", ["[mu]"], 2
+    fc += f"[1:a]aresample=44100,volume=0.30,pan=stereo|c0=c0|c1=c0[mu];"
+    for st, a in falas:
+        ent += ["-i", str(a)]; ms = int(st * 1000)
+        fc += f"[{k}:a]adelay={ms}|{ms},pan=stereo|c0=c0|c1=c0[v{k}];"; mix.append(f"[v{k}]"); k += 1
+    for i, s in enumerate(P["secoes"]):   # ambiente da seção, baixinho, em loop
+        amb = s.get("ambiente") or "ninguno"
+        f = SFX.um("amb_" + amb, rnd) if amb != "ninguno" else None
+        if not f:
+            continue
+        ini, dd = secs_t[i]
+        ent += ["-stream_loop", "-1", "-i", str(f)]; ms = int(ini * 1000)
+        fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{dd + GAP:.2f},afade=t=in:d=2,afade=t=out:st={max(0, dd - 1.5):.2f}:d=2.5,"
+               f"volume=0.16,adelay={ms}|{ms}[a{k}];"); mix.append(f"[a{k}]"); k += 1
+    for when, tag in sfx_ev:
+        f = SFX.um(tag, rnd)
+        if not f:
+            continue
+        ent += ["-i", str(f)]; ms = int(when * 1000); pan = rnd.uniform(-0.6, 0.6)
+        l, r = round(min(1, 1 - pan), 2), round(min(1, 1 + pan), 2)
+        fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:6,afade=t=out:st=4.5:d=1.5,"
+               f"pan=stereo|c0={l}*c0|c1={r}*c1,volume={VOL.get(tag, 0.65)},adelay={ms}|{ms}[s{k}];"); mix.append(f"[s{k}]"); k += 1
+    ass = tmp / "tit.ass"
+    ini_hist = secs_t[1][0] if len(secs_t) > 1 else 3
+    ass_titulo(d, parte, ini_hist, ass)
+    fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
+           f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
+    (tmp / "fc.txt").write_text(fc)
+    video = Path(tmp).parent / f"parte{parte}.mp4"
+    run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex_script", tmp / "fc.txt", "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-g", "48", "-pix_fmt", "yuv420p", "-r", str(FPS),
+         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", video])
+    # capa: a imagem com personagem mais "forte" da parte (primeira cena com gente na seção de maior intensidade)
+    melhor = None
+    for s in sorted(P["secoes"], key=lambda x: -int(x.get("intensidade") or 0)):
+        for pl in s.get("planos", []):
+            if pl.get("_arquivo") and pl.get("personajes") and Path(pasta / pl["_arquivo"]).exists():
+                melhor = pasta / pl["_arquivo"]; break
+        if melhor:
+            break
+    melhor = melhor or next((pasta / pl["_arquivo"] for s in P["secoes"] for pl in s.get("planos", []) if pl.get("_arquivo")), None)
+    cp = Path(tmp).parent / f"capa{parte}.jpg"
+    if melhor:
+        capa(d, P["meta"], parte, melhor, cp)
+    capitulos = []
+    for (a, _), s in zip(secs_t, P["secoes"]):
+        a = 0 if not capitulos else a
+        capitulos.append(f"{int(a // 60)}:{int(a % 60):02d} {s.get('titulo', '')}")
+    return video, (cp if cp.exists() else None), capitulos, motores

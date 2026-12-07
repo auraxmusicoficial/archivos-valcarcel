@@ -1,0 +1,65 @@
+"""Monta um SHORT vertical (1080x1920) de um mini-caso: voz do Julián, 7 imagens realistas com efeito 3D, legenda palavra
+a palavra, efeitos sonoros e trilha. Termina com cartela ("PARTE 2 ➜" ou "CASO COMPLETO EN EL CANAL")."""
+import random, re
+from pathlib import Path
+from comum import FONTES, dur, run
+import sfx as SFX
+
+W, H, FPS = 1080, 1920, 30
+
+
+def legendas(texto, ini, d, total, fim_txt, saida):
+    def ts(s):
+        return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
+    limpo = re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", texto)).strip()
+    pal = limpo.split(); pesos = [len(p) + 2 for p in pal]; soma = sum(pesos) or 1
+    L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "", "[V4+ Styles]",
+         "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
+         "Style: L,Montserrat ExtraBold,116,&H00FFFFFF,&H00000000,&H96000000,0,0,1,6,2,5,70,70,0",
+         "Style: F,Cinzel ExtraBold,96,&H005CAAD6,&H00000000,&H96000000,0,0,1,5,3,5,70,70,0", "", "[Events]",
+         "Format: Layer, Start, End, Style, Text"]
+    t, grupo, gi = ini, [], ini
+    for k, (p, w) in enumerate(zip(pal, pesos)):
+        dd = d * w / soma; grupo.append((p, t, t + dd)); t += dd
+        if len(grupo) == 3 or k == len(pal) - 1 or p.endswith((".", "?", "!", ",", "…")):
+            for j, (_, a, b) in enumerate(grupo):   # a palavra falada fica amarela
+                txt = " ".join((r"{\c&H3CD2FF&}" + q + r"{\c&HFFFFFF&}") if jj == j else q for jj, (q, _, _) in enumerate(grupo))
+                L.append(f"Dialogue: 0,{ts(a)},{ts(b)},L,{{\\pos({W // 2},{int(H * 0.70)})}}{txt.upper()}")
+            grupo = []
+    L.append(f"Dialogue: 0,{ts(total - 3.2)},{ts(total)},F,{{\\fad(300,0)\\pos({W // 2},{H // 2})}}{fim_txt}")
+    Path(saida).write_text("\n".join(L), encoding="utf-8")
+
+
+def render(short, imagens, saida, tmp, parte, semente=0):
+    """short = {"texto", ...}; imagens = lista de arquivos (7); parte = 1 ou 2."""
+    import voz, trilha, profundidade
+    rnd = random.Random(semente); tmp = Path(tmp); tmp.mkdir(parents=True, exist_ok=True)
+    a = tmp / "voz.wav"; _, motor = voz.falar(short["texto"], "historia", a)
+    dv = dur(a); ini = 0.3; total = ini + dv + 3.4
+    cada = total / len(imagens); clipes = []
+    for i, f in enumerate(imagens):
+        c = tmp / f"c{i}.mp4"; profundidade.clipe(f, c, cada + 0.6, "terror", semente=semente + i, W=W, H=H); clipes.append(c)
+    from longa import emendar
+    emendar(clipes, [cada] * len(clipes), tmp / "visual.mp4", tmp, xf=0.5, fps=FPS)
+    from longa import posicoes_sfx, VOL
+    evs = [(ini + fr * dv, tag) for fr, tag in posicoes_sfx(short["texto"])]
+    trilha.gerar(tmp / "trilha.wav", total, [(0, total * 0.6, 3), (total * 0.6, total, 5)], [w for w, tg in evs if tg in ("puerta_golpe", "golpe_seco", "grito")],
+                 semente=semente)
+    fim_txt = "PARTE 2 ➜" if parte == 1 else "CASO COMPLETO\\NEN EL CANAL"
+    ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass)
+    ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav"), "-i", str(a)]
+    fc = (f"[1:a]aresample=44100,volume=0.32,pan=stereo|c0=c0|c1=c0[mu];[2:a]adelay={int(ini * 1000)}|{int(ini * 1000)},pan=stereo|c0=c0|c1=c0[vz];")
+    mix, k = ["[mu]", "[vz]"], 3
+    for when, tag in evs:
+        f = SFX.um(tag, rnd)
+        if not f:
+            continue
+        ent += ["-i", str(f)]; ms = int(when * 1000)
+        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65)},adelay={ms}|{ms}[s{k}];"
+        mix.append(f"[s{k}]"); k += 1
+    fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
+           f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
+    run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k",
+         "-movflags", "+faststart", saida])
+    return saida, motor

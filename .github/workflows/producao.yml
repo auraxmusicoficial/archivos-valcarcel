@@ -1,0 +1,56 @@
+name: Producción Valcárcel
+on:
+  workflow_dispatch:
+    inputs:
+      so:
+        description: "vazio = tudo; short = só o Short; longo = só o caso longo; teste = monta 1 Short sem publicar"
+        required: false
+        default: ""
+  schedule:
+    # várias rodadas por dia: cada uma faz o que estiver pendente (as travas impedem duplicado)
+    - cron: "17 9 * * *"
+    - cron: "43 13 * * *"
+    - cron: "29 16 * * *"
+    - cron: "11 3 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: producao
+  cancel-in-progress: false
+jobs:
+  produzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: pip install -q pillow numpy opencv-python-headless onnxruntime kokoro-onnx soundfile
+      - run: mkdir -p ~/.fonts && cp fontes/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/depth-anything-v2-small.onnx
+            ~/.cache/kokoro
+          key: modelos-v1
+      - name: Produzir
+        env:
+          SEGREDOS: ${{ secrets.SEGREDOS }}
+          SO: ${{ github.event.inputs.so }}
+        run: |
+          eval "$(python3 -c "import json,os,shlex;d=json.loads(os.environ['SEGREDOS']);print('\n'.join(f'export {k}={shlex.quote(str(v))}' for k,v in d.items()))")"
+          cd robo && python3 main.py $SO
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: videos
+          path: |
+            saida/**/*.mp4
+            saida/**/capa*.jpg
+            !saida/**/tmp*/**
+          retention-days: 3
+      - name: Salvar estado
+        if: always()
+        run: |
+          git config user.name robo && git config user.email robo@users.noreply.github.com
+          git add estado sfx && git commit -qm "valcarcel: estado" || exit 0
+          git pull -q --rebase -X theirs && git push -q
