@@ -72,13 +72,19 @@ def problemas(d):
     return None
 
 
-def dossie(rnd, usados):
+def dossie(rnd, usados, ligacao=None):
     tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
     epoca = rnd.choice(lore.EPOCAS); lugar = rnd.choice(lore.LUGARES)
     final = "resuelto con un giro increíble" if rnd.random() < 0.7 else "abierto e inquietante (sin explicación total, pero con todas las pistas pagadas)"
     p = (f"Crea el expediente de un caso NUEVO para el canal.\nTipo: {tipo} — {desc_tipo}.\nÉpoca: {epoca}.\nLugar: {lugar}.\n"
          f"Final: {final}.\nEntre 4 y 7 personajes, todos con función. Ningún nombre ni apellido de esta lista (ya usados): "
-         f"{', '.join(usados[-200:]) or 'ninguno'}.\nResponde SOLO en JSON con este formato:\n{ESQUEMA_DOSSIE}")
+         f"{', '.join(usados[-200:]) or 'ninguno'}.\n"
+         + (("CONEXIÓN CON UN ARCHIVO ANTERIOR (sutil, que dé escalofríos): este caso tiene UNA conexión pequeña con el archivo ya contado "
+             f"que aparece abajo: por ejemplo un apellido de la familia de un personaje anterior, un objeto que reaparece en otra época, el mismo "
+             f"lugar años después, una carta firmada por alguien de ese caso. La historia nueva se entiende SOLA, sin haber visto la anterior; la "
+             f"conexión no revela el final del caso anterior ni nada del remitente. Describe la conexión en el campo extra 'conexion'.\n"
+             f"Archivo anterior: {json.dumps(ligacao, ensure_ascii=False)}\n") if ligacao else "")
+         + f"Responde SOLO en JSON con este formato:\n{ESQUEMA_DOSSIE}")
     for t in range(4):
         d = _json(p)
         erro = problemas(d)
@@ -249,8 +255,11 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista, numero=None, caixa=None):
-    d = dossie(rnd, usados); print("dossiê:", d.get("titulo"))
+def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None):
+    d = dossie(rnd, usados, ligacao); print("dossiê:", d.get("titulo"))
+    if ligacao:
+        d["ligacao"] = {"numero": ligacao["numero"], "titulo": ligacao["titulo"], "videos": ligacao.get("videos", []),
+                        "como": d.get("conexion", "")}
     d = revisar(d); d["pista_lore"] = pista; d["numero"] = numero
     if caixa:
         d["caja_numero"], d["sobres_en_caja"] = caixa["caja"], caixa["sobres"]
@@ -268,7 +277,11 @@ def criar(rnd, usados, pista, numero=None, caixa=None):
             if i == len(secs) - 1 and parte == 2:
                 extra = ("Termina mencionando que ya llegó otra caja, que la abrirá en el próximo video, e invita a suscribirse y comentar. "
                          "NUNCA digas 'adiós' ni 'hasta la próxima'; la última frase deja intriga.")
-            if i == len(secs) - 1 and parte == 1:
+            if i == len(secs) - 1 and parte == 1 and d.get("ligacao"):
+                extra = (f"Termina en este cliffhanger: {d.get('gancho_parte1')}. Antes de despedirse, Julián comenta de pasada, sin explicar todo, "
+                         f"que algo de este caso le recordó al archivo número {d['ligacao']['numero']} ({d['ligacao']['titulo'].split(':')[0]}): "
+                         f"{d['ligacao']['como']} ('¿se acuerdan?... no puede ser casualidad'). Luego invita a la Parte 2 y a dejar teorías, sin decir adiós.")
+            elif i == len(secs) - 1 and parte == 1:
                 extra = f"Termina en este cliffhanger: {d.get('gancho_parte1')}. Luego Julián invita a la Parte 2 y a dejar teorías en los comentarios, sin decir adiós."
             s["texto"] = escrever_secao(d, parte, s, i, anterior, extra); anterior = s["texto"]
             print(f"  parte {parte} seção {i + 1}: {len(s['texto'].split())} palavras")

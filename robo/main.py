@@ -226,7 +226,11 @@ def caso_atual():
     if cx["usados"] >= cx["sobres"]:
         cx = {"caja": (cx["caja"] + rnd.randint(2, 9)) if cx["caja"] else 7, "sobres": rnd.randint(3, 7), "usados": 0}
     cx["usados"] += 1; salvar(EST / "caixa.json", cx)
-    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx)
+    fichas = ler(EST / "arquivo_casos.json", [])
+    lig = None
+    if len(fichas) >= 4 and rnd.random() < 0.35 and not (fichas[-1].get("ligado")):   # do 5º caso em diante, ~1 em 3 se liga a um anterior
+        lig = rnd.choice(fichas[:-1] if len(fichas) > 1 else fichas)
+    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx, ligacao=lig)
     import unicodedata
     ap = unicodedata.normalize("NFKD", c["dossie"].get("apellido_caso") or "caso").encode("ascii", "ignore").decode().lower()
     cid = agora().strftime("%Y%m%d") + "-" + ("".join(ch for ch in ap if ch.isalnum())[:20] or "caso")
@@ -326,6 +330,8 @@ def fazer_longo():
     except Exception as e:
         print("AVISO conferência:", e)
     link1 = f"\n▶️ Parte 1: https://youtu.be/{st['1']['video_id']}" if parte == 2 else ""
+    if d.get("ligacao") and d["ligacao"].get("videos"):
+        link1 += f"\n🔗 Relacionado: Archivo Nº {int(d['ligacao']['numero']):03d} · {d['ligacao']['titulo'].split(':')[0]}: https://youtu.be/{d['ligacao']['videos'][0]}"
     desc = (f"{m.get('descricao', '')}{link1}\n\n🗝️ Mi tío Elías Valcárcel guardó cientos de cajas en su ático. Alguien se las mandó durante décadas. "
             f"Ahora siguen llegando... a mi nombre.\n💬 Deja tu teoría en los comentarios.\n🔔 Suscríbete a {lore.ARROBA}\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
@@ -340,6 +346,12 @@ def fazer_longo():
     salvar(EST / "publicados.json", pub)
     if parte == 2:
         c["finalizado"] = True
+        fichas = ler(EST / "arquivo_casos.json", [])   # ficha do caso para futuras ligações entre arquivos
+        fichas.append({"numero": d.get("numero"), "titulo": d.get("titulo"), "epoca": d.get("epoca"), "lugar": d.get("lugar"),
+                       "personajes": [{"nombre": p["nombre"], "rol": p.get("rol"), "destino": p.get("destino")} for p in d["personajes"]],
+                       "pruebas": d.get("caja"), "final": d.get("final"), "imagen_final": d.get("imagen_final"),
+                       "videos": [st["1"]["video_id"], vid], "ligado": bool(d.get("ligacao"))})
+        salvar(EST / "arquivo_casos.json", fichas)
         shutil.rmtree(pasta / "img", ignore_errors=True)   # as cenas do longo já foram usadas; ficam retratos e cenas dos Shorts
     salvar(pasta / "caso.json", c)
     git_salvar(f"valcarcel: {cid} parte {parte} agendada"); print("agendado para", slot)
