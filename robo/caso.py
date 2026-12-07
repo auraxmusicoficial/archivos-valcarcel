@@ -39,7 +39,7 @@ ESQUEMA_DOSSIE = """{
  "apellido_caso": "...",
  "tipo": "...", "epoca": "año exacto", "lugar": "pueblo o ciudad ficticia + país",
  "premisa": "2 frases",
- "caja": "cómo es la caja y qué objetos trae (cartas, fotos, diario...)",
+ "caja": "el SOBRE grueso del archivo: cómo es (papel, etiqueta escrita a mano, lacre) y la lista de pruebas que trae adentro (informe, fotografías, cartas, recortes, diario, objetos pequeños), cada una conectada a la historia",
  "ambientacion": "el lugar con detalle sensorial: cómo se ve, huele y suena; costumbres de la época; por qué ese lugar da miedo",
  "subtramas": ["2 o 3 tramas secundarias que enriquecen la historia (amores, deudas, rencores, secretos de familia) y se conectan al final"],
  "pistas_falsas": ["2 despistes justos que hacen sospechar de otra persona, y cómo se desmontan"],
@@ -125,7 +125,7 @@ def estrutura(d, parte):
 
 def limpar_texto(t):
     """Tira restos de instrução que a IA às vezes repete (ex.: '[modo historia]', 'Sin títulos...')."""
-    t = re.sub(r"\[(?!SFX:)[^\]]*\]", " ", t.strip().strip('"'))
+    t = re.sub(r"\[(?!SFX:)[^\]]*\]", " ", t.strip().strip('"')).replace("*", "").replace("#", "")
     linhas = [l for l in t.splitlines() if not re.match(r"\s*(sin t[ií]tulo|modo (historia|conversa|cierre)|secci[oó]n \d|parte \d|escribe|\(|\*\*)", l, re.I)]
     t = "\n".join(linhas)
     t = re.sub(r"\[SFX:([^\]]+)\]", lambda m: f"[SFX:{m.group(1).strip().lower()}]", t)
@@ -249,17 +249,20 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista, numero=None):
+def criar(rnd, usados, pista, numero=None, caixa=None):
     d = dossie(rnd, usados); print("dossiê:", d.get("titulo"))
     d = revisar(d); d["pista_lore"] = pista; d["numero"] = numero
+    if caixa:
+        d["caja_numero"], d["sobres_en_caja"] = caixa["caja"], caixa["sobres"]
     caso = {"dossie": d, "partes": {}}
     for parte in (1, 2):
         secs = estrutura(d, parte); anterior = ""
         for i, s in enumerate(secs):
             extra = ""
             if i == 0 and parte == 1:
-                extra = (f"Al abrir la caja di claramente que es el ARCHIVO NÚMERO {numero}, {d.get('titulo', '').split(':')[0]}, del año que indica el "
-                         "expediente. Y menciona de pasada este detalle del misterio del tío: " + pista)
+                extra = (f"Julián toma la CAJA número {d.get('caja_numero', 'siete')} (tiene {d.get('sobres_en_caja', 'cinco')} sobres gruesos) y saca "
+                         f"el sobre del ARCHIVO NÚMERO {numero}: lee en voz alta la etiqueta, {d.get('titulo', '')}, y el año; rompe el lacre y va "
+                         "sacando las pruebas una a una (las del expediente). Y menciona de pasada este detalle del misterio del tío: " + pista)
             if i == 0 and parte == 2:
                 extra = f"Recuerda al público que es la segunda parte del archivo número {numero}, {d.get('titulo', '').split(':')[0]}."
             if i == len(secs) - 1 and parte == 2:

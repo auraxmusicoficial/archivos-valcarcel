@@ -222,7 +222,11 @@ def caso_atual():
     rnd = random.Random(agora().strftime("%Y%m%d%H%M"))
     num = ler(EST / "numero.json", {"n": 31})["n"] + rnd.randint(3, 17)   # número da caixa (o ático tem centenas)
     salvar(EST / "numero.json", {"n": num})
-    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num)
+    cx = ler(EST / "caixa.json", {"caja": 0, "sobres": 0, "usados": 0})   # cada caixa tem vários envelopes (um caso cada)
+    if cx["usados"] >= cx["sobres"]:
+        cx = {"caja": (cx["caja"] + rnd.randint(2, 9)) if cx["caja"] else 7, "sobres": rnd.randint(3, 7), "usados": 0}
+    cx["usados"] += 1; salvar(EST / "caixa.json", cx)
+    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx)
     import unicodedata
     ap = unicodedata.normalize("NFKD", c["dossie"].get("apellido_caso") or "caso").encode("ascii", "ignore").decode().lower()
     cid = agora().strftime("%Y%m%d") + "-" + ("".join(ch for ch in ap if ch.isalnum())[:20] or "caso")

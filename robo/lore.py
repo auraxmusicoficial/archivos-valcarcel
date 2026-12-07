@@ -33,11 +33,14 @@ LA FAMILIA VALCÁRCEL (historia oficial, con sombras que nunca se explican del t
   en casi todas las fotos de familia, Elías está al fondo, serio, mirando a la cámara. Julián lo vio una sola vez, de niño, y el tío le dijo:
   "Un día vas a entender". Le dejó la casa en un testamento escrito a mano.
 - EL ÁTICO: detrás de un armario del último piso hay una puerta que nadie de la familia mencionó. Una escalera angosta sube a un ático enorme,
-  un "necrotorio de archivos": cientos de cajas de cartón y madera en estantes hasta el techo, numeradas, unas del siglo XIX y otras recientes;
+  un "necrotorio de archivos": cientos de cajas de cartón y madera en estantes hasta el techo, numeradas, unas del siglo XIX y otras recientes.
+  Cada CAJA guarda varios SOBRES gruesos (entre tres y siete). Cada sobre es un ARCHIVO numerado: un caso completo, con etiqueta escrita a
+  mano, lacre de cera roja y adentro las pruebas (informes, fotografías, cartas, recortes de periódico, diarios, mapas, objetos pequeños).
+  A veces dos sobres de la misma caja están conectados. Hay
   el escritorio del tío con su lámpara y su lupa; un libro de registro con la fecha en que llegó cada caja; notas a lápiz en los márgenes.
 - Las cajas las mandó durante décadas un REMITENTE ANÓNIMO, siempre con el mismo sello de cera rojo oscuro. Elías nunca fue a la policía.
   Después de su muerte, las cajas SIGUEN LLEGANDO, ahora a nombre de Julián.
-- Cada video, Julián abre una caja (un archivo numerado) y cuenta el caso. El gran misterio (quién era realmente Elías, quién es el remitente,
+- Cada caso es UN SOBRE (un archivo numerado) sacado de una caja numerada; Julián lo abre, va sacando las pruebas y cuenta el caso. El gran misterio (quién era realmente Elías, quién es el remitente,
   qué guarda la familia) se revela gota a gota y NUNCA se resuelve del todo.
 - Tono: conversación cercana al inicio y al final; durante el caso, narración atmosférica, intensa, con emoción, pero fluida."""
 
@@ -99,7 +102,8 @@ LUGARES = ["un pueblo de montaña en México", "una hacienda en el norte de Méx
 # LA ESENCIA DEL CANAL — reglas completas que la IA recibe en TODAS las etapas (expediente, guion, imágenes, Shorts).
 ESENCIA = """
 === LA ESENCIA DE "LOS ARCHIVOS VALCÁRCEL" ===
-Qué es: un canal de casos de misterio y terror de FICCIÓN, contados como expedientes reales que llegan en cajas.
+Qué es: un canal de casos de misterio y terror de FICCIÓN, contados como expedientes reales: cajas numeradas llenas de sobres gruesos,
+y cada sobre es un archivo numerado con un caso completo y sus pruebas.
 La sensación que buscamos: "no puedo dejar de escuchar, aunque quiero mirar hacia otro lado". Escalofrío, intriga, ganas de comentar teorías.
 Inspiración de tono: los grandes programas de casos sin resolver y los mejores narradores de radio de terror; NUNCA tono infantil ni de broma.
 La fuerza está en: atmósfera, detalles concretos (olores, sonidos, objetos), personajes humanos creíbles, tensión que crece, un giro que deja helado.

@@ -36,15 +36,16 @@ SECOES = [
      "mandó durante décadas, todos con el mismo sello. Su tío nunca fue a la policía. Y lo peor: las cajas siguen llegando, ahora a su nombre."),
     ("cierre", 4, "interior_silencio", "El primer archivo",
      "Julián decide contarlo todo: abrirá una caja en cada video, caso por caso, y tal vez así entienda quién era su tío. Elige la primera caja: "
-     "{ARQ}. Describe cómo la abre (el sello que se rompe, el olor, lo primero que ve) y corta en suspenso: el caso completo lo contará en el "
+     "{ARQ}. Describe cómo abre la caja, ve los sobres, elige el primero y rompe su lacre (el sello que se rompe, el olor, lo primero que ve) y corta en suspenso: el caso completo lo contará en el "
      "próximo video, que ya viene (Parte 1). Invita a suscribirse y a comentar qué creen que guardaba la familia. NUNCA digas 'adiós'; la última frase deja un escalofrío."),
 ]
 
 
 def criar(primeiro_caso):
     d1 = primeiro_caso["dossie"]
-    arq = (f"el ARCHIVO NÚMERO {d1.get('numero')}, cuyo nombre es \"{d1.get('titulo', '')}\" ({d1.get('epoca')}, {d1.get('lugar')}). "
-           f"Lo que trae la caja (describe SOLO estos objetos, sin inventar otros): {d1.get('caja', '')}. Premisa del caso (no la cuentes, solo "
+    arq = (f"la CAJA número {d1.get('caja_numero', 7)}: adentro hay {d1.get('sobres_en_caja', 5)} sobres gruesos, cada uno con etiqueta y lacre; "
+           f"Julián toma el primero, el ARCHIVO NÚMERO {d1.get('numero')}, cuyo nombre es \"{d1.get('titulo', '')}\" ({d1.get('epoca')}, {d1.get('lugar')}). "
+           f"Lo que trae el sobre (describe SOLO estas pruebas, sin inventar otras): {d1.get('caja', '')}. Premisa del caso (no la cuentes, solo "
            f"insinúa el primer detalle): {d1.get('premisa', '')}. Julián dice en voz alta el número y el nombre completo del archivo")
     d = {"titulo": "Los Archivos Valcárcel: El Ático", "apellido_caso": "Valcárcel", "epoca": "varias épocas, de 1612 a hoy",
          "lugar": "Real de Ánimas, sierra de San Luis Potosí, México", "personajes": lore.FIXOS, "piloto": True,
