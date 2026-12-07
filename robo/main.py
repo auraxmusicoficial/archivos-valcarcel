@@ -223,7 +223,17 @@ def fazer_piloto(c1):
     m = p["partes"]["1"]["meta"]; slot = PILOTO_SLOT
     if slot < agora() + timedelta(hours=2):
         slot = agora() + timedelta(hours=2)
-    desc = (m["descricao"] + "\n\n📂 Todos los archivos, en orden: (lista en el canal)" + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro un archivo.\n\n"
+    pl = ler(EST / "playlists.json", {})
+    if not pl.get("todos"):
+        try:
+            from youtube import playlist
+            pl["todos"] = playlist("Los Archivos Valcárcel · Todos los archivos, en orden",
+                                   "Empieza por el episodio piloto y sigue caso por caso. Historias de FICCIÓN.")
+            salvar(EST / "playlists.json", pl)
+        except Exception as e:
+            print("AVISO playlist:", str(e)[:150])
+    link_pl = f"\n\n📂 Todos los archivos, en orden: https://www.youtube.com/playlist?list={pl['todos']}" if pl.get("todos") else ""
+    desc = (m["descricao"] + link_pl + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro un archivo.\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
     from youtube import enviar, capa as enviar_capa
     vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
