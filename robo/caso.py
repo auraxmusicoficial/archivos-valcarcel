@@ -246,6 +246,8 @@ def storyboard(d, texto, modo, alvo=32, vertical=False, prop="cerca de la mitad"
          "nunca cielo azul, sol, ciudades modernas vistas desde el aire ni cosas modernas si la época es antigua. "
          + ("Encuadre vertical (retrato). " if vertical else "Encuadre horizontal de cine. ") +
          "Nada de sangre, heridas ni cadáveres visibles: la amenaza se muestra con sombras, puertas, objetos, expresiones. "
+         "Nunca pidas texto escrito en la imagen (nombres, letreros, inscripciones, etiquetas legibles). Todo debe pertenecer a la ÉPOCA del "
+         "trecho: nada moderno en escenas antiguas. "
          'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), '
          '"prompt_en": "si img: escena fotográfica en inglés, concreta (lugar, acción, encuadre, luz), sin describir caras", '
          '"busca_en": "si vid: 2-4 palabras en inglés para buscar el video"}. Responde SOLO JSON: {"planos": [...]}')

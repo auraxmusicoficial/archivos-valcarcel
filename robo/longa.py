@@ -10,7 +10,12 @@ W, H, FPS = 1920, 1080, 24
 GAP = 0.9
 PROIBIDO = re.compile(r"christmas|xmas|santa|halloween|pumpkin|costume|toy|cartoon|anime|text|logo|wedding|party|smile|happy|beach|"
                       r"sunny|flower|baby|money|flag|politic|zombie|blood|gore|skull|aerial|drone|skyline|traffic|airplane|contrail|"
-                      r"office|computer|laptop|business|summer|tourism|travel|vacation|fashion|model|sport|fitness|food", re.I)
+                      r"office|computer|laptop|business|summer|tourism|travel|vacation|fashion|model|sport|fitness|food|"
+                      r"ufo|alien|space|planet|galaxy|cosmos|universe|nebula|astronom|starry|milky|satellite|"
+                      r"cell|biology|microscop|virus|bacteri|dna|science|medical|abstract|particle|digital|technolog|futur|neon|"
+                      r"hologram|cgi|render|3d|animation|motion graphic|tent|camping|boat|sail|kayak|lake|guitar|music|dance|"
+                      r"dancer|yoga|woman body|silhouette of woman|model|smartphone|phone|car |cars|highway|road trip|skyscraper|tall building|downtown|urban|"
+                      r"shanghai|tokyo|new york|dubai|singapore|hong kong|las vegas|times square", re.I)
 ESCURO = re.compile(r"night|dark|candle|fog|mist|storm|rain|shadow|lamp|fire|moon|thunder|smoke|ghost|old|abandoned|creepy|horror", re.I)
 
 
@@ -45,21 +50,24 @@ def videos_banco(q, rnd, usados):
     return ok
 
 
-def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho=""):
+SEGUROS = ["candle flame dark", "fog forest night", "rain on window night", "fireplace fire dark", "moon clouds night", "dark old wooden door"]
+
+
+def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho="", epoca=""):
     """Vídeo de banco que COMBINA com o trecho narrado: filtra temas e brilho, e a visão (Groq) escolhe entre os candidatos."""
     import visao
     if not ESCURO.search(q or ""):
         q = f"{q} night"
-    for k, qq in enumerate((q, "dark forest fog", "candle flame dark", "old house night", "rain night window")):
+    for k, qq in enumerate([q] + rnd.sample(SEGUROS, 3)):
         cand = [x for x in videos_banco(qq, rnd, usados)[:9]
                 if escuro_ok((x["videos"].get("medium") or x["videos"].get("large") or {}).get("thumbnail", ""))][:3]
         if not cand:
             continue
         if k == 0 and trecho:
-            b = visao.melhor([(x["videos"].get("medium") or x["videos"].get("large"))["thumbnail"] for x in cand], f"{trecho} (looking for: {q})")
-            if b is None:
-                print("nenhum vídeo combina com:", q); continue
-            ordem = [cand[b]] + [x for i, x in enumerate(cand) if i != b] if b >= 0 else cand
+            b = visao.melhor([(x["videos"].get("medium") or x["videos"].get("large"))["thumbnail"] for x in cand], f"{trecho} (looking for: {q})", epoca)
+            if b is None or b == -1:   # nenhum combina, ou a visão está fora do ar: não arrisca, vai para um clima seguro
+                print("vídeo não confirmado para:", q); continue
+            ordem = [cand[b]]
         else:
             ordem = cand
         for hit in ordem:
@@ -210,7 +218,9 @@ def render(caso, parte, pasta, tmp, rnd=None):
                 if pl.get("tipo") == "img" and img and Path(pasta / img).exists():
                     profundidade.clipe(pasta / img, c, seg, "terror", semente=n, W=W, H=H)
                 else:
-                    clipe_video(pl.get("busca_en") or "dark forest night", seg, c, rnd, usados, trecho=re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""))
+                    ultimo = (i == len(P["secoes"]) - 1 and j == len(planos) - 1)
+                    clipe_video("candle flame dark" if ultimo else (pl.get("busca_en") or "dark forest night"), seg, c, rnd, usados,
+                                trecho="" if ultimo else re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""), epoca=str(d.get("epoca", "")))
                 if dur(c) < seg - 0.1:
                     c2 = c.with_suffix(".pad.mp4")
                     run(["ffmpeg", "-y", "-v", "error", "-i", c, "-vf", f"tpad=stop_mode=clone:stop_duration={seg:.2f}", "-t", f"{seg:.2f}",

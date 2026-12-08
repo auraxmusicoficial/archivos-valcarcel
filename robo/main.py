@@ -170,6 +170,7 @@ def fazer_short(teste=False):
                                       prop="unos siete de cada diez")
         s["tipo"] = tipo; salvar(arq, s)
         sh_est["pendente_tipo"] = tipo; sh_est["pendente_arq"] = str(arq.relative_to(RAIZ)); salvar(EST / "shorts_estado.json", sh_est)
+    s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") else "hoy, dentro de una casona colonial antigua de 1631")
     pers, rts = retratos_todos(c)
     try:
         gerar_imagens(s["planos"], pers, rts, d, pc, f"sh/{arq.stem}_", 720, 1280)

@@ -53,7 +53,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
                 profundidade.clipe(f, c, seg + 0.6, "terror", semente=semente + i, W=W, H=H)
             else:
                 clipe_video(pl.get("busca_en") or "candle dark", seg + 0.6, c, rnd, usados, w=W, h=H,
-                            trecho=re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""))
+                            trecho=re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""), epoca=short.get("epoca", ""))
         except Exception as e:
             print("plano do Short falhou, repito o anterior:", e)
             if not clipes:

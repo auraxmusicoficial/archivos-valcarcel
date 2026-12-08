@@ -13,16 +13,46 @@ def _mini(url):
     return base64.b64encode(b.getvalue()).decode()
 
 
-def melhor(thumbs, descricao):
-    """Devolve o índice da miniatura que mostra o que a descrição pede, ou None se nenhuma serve (ou -1 se a Groq falhou)."""
-    k = os.environ.get("GROQ_KEY")
-    if not k or not thumbs:
+def _gemini(thumbs, pergunta):
+    k = os.environ.get("GEMINI_KEY")
+    if not k:
         return -1
-    conteudo = [{"type": "text", "text": (
-        f"A horror story narrator is saying: \"{descricao[:400]}\"\nWhich of these {len(thumbs)} stock-video frames (index 0..{len(thumbs) - 1}) "
-        "would a film editor put on screen at this exact moment? It must clearly show the same kind of place, object or action, and look dark, "
-        "old or eerie (no modern city, no sunny sky, no happy people, no mountains/landscape unless the narration is about that). "
-        'If none fits well, answer -1. Answer JSON only: {"best": index}')}]
+    partes = [{"text": pergunta}]
+    for t in thumbs:
+        try:
+            partes.append({"inline_data": {"mime_type": "image/jpeg", "data": _mini(t)}})
+        except Exception:
+            partes.append({"text": "[missing image]"})
+    corpo = {"contents": [{"parts": partes}], "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
+    for m in ("gemini-3.5-flash-lite", "gemini-3-flash"):
+        try:
+            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}",
+                                       json.dumps(corpo).encode(), {"Content-Type": "application/json"})
+            txt = json.load(urllib.request.urlopen(r, timeout=120))["candidates"][0]["content"]["parts"][0]["text"]
+            b = int(json.loads(txt).get("best", -1)); time.sleep(4)
+            return b if 0 <= b < len(thumbs) else None
+        except Exception as e:
+            print("visão (Gemini) falhou:", m, str(e)[:100]); time.sleep(5)
+    return -1
+
+
+def melhor(thumbs, descricao, epoca=""):
+    """Devolve o índice da miniatura que mostra o que a descrição pede, ou None se nenhuma serve (ou -1 se a Groq falhou)."""
+    if not thumbs:
+        return -1
+    pergunta = (f"A horror/mystery story narrator is saying: \"{descricao[:400]}\"\n" + (f"The story happens in: {epoca}.\n" if epoca else "") +
+                f"Which of these {len(thumbs)} stock-video frames (index 0..{len(thumbs) - 1}) would a film editor put on screen at this exact moment? "
+                "It must clearly show the same kind of place, object or action, fit the era (nothing modern if the era is old: no modern buildings, "
+                "cars, tents, boats with motors, electric lights in a 1600s scene), and look dark, old or eerie. REJECT: UFOs, space, planets, stars "
+                "fields, cells, abstract or CGI graphics, dancing or silhouetted figures, sunny skies, beaches, tourism, sports, happy people. "
+                'If none fits well, answer -1. Answer JSON only: {"best": index}')
+    b = _gemini(thumbs, pergunta)
+    if b != -1:
+        return b
+    k = os.environ.get("GROQ_KEY")
+    if not k:
+        return -1
+    conteudo = [{"type": "text", "text": pergunta}]
     for t in thumbs:
         try:
             conteudo.append({"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + _mini(t)}})

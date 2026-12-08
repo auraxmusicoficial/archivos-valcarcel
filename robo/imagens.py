@@ -9,7 +9,7 @@ from comum import BRT, EST, ler, salvar
 MODELO = "@cf/black-forest-labs/flux-2-klein-4b"
 ESTILO = ("ultra realistic photograph, 35mm film still from a dark mystery horror movie, low-key moody lighting, deep shadows, muted desaturated "
           "colors, subtle film grain, real skin texture, period accurate details. Era: {epoca}. Place: {lugar}. ")
-NAO = (" No text, no letters, no watermark, no blood, no gore, no wounds, no nudity, not a painting, not a drawing, not 3D render.")
+NAO = (" Absolutely no written text, no letters, no words, no signs, no inscriptions, no watermark, no blood, no gore, no wounds, no nudity, not a painting, not a drawing, not 3D render.")
 
 
 class CotaEsgotada(Exception):
@@ -78,5 +78,10 @@ def cena(plano, pers, retratos, epoca, lugar, saida, w=1280, h=720):
         p = pers[i]
         quem += (f" The person from reference image {k + 1} ({p.get('nombre')}, {p.get('aspecto_en')}, wearing {p.get('ropa_en')}) appears in "
                  f"the scene with exactly the same face.")
-    prompt = ESTILO.format(epoca=epoca, lugar=lugar) + (plano.get("prompt_en") or "an old dark house at night") + "." + quem + NAO
+    cena_txt = plano.get("prompt_en") or "an old dark house at night"
+    if "elias" in ids:   # o tio Elías morreu: só aparece em FOTOGRAFIAS antigas (porta-retratos, álbuns)
+        cena_txt = ("an old framed photograph (black and white or faded color) seen on a wall or in an open photo album, showing: " + cena_txt)
+    if "rodrigo" in ids:   # o patriarca só aparece no retrato a óleo
+        cena_txt = "an antique 17th-century oil painting portrait in a heavy frame hanging in a dark stone staircase, showing: " + cena_txt
+    prompt = ESTILO.format(epoca=epoca, lugar=lugar) + cena_txt + "." + quem + NAO
     return gerar(prompt, saida, w, h, refs=[retratos[i] for i in ids])
