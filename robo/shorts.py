@@ -79,7 +79,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     else:
         fc += "[tr]anull[mu0];"
     # a música abaixa um pouco quando a voz fala e volta nas pausas
-    fc += "[mu0][key]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=500:makeup=1[mu];"
+    fc += f"[key]apad=whole_dur={total:.2f}[keyp];[mu0][keyp]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=500:makeup=1[mu];"
     mix = ["[mu]", "[vz]"]
     for when, tag in evs:
         f = SFX.um(tag, rnd)

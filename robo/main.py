@@ -148,6 +148,12 @@ def fazer_short(teste=False):
     tipo = sh_est.get("pendente_tipo") or escolher_tipo_short(alvo, c, sh_est)
     arq = Path(RAIZ / sh_est["pendente_arq"] if sh_est.get("pendente_arq") else pc / f"short_{tipo}_{alvo.strftime('%Y%m%d')}.json")
     s = ler(arq, None)
+    if s and not s.get("planos"):   # texto pronto mas sem storyboard: refaz só o storyboard
+        s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
+                                       "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
+                                      s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=14, vertical=True,
+                                      prop="unos siete de cada diez")
+        salvar(arq, s)
     if not s:
         if tipo in ("resumo1", "resumo2"):
             par = ler(pc / "shorts_resumo.json", None)

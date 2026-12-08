@@ -239,7 +239,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
         fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.45,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"; k += 1
     else:
         fc += "[tr]anull[mu0];"
-    fc += "[mu0][key]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=600:makeup=1[mu];"
+    fc += f"[key]apad=whole_dur={total:.2f}[keyp];[mu0][keyp]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=600:makeup=1[mu];"
     mix = ["[mu]", "[vz]"]
     for i, s in enumerate(P["secoes"]):   # ambiente da seção, baixinho, em loop
         amb = s.get("ambiente") or "ninguno"

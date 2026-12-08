@@ -190,7 +190,20 @@ def escrever_secao(d, parte, sec, i, anterior, extra=""):
 
 def trechos(texto, alvo=32):
     """Corta o texto em trechos de ~alvo palavras (frases inteiras): cada trecho vira um plano do storyboard."""
-    fr = [f for f in re.split(r"(?<=[.!?…])\s+", texto.strip()) if f.strip()]
+    fr0 = [f for f in re.split(r"(?<=[.!?…])\s+", texto.strip()) if f.strip()]
+    fr = []
+    for f in fr0:   # frase longa demais: corta nas vírgulas/ponto e vírgula para o corte de cena acompanhar a fala
+        if len(re.sub(r"\[[^\]]*\]", "", f).split()) > alvo * 1.4:
+            partes, cur = re.split(r"(?<=[,;:—])\s+", f), ""
+            for pt in partes:
+                if cur and len(re.sub(r"\[[^\]]*\]", "", cur + " " + pt).split()) > alvo:
+                    fr.append(cur); cur = pt
+                else:
+                    cur = (cur + " " + pt).strip()
+            if cur:
+                fr.append(cur)
+        else:
+            fr.append(f)
     out, atual = [], ""
     for f in fr:
         if atual and len(re.sub(r"\[[^\]]*\]", "", atual + " " + f).split()) > alvo:

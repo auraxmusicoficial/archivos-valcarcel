@@ -39,7 +39,7 @@ def gerar(saida, segundos, curva, golpes=(), semente=0):
         # notas graves de "piano" espaçadas (tensão), mais frequentes quando a cena aperta
         per = 6.0 - 3.0 * x
         fase_n = (t % per) / per
-        nota = base * (8.0 if int(t // per) % 3 else 7.55)
+        nota = base * np.where((t // per).astype(int) % 3 == 0, 7.55, 8.0)
         s += 0.22 * np.exp(-fase_n * per * 1.6) * np.sin(2 * np.pi * nota * t) * (0.5 + 0.5 * x)
         out[c0:c0 + len(t)] = s
     # ruído escuro de fundo

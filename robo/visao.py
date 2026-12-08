@@ -36,12 +36,12 @@ def melhor(thumbs, descricao):
                                        {"Authorization": "Bearer " + k, "Content-Type": "application/json", "User-Agent": "robo-valcarcel"})
             txt = json.load(urllib.request.urlopen(r, timeout=120))["choices"][0]["message"]["content"]
             b = int(json.loads(txt).get("best", -1))
-            time.sleep(6)
+            time.sleep(12)   # limite da Groq: 8.000 tokens por minuto
             return b if 0 <= b < len(thumbs) else None
         except urllib.error.HTTPError as e:
             print("visão (Groq) falhou:", e.code)
             if e.code == 429:
-                time.sleep(40); continue
+                time.sleep(20); continue
             break
         except Exception as e:
             print("visão (Groq) falhou:", str(e)[:120]); break
