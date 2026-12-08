@@ -7,6 +7,13 @@ from comum import run
 
 VOZ = "Charon"
 MODELOS = ["gemini-2.5-flash-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-lite-tts"]   # se o Google aposentar um, tenta o próximo (mesma voz Charon)
+ESTILOS_EN = {
+    "conversa": "Say this in neutral Latin American Spanish, at a normal conversational pace, warm and close, like a friendly storyteller talking to friends, never whispering",
+    "historia": "Say this in neutral Latin American Spanish like a great radio storyteller telling a mystery: fluid and clear, never whispering or dragging, the voice tightens with emotion in the scary moments and in the dialogues",
+    "cierre": "Say this in neutral Latin American Spanish: first with the tension of the story's ending, then warm and conversational with the audience, normal pace, never whispering",
+}
+VAZOU = re.compile(r"lee en espa|lea en espa|espa[ñn]ol latino|ritmo normal|sin susurrar|narrador de radio|tono de conversaci|"
+                   r"say this|latin american|storyteller|never whisper|voz se tensa", re.I)
 ESTILOS = {
     "conversa": ("Lee en español latino neutro, a ritmo NORMAL de conversación, sin susurrar, sin voz jadeante, sin pausas largas: "
                  "cálido y cercano, como un youtuber que habla con amigos, con algo de humor y curiosidad"),
@@ -21,11 +28,29 @@ def limpar(t):
     return re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", t)).strip()
 
 
+def vazou(wav):
+    """Transcreve a fala (Groq Whisper) e confere se a IA de voz leu as instruções junto com o texto."""
+    k = os.environ.get("GROQ_KEY")
+    if not k:
+        return False
+    try:
+        import subprocess
+        mp3 = str(wav) + ".chk.mp3"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-b:a", "32k", mp3], check=True)
+        out = subprocess.run(["curl", "-sS", "--max-time", "120", "https://api.groq.com/openai/v1/audio/transcriptions",
+                              "-H", f"Authorization: Bearer {k}", "-F", "model=whisper-large-v3-turbo", "-F", f"file=@{mp3}",
+                              "-F", "language=es"], capture_output=True, text=True).stdout
+        os.remove(mp3)
+        return bool(VAZOU.search(json.loads(out).get("text", "")))
+    except Exception as e:
+        print("conferência da voz falhou (segue):", str(e)[:80]); return False
+
+
 def _gemini(texto, modo, saida_wav):
     k = os.environ.get("GEMINI_KEY")
     if not k:
         raise RuntimeError("sem GEMINI_KEY")
-    corpo = {"contents": [{"parts": [{"text": ESTILOS.get(modo, ESTILOS["historia"]) + ":\n\n" + texto}]}],
+    corpo = {"contents": [{"parts": [{"text": ESTILOS_EN.get(modo, ESTILOS_EN["historia"]) + ":\n" + texto}]}],
              "generationConfig": {"responseModalities": ["AUDIO"],
                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}}
     ultimo = ""
@@ -45,6 +70,8 @@ def _gemini(texto, modo, saida_wav):
                     if seg < esperado * 0.55 or seg > esperado * 1.9:
                         ultimo = f"duração estranha {seg:.0f}s (esperado ~{esperado:.0f}s)"; time.sleep(5); continue
                     w = wave.open(str(saida_wav), "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm); w.close()
+                    if vazou(saida_wav):
+                        ultimo = "a voz leu a instrução em voz alta"; print("AVISO:", ultimo, "- gerando de novo"); time.sleep(4); continue
                     return saida_wav
                 ultimo = "sem áudio: " + str(r)[:150]; time.sleep(8)
             except urllib.error.HTTPError as e:
