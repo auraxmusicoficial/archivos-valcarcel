@@ -47,7 +47,11 @@ ESQUEMA_DOSSIE = """{
  "personajes": [ {"id": "p1", "nombre": "Nombre Apellido", "edad": 40, "rol": "víctima/sospechoso/testigo/culpable/...",
                   "funcion_en_trama": "por qué existe", "historia_personal": "pasado, deseos, miedos, cómo habla (3 frases)", "secreto": "...", "destino": "qué le pasa al final",
                   "aspecto_en": "DESCRIPCIÓN FÍSICA EN INGLÉS para generar su retrato siempre igual: gender, exact age, ethnicity, face shape, eyes, hair style and color, facial hair, marks, build",
-                  "ropa_en": "ropa de época en inglés, siempre la misma"} ],
+                  "ropa_en": "ropa DETALLADA de la época y el lugar EXACTOS, en inglés, mencionando el año (cortes, telas, calzado, sombrero, accesorios), siempre la misma; nada moderno"} ],
+ "guia_epoca_en": {"permitido": "en inglés: lo que SÍ existía en esa época y lugar (ropa, telas, construcciones, calles, transporte, iluminación, comunicación, objetos cotidianos)",
+                   "prohibido": "en inglés: lo que NO existía y no puede aparecer (ej.: jeans, zippers, sneakers, plastic, modern cars, electric lights, asphalt, modern buildings...)"},
+ "escenarios": [ {"id": "e1", "nombre": "...", "descripcion_en": "descripción visual FIJA en inglés del lugar: arquitectura, materiales, muebles, colores, iluminación de la época"} ],
+ "objetos": [ {"id": "o1", "nombre": "...", "descripcion_en": "descripción visual FIJA en inglés del objeto clave (forma, material, color, estado)"} ],
  "linea_tiempo": ["evento 1", "..."],
  "pistas": [ {"pista": "...", "parte": 1, "se_paga_en": "cómo y cuándo se explica"} ],
  "verdad": "qué pasó realmente (completo)",
@@ -92,6 +96,29 @@ def dossie(rnd, usados, ligacao=None):
             break
         print("dossiê rejeitado:", erro); p += f"\nATENCIÓN: el intento anterior fue rechazado ({erro}). Corrígelo."
     d["tipo"] = d.get("tipo") or tipo
+    return d
+
+
+def ambientacao(d):
+    """Garante guia da época, cenários e objetos fixos (para dossiês antigos que não têm)."""
+    if d.get("guia_epoca_en") and d.get("escenarios"):
+        return d
+    p = (f"Expediente:\n{json.dumps(d, ensure_ascii=False)}\n\nCrea para este caso, en inglés: 'guia_epoca_en' {{'permitido': lo que existía en "
+         "esa época y lugar (ropa, telas, construcciones, calles, transporte, iluminación, comunicación, objetos), 'prohibido': lo que NO existía "
+         "(ej. jeans, zippers, plastic, modern cars...)}, 'escenarios': 4 a 7 lugares de la historia [{'id':'e1','nombre':'...','descripcion_en': "
+         "descripción visual fija: arquitectura, materiales, muebles, colores, luz}], 'objetos': 3 a 6 objetos clave [{'id':'o1','nombre':'...',"
+         "'descripcion_en':'...'}], y 'ropa_en' revisada para cada personaje {'p1': 'ropa detallada de la época exacta, nada moderno'}. "
+         'Responde SOLO JSON: {"guia_epoca_en": {}, "escenarios": [], "objetos": [], "ropa_en": {}}')
+    try:
+        m = _json(p, max_tokens=4000)
+        for k in ("guia_epoca_en", "escenarios", "objetos"):
+            if m.get(k):
+                d[k] = m[k]
+        for p_ in d.get("personajes", []):
+            if (m.get("ropa_en") or {}).get(p_["id"]):
+                p_["ropa_en"] = m["ropa_en"][p_["id"]]
+    except Exception as e:
+        print("ambientação falhou:", e)
     return d
 
 
@@ -231,7 +258,10 @@ def storyboard(d, texto, modo, alvo=32, vertical=False, prop="cerca de la mitad"
     else:
         guia = "Es la historia: los personajes aparecen solo en escenas de su época; fotos u objetos sin personas llevan personajes vacío. "
     p = (f"Época y lugar: {d.get('epoca')}, {d.get('lugar')}. Ambientación: {d.get('ambientacion', '')}\nPersonajes: {pers}\n\n"
-         + (d.get("guia_visual", "") + "\n" if d.get("guia_visual") else "") +
+         + (d.get("guia_visual", "") + "\n" if d.get("guia_visual") else "")
+         + (("ESCENARIOS FIJOS del caso (cada plano 'img' que ocurre en uno de ellos lleva su id en 'escenario'): "
+             + "; ".join(f"{e['id']} = {e.get('nombre')}" for e in d.get("escenarios", [])) + "\nOBJETOS FIJOS (lleva sus ids en 'objetos' si aparecen): "
+             + "; ".join(f"{o['id']} = {o.get('nombre')}" for o in d.get("objetos", [])) + "\n") if d.get("escenarios") else "") +
          f"Esta es la narración dividida en {len(tr)} trechos numerados:\n{lista}\n\n"
          f"Crea el STORYBOARD: exactamente {len(tr)} planos, uno por trecho, en el mismo orden. Cada plano ilustra EXACTAMENTE lo que se narra "
          "en su trecho (la acción, el objeto, el lugar o la emoción de ese momento), como en una película. " + guia +
@@ -248,7 +278,9 @@ def storyboard(d, texto, modo, alvo=32, vertical=False, prop="cerca de la mitad"
          "Nada de sangre, heridas ni cadáveres visibles: la amenaza se muestra con sombras, puertas, objetos, expresiones. "
          "Nunca pidas texto escrito en la imagen (nombres, letreros, inscripciones, etiquetas legibles). Todo debe pertenecer a la ÉPOCA del "
          "trecho: nada moderno en escenas antiguas. "
-         'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), '
+         "Los personajes SIEMPRE en acción dentro de la escena (caminando, mirando algo, escribiendo, escondiendo algo, de perfil, de espaldas, "
+         "en plano detalle de manos), con ángulos variados; NUNCA posando de frente a la cámara como foto de estudio. "
+         'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), "escenario": "e1", "objetos": ["o1"], '
          '"prompt_en": "si img: escena fotográfica en inglés, concreta (lugar, acción, encuadre, luz), sin describir caras", '
          '"busca_en": "si vid: 2-4 palabras en inglés para buscar el video"}. Responde SOLO JSON: {"planos": [...]}')
     try:
@@ -295,7 +327,7 @@ def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None):
     if ligacao:
         d["ligacao"] = {"numero": ligacao["numero"], "titulo": ligacao["titulo"], "videos": ligacao.get("videos", []),
                         "como": d.get("conexion", "")}
-    d = revisar(d); d["pista_lore"] = pista; d["numero"] = numero
+    d = ambientacao(revisar(d)); d["pista_lore"] = pista; d["numero"] = numero
     if caixa:
         d["caja_numero"], d["sobres_en_caja"] = caixa["caja"], caixa["sobres"]
     caso = {"dossie": d, "partes": {}}

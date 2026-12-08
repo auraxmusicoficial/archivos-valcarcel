@@ -171,4 +171,9 @@ La fuerza está en: atmósfera, detalles concretos (olores, sonidos, objetos), p
 - Sin sangre, sin heridas, sin cadáveres visibles, sin desnudos, sin texto escrito en la imagen.
 - La amenaza se muestra con sombras, puertas entreabiertas, objetos, miradas, siluetas lejanas.
 - Julián nunca muestra el rostro (solo manos o de espaldas). Los personajes del caso siempre con el mismo rostro.
+- ÉPOCA EXACTA en todo: ropa, telas, peinados, casas, calles, transporte, iluminación, objetos y tecnología de ese año y ese lugar.
+  Nada que no existía (jeans, cierres, zapatillas, plástico, autos modernos, luz eléctrica donde no había, edificios modernos).
+- CONSISTENCIA como en una película: cada caso tiene ESCENARIOS fijos (la iglesia, la casa, la mina...) y OBJETOS clave fijos (el sobre,
+  el reloj, la campana...) que se ven siempre iguales en todas las escenas y en las dos partes, igual que los personajes y su ropa.
+- Los personajes actúan dentro de la escena (de perfil, de espaldas, en movimiento, detalle de manos); nunca posan de frente como en un estudio.
 """

@@ -29,7 +29,7 @@
     "secreto": "Robó los títulos de propiedad de la mina Monteverde y los escondió en la cripta para venderlos en secreto.",
     "destino": "Desaparece. Su cuerpo nunca se encuentra, solo su reloj de bolsillo se halla en el pozo de la campana, parado a las 3:33 AM.",
     "aspecto_en": "Male, 45 years old, Latino-Peruvian, gaunt face, deep-set dark eyes with a calculating glint, black hair slicked back with visible greys at the temples, thin mustache, prominent nose, average build but hunched slightly from years of standing in the pulpit.",
-    "ropa_en": "Black clerical cassock with a white collar, dark brown wool overcoat, black leather shoes polished to a shine, gold pocket watch chain visible against the white shirt."
+    "ropa_en": "Black clerical cassock with a high, stiff white collar, a dark brown wool overcoat trimmed with brass buttons, polished black leather shoes, and a gold pocket watch on a leather chain visible under the cassock's left breast."
    },
    {
     "id": "p2",
@@ -41,7 +41,7 @@
     "secreto": "Vio al Padre Monteverde ingresando en la cripta por la puerta trasera esa noche, pero pensó que era su propia sombra o un truco de la luz.",
     "destino": "Sobrevive, pero queda ciego en un ojo debido a una explosión accidental en su estudio mientras intentaba revelar la última foto del capellán. Se convierte en el narrador no oficial de los sucesos posteriores.",
     "aspecto_en": "Male, 52 years old, Latino-Peruvian, round face, pale complexion, tired eyes behind thick-rimmed glasses, receding hairline with dark curly hair on the sides, clean-shaven but with a five o'clock shadow, sturdy build, hands always stained with chemical stains from developing film.",
-    "ropa_en": "Grey tweed suit, waistcoat with a pocket square, white shirt with a loose tie, brown leather satchel over the shoulder, worn leather shoes with a scuff on the left toe."
+    "ropa_en": "Grey tweed three‑piece suit with a double‑breasted waistcoat, a crisp white shirt, a loosely tied dark tie, a brown leather satchel slung over the shoulder, and worn leather shoes with a scuffed toe. Thick‑rimmed spectacles rest on his nose."
    },
    {
     "id": "p3",
@@ -53,7 +53,7 @@
     "secreto": "Sabe que el padre de su hijo actual no era su difunto esposo, sino el Padre Monteverde, quien le prometió un futuro si ella ayudaba a esconder los títulos de la mina.",
     "destino": "Después de la desaparición, pierde la casa por la deuda, pero su hijo se convierte en el nuevo párroco, siguiendo los pasos de su padre biológico. Ellos dos viven en una cabaña al borde de la ciudad, alejados de la política local.",
     "aspecto_en": "Female, 60 years old, Latino-Peruvian, angular face, sharp features, deep wrinkles around the mouth, dark hair tied in a severe bun with visible streaks of white, intense brown eyes that seem to look through people, thin and frail build, always standing with a straight spine.",
-    "ropa_en": "Black high-necked dress with long sleeves, white lace glove, simple silver cross necklace, black flat shoes, a dark shawl draped over her shoulders."
+    "ropa_en": "Black high‑necked mourning dress of heavy wool, long sleeves with lace cuffs, a white lace glove on the left hand, a simple silver crucifix necklace, black flat shoes, and a dark shawl draped over her shoulders."
    },
    {
     "id": "p4",
@@ -65,7 +65,7 @@
     "secreto": "Intentó comprar los títulos de la mina al padre, pero este le exigió un precio demasiado alto y amenazó con revelarlo. Peralta estaba dispuesto a eliminarlo, pero no actuó solo.",
     "destino": "Descubre la verdad sobre el sacristán. Intenta delatarlo para ganar crédito, pero el sacristán ya ha huido con la evidencia. Peralta queda arruinado por las deudas que no pudieron pagar y muere de un infarto poco después, solo en su despacho.",
     "aspecto_en": "Male, 55 years old, Latino-Peruvian, broad face, ruddy complexion, small piercing eyes, balding head with a ring of thin hair, thick mustache, heavy build, always looks stressed with sweat on his forehead, short fingers that fidget with a fountain pen.",
-    "ropa_en": "Dark brown three-piece suit, gold watch chain across the vest, white pocket square with a monogram, high-top leather boots, cufflinks with a subtle shine."
+    "ropa_en": "Dark brown three‑piece suit made of fine wool, a crisp white shirt with a monogrammed pocket square, a gold watch chain across the vest, high‑top leather boots, and a silk tie with a subtle pinstripe pattern."
    },
    {
     "id": "p5",
@@ -77,7 +77,7 @@
     "secreto": "Él no siguió las órdenes del Padre, sino que lo manipuló. Mateo descubrió los títulos de la mina y los usó para chantajear al Padre, forzándolo a esconderlos en la cripta. Luego, pateó la puerta de la cripta para hacer correr el rumor de que el Padre cayó, y se llevó los títulos.",
     "destino": "Desaparece con los títulos de la mina. Se rumorea que huyó al extranjero, pero la última foto del fotógrafo lo muestra subiendo al campanario, mirando hacia abajo, con una sonrisa que no le conocían. Su paradero exacto nunca se confirmó.",
     "aspecto_en": "Male, 30 years old, Latino-Peruvian, pale and gaunt face, hollow cheeks, wide innocent-looking eyes that hide a cold calculation, short brown hair kept neat, clean-shaven, slight build, hands long and dexterous, fingers always holding a set of keys.",
-    "ropa_en": "Plain white shirt with a black vest, dark pants tucked into black socks, worn leather shoes, a long set of iron keys hanging from his belt, a small black cross on a chain under the shirt."
+    "ropa_en": "Plain white linen shirt with a black vest, dark wool trousers tucked into black socks, sturdy leather shoes, a long iron key ring hanging from a leather belt, and a small black iron cross pendant under the shirt."
    }
   ],
   "linea_tiempo": [
@@ -120,7 +120,78 @@
   "pista_lore": "Dentro de la caja, una nota a lápiz del tío Elías en el margen: 'Este también lo vi antes de que pasara.'",
   "numero": 38,
   "caja_numero": 7,
-  "sobres_en_caja": 5
+  "sobres_en_caja": 5,
+  "guia_epoca_en": {
+   "permitido": [
+    "Men's and women's clothing typical of the 1920s in a Peruvian colonial town: wool or linen suits, frock coats, high-collared shirts, waistcoats, cravats, fedoras, flat caps, long skirts, modest dresses, lace collars, leather boots, brogues, and simple leather shoes.",
+    "Fabrics such as wool, cotton, linen, silk for formal wear, and burlap or jute for sacks and industrial use.",
+    "Stone and adobe construction for houses and the church, tiled roofs, wooden doors with iron hinges, wrought‑iron lanterns, oil lamps, and candle chandeliers for interior lighting.",
+    "Cobblestone streets, narrow alleys, wooden sidewalks, and wooden carriage‑way ramps.",
+    "Transportation: horse‑drawn carriages, mule‑carts, and early gasoline automobiles (rare, noisy, and limited to wealthier residents).",
+    "Communication: handwritten letters, telegrams via the local post office, and a small community newspaper printed on press‑rolled paper.",
+    "Objects: pocket watches with leather straps, brass and bronze church bells, wooden crates, paper‑manila envelopes sealed with red wax, sepia‑tone photographic plates, glass lenses for cameras, and iron keys on leather belts.",
+    "Public utilities: communal water wells, coal‑fired stoves, and rudimentary electrical lighting limited to the town hall and a few affluent homes."
+   ],
+   "prohibido": [
+    "Denim jeans, zippered clothing, synthetic fabrics (polyester, nylon), plastic objects, modern automobiles with internal combustion engines in common use, radios, televisions, and any electronic devices.",
+    "Modern medical equipment, firearms with polymer parts, contemporary firearms ammunition, and any form of modern weaponry.",
+    "Electric streetlights, neon signs, elevators, and any form of modern refrigeration or air‑conditioning."
+   ]
+  },
+  "escenarios": [
+   {
+    "id": "e1",
+    "nombre": "San Miguel de la Cuesta Church",
+    "descripcion_en": "A massive colonial façade of whitewashed stone and rough quarry blocks, topped by a tall, slightly leaning bell tower. Inside, the nave is lit by oil lamps hanging from wrought‑iron brackets, casting amber shadows on wooden pews. The altar is carved from dark wood, draped with crimson velvet. A narrow sacristy lies to the side, lined with iron‑key racks, brass candlesticks, and a heavy oak door that creaks when opened."
+   },
+   {
+    "id": "e2",
+    "nombre": "The Crypt beneath the Church",
+    "descripcion_en": "A damp, vaulted stone chamber accessed through a heavy iron door in the sacristy. The floor is uneven, littered with broken pottery shards and old mining tools. Shelves of wooden crates hold dust‑covered documents. A faint metallic scent lingers, and a single brass lantern on a stone pedestal provides a weak, flickering glow."
+   },
+   {
+    "id": "e3",
+    "nombre": "Rosaura Quesada's Mansion",
+    "descripcion_en": "A two‑story adobe house with a red‑tiled roof, surrounded by a high stone wall. Inside, high‑ceilinged rooms feature carved wooden mantels, heavy mahogany tables, and thick wool curtains. The study contains a large oak desk, a brass lamp, and stacks of ledgers tied with twine."
+   },
+   {
+    "id": "e4",
+    "nombre": "Isaías' Photography Studio",
+    "descripcion_en": "A cramped back‑alley shop with plaster walls, a wooden floor, and a large glass window covered by a dark curtain. A wooden table holds a vintage box camera, glass plates, silver nitrate trays, and a brass developing tank. A single oil lamp hangs above the workbench, casting a soft, steady light."
+   },
+   {
+    "id": "e5",
+    "nombre": "The Mine Entrance and Abandoned Shaft",
+    "descripcion_en": "A rugged stone mouth cut into the hillside, reinforced with timber beams. The path to the shaft is littered with broken pickaxes and rusted carts. Inside, the tunnel is narrow, the air thick with the smell of sulphur and damp earth, illuminated only by the occasional torch."
+   }
+  ],
+  "objetos": [
+   {
+    "id": "o1",
+    "nombre": "Red Wax Sealed Envelope",
+    "descripcion_en": "A thick manila envelope sealed with a dark red wax stamp bearing an unknown sigil. Inside are handwritten letters, a small brass key, and a fragment of a mining title."
+   },
+   {
+    "id": "o2",
+    "nombre": "Broken Bronze Bell",
+    "descripcion_en": "A small, cracked bronze bell from the church's tower, its mouth split in two. When shaken, it produces a muted, muffled tone that sounds as if filled with cotton."
+   },
+   {
+    "id": "o3",
+    "nombre": "Jute Sack with Sulphur Odor",
+    "descripcion_en": "A coarse brown sack of jute, stained with dark spots and emitting a faint sulphur smell, used to transport ore samples from the mines."
+   },
+   {
+    "id": "o4",
+    "nombre": "Pocket Watch Stopped at 3:33 AM",
+    "descripcion_en": "An ornate gold pocket watch with a leather strap, its hands frozen at three thirty‑three. The watch is found half‑buried in the bell well, its glass cracked."
+   },
+   {
+    "id": "o5",
+    "nombre": "Sepia Photographic Plate",
+    "descripcion_en": "A glass photographic plate captured by Isaías, showing a blurred figure on the bell tower with a rectangular object clutched in its hand."
+   }
+  ]
  },
  "partes": {
   "1": {
@@ -139,7 +210,8 @@
        "personajes": [],
        "prompt_en": "dusty attic interior, wooden shelves filled with stacked cardboard boxes, dim warm lamp light, hands of a man in dark sweater reaching for a box, wide shot",
        "trecho": "¡Buenas tardes, amigos de la noche! En el ático de la casona, entre estantes que guardan cientos de cajas, hojeo una de madera envejecida.",
-       "_arquivo": "img/p1_0_0.jpg"
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 1,
@@ -147,7 +219,8 @@
        "personajes": [],
        "prompt_en": "close-up of a weathered cardboard box labeled \"7\", hands opening the lid, faint creak, soft amber light, focus on texture of the box",
        "trecho": "La CAJA número 7, cartón endurecido por los años, se abre con un leve [SFX:puerta_cruje] que parece un susurro de historia. Dentro, cinco sobres gruesos de papel manila.",
-       "_arquivo": "img/p1_0_1.jpg"
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 2,
@@ -155,7 +228,11 @@
        "personajes": [],
        "prompt_en": "five thick manila envelopes lying on a wooden table, each sealed with a deep red wax seal, one envelope highlighted with a faded handwritten label, overhead lamp casting gentle shadows",
        "trecho": "Cada uno lleva una etiqueta escrita a mano y un lacre rojo que, con cuidado, rompo. El primero, el que será nuestro protagonista, lleva escrito: Archivo número 38.",
-       "_arquivo": "img/p1_0_2.jpg"
+       "_arquivo": "img/p1_0_2.jpg",
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ]
       },
       {
        "n": 3,
@@ -163,7 +240,10 @@
        "personajes": [],
        "prompt_en": "hand breaking a red wax seal on an envelope marked \"Archivo número 38\", close-up, lamp flame flickering, dust motes in the air",
        "trecho": "El Caso Monteverde: El eco del campanario. 1924. Saco el sobre y, con la luz de la lámpara del tío Elías, destrozo el lacre.",
-       "_arquivo": "img/p1_0_3.jpg"
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ]
       },
       {
        "n": 4,
@@ -171,7 +251,9 @@
        "personajes": [],
        "prompt_en": "open envelope revealing a charred-edged diary, pages slightly curled, faint smell of old ink and damp wood suggested by visual steam effect, lamp light illuminating the pages",
        "trecho": "En su interior: un diario de bordes quemados, su olor a tinta vieja y un leve aroma a [SFX:agua_gotea] que se mezcla con la humedad del ático.",
-       "_arquivo": "img/p1_0_4.jpg"
+       "_arquivo": "img/p1_0_4.jpg",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 5,
@@ -179,7 +261,10 @@
        "personajes": [],
        "prompt_en": "sepia photograph of a priest, face blurred by fog, placed on a wooden table, soft focus, background of attic shadows",
        "trecho": "Una foto sepia del capellán, su rostro borroso, como si la niebla de San Miguel la hubiera tomado de la vista.",
-       "_arquivo": "img/p1_0_5.jpg"
+       "escenario": null,
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 6,
@@ -187,7 +272,8 @@
        "personajes": [],
        "prompt_en": "three handwritten debt letters stacked, ink still wet, parchment texture visible, faint candlelight highlighting the script",
        "trecho": "Tres cartas de deuda, todas firmadas con la misma caligrafía, la tinta aún húmeda.",
-       "_arquivo": "img/p1_0_6.jpg"
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 7,
@@ -195,7 +281,12 @@
        "personajes": [],
        "prompt_en": "tattered piece of jute fabric, slight sulfuric glint, placed beside a small brass bell, dim attic lighting",
        "trecho": "Un trozo de tela de yute, olor a azufre que me recuerda a los pozos de la mina.",
-       "_arquivo": "img/p1_0_7.jpg"
+       "_arquivo": "img/p1_0_7.jpg",
+       "escenario": null,
+       "objetos": [
+        "o2",
+        "o3"
+       ]
       },
       {
        "n": 8,
@@ -203,7 +294,11 @@
        "personajes": [],
        "prompt_en": "small cracked bronze bell, hand gently shaking it, muted sound implied, dust particles swirling around the bell",
        "trecho": "Y, por último, una pequeña campana de bronce, agrietada, que al sacudirla suena apagada, como si un viento de otro mundo la hubiera tocado.",
-       "_arquivo": "img/p1_0_8.jpg"
+       "_arquivo": "img/p1_0_8.jpg",
+       "escenario": null,
+       "objetos": [
+        "o2"
+       ]
       },
       {
        "n": 9,
@@ -211,7 +306,8 @@
        "personajes": [],
        "prompt_en": "pencil note scribbled on the margin of a box, \"Este también lo vi antes de que pasara\", handwritten in shaky script, lamp light casting a narrow beam",
        "trecho": "En el margen de la caja, una nota a lápiz del tío Elías: Este también lo vi antes de que pasara.",
-       "_arquivo": "img/p1_0_9.jpg"
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 10,
@@ -277,7 +373,9 @@
        "personajes": [],
        "prompt_en": "wide shot of a stone church facade on a steep slope, dim twilight, clouds looming, ancient adobe and quarry stone, atmospheric",
        "trecho": "[SFX:susurros]\n\nEn el centro de todo, como un ojo de piedra que nunca parpadea, se levanta la iglesia principal.",
-       "_arquivo": "img/p1_1_5.jpg"
+       "_arquivo": "img/p1_1_5.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 6,
@@ -287,7 +385,10 @@
        ],
        "prompt_en": "Father Alejandro Monteverde standing at the pulpit, sharp facial features, black slicked hair, dark eyes, holding a gold pocket watch chain, cold expression, interior of dimly lit church, horizontal cinematic frame",
        "trecho": "Allí, el Padre Alejandro Monteverde dominaba el púlpito con una gélidez que asustaba más que el clima. No era un hombre que inspirara paz, precisamente.",
-       "_arquivo": "img/p1_1_6.jpg"
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 7,
@@ -297,7 +398,10 @@
        ],
        "prompt_en": "Close-up of Father Monteverde's hands gripping a gold chain, long pale fingers, candlelight flickering, background of wooden pews, somber mood",
        "trecho": "Tenía el rostro afilado, el cabello negro rígidamente engominado y unos ojos oscuros que, en lugar de buscar almas, parecían estar calculando el valor de las joyas que llevaban las señoras en primera fila.",
-       "_arquivo": "img/p1_1_7.jpg"
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 8,
@@ -314,7 +418,11 @@
        ],
        "prompt_en": "Father Monteverde speaking, mouth slightly open, dry voice implied, stone walls, shadows, his gold pocket watch visible on chest, cinematic angle",
        "trecho": "“La fe es orden”, solía decir con voz seca, mientras sus dedos largos y pálidos rozaban la cadena de oro de su reloj de bolsillo.",
-       "_arquivo": "img/p1_1_9.jpg"
+       "_arquivo": "img/p1_1_9.jpg",
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 10,
@@ -331,7 +439,10 @@
        ],
        "prompt_en": "Don Isaías Fuentes adjusting a large wooden bellows camera, stained hands, sepia tones, town square cobblestones, early morning light diffused by fog",
        "trecho": "Era un hombre de gestos lentos, con las manos perpetuamente manchadas por los químicos del revelado. Vio salir al cura de la parroquia, pero no hubo saludo.",
-       "_arquivo": "img/p1_1_11.jpg"
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 12,
@@ -342,7 +453,9 @@
        ],
        "prompt_en": "Father Monteverde passing by Isaías without greeting, both in profile, Monteverde looking ahead, Isaías watching, stone pavement, muted colors",
        "trecho": "El Padre Monteverde pasó a su lado ignorándolo por completo, con la mirada fija en un horizonte gris que amenazaba tormenta, mientras el sol arrancaba un destello casi violento a su reloj de cadena.",
-       "_arquivo": "img/p1_1_12.jpg"
+       "_arquivo": "img/p1_1_12.jpg",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 13,
@@ -364,7 +477,9 @@
        "personajes": [],
        "prompt_en": "Church exterior glowing with golden light, contrasted with surrounding dilapidated mining houses, nightfall, mist swirling at base of building",
        "trecho": "Pero, curiosamente, mientras el pueblo se hundía, la iglesia lucía cada vez más rica e imponente. [SFX:madera_cruje]\n\nEl Padre cruzó el umbral hacia la penumbra del templo.",
-       "_arquivo": "img/p1_1_15.jpg"
+       "_arquivo": "img/p1_1_15.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 16,
@@ -374,7 +489,8 @@
        ],
        "prompt_en": "Father Monteverde's boots stepping on stone gravestones, echoing hollow sound, low-angle shot, foggy ambience",
        "trecho": "Sus botas resonaron con un eco hueco sobre las lápidas del suelo, un ritmo constante que parecía el latido de la propia montaña.",
-       "_arquivo": "img/p1_1_16.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 17,
@@ -384,7 +500,8 @@
        ],
        "prompt_en": "Father Monteverde standing before altar, eyes fixed on ceiling beams, ambitious posture, dim candlelight casting long shadows",
        "trecho": "[SFX:pasos] Se detuvo un momento ante el altar, observando las vigas del techo con una ambición que no cabía bajo su sotana negra. Luego, caminó hacia la sacristía.",
-       "_arquivo": "img/p1_1_17.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 18,
@@ -394,7 +511,9 @@
        ],
        "prompt_en": "Father Monteverde closing the sacristy door with a decisive slam, hand on heavy wooden door, dust particles in air, tight frame",
        "trecho": "No hubo bendiciones para los pocos fieles que aún rezaban en los bancos. Entró en la habitación y, sin mirar atrás, cerró la puerta con un golpe seco y definitivo.",
-       "_arquivo": "img/p1_1_18.jpg"
+       "_arquivo": "img/p1_1_18.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 19,
@@ -432,7 +551,9 @@
        "personajes": [],
        "prompt_en": "Wide cinematic shot of a steep, isolated mining town in Peru, 1924, nestled on a cliffside surrounded by tall eucalyptus trees, heavy mist, adobe houses, dark and atmospheric, no people",
        "trecho": "San Miguel de la Cuesta en mil novecientos veinticuatro era exactamente así, un lugar donde el silencio pesaba más que la piedra de las minas.",
-       "_arquivo": "img/p1_2_1.jpg"
+       "_arquivo": "img/p1_2_1.jpg",
+       "escenario": "e5",
+       "objetos": []
       },
       {
        "n": 2,
@@ -461,7 +582,9 @@
        "personajes": [],
        "prompt_en": "Close up of old adobe house wall with narrow cracks, mist seeping through the gaps, cold blue lighting, texture of earth and stone, ominous atmosphere",
        "trecho": "Las casas de adobe crujían bajo la presión de la niebla que se filtraba por las rendijas [SFX:madera_cruje].",
-       "_arquivo": "img/p1_2_5.jpg"
+       "_arquivo": "img/p1_2_5.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 6,
@@ -471,7 +594,9 @@
        ],
        "prompt_en": "Interior of a dark vintage photography studio, 1924, Don Isaías Fuentes sitting hunched over a table, holding his head in pain, dim light from a single bulb, wet wooden floor, nostalgic and gloomy",
        "trecho": "En el estudio de Don Isaías, el fotógrafo, el tiempo se medía por el goteo de un grifo mal cerrado [SFX:agua_gotea] y el latido punzante de su propia migraña, que le hacía ver destellos incluso con los ojos cerrados.",
-       "_arquivo": "img/p1_2_6.jpg"
+       "_arquivo": "img/p1_2_6.jpg",
+       "escenario": "e4",
+       "objetos": []
       },
       {
        "n": 7,
@@ -493,7 +618,11 @@
        "personajes": [],
        "prompt_en": "Close up of a massive, ancient bronze church bell inside a dark tower, illuminated by a flickering torch, looking heavy and imposing, cinematic lighting",
        "trecho": "Un solo golpe de la campana mayor, seco, profundo, como si el bronce estuviera gritando por un dolor antiguo.",
-       "_arquivo": "img/p1_2_9.jpg"
+       "_arquivo": "img/p1_2_9.jpg",
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ]
       },
       {
        "n": 10,
@@ -510,7 +639,8 @@
        ],
        "prompt_en": "Don Isaías Fuentes gripping the wooden frame of a window tightly, face showing shock and fear, steam fogging the glass, dark interior, dramatic side lighting",
        "trecho": "Don Isaías se aferró al marco de su ventana, con la respiración agitada y el corazón martilleando en sus oídos [SFX:respiracion].",
-       "_arquivo": "img/p1_2_11.jpg"
+       "escenario": "e4",
+       "objetos": []
       },
       {
        "n": 12,
@@ -525,7 +655,9 @@
        "personajes": [],
        "prompt_en": "View from a high window looking down into a dark church crypt, a faint, sickly yellow light moving slowly behind stone ventilation grates, mysterious and eerie",
        "trecho": "En las profundidades de la iglesia, tras los respiraderos de piedra de la cripta, una luz amarillenta se desplazaba.",
-       "_arquivo": "img/p1_2_13.jpg"
+       "_arquivo": "img/p1_2_13.jpg",
+       "escenario": "e2",
+       "objetos": []
       },
       {
        "n": 14,
@@ -549,7 +681,8 @@
        ],
        "prompt_en": "Mateo the Sacristan walking with a hunched back across a church atrium at night, silhouette against the fog, wearing traditional clerical attire, distant and mysterious",
        "trecho": "Vio a Mateo, el sacristán, cruzando el atrio con la espalda encorvada.",
-       "_arquivo": "img/p1_2_16.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 17,
@@ -559,7 +692,8 @@
        ],
        "prompt_en": "Close up of Mateo's face in the fog, eyes wide and steady, unnerving calm, no flashlight, dark shadows surrounding him, cinematic noir style",
        "trecho": "No llevaba linterna; se movía con una seguridad que daba escalofríos, como si pudiera ver en la oscuridad total.",
-       "_arquivo": "img/p1_2_17.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 18,
@@ -567,7 +701,8 @@
        "personajes": [],
        "prompt_en": "Extreme close up of a heavy, antique metal key ring clinking against a leather belt, dark background, metallic texture, sound implied by visual motion blur",
        "trecho": "En su cinturón, el pesado manojo de llaves de la iglesia chocaba contra su pierna con un sonido metálico y constante. [SFX:llave_cerradura].",
-       "_arquivo": "img/p1_2_18.jpg"
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 19,
@@ -577,7 +712,8 @@
        ],
        "prompt_en": "Mateo the Sacristan disappearing into thick white fog at the top of stone stairs leading to a bell tower, back view, mysterious vanishing act",
        "trecho": "El sereno intentó hablarle, pero Mateo subió los escalones hacia el campanario sin inmutarse, desapareciendo en la bruma blanca.",
-       "_arquivo": "img/p1_2_19.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 20,
@@ -585,7 +721,9 @@
        "personajes": [],
        "prompt_en": "Wide shot of a large wooden church door wide open, creaking in the wind, dawn light breaking through, rusty hinges visible, ominous and desolate",
        "trecho": "Al clarear el día, las pesadas puertas de madera de la iglesia aparecieron abiertas de par en par, gimiendo sobre sus bisagras oxidadas con cada racha de viento [SFX:puerta_cruje].",
-       "_arquivo": "img/p1_2_20.jpg"
+       "_arquivo": "img/p1_2_20.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 21,
@@ -593,7 +731,9 @@
        "personajes": [],
        "prompt_en": "Empty church nave with rows of wooden pews, shadows stretching across the floor, no priest visible, cold morning light, atmosphere of absence and mystery",
        "trecho": "El interior era un sepulcro de sombras. El Padre Monteverde no apareció para la primera misa.",
-       "_arquivo": "img/p1_2_21.jpg"
+       "_arquivo": "img/p1_2_21.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 22,
@@ -601,7 +741,11 @@
        "personajes": [],
        "prompt_en": "Close up of a broken pocket watch lying on the stone floor of a church, glass shattered, chain torn and scattered, glinting under grey daylight, forensic detail",
        "trecho": "La sacristía estaba desierta, pero en el suelo de la nave central, un objeto brillaba bajo la luz grisácea: el reloj de bolsillo del padre, con la cadena arrancada y el cristal hecho añicos.",
-       "_arquivo": "img/p1_2_22.jpg"
+       "_arquivo": "img/p1_2_22.jpg",
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 23,
@@ -632,7 +776,9 @@
        "personajes": [],
        "prompt_en": "dimly lit stone church interior, empty pews, cold shadows, early morning, wide shot",
        "trecho": "El interior era un sepulcro de sombras. El Padre Monteverde no apareció para la primera misa.",
-       "_arquivo": "img/p1_3_0.jpg"
+       "_arquivo": "img/p1_3_0.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 1,
@@ -640,7 +786,11 @@
        "personajes": [],
        "prompt_en": "close-up of a broken pocket watch on stone floor, shattered crystal, silver chain torn, soft gray light",
        "trecho": "La sacristía estaba desierta, pero en el suelo de la nave central, un objeto brillaba bajo la luz grisácea: el reloj de bolsillo del padre, con la cadena arrancada y el cristal hecho añicos.",
-       "_arquivo": "img/p1_3_1.jpg"
+       "_arquivo": "img/p1_3_1.jpg",
+       "escenario": null,
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 2,
@@ -657,7 +807,8 @@
        ],
        "prompt_en": "mid shot of a stern man in 1920s suit standing at a wooden desk inside a church sacristy, dust motes in lamplight",
        "trecho": "[SFX:puerta_cruje] Dentro, la policía local y el banquero Peralta, con la mirada más dura que un cuchillo de sierra, comenzaron a examinar el escritorio.",
-       "_arquivo": "img/p1_3_3.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 4,
@@ -667,7 +818,10 @@
        ],
        "prompt_en": "close-up of a handwritten sheet with red ink on aged paper, highlighted numbers, dust swirling",
        "trecho": "El polvo se levantó, como si la propia pared quisiera ocultar algo. “Mira, aquí está”, dijo Peralta, señalando una hoja con tinta roja que parecía sangre secada.",
-       "_arquivo": "img/p1_3_4.jpg"
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ]
       },
       {
        "n": 5,
@@ -677,7 +831,10 @@
        ],
        "prompt_en": "tight shot of a hand tracing red numbers on paper, fingers trembling, background of stone wall",
        "trecho": "“No son oraciones, son números. Coordenadas de minas.” Sus dedos temblaron al pasar por la superficie.",
-       "_arquivo": "img/p1_3_5.jpg"
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ]
       },
       {
        "n": 6,
@@ -694,7 +851,10 @@
        ],
        "prompt_en": "close-up of a man's eyes widening, old camera hanging on shoulder, burlap sack fabric stuck on door frame, faint sulfur glow",
        "trecho": "Sus ojos, acostumbrados a la penumbra de su estudio, se dilataron al notar un trozo de tela de saco de yute adherida al marco, impregnada de un olor a azufre que le hizo fruncir el ceño.",
-       "_arquivo": "img/p1_3_7.jpg"
+       "escenario": "e4",
+       "objetos": [
+        "o3"
+       ]
       },
       {
        "n": 8,
@@ -704,7 +864,11 @@
        ],
        "prompt_en": "medium shot of a man whispering to himself, hand hovering over burlap, dim candlelight flickering",
        "trecho": "“Ese olor… es de las minas”, murmuró, casi como un confidente.",
-       "_arquivo": "img/p1_3_8.jpg"
+       "_arquivo": "img/p1_3_8.jpg",
+       "escenario": "e4",
+       "objetos": [
+        "o3"
+       ]
       },
       {
        "n": 9,
@@ -728,7 +892,8 @@
        ],
        "prompt_en": "medium shot of a solemn young man sweeping the church floor with a wooden brush, dust rising, solemn expression",
        "trecho": "“El Padre seguramente salió a caminar por la montaña para meditar”, comentó, como si lo dijera a una audiencia invisible.",
-       "_arquivo": "img/p1_3_11.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 12,
@@ -738,7 +903,9 @@
        ],
        "prompt_en": "close-up of sweaty hands gripping a broom, dust-covered wooden floorboards, soft lamplight",
        "trecho": "Sus manos, cubiertas de polvo, dejaban un rastro de sudor sobre la madera crujiente. [SFX:madera_cruje]\n\nPeralta, con la mirada fría como el hierro, descubrió algo que le heló la sangre.",
-       "_arquivo": "img/p1_3_12.jpg"
+       "_arquivo": "img/p1_3_12.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 13,
@@ -748,7 +915,8 @@
        ],
        "prompt_en": "overhead view of a wooden desk with empty leather folders, missing property titles, candle shadows",
        "trecho": "Los títulos de propiedad de la mina Monteverde, documentos que valían una fortuna en plata, habían desaparecido de su oficina.",
-       "_arquivo": "img/p1_3_13.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 14,
@@ -758,7 +926,9 @@
        ],
        "prompt_en": "wide shot of a man shouting, echoing in empty nave, stone arches amplifying voice, dust swirling",
        "trecho": "“¿Quién se las llevó?” exclamó, mientras el eco de sus palabras se mezclaba con el clamor de la iglesia vacía.",
-       "_arquivo": "img/p1_3_14.jpg"
+       "_arquivo": "img/p1_3_14.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 15,
@@ -775,7 +945,10 @@
        ],
        "prompt_en": "close-up of pocket watch hands moving to 3:33, faint heartbeat line superimposed, dim candlelight",
        "trecho": "“3:33”, murmuró Peralta, con la voz baja. “El momento en que el Sacristán cerró la puerta.” El silencio se volvió pesado, como si la propia piedra susurrara.",
-       "_arquivo": "img/p1_3_16.jpg"
+       "escenario": null,
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 17,
@@ -792,7 +965,8 @@
        ],
        "prompt_en": "medium shot of a man continuing to sweep, oblivious to whispers, shadows stretching across floor",
        "trecho": "Mateo, sin levantar la vista, continuó limpiando, como si la escena fuera un escenario de teatro y no la vida de un hombre.",
-       "_arquivo": "img/p1_3_18.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 19,
@@ -802,7 +976,8 @@
        ],
        "prompt_en": "close-up of a soft voice, lips barely moving, feather-like sound visualized as a faint white plume",
        "trecho": "“No hay nada que ver”, replicó, con la voz tan suave como una pluma que cae sobre el suelo.",
-       "_arquivo": "img/p1_3_19.jpg"
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 20,
@@ -819,7 +994,9 @@
        ],
        "prompt_en": "medium shot of a man looking up at moonlight filtering through stained glass, questioning expression",
        "trecho": "“¿Quién escuchó el eco?” preguntó el banquero, mientras la luz de la luna se filtraba a través de los vitrales.",
-       "_arquivo": "img/p1_3_21.jpg"
+       "_arquivo": "img/p1_3_21.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 22,
@@ -853,7 +1030,10 @@
        "prompt_en": "Close-up of a vintage sepia photograph of an elderly man (Isaías Fuentes) with a deep shadow obscuring part of his face, placed on a dark wooden desk next to a magnifying glass, cinematic lighting, mysterious atmosphere, 1920s aesthetic",
        "busca_en": "",
        "trecho": "Esa sombra en la foto de Isaías me tiene dando vueltas.",
-       "_arquivo": "img/p1_4_0.jpg"
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 1,
@@ -870,7 +1050,9 @@
        "prompt_en": "Wide cinematic shot of a grand, imposing adobe and stone mansion (Quesada house) perched on a steep, rugged hillside, surrounded by snow-capped peaks and dense eucalyptus forest, dark and ominous sky, 1920s Peru, no people, atmospheric and isolated",
        "busca_en": "",
        "trecho": "[SFX:madera_cruje] Pero para entender qué buscaba realmente el Padre Monteverde esa noche, tenemos que subir a la parte más alta del pueblo, a la casona de los Quesada.",
-       "_arquivo": "img/p1_4_2.jpg"
+       "_arquivo": "img/p1_4_2.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 3,
@@ -879,7 +1061,9 @@
        "prompt_en": "Interior of a luxurious but oppressive 1920s living room in a Peruvian mansion, heavy velvet curtains drawn tight, dust motes dancing in a single beam of light from a window, antique furniture, suffocating atmosphere, no people",
        "busca_en": "",
        "trecho": "Dicen que las deudas antiguas son las que más tardan en cobrarse, y en ese salón, el aire se sentía como si alguien estuviera apretando el cuello de la familia.",
-       "_arquivo": "img/p1_4_3.jpg"
+       "_arquivo": "img/p1_4_3.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 4,
@@ -898,7 +1082,8 @@
        "prompt_en": "Medium shot of a dignified elderly woman (Rosaura Quesada) sitting alone in a large armchair, wearing a formal black widow's dress, her posture rigid, face illuminated by dim side lighting, looking tense and isolated in a dark room",
        "busca_en": "",
        "trecho": "Doña Rosaura Quesada, la viuda del minero más rico de la región, espera sentada en un sillón de orejas, envuelta en un vestido negro que parece absorber la poca luz que entra por los ventanales.",
-       "_arquivo": "img/p1_4_5.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 6,
@@ -909,7 +1094,8 @@
        "prompt_en": "Extreme close-up of pale, thin hands trembling while holding an empty porcelain teacup, wearing black gloves or sleeves, visible veins, shallow depth of field, dark background, high contrast",
        "busca_en": "",
        "trecho": "[SFX:silla_arrastre] Sus manos, delgadas y pálidas como ramas de invierno, tiemblan visiblemente mientras sostiene una taza de té vacía.",
-       "_arquivo": "img/p1_4_6.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 7,
@@ -928,7 +1114,9 @@
        "prompt_en": "Close-up profile of the elderly woman (Rosaura Quesada) looking down with a sad, heavy expression, face partially in shadow, conveying deep sorrow and burden, cinematic lighting, 1920s style",
        "busca_en": "",
        "trecho": "Rosaura no habla de consuelo espiritual.",
-       "_arquivo": "img/p1_4_8.jpg"
+       "_arquivo": "img/p1_4_8.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 9,
@@ -939,7 +1127,8 @@
        "prompt_en": "Over-the-shoulder shot from behind Rosaura Quesada, looking at a stack of old debt ledgers and bank papers on a mahogany table, harsh light highlighting the paper, tense atmosphere, no face visible",
        "busca_en": "",
        "trecho": "Admite que el Padre Monteverde la visitó para tratar un asunto mucho más terrenal: la deuda masiva que ella tiene con el banco del señor Peralta.",
-       "_arquivo": "img/p1_4_9.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 10,
@@ -950,7 +1139,8 @@
        "prompt_en": "Medium shot of Rosaura Quesada standing by a large window, looking out with anxiety, her reflection faintly visible in the glass, dark interior contrasting with the dim outside, sense of entrapment",
        "busca_en": "",
        "trecho": "En San Miguel, perder la casa es perder el apellido, y Rosaura está al borde del colapso. Sin embargo, hay algo más que la inquieta.",
-       "_arquivo": "img/p1_4_10.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 11,
@@ -959,7 +1149,9 @@
        "prompt_en": "Empty dining table in a dark hallway, candles burning low, a single place setting untouched, dust on the table, oppressive silence, 1920s interior design, no people",
        "busca_en": "",
        "trecho": "El expediente anota que su hijo, el joven seminarista que debería estar allí con ella, no ha bajado a comer.",
-       "_arquivo": "img/p1_4_11.jpg"
+       "_arquivo": "img/p1_4_11.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 12,
@@ -968,7 +1160,9 @@
        "prompt_en": "Long shot of a dark, narrow hallway on the upper floor of the mansion, shadows stretching long, a closed door at the end, eerie and silent atmosphere, cinematic composition",
        "busca_en": "",
        "trecho": "La planta alta de la casona está sumida en un silencio que pone los pelos de punta.",
-       "_arquivo": "img/p1_4_12.jpg"
+       "_arquivo": "img/p1_4_12.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 13,
@@ -987,7 +1181,8 @@
        "prompt_en": "Close-up of Rosaura Quesada's eyes widening slightly, a sharp, fleeting look of determination or fear, light catching her pupils, intense expression, dark background",
        "busca_en": "",
        "trecho": "“Me ofreció un trato”, murmura, y por un segundo, su mirada se vuelve afilada. “Dijo que el honor de mi familia se podía salvar”.",
-       "_arquivo": "img/p1_4_14.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 15,
@@ -998,7 +1193,8 @@
        "prompt_en": "Rosaura Quesada standing stiffly near a window, back to the camera, looking at the silhouette of a church tower in the distance through foggy glass, tense posture, dramatic lighting",
        "busca_en": "",
        "trecho": "Pero cuando se le pregunta por los detalles, ella se queda rígida, con la mirada clavada en la silueta de la iglesia que asoma tras el cristal empañado.",
-       "_arquivo": "img/p1_4_15.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 16,
@@ -1017,7 +1213,8 @@
        "prompt_en": "Low angle shot of Rosaura Quesada looking up towards a doorway, her face pale with fear, a long shadow falling across the floor, high contrast, 1920s setting",
        "busca_en": "",
        "trecho": "[SFX:pasos] Se escucha un crujido en el pasillo, pero nadie aparece. Rosaura no se inmuta, pero sus ojos no dejan de vigilar el campanario mudo.",
-       "_arquivo": "img/p1_4_17.jpg"
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 18,
@@ -1028,7 +1225,9 @@
        "prompt_en": "Close-up of Rosaura Quesada flinching, eyes closed, mouth slightly open in a gasp, a sudden vibration or shock, dramatic lighting emphasizing her shock, 1920s style",
        "busca_en": "",
        "trecho": "“Hay secretos que es mejor dejar enterrados”, añade en un susurro. De repente, un impacto sordo retumba en el piso superior, justo sobre sus cabezas.",
-       "_arquivo": "img/p1_4_18.jpg"
+       "_arquivo": "img/p1_4_18.jpg",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 19,
@@ -1039,7 +1238,9 @@
        "prompt_en": "Close-up of a porcelain teacup falling onto a patterned rug, shattering into pieces, shockwave effect, no blood, just the impact of the object, dramatic lighting, 1920s aesthetic",
        "busca_en": "",
        "trecho": "[SFX:golpe_seco] La taza de porcelana se le resbala de los dedos y cae sobre la alfombra, mientras ella contiene la respiración, esperando un sonido que no llega. [SFX:respiracion]",
-       "_arquivo": "img/p1_4_19.jpg"
+       "_arquivo": "img/p1_4_19.jpg",
+       "escenario": "e3",
+       "objetos": []
       }
      ]
     },
@@ -1070,7 +1271,9 @@
        "personajes": [],
        "prompt_en": "old stone church interior, fog outside visible through windows, three men descending a never-ending stone staircase, dim candlelight, horizontal cinematic framing",
        "trecho": "Imaginen el cuadro: una iglesia antigua, neblina afuera y tres hombres que no confían el uno en el otro bajando por una escalera de piedra que parece no terminar nunca.",
-       "_arquivo": "img/p1_5_1.jpg"
+       "_arquivo": "img/p1_5_1.jpg",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 2,
@@ -1084,7 +1287,9 @@
        "tipo": "img",
        "personajes": [],
        "prompt_en": "close-up of damp stone floor, earth and mineral dust swirling in air, cold light highlighting moisture, cinematic horizontal shot",
-       "trecho": "Huele a tierra removida, a humedad estancada y a ese frío mineral que se te mete en los huesos y ya no sale nunca."
+       "trecho": "Huele a tierra removida, a humedad estancada y a ese frío mineral que se te mete en los huesos y ya no sale nunca.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 4,
@@ -1098,14 +1303,18 @@
        "tipo": "img",
        "personajes": [],
        "prompt_en": "heavy stone door partially open, ancient sacristy leading to miner's crypt, thick dust, candlelight flickering at threshold, horizontal framing",
-       "trecho": "Al llegar a la puerta interior que conecta la sacristía con la antigua cripta de los mineros, se detuvieron en seco. No era solo que la entrada estuviera clausurada."
+       "trecho": "Al llegar a la puerta interior que conecta la sacristía con la antigua cripta de los mineros, se detuvieron en seco. No era solo que la entrada estuviera clausurada.",
+       "escenario": "e2",
+       "objetos": []
       },
       {
        "n": 6,
        "tipo": "img",
        "personajes": [],
        "prompt_en": "massive stacked quarry stones blocking a stone doorway, hand tools scattered, dim oil lamp glow, cinematic horizontal composition",
-       "trecho": "[SFX:puerta_cruje] Estaba sellada por la fuerza. Alguien, desde el lado de adentro, había apilado piedras de cantera, pesadas y toscas, bloqueando el acceso por completo."
+       "trecho": "[SFX:puerta_cruje] Estaba sellada por la fuerza. Alguien, desde el lado de adentro, había apilado piedras de cantera, pesadas y toscas, bloqueando el acceso por completo.",
+       "escenario": "e5",
+       "objetos": []
       },
       {
        "n": 7,
@@ -1114,7 +1323,11 @@
         "p5"
        ],
        "prompt_en": "young sacristan Mateo standing before sealed door, slender pale hands reaching for stones, low-angle shot, candlelight shadows",
-       "trecho": "¿Cómo cierras una puerta por dentro y luego desapareces de una habitación sin salida? Mateo, el sacristán, se adelantó con una agilidad que no encajaba con su mirada siempre baja."
+       "trecho": "¿Cómo cierras una puerta por dentro y luego desapareces de una habitación sin salida? Mateo, el sacristán, se adelantó con una agilidad que no encajaba con su mirada siempre baja.",
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ]
       },
       {
        "n": 8,
@@ -1130,7 +1343,9 @@
         "p5"
        ],
        "prompt_en": "Mateo whispering, mouth near stone wall, voice appearing as a deep echo, oil lamp light illuminating his face partially, horizontal framing",
-       "trecho": "“La voluntad de Dios a veces cierra caminos, caballeros”, susurró sin mirar a nadie, con una voz que parecía venir de un pozo muy profundo."
+       "trecho": "“La voluntad de Dios a veces cierra caminos, caballeros”, susurró sin mirar a nadie, con una voz que parecía venir de un pozo muy profundo.",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 10,
@@ -1146,7 +1361,9 @@
         "p4"
        ],
        "prompt_en": "Rafael Peralta wiping cold sweat with silk handkerchief, torchlight flickering, stone walls, cinematic close-up",
-       "trecho": "El flash del magnesio iluminó por un segundo las sombras profundas, revelando algo que a todos se les había pasado por alto en la oscuridad."
+       "trecho": "El flash del magnesio iluminó por un segundo las sombras profundas, revelando algo que a todos se les había pasado por alto en la oscuridad.",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 12,
@@ -1162,7 +1379,11 @@
         "p2"
        ],
        "prompt_en": "Don Isaías pointing upward toward dark opening in the bell tower, old camera on tripod, rope bundles visible, low light, horizontal composition",
-       "trecho": "Estaban tensas, estiradas al límite y amarradas con nudos firmes a las vigas de madera superiores. Parecían las cuerdas de un instrumento macabro a punto de romperse."
+       "trecho": "Estaban tensas, estiradas al límite y amarradas con nudos firmes a las vigas de madera superiores. Parecían las cuerdas de un instrumento macabro a punto de romperse.",
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 14,
@@ -1178,7 +1399,9 @@
         "p5"
        ],
        "prompt_en": "Mateo spotting metallic glint at bottom of bell shaft, kneeling, faint illumination from a lantern, cinematic framing",
-       "trecho": "Fue entonces cuando un brillo metálico en el fondo del pozo de la campana atrajo la vista de Mateo."
+       "trecho": "Fue entonces cuando un brillo metálico en el fondo del pozo de la campana atrajo la vista de Mateo.",
+       "escenario": "e2",
+       "objetos": []
       },
       {
        "n": 16,
@@ -1187,7 +1410,11 @@
         "p5"
        ],
        "prompt_en": "Mateo holding open a cracked golden pocket watch, broken crystal shards on stone floor, hands trembling, candlelight highlighting gold",
-       "trecho": "Se agachó y, con dos dedos, rescató un objeto que hizo que a Peralta se le escapara un jadeo ahogado. Era el reloj de bolsillo de oro del Padre Monteverde."
+       "trecho": "Se agachó y, con dos dedos, rescató un objeto que hizo que a Peralta se le escapara un jadeo ahogado. Era el reloj de bolsillo de oro del Padre Monteverde.",
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 17,
@@ -1201,7 +1428,11 @@
        "tipo": "img",
        "personajes": [],
        "prompt_en": "ancient church bell swinging alone, echoing sound waves illustrated as faint lines, misty night outside, horizontal shot",
-       "trecho": "[SFX:reloj] A esa misma hora, la campana mayor había sonado sola, despertando a medio pueblo."
+       "trecho": "[SFX:reloj] A esa misma hora, la campana mayor había sonado sola, despertando a medio pueblo.",
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ]
       },
       {
        "n": 19,
@@ -1215,7 +1446,11 @@
        "tipo": "img",
        "personajes": [],
        "prompt_en": "stone crypt interior frozen at 3:33, shadow of Padre Monteverde's silhouette on wall, pocket watch lying open, candle flame steady, cinematic horizontal frame",
-       "trecho": "[SFX:agua_gotea] A las tres y treinta y tres, el tiempo se detuvo para el Padre, y el secreto quedó bajo llave... desde el lado de adentro."
+       "trecho": "[SFX:agua_gotea] A las tres y treinta y tres, el tiempo se detuvo para el Padre, y el secreto quedó bajo llave... desde el lado de adentro.",
+       "escenario": "e2",
+       "objetos": [
+        "o4"
+       ]
       }
      ]
     },
@@ -1239,7 +1474,11 @@
        "personajes": [],
        "prompt_en": "A dark, dimly lit 1920s photography darkroom, illuminated only by a faint red safety light. Nitrates of silver stains on the table, vintage chemistry trays, mysterious and tense atmosphere, cinematic lighting, no people visible.",
        "busca_en": "",
-       "trecho": "Imaginen por un segundo ese cuarto oscuro, iluminado solo por una luz roja tenue, donde el olor a ácido te quema la nariz."
+       "trecho": "Imaginen por un segundo ese cuarto oscuro, iluminado solo por una luz roja tenue, donde el olor a ácido te quema la nariz.",
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 1,
@@ -1247,7 +1486,9 @@
        "personajes": [],
        "prompt_en": "Close-up of an old, black-and-white photograph being held by hands with silver stains, the image on the paper is blurry and dark, red light reflecting off the glass surface, intense focus, darkroom setting.",
        "busca_en": "",
-       "trecho": "Es ese momento de absoluta tensión en el que la verdad deja de ser un rumor y se convierte en una mancha negra sobre el papel."
+       "trecho": "Es ese momento de absoluta tensión en el que la verdad deja de ser un rumor y se convierte en una mancha negra sobre el papel.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 2,
@@ -1265,7 +1506,9 @@
        ],
        "prompt_en": "Medium shot of Don Isaías Fuentes, an elderly man in 1920s clothing, standing in the darkroom, his face illuminated by the red light, expression of dread and anxiety, holding a wet photographic plate.",
        "busca_en": "",
-       "trecho": "Y lo que Don Isaías estaba a punto de ver no era precisamente una bendición."
+       "trecho": "Y lo que Don Isaías estaba a punto de ver no era precisamente una bendición.",
+       "escenario": "e4",
+       "objetos": []
       },
       {
        "n": 4,
@@ -1273,7 +1516,9 @@
        "personajes": [],
        "prompt_en": "Wide shot of a stone plaza in 1924 Peru, San Miguel de la Cuesta, church facade in the background, empty street, fog rolling in from the mountains, silent and ominous atmosphere, cinematic wide angle.",
        "busca_en": "",
-       "trecho": "[SFX:vidrio_roto]\n\nMientras el pueblo entero se persignaba ante el vacío de la cripta, el fotógrafo se encerró en el único lugar donde la luz no podía mentirle."
+       "trecho": "[SFX:vidrio_roto]\n\nMientras el pueblo entero se persignaba ante el vacío de la cripta, el fotógrafo se encerró en el único lugar donde la luz no podía mentirle.",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 5,
@@ -1283,7 +1528,11 @@
        ],
        "prompt_en": "Close-up of hands stained with silver nitrate dipping a glass photographic plate into a tray of chemicals, red light reflecting on the liquid, detailed texture of the hands and the plate, darkroom environment.",
        "busca_en": "",
-       "trecho": "Sus manos, manchadas de nitrato de plata, sumergieron la placa de vidrio en la bandeja de químicos."
+       "trecho": "Sus manos, manchadas de nitrato de plata, sumergieron la placa de vidrio en la bandeja de químicos.",
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 6,
@@ -1301,7 +1550,9 @@
        ],
        "prompt_en": "Close-up of a developing black and white photograph on glass, the image of a priest's face emerging from the white background, blurred outlines of a bell tower in the background, red light source, high contrast.",
        "busca_en": "",
-       "trecho": "Primero aparecieron los contornos del campanario, luego la sotana negra y, finalmente, el rostro del Padre Monteverde."
+       "trecho": "Primero aparecieron los contornos del campanario, luego la sotana negra y, finalmente, el rostro del Padre Monteverde.",
+       "escenario": "e4",
+       "objetos": []
       },
       {
        "n": 8,
@@ -1311,7 +1562,9 @@
        ],
        "prompt_en": "Extreme close-up of the Priest Alejandro Monteverde's face in the photograph, eyes wide open in absolute terror, fixed gaze, old film grain texture, red light illuminating the face, frightening expression.",
        "busca_en": "",
-       "trecho": "No era el rostro de un hombre de fe; era la máscara de un hombre que acababa de ver el abismo."
+       "trecho": "No era el rostro de un hombre de fe; era la máscara de un hombre que acababa de ver el abismo.",
+       "escenario": "e4",
+       "objetos": []
       },
       {
        "n": 9,
@@ -1321,7 +1574,11 @@
        ],
        "prompt_en": "Don Isaías Fuentes holding the photographic plate up to a red safety lamp, his face pale and shocked, staring intently at the image, darkroom background with shelves and chemicals.",
        "busca_en": "",
-       "trecho": "Sus ojos estaban desorbitados, fijos en algo que estaba justo detrás de su hombro izquierdo, una expresión de terror absoluto que congelaba la sangre. Isaías acercó la lámpara de seguridad."
+       "trecho": "Sus ojos estaban desorbitados, fijos en algo que estaba justo detrás de su hombro izquierdo, una expresión de terror absoluto que congelaba la sangre. Isaías acercó la lámpara de seguridad.",
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 10,
@@ -1329,7 +1586,11 @@
        "personajes": [],
        "prompt_en": "Within the photograph, a dark, shadowy silhouette standing behind the priest, positioned against the church door arch, ominous and undefined shape, black and white high contrast, red light overlay.",
        "busca_en": "",
-       "trecho": "Detrás del capellán, recortada contra el arco de la puerta de la iglesia, se alzaba una silueta oscura."
+       "trecho": "Detrás del capellán, recortada contra el arco de la puerta de la iglesia, se alzaba una silueta oscura.",
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ]
       },
       {
        "n": 11,
@@ -1337,7 +1598,9 @@
        "personajes": [],
        "prompt_en": "Close-up detail of the silhouette in the photograph, showing the contour of a heavy jacket with wide shoulders, vintage 1920s style, dark and menacing, red light enhancing the shadows.",
        "busca_en": "",
-       "trecho": "Llevaba una chaqueta de corte pesado, con hombreras anchas, inconfundible para cualquiera en el pueblo."
+       "trecho": "Llevaba una chaqueta de corte pesado, con hombreras anchas, inconfundible para cualquiera en el pueblo.",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 12,
@@ -1347,7 +1610,9 @@
        ],
        "prompt_en": "Don Isaías Fuentes whispering, his mouth slightly open in shock, breathing heavily, red light casting long shadows on his face, close-up portrait, intense emotion.",
        "busca_en": "",
-       "trecho": "\"Es él\", susurró el fotógrafo, con la respiración entrecortada y el corazón galopando contra sus costillas. \"Es el banquero Peralta\"."
+       "trecho": "\"Es él\", susurró el fotógrafo, con la respiración entrecortada y el corazón galopando contra sus costillas. \"Es el banquero Peralta\".",
+       "escenario": "e4",
+       "objetos": []
       },
       {
        "n": 13,
@@ -1365,7 +1630,9 @@
        ],
        "prompt_en": "Rafael Peralta, a wealthy banker in 1920s suit, being dragged out of an office by police officers, struggle, chaotic scene, dark wood interior, dramatic lighting.",
        "busca_en": "",
-       "trecho": "[SFX:pasos] El comisario, alertado por una denuncia anónima, había entrado por la fuerza en la oficina de Rafael Peralta."
+       "trecho": "[SFX:pasos] El comisario, alertado por una denuncia anónima, había entrado por la fuerza en la oficina de Rafael Peralta.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 15,
@@ -1373,7 +1640,9 @@
        "personajes": [],
        "prompt_en": "Close-up of three old debt letters on a mahogany desk, signed with elegant calligraphy, vintage paper texture, warm but tense lighting, 1920s office setting.",
        "busca_en": "",
-       "trecho": "Sobre el escritorio de caoba, como si alguien las hubiera dejado ahí estratégicamente para que fueran encontradas, reposaban tres cartas de deuda con la firma de la viuda Quesada."
+       "trecho": "Sobre el escritorio de caoba, como si alguien las hubiera dejado ahí estratégicamente para que fueran encontradas, reposaban tres cartas de deuda con la firma de la viuda Quesada.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 16,
@@ -1383,7 +1652,9 @@
        ],
        "prompt_en": "Rafael Peralta holding a letter up to the light, his face illuminated from below, shock and anger on his face, background blurred, dark office atmosphere.",
        "busca_en": "",
-       "trecho": "[SFX:madera_cruje] Pero cuando el comisario las puso a contraluz frente al ventanal, no vio el sello del banco."
+       "trecho": "[SFX:madera_cruje] Pero cuando el comisario las puso a contraluz frente al ventanal, no vio el sello del banco.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 17,
@@ -1393,7 +1664,9 @@
        ],
        "prompt_en": "Extreme close-up of the letter's watermark revealed in the light, a thin elegant chalice surrounded by thorns, vintage paper, high detail, dramatic lighting.",
        "busca_en": "",
-       "trecho": "Vio la filigrana delgada y elegante de la imprenta de la iglesia: un cáliz rodeado de espinas. —¡Esto es una trampa!"
+       "trecho": "Vio la filigrana delgada y elegante de la imprenta de la iglesia: un cáliz rodeado de espinas. —¡Esto es una trampa!",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 18,
@@ -1403,7 +1676,9 @@
        ],
        "prompt_en": "Rafael Peralta screaming in rage, being held by police, his face pale and sweaty, neighbors watching in the background through the window, chaotic and intense.",
        "busca_en": "",
-       "trecho": "—gritaba Peralta mientras la policía lo arrastraba fuera de su despacho, bajo la mirada inquisidora de los vecinos."
+       "trecho": "—gritaba Peralta mientras la policía lo arrastraba fuera de su despacho, bajo la mirada inquisidora de los vecinos.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 19,
@@ -1413,7 +1688,9 @@
        ],
        "prompt_en": "Close-up of Rafael Peralta's face, pale and drenched in cold sweat, expression of pure fear and fury, 1920s attire, dramatic side lighting.",
        "busca_en": "",
-       "trecho": "[SFX:golpes_puerta] Su cara, habitualmente roja por la soberbia, estaba ahora pálida, bañada en un sudor frío de rabia y miedo. —¡Yo no puse esas cartas ahí!"
+       "trecho": "[SFX:golpes_puerta] Su cara, habitualmente roja por la soberbia, estaba ahora pálida, bañada en un sudor frío de rabia y miedo. —¡Yo no puse esas cartas ahí!",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 20,
@@ -1423,7 +1700,9 @@
        ],
        "prompt_en": "Rafael Peralta shouting, mouth open, veins visible, police restraining him, background of blurred onlookers, tense and violent atmosphere.",
        "busca_en": "",
-       "trecho": "¡Ese cura me debe dinero a mí, no al revés! —vociferaba, pero sus palabras se perdían entre los murmullos crecientes de la gente."
+       "trecho": "¡Ese cura me debe dinero a mí, no al revés! —vociferaba, pero sus palabras se perdían entre los murmullos crecientes de la gente.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 21,
@@ -1433,7 +1712,9 @@
        ],
        "prompt_en": "Rafael Peralta struggling, looking up towards a bell tower in the distance, handcuffs clinking, dramatic low angle shot, dark sky, ominous mood.",
        "busca_en": "",
-       "trecho": "[SFX:susurros] El banquero forcejeaba, mirando hacia el campanario como buscando una explicación divina, mientras el metal de las esposas crujía con un sonido seco."
+       "trecho": "[SFX:susurros] El banquero forcejeaba, mirando hacia el campanario como buscando una explicación divina, mientras el metal de las esposas crujía con un sonido seco.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 22,
@@ -1443,7 +1724,9 @@
        ],
        "prompt_en": "Don Isaías Fuentes walking out of a dark door into bright daylight, holding a wet glass plate, his silhouette against the light, shock on his face, 1920s street setting.",
        "busca_en": "",
-       "trecho": "[SFX:cadenas] En ese momento, Don Isaías salió de su estudio con la placa aún húmeda en las manos, temblando."
+       "trecho": "[SFX:cadenas] En ese momento, Don Isaías salió de su estudio con la placa aún húmeda en las manos, temblando.",
+       "escenario": null,
+       "objetos": []
       },
       {
        "n": 23,
@@ -1459,7 +1742,11 @@
        "personajes": [],
        "prompt_en": "Close-up of the photograph again, focusing on the shadow behind the priest, the posture is hunched and servile, long fingers holding a yellowed envelope with unnatural pressure, detailed and eerie, red light.",
        "busca_en": "",
-       "trecho": "La sombra detrás del padre no parecía estar simplemente de pie. Tenía una postura encorvada, casi servil, y sus dedos largos sostenían un sobre amarillento con una presión antinatural. [SFX:llave_cerradura]"
+       "trecho": "La sombra detrás del padre no parecía estar simplemente de pie. Tenía una postura encorvada, casi servil, y sus dedos largos sostenían un sobre amarillento con una presión antinatural. [SFX:llave_cerradura]",
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ]
       }
      ]
     },
@@ -1483,7 +1770,9 @@
        "tipo": "img",
        "personajes": [],
        "prompt_en": "dimly lit attic filled with wooden boxes, a vintage glass plaque on a table, soft dust motes in the air, cinematic horizontal shot",
-       "trecho": "¿Saben? El tío Elías solía decir que la cámara no captura la realidad, sino lo que la realidad intenta ocultar."
+       "trecho": "¿Saben? El tío Elías solía decir que la cámara no captura la realidad, sino lo que la realidad intenta ocultar.",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 1,
@@ -1492,7 +1781,9 @@
         "p5"
        ],
        "prompt_en": "close-up of a hand holding a glass plaque that appears to burn the fingers, attic background with old trunks, low-key lighting",
-       "trecho": "Estoy aquí, en el ático, sosteniendo esta placa de vidrio que parece quemarme los dedos."
+       "trecho": "Estoy aquí, en el ático, sosteniendo esta placa de vidrio que parece quemarme los dedos.",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 2,
@@ -1501,7 +1792,11 @@
         "p5"
        ],
        "prompt_en": "elderly man in a wool sweater using a thick-lensed magnifying glass over a faded photograph, attic shelves blurred, warm amber light",
-       "trecho": "[SFX:madera_cruje] Uso su vieja lupa, la de lente grueso, y de pronto, todo el rompecabezas de San Miguel de la Cuesta cambia de forma."
+       "trecho": "[SFX:madera_cruje] Uso su vieja lupa, la de lente grueso, y de pronto, todo el rompecabezas de San Miguel de la Cuesta cambia de forma.",
+       "escenario": "e3",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 3,
@@ -1510,7 +1805,9 @@
         "p2"
        ],
        "prompt_en": "middle-aged man frozen in front of a large window, his silhouette reflected on cracked glass, dust swirling, twilight entering the attic",
-       "trecho": "No es solo una mancha de revelado, es una confesión que el tiempo no pudo borrar. Don Isaías se quedó petrificado frente al ventanal de su estudio."
+       "trecho": "No es solo una mancha de revelado, es una confesión que el tiempo no pudo borrar. Don Isaías se quedó petrificado frente al ventanal de su estudio.",
+       "escenario": "e3",
+       "objetos": []
       },
       {
        "n": 4,
@@ -1526,7 +1823,11 @@
         "p3"
        ],
        "prompt_en": "woman with tense posture, clutching her breath, standing behind a table of old photographs, soft shadows, vintage attic ambience",
-       "trecho": "[SFX:respiracion] Rosaura Quesada estaba ahí, con el aliento contenido, esperando una respuesta que salvara a su hijo. Pero lo que el fotógrafo veía no era la salvación de nadie."
+       "trecho": "[SFX:respiracion] Rosaura Quesada estaba ahí, con el aliento contenido, esperando una respuesta que salvara a su hijo. Pero lo que el fotógrafo veía no era la salvación de nadie.",
+       "escenario": "e3",
+       "objetos": [
+        "o5"
+       ]
       },
       {
        "n": 6,
@@ -1543,7 +1844,9 @@
         "p4"
        ],
        "prompt_en": "shadowy figure behind a priest in a dimly lit room, faint outline of a wealthy man, candlelight flickering, high contrast",
-       "trecho": "[SFX:golpe_seco] La silueta detrás del Padre Monteverde, esa forma oscura que todos juraron que era el banquero Peralta, tenía un detalle que el ojo humano ignora bajo la luz de las velas."
+       "trecho": "[SFX:golpe_seco] La silueta detrás del Padre Monteverde, esa forma oscura que todos juraron que era el banquero Peralta, tenía un detalle que el ojo humano ignora bajo la luz de las velas.",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 8,
@@ -1552,7 +1855,11 @@
         "p4"
        ],
        "prompt_en": "close-up of a hand gripping a yellowed envelope, fingers tense, background of old wooden desk, chiaroscuro lighting",
-       "trecho": "El ángulo de la espalda, la forma en que los dedos se cerraban sobre un sobre amarillento... no coincidía con la arrogancia de un hombre rico."
+       "trecho": "El ángulo de la espalda, la forma en que los dedos se cerraban sobre un sobre amarillento... no coincidía con la arrogancia de un hombre rico.",
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ]
       },
       {
        "n": 9,
@@ -1561,7 +1868,9 @@
         "p5"
        ],
        "prompt_en": "young sacristan kneeling near an altar, head bowed, candle shadows on stone, atmospheric gloom",
-       "trecho": "Era la postura de alguien que vive en las sombras de los altares, acostumbrado a agachar la cabeza para escuchar secretos prohibidos."
+       "trecho": "Era la postura de alguien que vive en las sombras de los altares, acostumbrado a agachar la cabeza para escuchar secretos prohibidos.",
+       "escenario": "e1",
+       "objetos": []
       },
       {
        "n": 10,
@@ -1577,7 +1886,11 @@
         "p2"
        ],
        "prompt_en": "elderly man pointing at a photograph, trembling hand, antique clock visible in background with stopped hands, attic setting",
-       "trecho": "Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo... [SFX:reloj] no marca la hora de su muerte."
+       "trecho": "Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo... [SFX:reloj] no marca la hora de su muerte.",
+       "escenario": "e3",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 12,
@@ -1586,7 +1899,11 @@
         "p5"
        ],
        "prompt_en": "sacristan with a pocket watch, holding a key, his hand emerging from a dark coat, low light, focus on key and watch",
-       "trecho": "Marca la hora en que el Sacristán cerró la puerta. [SFX:llave_cerradura] Y la llave... la llave sigue en el bolsillo de Mateo.\" [SFX:campana]\n\nAhí lo tienen."
+       "trecho": "Marca la hora en que el Sacristán cerró la puerta. [SFX:llave_cerradura] Y la llave... la llave sigue en el bolsillo de Mateo.\" [SFX:campana]\n\nAhí lo tienen.",
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ]
       },
       {
        "n": 13,

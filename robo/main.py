@@ -98,7 +98,7 @@ def gerar_imagens(planos, pers, rts, d, pasta, prefixo, w, h):
         rel = f"{prefixo}{j}.jpg"
         if not (pasta / rel).exists():
             try:
-                IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel, w=w, h=h)
+                IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel, w=w, h=h, d=d, cenarios=d.get("_cenarios"))
             except IMG.CotaEsgotada:
                 raise
             except Exception as e:
@@ -134,8 +134,23 @@ def subir_legenda(vid, legendas):
         print("AVISO legenda:", str(e)[:150])
 
 
+def cenarios_todos(c):
+    """Imagem de referência fixa de cada cenário do caso (consistência dos lugares em todas as cenas e nas 2 partes)."""
+    d = c["dossie"]; pasta = CASOS / c["id"] / "cenarios"; pasta.mkdir(parents=True, exist_ok=True); out = {}
+    for e in d.get("escenarios", []):
+        f = pasta / f"{e['id']}.jpg"
+        if not f.exists():
+            IMG.referencia_cenario(e, d.get("epoca"), d.get("lugar"), d.get("guia_epoca_en") or {}, f); print("cenário:", e.get("nombre"))
+        out[e["id"]] = str(f)
+    d["_cenarios"] = out
+    return out
+
+
 def retratos_todos(c):
     d = c["dossie"]
+    if not d.get("escenarios"):
+        CASO.ambientacao(d); salvar(CASOS / c["id"] / "caso.json", c)
+    cenarios_todos(c)
     pers = {p["id"]: p for p in d["personajes"]}
     rts = retratos(list(pers.values()), d.get("epoca"), d.get("lugar"), CASOS / c["id"] / "retratos")
     fx = {p["id"]: p for p in lore.FIXOS}
@@ -363,7 +378,7 @@ def fazer_longo():
                 if not (pasta / rel).exists():
                     (pasta / "img").mkdir(exist_ok=True)
                     try:
-                        IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel)
+                        IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel, d=d, cenarios=d.get("_cenarios"))
                     except IMG.CotaEsgotada:
                         raise
                     except Exception as e:

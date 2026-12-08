@@ -70,18 +70,73 @@ def retrato(p, epoca, lugar, saida):
     return saida
 
 
-def cena(plano, pers, retratos, epoca, lugar, saida, w=1280, h=720):
-    """pers = dict id->personagem; retratos = dict id->arquivo."""
+def conferir(arquivo, contexto):
+    """Gemini olha a imagem gerada: algo fora da época/lugar, ou personagem posando de frente como foto de estúdio? (True = aprovada)"""
+    k = os.environ.get("GEMINI_KEY")
+    if not k:
+        return True
+    import urllib.request
+    pergunta = (f"This image is a scene for a story set in: {contexto}. Answer JSON only: "
+                '{"anachronism": true/false (any object, clothing, vehicle, building or technology that did NOT exist in that era/place, e.g. jeans, '
+                'zippers, sneakers, plastic, modern cars, electric street lights in a rural 1800s village, modern buildings), '
+                '"posed": true/false (a person standing or sitting stiffly facing the camera like a studio portrait, instead of acting in the scene), '
+                '"text": true/false (readable printed words or letters in the image)}')
+    corpo = {"contents": [{"parts": [{"text": pergunta}, {"inline_data": {"mime_type": "image/jpeg",
+             "data": base64.b64encode(Path(arquivo).read_bytes()).decode()}}]}],
+             "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
+    try:
+        r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={k}",
+                                   json.dumps(corpo).encode(), {"Content-Type": "application/json"})
+        j = json.loads(json.load(urllib.request.urlopen(r, timeout=90))["candidates"][0]["content"]["parts"][0]["text"])
+        ruim = [x for x in ("anachronism", "posed", "text") if j.get(x)]
+        if ruim:
+            print("imagem reprovada:", Path(arquivo).name, ruim)
+        return not ruim
+    except Exception as e:
+        print("conferência da imagem falhou (segue):", str(e)[:80]); return True
+
+
+def _txt(x):
+    return "; ".join(map(str, x)) if isinstance(x, list) else str(x or "")
+
+
+def referencia_cenario(e, epoca, lugar, guia, saida):
+    """Uma imagem de referência fixa para cada cenário do caso (sem pessoas): as cenas nesse lugar usam essa referência."""
+    prompt = (ESTILO.format(epoca=epoca, lugar=lugar) + f"Establishing shot of {e.get('descripcion_en')}. Empty, no people. "
+              + NAO + f" Must NOT contain: {_txt(guia.get('prohibido'))[:260]}. Period details: {_txt(guia.get('permitido'))[:320]}.")
+    return gerar(prompt, saida, 1024, 576)
+
+
+def cena(plano, pers, retratos, epoca, lugar, saida, w=1280, h=720, d=None, cenarios=None):
+    """pers = dict id->personagem; retratos = dict id->arquivo; d = dossiê (cenários, objetos e guia da época fixos); cenarios = id->arquivo."""
+    d = d or {}; cenarios = cenarios or {}
     ids = [i for i in (plano.get("personajes") or []) if i in retratos][:2]
+    refs = [retratos[i] for i in ids]
     quem = ""
     for k, i in enumerate(ids):
         p = pers[i]
         quem += (f" The person from reference image {k + 1} ({p.get('nombre')}, {p.get('aspecto_en')}, wearing {p.get('ropa_en')}) appears in "
-                 f"the scene with exactly the same face.")
+                 f"the scene with exactly the same face and the same clothes, acting naturally in the scene (not posing, not looking at the camera).")
     cena_txt = plano.get("prompt_en") or "an old dark house at night"
     if "elias" in ids:   # o tio Elías morreu: só aparece em FOTOGRAFIAS antigas (porta-retratos, álbuns)
         cena_txt = ("an old framed photograph (black and white or faded color) seen on a wall or in an open photo album, showing: " + cena_txt)
     if "rodrigo" in ids:   # o patriarca só aparece no retrato a óleo
         cena_txt = "an antique 17th-century oil painting portrait in a heavy frame hanging in a dark stone staircase, showing: " + cena_txt
-    prompt = ESTILO.format(epoca=epoca, lugar=lugar) + cena_txt + "." + quem + NAO
-    return gerar(prompt, saida, w, h, refs=[retratos[i] for i in ids])
+    lugar_txt = ""
+    esc = {e["id"]: e for e in d.get("escenarios", [])}.get(plano.get("escenario"))
+    if esc:
+        lugar_txt += f" Location (always the same place): {esc.get('descripcion_en')}."
+        if cenarios.get(esc["id"]) and len(refs) < 3:
+            refs.append(cenarios[esc["id"]]); lugar_txt += f" The place looks exactly like reference image {len(refs)}."
+    objs = {o["id"]: o for o in d.get("objetos", [])}
+    for oid in (plano.get("objetos") or [])[:3]:
+        if oid in objs:
+            lugar_txt += f" The {objs[oid].get('nombre')} looks exactly like this: {objs[oid].get('descripcion_en')}."
+    guia = d.get("guia_epoca_en") or {}
+    if guia:
+        lugar_txt += f" Must NOT contain: {_txt(guia.get('prohibido'))[:260]}. Period-accurate: {_txt(guia.get('permitido'))[:320]}."
+    prompt = ESTILO.format(epoca=epoca, lugar=lugar) + cena_txt + "." + quem + NAO + lugar_txt   # se cortar, corta só o fim do guia
+    gerar(prompt, saida, w, h, refs=refs)
+    if not conferir(saida, f"{epoca}, {lugar}"):   # fora da época / posando / texto: tenta mais uma vez
+        gerar(prompt + " Candid cinematic moment, characters in action, seen from the side or from behind, varied camera angle.", saida, w, h, refs=refs)
+    return saida
