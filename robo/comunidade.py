@@ -142,6 +142,22 @@ def responder(maximo=15):
     print(f"ok comentários: {n} respondidos")
 
 
+def trailer_piloto():
+    """Quando o piloto vai ao ar, vira o trailer do canal (vídeo que aparece para quem ainda não é inscrito)."""
+    if ler(EST / "trailer.json", {}).get("ok"):
+        return
+    pil = ler(EST / "piloto" / "caso.json", {}).get("status", {}).get("1", {})
+    if not pil.get("video_id") or datetime.fromisoformat(pil["publica"].replace("Z", "+00:00")) > datetime.now(timezone.utc):
+        return
+    ch = api("https://www.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true")["items"][0]
+    b = ch["brandingSettings"]; b.setdefault("channel", {})["unsubscribedTrailer"] = pil["video_id"]
+    req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=brandingSettings",
+                                 json.dumps({"id": ch["id"], "brandingSettings": b}).encode(),
+                                 {"Authorization": "Bearer " + token(), "Content-Type": "application/json"}, method="PUT")
+    urllib.request.urlopen(req, timeout=60)
+    salvar(EST / "trailer.json", {"ok": True, "video_id": pil["video_id"]}); print("piloto virou o trailer do canal")
+
+
 def post_semanal():
     """Sábado: texto + enquete para a aba Comunidade (Felipe copia e cola)."""
     agora = datetime.now(BRT)
@@ -175,7 +191,7 @@ def post_semanal():
 
 
 if __name__ == "__main__":
-    for etapa in (primeiros_comentarios, responder, post_semanal):
+    for etapa in (trailer_piloto, primeiros_comentarios, responder, post_semanal):
         try:
             etapa()
         except Exception as e:
