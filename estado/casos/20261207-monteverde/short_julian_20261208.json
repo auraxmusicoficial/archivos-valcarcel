@@ -1,12 +1,13 @@
 {
  "titulo": "Descubrí un ático secreto en la casona de los Valcárcel",
  "texto": "[SFX:puerta_golpe] El eco del golpe resonó en la vieja casona cuando la puerta del armario se abrió inesperadamente. [SFX:madera_cruje] Tras la estantería, una puerta de hierro oxidado crujió bajo mi mano; el aire que salió olía a polvo y a siglos de silencio. [SFX:pasos] Subí por una escalera estrecha que parecía no haber sido usada en generaciones, y al llegar al ático descubrí cientos de cajas apiladas hasta el techo, cada una con un sello de cera roja que brillaba bajo la luz tenue de mi lámpara. [SFX:cuervo] Allí, en medio de aquel laberinto de madera, mi tío Elías, a los noventa y siete años, me dejó la herencia más extraña: un archivo vivo, un misterio que se renueva cada semana. [SFX:latido] Cada sobre que abriré guardará un caso, una historia que desenterraré junto a ustedes, escuchando los susurros de un pasado que nunca quiso morir. [SFX:susurros] Así que acompáñenme; el primer expediente está a punto de revelar su secreto, y ninguno de nosotros volverá a ser el mismo. Suscríbete... y ayúdame a entender qué guardaba mi tío.",
+ "tipo": "julian",
  "planos": [
   {
    "n": 0,
    "tipo": "img",
    "personajes": [],
-   "prompt_en": "old wooden armario door swinging open in dim attic, dust particles floating, vintage lamp light, vertical framing",
+   "prompt_en": "dim attic interior, old wooden wardrobe door swinging open, dust motes in a single beam of light, vertical framing",
    "trecho": "[SFX:puerta_golpe] El eco del golpe resonó en la vieja casona cuando la puerta del armario se abrió inesperadamente.",
    "_arquivo": "sh/short_julian_20261208_0.jpg"
   },
@@ -14,50 +15,105 @@
    "n": 1,
    "tipo": "img",
    "personajes": [],
-   "prompt_en": "rusted iron door behind a tall bookshelf, hand reaching to pull, ancient wood texture, candlelight glow, vertical shot",
-   "trecho": "[SFX:madera_cruje] Tras la estantería, una puerta de hierro oxidado crujió bajo mi mano; el aire que salió olía a polvo y a siglos de silencio.",
+   "prompt_en": "close-up of rusted iron door behind a tall bookshelf, hand grasping the knob, creaking wood, low-key lighting",
+   "trecho": "[SFX:madera_cruje] Tras la estantería, una puerta de hierro oxidado crujió bajo mi mano;",
    "_arquivo": "sh/short_julian_20261208_1.jpg"
   },
   {
    "n": 2,
-   "tipo": "img",
+   "tipo": "vid",
    "personajes": [],
-   "prompt_en": "narrow spiral staircase leading to a vaulted attic, boxes stacked to ceiling, red wax seals glinting, soft lamp illumination, vertical composition",
-   "trecho": "[SFX:pasos] Subí por una escalera estrecha que parecía no haber sido usada en generaciones, y al llegar al ático descubrí cientos de cajas apiladas hasta el techo, cada una con un sello de cera roja que brillaba bajo la luz tenue de mi lámpara.",
-   "_arquivo": "sh/short_julian_20261208_2.jpg"
+   "busca_en": "dusty attic air",
+   "trecho": "el aire que salió olía a polvo y a siglos de silencio."
   },
   {
    "n": 3,
    "tipo": "img",
-   "personajes": [
-    "elias"
-   ],
-   "prompt_en": "black‑and‑white photograph of an elderly man seated by an attic window, hands on a wooden table, vintage clothing, faint fog outside, portrait orientation",
-   "trecho": "[SFX:cuervo] Allí, en medio de aquel laberinto de madera, mi tío Elías, a los noventa y siete años, me dejó la herencia más extraña: un archivo vivo, un misterio que se renueva cada semana.",
+   "personajes": [],
+   "prompt_en": "narrow spiral staircase in an ancient attic, worn wooden steps, shadows stretching upward, vertical shot",
+   "trecho": "[SFX:pasos] Subí por una escalera estrecha que parecía no haber sido usada en generaciones,",
    "_arquivo": "sh/short_julian_20261208_3.jpg"
   },
   {
    "n": 4,
    "tipo": "img",
    "personajes": [],
-   "prompt_en": "open thick envelope on a wooden desk, red wax seal broken, old letters, faded photographs peeking out, oil lamp flickering, vertical frame",
-   "trecho": "[SFX:latido] Cada sobre que abriré guardará un caso, una historia que desenterraré junto a ustedes, escuchando los susurros de un pasado que nunca quiso morir.",
+   "prompt_en": "vast rows of wooden crates stacked to the ceiling in a dim attic, faint red wax seals glinting, lantern light",
+   "trecho": "y al llegar al ático descubrí cientos de cajas apiladas hasta el techo,",
    "_arquivo": "sh/short_julian_20261208_4.jpg"
   },
   {
    "n": 5,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
-   "busca_en": "old stone street night",
-   "trecho": "[SFX:susurros] Así que acompáñenme; el primer expediente está a punto de revelar su secreto, y ninguno de nosotros volverá a ser el mismo."
+   "prompt_en": "close-up of a red wax seal on a thick envelope, embossed with a mysterious emblem, soft illumination",
+   "trecho": "cada una con un sello de cera roja que brillaba bajo la luz tenue de mi lámpara.",
+   "_arquivo": "sh/short_julian_20261208_5.jpg"
   },
   {
    "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "prompt_en": "black-and-white portrait of an elderly man seated in a dusty attic, hands folded, framed by wooden beams, no facial details",
+   "trecho": "[SFX:cuervo] Allí, en medio de aquel laberinto de madera, mi tío Elías,",
+   "_arquivo": "sh/short_julian_20261208_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "prompt_en": "elderly hand placing a sealed envelope on a wooden table, candle flame flickering, attic shadows",
+   "trecho": "a los noventa y siete años, me dejó la herencia más extraña:",
+   "_arquivo": "sh/short_julian_20261208_7.jpg"
+  },
+  {
+   "n": 8,
    "tipo": "vid",
    "personajes": [],
-   "busca_en": "rain on window pane",
-   "trecho": "Suscríbete... y ayúdame a entender qué guardaba mi tío."
+   "busca_en": "old paper rustling",
+   "trecho": "un archivo vivo, un misterio que se renueva cada semana."
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "prompt_en": "open envelope revealing a handwritten index page, vintage ink, surrounding old photographs and map fragments",
+   "trecho": "[SFX:latido] Cada sobre que abriré guardará un caso, una historia que desenterraré junto a ustedes,",
+   "_arquivo": "sh/short_julian_20261208_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "busca_en": "wind howling attic",
+   "trecho": "escuchando los susurros de un pasado que nunca quiso morir."
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "prompt_en": "silhouette of a man standing before a wall of stacked boxes, lantern in hand, inviting viewer forward",
+   "trecho": "[SFX:susurros] Así que acompáñenme; el primer expediente está a punto de revelar su secreto,",
+   "_arquivo": "sh/short_julian_20261208_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "busca_en": "old clock ticking",
+   "trecho": "y ninguno de nosotros volverá a ser el mismo. Suscríbete..."
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [
+    "rodrigo"
+   ],
+   "prompt_en": "oil painting of a 17th‑century nobleman in a stone manor hallway, dark background, red wax seal visible on a nearby frame",
+   "trecho": "y ayúdame a entender qué guardaba mi tío.",
+   "_arquivo": "sh/short_julian_20261208_13.jpg"
   }
- ],
- "tipo": "julian"
+ ]
 }
