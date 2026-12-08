@@ -34,7 +34,8 @@ def enxugar(f, ambiente):
     """Deixa o arquivo leve para guardar no repositório (ambiente: até 75 s, mono)."""
     tmp = f.with_suffix(".tmp.mp3")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(f), "-t", "75" if ambiente else "8", "-ac", "1" if ambiente else "2",
-                    "-b:a", "80k" if ambiente else "112k", str(tmp)], check=True)
+                    "-af", "loudnorm=I=-20:TP=-2" if ambiente else "loudnorm=I=-14:TP=-1",   # todo efeito com volume parecido e forte
+                    "-ar", "44100", "-b:a", "80k" if ambiente else "112k", str(tmp)], check=True)
     tmp.replace(f)
 
 

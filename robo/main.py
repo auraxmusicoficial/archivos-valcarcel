@@ -160,7 +160,8 @@ def fazer_short(teste=False):
             s = CASO.short_unico(tipo, ctx, ja_saiu, sh_est.get("historico", [])[-8:])
         s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
                                        "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
-                                      s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=24, vertical=True)
+                                      s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=14, vertical=True,
+                                      prop="unos siete de cada diez")
         s["tipo"] = tipo; salvar(arq, s)
         sh_est["pendente_tipo"] = tipo; sh_est["pendente_arq"] = str(arq.relative_to(RAIZ)); salvar(EST / "shorts_estado.json", sh_est)
     pers, rts = retratos_todos(c)

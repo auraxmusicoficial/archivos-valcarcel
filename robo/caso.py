@@ -129,6 +129,23 @@ def estrutura(d, parte):
     return _json(p)["secciones"][:8]
 
 
+def garantir_sfx(texto, minimo):
+    """Se a IA colocou poucos efeitos sonoros, pede para inserir mais marcas [SFX:...] sem mudar nenhuma palavra."""
+    if texto.count("[SFX:") >= minimo:
+        return texto
+    p = (f"Inserta marcas de efectos de sonido en este texto, en el punto exacto donde cada sonido ocurre, hasta tener entre {minimo} y {minimo + 3} "
+         f"marcas [SFX:nombre] en total (usa solo: {', '.join(SFX_LISTA)}). NO cambies, quites ni agregues ninguna palabra del texto. "
+         f"Devuelve solo el texto con las marcas.\n\n{texto}")
+    try:
+        novo = limpar_texto(gerar(p, sistema="Eres un editor de sonido.", max_tokens=3000))
+        sem = lambda t: re.sub(r"\W+", " ", re.sub(r"\[[^\]]*\]", " ", t)).strip().lower()
+        if sem(novo) == sem(texto) and novo.count("[SFX:") > texto.count("[SFX:"):
+            return novo
+    except Exception as e:
+        print("garantir_sfx falhou:", e)
+    return texto
+
+
 def limpar_texto(t):
     """Tira restos de instrução que a IA às vezes repete (ex.: '[modo historia]', 'Sin títulos...')."""
     t = re.sub(r"\[(?!SFX:)[^\]]*\]", " ", t.strip().strip('"')).replace("*", "").replace("#", "")
@@ -185,7 +202,7 @@ def trechos(texto, alvo=32):
     return out
 
 
-def storyboard(d, texto, modo, alvo=32, vertical=False):
+def storyboard(d, texto, modo, alvo=32, vertical=False, prop="cerca de la mitad"):
     """Um plano por trecho do texto, mostrando EXATAMENTE o que está sendo narrado naquele momento."""
     tr = trechos(texto, alvo)
     pers = "; ".join(f"{c['id']} = {c['nombre']} ({c.get('rol', '')})" for c in d.get("personajes", []))
@@ -205,11 +222,12 @@ def storyboard(d, texto, modo, alvo=32, vertical=False):
          f"Esta es la narración dividida en {len(tr)} trechos numerados:\n{lista}\n\n"
          f"Crea el STORYBOARD: exactamente {len(tr)} planos, uno por trecho, en el mismo orden. Cada plano ilustra EXACTAMENTE lo que se narra "
          "en su trecho (la acción, el objeto, el lugar o la emoción de ese momento), como en una película. " + guia +
-         "Las imágenes creadas son LIMITADAS, así que aprovecha al máximo los videos reales de banco: usa 'vid' en la MAYORÍA de los planos "
-         "(cerca de seis de cada diez): lugares, clima, caminos, casas, interiores, manos, velas, puertas, objetos genéricos, personas de espaldas "
-         "o lejos, multitudes, animales, cualquier cosa que un video real pueda mostrar bien. Usa 'img' SIEMPRE que un personaje del caso "
-         "actúa, habla, reacciona o es presentado (así el público conoce sus rostros), y para objetos o escenas únicas de la historia que "
-         "ningún video mostraría. "
+         "REGLA DE ORO: todo lo que es ESPECÍFICO de esta historia va en 'img' (imagen creada a medida): los personajes, sus rostros y "
+         "acciones, la casona, el ático lleno de cajas, los sobres, el lacre, las pruebas, la puerta detrás del armario, el retrato, cualquier "
+         "objeto o lugar concreto que se nombra. Un video de banco NUNCA muestra eso bien. Usa 'vid' SOLO para atmósfera genérica que "
+         "seguro existe en un banco de videos: lluvia en una ventana, niebla, tormenta, relámpagos, llama de vela, fuego de chimenea, "
+         "bosque oscuro, luna entre nubes, cuervos, olas de noche, calle de piedra mojada de noche, humo. "
+         f"Proporción: {prop} de los planos deben ser 'img'. "
          "Para 'vid', 'busca_en' debe describir lo que se ve en ese trecho (ej.: 'old wooden door opening', 'woman walking dark corridor', "
          "'oil lamp flame', 'rain on cobblestone street night', 'crows flying grey sky'), siempre con ambiente oscuro, de noche o nublado; "
          "nunca cielo azul, sol, ciudades modernas vistas desde el aire ni cosas modernas si la época es antigua. "
@@ -295,7 +313,7 @@ def planejar_visual(caso, parte):
     d = caso["dossie"]
     for s in caso["partes"][str(parte)]["secoes"]:
         if not s.get("planos") or not s["planos"][0].get("trecho"):
-            s["planos"] = storyboard(d, s["texto"], s.get("modo", "historia"), alvo=38)
+            s["planos"] = storyboard(d, s["texto"], s.get("modo", "historia"), alvo=30)
 
 
 # ---------- Shorts do caso (3 pares por caso, sempre a partir do caso longo) ----------
@@ -316,7 +334,7 @@ def par_shorts(d, k):
          "construye la tensión paso a paso y termina en el momento más tenso, con una pregunta o una frase que deja en suspenso. "
          "Short 2: retoma en una frase, sube el miedo y termina con una revelación parcial que deja con ganas de más. "
          "Usa SOLO los personajes del expediente. "
-         f"Inserta entre cinco y ocho marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
+         f"Inserta entre seis y nueve marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
          'Responde SOLO JSON: {"shorts": [{"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}, {...}]}')
     m = _json(p, max_tokens=5000)
     sh = m.get("shorts", [])[:2]
@@ -329,7 +347,7 @@ def par_shorts(d, k):
         t = limpar_texto(x.get("texto", ""))
         t = re.sub(r"^\s*archivo n[uú]mero[^.]*\.\s*", "", t, flags=re.I)
         t = re.sub(r"\s*(suscr[ií]bete|la parte dos ya|parte dos en el|el caso completo est)[^.]*[.!]?\s*$", "", t, flags=re.I)
-        x["texto"] = abertura + t + " " + random.choice(ctas[min(i, 1)])
+        x["texto"] = abertura + garantir_sfx(t, 6) + " " + random.choice(ctas[min(i, 1)])
         x["cartela"] = {"numero": num, "nome": nome, "ano": ano}
     return sh
 
@@ -364,9 +382,9 @@ def short_unico(tipo, d=None, ja_saiu=False, historico=()):
     p = (f"Escribe UN Short vertical narrado por Julián (entre 160 y 230 palabras, un minuto a un minuto y medio, con calma y ambiente). "
          f"Tema: {TIPOS_SHORT[tipo]}\n{ctx}\nNo repitas temas de estos Shorts anteriores: {list(historico)}.\n"
          "La primera frase es un gancho fuerte y concreto (nunca 'hola' ni 'qué tal'). NO escribas la llamada a suscribirse (el robot la añade). "
-         f"Inserta entre tres y seis marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
+         f"Inserta entre seis y nueve marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
          'Responde SOLO JSON: {"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}')
     m = _json(p, max_tokens=3000)
     t = limpar_texto(m.get("texto", ""))
     t = re.sub(r"\s*(suscr[ií]bete)[^.]*[.!]?\s*$", "", t, flags=re.I)
-    return {"titulo": m.get("titulo") or "Lo que encontré en el ático", "texto": t + " " + random.choice(CTA_UNICO)}
+    return {"titulo": m.get("titulo") or "Lo que encontré en el ático", "texto": garantir_sfx(t, 6) + " " + random.choice(CTA_UNICO)}

@@ -30,12 +30,27 @@ def gerar(saida, segundos, curva, golpes=(), semente=0):
         bpm = 62 + 40 * x; fase = (np.cumsum(bpm / 60 / SR) + c0 * 0) % 1.0
         bate = (np.exp(-fase * 30) + 0.6 * np.exp(-np.clip(fase - 0.22, 0, None) * 30) * (fase > 0.22))
         s += 0.45 * bate * np.sin(2 * np.pi * 52 * t) * np.clip((I - 3.6) / 1.2, 0, 1)
+        # camadas MÉDIAS (o celular não toca grave): pad sombrio em acorde menor que respira, sobe com a intensidade
+        pad = 0.0
+        for mult, amp in ((4.0, 0.16), (4.76, 0.12), (6.0, 0.10), (8.0, 0.06)):     # fundamental x4, terça menor, quinta, oitava
+            lfo = 0.6 + 0.4 * np.sin(2 * np.pi * t / (9 + mult) + mult)
+            pad = pad + amp * lfo * (np.sin(2 * np.pi * base * mult * t) + 0.5 * np.sin(2 * np.pi * base * mult * 1.004 * t + 0.7))
+        s += pad * (0.55 + 0.45 * x)
+        # notas graves de "piano" espaçadas (tensão), mais frequentes quando a cena aperta
+        per = 6.0 - 3.0 * x
+        fase_n = (t % per) / per
+        nota = base * (8.0 if int(t // per) % 3 else 7.55)
+        s += 0.22 * np.exp(-fase_n * per * 1.6) * np.sin(2 * np.pi * nota * t) * (0.5 + 0.5 * x)
         out[c0:c0 + len(t)] = s
     # ruído escuro de fundo
     ruido = rnd.standard_normal(n).astype(np.float32)
     for _ in range(3):
         ruido = np.convolve(ruido, np.ones(9) / 9, mode="same")
     out += ruido * 0.05
+    med = rnd.standard_normal(n).astype(np.float32)
+    med = np.convolve(med, np.ones(3) / 3, mode="same") - np.convolve(med, np.ones(25) / 25, mode="same")   # banda média
+    env = 0.5 + 0.5 * np.sin(2 * np.pi * np.arange(n) / SR / 13.0)
+    out += med * 0.035 * env
     # golpes de impacto (sustos)
     for g in golpes:
         i0 = int(g * SR)

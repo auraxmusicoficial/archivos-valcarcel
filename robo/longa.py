@@ -45,19 +45,31 @@ def videos_banco(q, rnd, usados):
     return ok
 
 
-def clipe_video(q, seg, saida, rnd, usados, w=W, h=H):
+def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho=""):
+    """Vídeo de banco que COMBINA com o trecho narrado: filtra temas e brilho, e a visão (Groq) escolhe entre os candidatos."""
+    import visao
     if not ESCURO.search(q or ""):
         q = f"{q} night"
-    for qq in (q, "dark forest fog", "candle dark", "old house night", "rain night window"):
-        for hit in [x for x in videos_banco(qq, rnd, usados)[:8]
-                    if escuro_ok((x["videos"].get("medium") or x["videos"].get("large") or {}).get("thumbnail", ""))][:3]:
+    for k, qq in enumerate((q, "dark forest fog", "candle flame dark", "old house night", "rain night window")):
+        cand = [x for x in videos_banco(qq, rnd, usados)[:9]
+                if escuro_ok((x["videos"].get("medium") or x["videos"].get("large") or {}).get("thumbnail", ""))][:3]
+        if not cand:
+            continue
+        if k == 0 and trecho:
+            b = visao.melhor([(x["videos"].get("medium") or x["videos"].get("large"))["thumbnail"] for x in cand], f"{trecho} (looking for: {q})")
+            if b is None:
+                print("nenhum vídeo combina com:", q); continue
+            ordem = [cand[b]] + [x for i, x in enumerate(cand) if i != b] if b >= 0 else cand
+        else:
+            ordem = cand
+        for hit in ordem:
             v = hit["videos"].get("large") or hit["videos"].get("medium")
             bruto = Path(saida).with_suffix(".src.mp4")
             try:
                 baixar(v["url"], bruto)
                 run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", bruto, "-t", f"{seg:.2f}", "-an", "-vf",
                      f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},setsar=1,"
-                     "eq=brightness=-0.10:saturation=0.45:contrast=1.10:gamma=0.92,colorbalance=bs=0.07:bm=0.05:rh=-0.04,vignette=PI/4",
+                     "eq=brightness=-0.03:saturation=0.62:contrast=1.06:gamma=0.97,colorbalance=bs=0.05:bm=0.03:rh=-0.03,vignette=PI/5",
                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", saida])
                 usados.add(hit["id"]); bruto.unlink(missing_ok=True)
                 return saida
@@ -198,7 +210,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
                 if pl.get("tipo") == "img" and img and Path(pasta / img).exists():
                     profundidade.clipe(pasta / img, c, seg, "terror", semente=n, W=W, H=H)
                 else:
-                    clipe_video(pl.get("busca_en") or "dark forest night", seg, c, rnd, usados)
+                    clipe_video(pl.get("busca_en") or "dark forest night", seg, c, rnd, usados, trecho=re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""))
                 if dur(c) < seg - 0.1:
                     c2 = c.with_suffix(".pad.mp4")
                     run(["ffmpeg", "-y", "-v", "error", "-i", c, "-vf", f"tpad=stop_mode=clone:stop_duration={seg:.2f}", "-t", f"{seg:.2f}",
@@ -214,11 +226,21 @@ def render(caso, parte, pasta, tmp, rnd=None):
     lista = tmp / "vozes.txt"
     trilha.gerar(tmp / "trilha.wav", total, curva, golpes, semente=rnd.randint(0, 10 ** 6))
     ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav")]
-    fc, mix, k = "", ["[mu]"], 2
-    fc += f"[1:a]aresample=44100,volume=0.30,pan=stereo|c0=c0|c1=c0[mu];"
+    fc, k = "", 2
+    fc += f"[1:a]aresample=44100,volume=0.75,pan=stereo|c0=c0|c1=c0[tr];"
+    vozes = []
     for st, a in falas:
         ent += ["-i", str(a)]; ms = int(st * 1000)
-        fc += f"[{k}:a]adelay={ms}|{ms},pan=stereo|c0=c0|c1=c0[v{k}];"; mix.append(f"[v{k}]"); k += 1
+        fc += f"[{k}:a]adelay={ms}|{ms},pan=stereo|c0=c0|c1=c0[v{k}];"; vozes.append(f"[v{k}]"); k += 1
+    fc += f"{''.join(vozes)}amix=inputs={len(vozes)}:normalize=0,asplit=2[vz][key];"
+    drone = SFX.um("amb_drone", rnd)
+    if drone:
+        ent += ["-stream_loop", "-1", "-i", str(drone)]
+        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.45,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"; k += 1
+    else:
+        fc += "[tr]anull[mu0];"
+    fc += "[mu0][key]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=600:makeup=1[mu];"
+    mix = ["[mu]", "[vz]"]
     for i, s in enumerate(P["secoes"]):   # ambiente da seção, baixinho, em loop
         amb = s.get("ambiente") or "ninguno"
         f = SFX.um("amb_" + amb, rnd) if amb != "ninguno" else None
@@ -227,7 +249,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
         ini, dd = secs_t[i]
         ent += ["-stream_loop", "-1", "-i", str(f)]; ms = int(ini * 1000)
         fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{dd + GAP:.2f},afade=t=in:d=2,afade=t=out:st={max(0, dd - 1.5):.2f}:d=2.5,"
-               f"volume=0.16,adelay={ms}|{ms}[a{k}];"); mix.append(f"[a{k}]"); k += 1
+               f"volume=0.35,adelay={ms}|{ms}[a{k}];"); mix.append(f"[a{k}]"); k += 1
     for when, tag in sfx_ev:
         f = SFX.um(tag, rnd)
         if not f:
@@ -235,7 +257,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
         ent += ["-i", str(f)]; ms = int(when * 1000); pan = rnd.uniform(-0.6, 0.6)
         l, r = round(min(1, 1 - pan), 2), round(min(1, 1 + pan), 2)
         fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:6,afade=t=out:st=4.5:d=1.5,"
-               f"pan=stereo|c0={l}*c0|c1={r}*c1,volume={VOL.get(tag, 0.65)},adelay={ms}|{ms}[s{k}];"); mix.append(f"[s{k}]"); k += 1
+               f"pan=stereo|c0={l}*c0|c1={r}*c1,volume={VOL.get(tag, 0.65) * 1.4:.2f},adelay={ms}|{ms}[s{k}];"); mix.append(f"[s{k}]"); k += 1
     ass = tmp / "tit.ass"
     ini_hist = secs_t[1][0] if len(secs_t) > 1 else 3
     ass_titulo(d, parte, ini_hist, ass, total, P.get("proximo"))

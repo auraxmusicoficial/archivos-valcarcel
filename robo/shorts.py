@@ -52,7 +52,8 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
             if pl.get("tipo") == "img" and f and f.exists():
                 profundidade.clipe(f, c, seg + 0.6, "terror", semente=semente + i, W=W, H=H)
             else:
-                clipe_video(pl.get("busca_en") or "candle dark", seg + 0.6, c, rnd, usados, w=W, h=H)
+                clipe_video(pl.get("busca_en") or "candle dark", seg + 0.6, c, rnd, usados, w=W, h=H,
+                            trecho=re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""))
         except Exception as e:
             print("plano do Short falhou, repito o anterior:", e)
             if not clipes:
@@ -67,14 +68,25 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     fim_txt = {1: "PARTE 2 ➜", 2: "CASO COMPLETO\\NEN EL CANAL"}.get(parte, "UN ARCHIVO NUEVO\\NCADA SEMANA")
     ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass, short.get("cartela"))
     ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav"), "-i", str(a)]
-    fc = (f"[1:a]aresample=44100,volume=0.32,pan=stereo|c0=c0|c1=c0[mu];[2:a]adelay={int(ini * 1000)}|{int(ini * 1000)},pan=stereo|c0=c0|c1=c0[vz];")
-    mix, k = ["[mu]", "[vz]"], 3
+    drone = SFX.um("amb_drone", rnd)
+    fc = (f"[2:a]adelay={int(ini * 1000)}|{int(ini * 1000)},pan=stereo|c0=c0|c1=c0,asplit=2[vz][key];"
+          f"[1:a]aresample=44100,volume=0.85,pan=stereo|c0=c0|c1=c0[tr];")
+    k = 3
+    if drone:
+        ent += ["-stream_loop", "-1", "-i", str(drone)]
+        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.55,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"
+        k += 1
+    else:
+        fc += "[tr]anull[mu0];"
+    # a música abaixa um pouco quando a voz fala e volta nas pausas
+    fc += "[mu0][key]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=500:makeup=1[mu];"
+    mix = ["[mu]", "[vz]"]
     for when, tag in evs:
         f = SFX.um(tag, rnd)
         if not f:
             continue
         ent += ["-i", str(f)]; ms = int(when * 1000)
-        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65)},adelay={ms}|{ms}[s{k}];"
+        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65) * 1.5:.2f},adelay={ms}|{ms}[s{k}];"
         mix.append(f"[s{k}]"); k += 1
     fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
            f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
