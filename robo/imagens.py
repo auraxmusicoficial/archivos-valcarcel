@@ -42,7 +42,7 @@ def gerar(prompt, saida, w, h, refs=(), seed=None):
     for i, r in enumerate(list(refs)[:4]):
         cmd += ["-F", f"input_image_{i}=@{r};type=image/jpeg"]
     ultimo = ""
-    for t in range(3):
+    for t in range(4):
         out = subprocess.run(cmd, capture_output=True, text=True).stdout
         try:
             j = json.loads(out)
@@ -52,9 +52,11 @@ def gerar(prompt, saida, w, h, refs=(), seed=None):
         if img:
             Path(saida).write_bytes(base64.b64decode(img)); _registrar(); return saida
         ultimo = json.dumps(j.get("errors"))[:300]
-        if any(k in ultimo.lower() for k in ("neuron", "daily", "quota", "limit", "4006")):
+        print("AVISO imagem:", ultimo)
+        # só a cota DIÁRIA (neurons) para o dia; excesso de pedidos por minuto (429/rate) só espera e tenta de novo
+        if any(k in ultimo.lower() for k in ("neuron", "daily free allocation", "4006")):
             _registrar(esgotou=True); raise CotaEsgotada(ultimo)
-        time.sleep(10)
+        time.sleep(30 if ("rate" in ultimo.lower() or "429" in ultimo or "too many" in ultimo.lower()) else 10)
     raise RuntimeError("imagem falhou: " + ultimo)
 
 
