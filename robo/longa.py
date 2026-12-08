@@ -278,6 +278,12 @@ def render(caso, parte, pasta, tmp, rnd=None):
     run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex_script", tmp / "fc.txt", "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-g", "48", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", video])
+    # revisor automático: troca trechos fora da história/época antes de publicar (áudio intacto)
+    import revisor
+    ctx = f"{d.get('titulo', '')}. {d.get('premisa', '') or ''} {d.get('ambientacion', '') or ''} Lugar: {d.get('lugar', '')}"
+    rev = revisor.revisar(video, ctx, str(d.get("epoca", "")), ass=ass, fontes=FONTES)
+    if Path(rev) != Path(video):
+        Path(rev).replace(video)
     # capa: a imagem com personagem mais "forte" da parte (primeira cena com gente na seção de maior intensidade)
     melhor = None
     for s in sorted(P["secoes"], key=lambda x: -int(x.get("intensidade") or 0)):

@@ -93,4 +93,9 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k",
          "-movflags", "+faststart", saida])
+    import revisor   # revisor automático antes de publicar
+    rev = revisor.revisar(saida, "Short vertical de Los Archivos Valcárcel: " + re.sub(r"\[[^\]]*\]", "", short["texto"])[:300],
+                          short.get("epoca", ""), ass=ass, w=W, h=H, fps=FPS, fontes=FONTES)
+    if Path(rev) != Path(saida):
+        Path(rev).replace(saida)
     return saida, motor
