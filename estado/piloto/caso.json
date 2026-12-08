@@ -36,7 +36,91 @@
      "intensidad": 3,
      "ambiente": "interior_silencio",
      "que_pasa": "Empieza directo, sin saludo largo: 'Mi tío Elías murió a los noventa y siete años, sentado frente a la ventana del ático... y me dejó su casa.' Julián se presenta en pocas frases (cálido, cercano, pero se nota que algo lo inquieta), dice que lo que encontró en esa casa cambió su vida y que este canal existe por eso. Promete contar todo desde el principio. Pide que se queden hasta el final.",
-     "texto": "Mi tío Elías murió a los noventa y siete años, sentado frente a la ventana del ático. No hubo grito, ni drama, solo el silencio de una tarde de neblina en la sierra. Cuando lo encontraron, su mano todavía descansaba sobre el marco, como si esperara a alguien que nunca llegó. Me dejó la casa. Un testamento escrito a mano, con su letra temblorosa pero firme, sellado con esa cera roja que huele a antiguo y a polvo.\n\nSoy Julián. Crecí aquí abajo, en Ciudad de México, rodeado de ruido y asfalto. Pero la sangre me tiraba hacia arriba, hacia la piedra fría de Real de Ánimas. Mi tío era un fantasma para mí. En las fotos de familia, siempre estaba al fondo, serio, con esa mirada gris que parecía ver a través del lente. Me dijo una sola vez, cuando era niño: \"Un día vas a entender\". Y he pasado treinta años tratando de descifrar esas cuatro palabras.\n\nEsta casa no es de piedra, es de secretos. Las paredes respiran. Los viejos del pueblo no decían \"Valcárcel\", decían \"los de la loma\", bajando la voz como si el apellido tuviera peso. [SFX:madera_cruje] La madera de la escalera principal cruje bajo mis pies cada vez que subo. No es solo el viento. Hay algo en el aire, un olor a humedad y a cera de abeja que no se va.\n\nNo abrí la puerta del ático hasta hace unos días. No lo haré todavía. Necesito que entiendan el peso de lo que hay afuera antes de mirar adentro. Si se quedan hasta el final, les contaré cómo una familia dejó de ser una familia y se convirtió en un misterio. No vengo a asustarles, vengo a mostrarles lo que encontré. Porque lo que hay en esa casa no se va a ir. Y yo ya no puedo ignorarlo."
+     "texto": "Mi tío Elías murió a los noventa y siete años, sentado frente a la ventana del ático. No hubo grito, ni drama, solo el silencio de una tarde de neblina en la sierra. Cuando lo encontraron, su mano todavía descansaba sobre el marco, como si esperara a alguien que nunca llegó. Me dejó la casa. Un testamento escrito a mano, con su letra temblorosa pero firme, sellado con esa cera roja que huele a antiguo y a polvo.\n\nSoy Julián. Crecí aquí abajo, en Ciudad de México, rodeado de ruido y asfalto. Pero la sangre me tiraba hacia arriba, hacia la piedra fría de Real de Ánimas. Mi tío era un fantasma para mí. En las fotos de familia, siempre estaba al fondo, serio, con esa mirada gris que parecía ver a través del lente. Me dijo una sola vez, cuando era niño: \"Un día vas a entender\". Y he pasado treinta años tratando de descifrar esas cuatro palabras.\n\nEsta casa no es de piedra, es de secretos. Las paredes respiran. Los viejos del pueblo no decían \"Valcárcel\", decían \"los de la loma\", bajando la voz como si el apellido tuviera peso. [SFX:madera_cruje] La madera de la escalera principal cruje bajo mis pies cada vez que subo. No es solo el viento. Hay algo en el aire, un olor a humedad y a cera de abeja que no se va.\n\nNo abrí la puerta del ático hasta hace unos días. No lo haré todavía. Necesito que entiendan el peso de lo que hay afuera antes de mirar adentro. Si se quedan hasta el final, les contaré cómo una familia dejó de ser una familia y se convirtió en un misterio. No vengo a asustarles, vengo a mostrarles lo que encontré. Porque lo que hay en esa casa no se va a ir. Y yo ya no puedo ignorarlo.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "dim attic window view, misty mountains outside, old wooden frame, twilight, silent atmosphere",
+       "busca_en": "attic window mist",
+       "trecho": "Mi tío Elías murió a los noventa y siete años, sentado frente a la ventana del ático. No hubo grito, ni drama, solo el silencio de una tarde de neblina en la sierra."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "close-up of a hand resting on an old wooden window frame, dust motes floating, soft amber light",
+       "busca_en": "hand on window frame",
+       "trecho": "Cuando lo encontraron, su mano todavía descansaba sobre el marco, como si esperara a alguien que nunca llegó. Me dejó la casa."
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "prompt_en": "aged handwritten testament on parchment, red wax seal with dark scarlet imprint, candlelight casting shadows",
+       "busca_en": "",
+       "trecho": "Un testamento escrito a mano, con su letra temblorosa pero firme, sellado con esa cera roja que huele a antiguo y a polvo. Soy Julián. Crecí aquí abajo, en Ciudad de México, rodeado de ruido y asfalto."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "wide shot of stone village streets shrouded in fog, narrow cobblestones, distant lanterns flickering",
+       "busca_en": "foggy stone village",
+       "trecho": "Pero la sangre me tiraba hacia arriba, hacia la piedra fría de Real de Ánimas. Mi tío era un fantasma para mí."
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "elias"
+       ],
+       "prompt_en": "vintage family photograph, sepia tone, elderly man standing at back, solemn gray eyes, blurred faces of others",
+       "busca_en": "",
+       "trecho": "En las fotos de familia, siempre estaba al fondo, serio, con esa mirada gris que parecía ver a través del lente. Me dijo una sola vez, cuando era niño: \"Un día vas a entender\"."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "old stone wall breathing metaphorically, close-up of cracks widening, low light emphasizing texture",
+       "busca_en": "stone wall breathing",
+       "trecho": "Y he pasado treinta años tratando de descifrar esas cuatro palabras. Esta casa no es de piedra, es de secretos. Las paredes respiran."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "creaking wooden staircase, slow upward pan, dim oil lamp flickering at the top, shadows stretching",
+       "busca_en": "creaking staircase lamp",
+       "trecho": "Los viejos del pueblo no decían \"Valcárcel\", decían \"los de la loma\", bajando la voz como si el apellido tuviera peso. [SFX:madera_cruje] La madera de la escalera principal cruje bajo mis pies cada vez que subo."
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "close-up of a candle flame beside a jar of beeswax, subtle humid vapor rising, antique scent implied",
+       "busca_en": "candle beeswax vapor",
+       "trecho": "No es solo el viento. Hay algo en el aire, un olor a humedad y a cera de abeja que no se va. No abrí la puerta del ático hasta hace unos días. No lo haré todavía."
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "wide attic interior, towering stacks of wooden boxes, dust particles in shafts of light, atmosphere heavy with anticipation",
+       "busca_en": "attic boxes dust",
+       "trecho": "Necesito que entiendan el peso de lo que hay afuera antes de mirar adentro. Si se quedan hasta el final, les contaré cómo una familia dejó de ser una familia y se convirtió en un misterio."
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "hands opening a heavy wooden crate, revealing layered envelopes sealed with red wax, low ambient hum",
+       "busca_en": "hands opening crate",
+       "trecho": "No vengo a asustarles, vengo a mostrarles lo que encontré. Porque lo que hay en esa casa no se va a ir. Y yo ya no puedo ignorarlo."
+      }
+     ]
     },
     {
      "titulo": "Real de Ánimas",
@@ -44,7 +128,72 @@
      "intensidad": 2,
      "ambiente": "viento",
      "que_pasa": "Describe el pueblo: la sierra, las calles de piedra, la neblina de cada tarde, las minas abandonadas, las campanas que suenan sin campanero, los viejos que no dicen el apellido y llaman a la familia 'los de la loma'. La casona en lo alto, mirando al pueblo.",
-     "texto": "Real de Ánimas no es un pueblo, es una herida en la sierra. Subes por calles de piedra que el tiempo ha pulido y sientes el frío recorrer la espalda. Cada tarde, la neblina baja desde las cumbres como un manto gris que cubre los tejados. Ahí, entre la húmeda bruma, se alzan las minas de plata, bocas oscuras que tragan la luz. Y entonces, cuando el silencio es total, suenan las campanas de la iglesia. No hay viento, no hay campanero. Solo el metal vibrando en el aire quieto, un sonido que parece venir de muy lejos y a la vez, de muy cerca.\n\n[SFX:campana]\n\nLos viejos que quedan vividos con miedo. Si preguntas por los propietarios de la loma, solo entrecierran los ojos y murmuran: \"los de la loma\". Nunca dicen el apellido. Es una palabra prohibida, como si pronunciarla pudiera despertar algo dormido. Y en lo alto, dominando todo, está la casona. Una fortaleza de cantera gris que mira al valle con indiferencia. No parece habitada, pero las luces se encienden en las ventanas altas, fijas, inmóviles. Se ve esa estructura imponente, gótica, ajena a la decadencia que devora al resto del lugar.\n\n[SFX:cuervo]\n\nHay una sensación constante de ser observado desde esa altura. No es paranoia. Es la certeza física de que algo te ve desde la penumbra de las vigas. La casa no protege, la casa encierra. Y mientras los pájaros evitan esa montaña, la neblina se aferra a las piedras como si quisiera esconder lo que hay dentro."
+     "texto": "Real de Ánimas no es un pueblo, es una herida en la sierra. Subes por calles de piedra que el tiempo ha pulido y sientes el frío recorrer la espalda. Cada tarde, la neblina baja desde las cumbres como un manto gris que cubre los tejados. Ahí, entre la húmeda bruma, se alzan las minas de plata, bocas oscuras que tragan la luz. Y entonces, cuando el silencio es total, suenan las campanas de la iglesia. No hay viento, no hay campanero. Solo el metal vibrando en el aire quieto, un sonido que parece venir de muy lejos y a la vez, de muy cerca.\n\n[SFX:campana]\n\nLos viejos que quedan vividos con miedo. Si preguntas por los propietarios de la loma, solo entrecierran los ojos y murmuran: \"los de la loma\". Nunca dicen el apellido. Es una palabra prohibida, como si pronunciarla pudiera despertar algo dormido. Y en lo alto, dominando todo, está la casona. Una fortaleza de cantera gris que mira al valle con indiferencia. No parece habitada, pero las luces se encienden en las ventanas altas, fijas, inmóviles. Se ve esa estructura imponente, gótica, ajena a la decadencia que devora al resto del lugar.\n\n[SFX:cuervo]\n\nHay una sensación constante de ser observado desde esa altura. No es paranoia. Es la certeza física de que algo te ve desde la penumbra de las vigas. La casa no protege, la casa encierra. Y mientras los pájaros evitan esa montaña, la neblina se aferra a las piedras como si quisiera esconder lo que hay dentro.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "stone mountain path fog",
+       "trecho": "Real de Ánimas no es un pueblo, es una herida en la sierra. Subes por calles de piedra que el tiempo ha pulido y sientes el frío recorrer la espalda."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "misty mining entrance night",
+       "trecho": "Cada tarde, la neblina baja desde las cumbres como un manto gris que cubre los tejados. Ahí, entre la húmeda bruma, se alzan las minas de plata, bocas oscuras que tragan la luz."
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "church bell tower silent",
+       "trecho": "Y entonces, cuando el silencio es total, suenan las campanas de la iglesia. No hay viento, no hay campanero."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "echoing metal bell closeup",
+       "trecho": "Solo el metal vibrando en el aire quieto, un sonido que parece venir de muy lejos y a la vez, de muy cerca. [SFX:campana]\n\nLos viejos que quedan vividos con miedo."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "elderly villagers whispering shadows",
+       "trecho": "Si preguntas por los propietarios de la loma, solo entrecierran los ojos y murmuran: \"los de la loma\". Nunca dicen el apellido. Es una palabra prohibida, como si pronunciarla pudiera despertar algo dormido."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "gray stone mansion night windows",
+       "trecho": "Y en lo alto, dominando todo, está la casona. Una fortaleza de cantera gris que mira al valle con indiferencia. No parece habitada, pero las luces se encienden en las ventanas altas, fijas, inmóviles."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "gothic facade stone house dusk",
+       "trecho": "Se ve esa estructura imponente, gótica, ajena a la decadencia que devora al resto del lugar. [SFX:cuervo]\n\nHay una sensación constante de ser observado desde esa altura. No es paranoia."
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "dark rafters silhouette watchful",
+       "trecho": "Es la certeza física de que algo te ve desde la penumbra de las vigas. La casa no protege, la casa encierra."
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "birds avoiding mountain fog",
+       "trecho": "Y mientras los pájaros evitan esa montaña, la neblina se aferra a las piedras como si quisiera esconder lo que hay dentro."
+      }
+     ]
     },
     {
      "titulo": "1612: Don Rodrigo",
@@ -52,7 +201,91 @@
      "intensidad": 3,
      "ambiente": "viento",
      "que_pasa": "La llegada de Don Rodrigo de Valcárcel y Osorio desde Extremadura en 1612, con Doña Inés y dos hijos, huyendo de algo que nunca se supo. El valle 'donde no cantan los pájaros'. Las mulas y el ganado para las minas de plata. La riqueza que llega demasiado rápido. Rumores.",
-     "texto": "La historia que me contaban de niño empieza en mil seiscientos doce. No hay actas de nacimiento, ni cartas de embarque. Solo el recuerdo de unos mulos cargados en un valle que los indígenas llamaban \"donde no cantan los pájaros\". Don Rodrigo de Valcárcel y Osorio llegó de Extremadura sin explicaciones. Se dice que dejó todo en España de un día para el otro.\n\n[SFX:caballo]\n\nImagínense la escena: el polvo de la ruta, el olor a sudor y a cuero mojado. Él, con su barba negra y esa mirada fija que después vería en el retrato, escogió ese lugar porque estaba vacío. O porque estaba maldito. No lo sabían entonces.\n\n[SFX:viento]\n\nCompró el valle a un precio que parecía broma. Con su esposa, Doña Inés, y dos hijos, empezaron a criar mulas para las minas de plata. Era el negocio más brutal de la época. La plata corría como agua, y con ella, la fortuna. En diez años, la familia más rica de la sierra. Pero la prosperidad tenía un sabor raro.\n\n[SFX:moneda]\n\nEn las sequías, cuando los pozos del pueblo se agrietaban, los de la loma seguían llenos. La gente miraba desde abajo, con envidia y con miedo. Los vecinos comentaban en voz baja que esa tierra no era normal. Que la riqueza de los Valcárcel no caía del cielo, sino que subía de alguna parte más profunda.\n\n[SFX:susurros]\n\nNadie lo dijo en voz alta, claro. Pero el aire cambió. Los pájaros seguían ausentes. Y la sombra de la loma, que antes parecía solo una colina, empezó a sentirse como un ojo que no parpadeaba. Don Rodrigo construyó sus cimientos sobre ese silencio. Y nosotros, siglos después, seguimos viviendo a la sombra de esa primera decisión que nadie supo explicar."
+     "texto": "La historia que me contaban de niño empieza en mil seiscientos doce. No hay actas de nacimiento, ni cartas de embarque. Solo el recuerdo de unos mulos cargados en un valle que los indígenas llamaban \"donde no cantan los pájaros\". Don Rodrigo de Valcárcel y Osorio llegó de Extremadura sin explicaciones. Se dice que dejó todo en España de un día para el otro.\n\n[SFX:caballo]\n\nImagínense la escena: el polvo de la ruta, el olor a sudor y a cuero mojado. Él, con su barba negra y esa mirada fija que después vería en el retrato, escogió ese lugar porque estaba vacío. O porque estaba maldito. No lo sabían entonces.\n\n[SFX:viento]\n\nCompró el valle a un precio que parecía broma. Con su esposa, Doña Inés, y dos hijos, empezaron a criar mulas para las minas de plata. Era el negocio más brutal de la época. La plata corría como agua, y con ella, la fortuna. En diez años, la familia más rica de la sierra. Pero la prosperidad tenía un sabor raro.\n\n[SFX:moneda]\n\nEn las sequías, cuando los pozos del pueblo se agrietaban, los de la loma seguían llenos. La gente miraba desde abajo, con envidia y con miedo. Los vecinos comentaban en voz baja que esa tierra no era normal. Que la riqueza de los Valcárcel no caía del cielo, sino que subía de alguna parte más profunda.\n\n[SFX:susurros]\n\nNadie lo dijo en voz alta, claro. Pero el aire cambió. Los pájaros seguían ausentes. Y la sombra de la loma, que antes parecía solo una colina, empezó a sentirse como un ojo que no parpadeaba. Don Rodrigo construyó sus cimientos sobre ese silencio. Y nosotros, siglos después, seguimos viviendo a la sombra de esa primera decisión que nadie supo explicar.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "prompt_en": "Close-up of an old, leather-bound journal with faded handwriting on a dusty wooden table, dark moody lighting, cinematic film grain, 1612 colonial aesthetic",
+       "busca_en": "",
+       "trecho": "La historia que me contaban de niño empieza en mil seiscientos doce. No hay actas de nacimiento, ni cartas de embarque."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "mule train mountains fog",
+       "trecho": "Solo el recuerdo de unos mulos cargados en un valle que los indígenas llamaban \"donde no cantan los pájaros\". Don Rodrigo de Valcárcel y Osorio llegó de Extremadura sin explicaciones."
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "dusty road horse carriage",
+       "trecho": "Se dice que dejó todo en España de un día para el otro. [SFX:caballo]\n\nImagínense la escena: el polvo de la ruta, el olor a sudor y a cuero mojado."
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "rodrigo"
+       ],
+       "prompt_en": "Oil painting of a man with black beard and fixed stare, hanging on a stone wall, dramatic chiaroscuro lighting, 17th century style",
+       "busca_en": "",
+       "trecho": "Él, con su barba negra y esa mirada fija que después vería en el retrato, escogió ese lugar porque estaba vacío. O porque estaba maldito. No lo sabían entonces. [SFX:viento]\n\nCompró el valle a un precio que parecía broma."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "silver mining dark tunnel",
+       "trecho": "Con su esposa, Doña Inés, y dos hijos, empezaron a criar mulas para las minas de plata. Era el negocio más brutal de la época. La plata corría como agua, y con ella, la fortuna."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "dry cracked earth water well",
+       "trecho": "En diez años, la familia más rica de la sierra. Pero la prosperidad tenía un sabor raro. [SFX:moneda]\n\nEn las sequías, cuando los pozos del pueblo se agrietaban, los de la loma seguían llenos."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "villagers looking up hill",
+       "trecho": "La gente miraba desde abajo, con envidia y con miedo. Los vecinos comentaban en voz baja que esa tierra no era normal."
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "empty sky no birds",
+       "trecho": "Que la riqueza de los Valcárcel no caía del cielo, sino que subía de alguna parte más profunda. [SFX:susurros]\n\nNadie lo dijo en voz alta, claro. Pero el aire cambió. Los pájaros seguían ausentes."
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "shadow on hillside mist",
+       "trecho": "Y la sombra de la loma, que antes parecía solo una colina, empezó a sentirse como un ojo que no parpadeaba. Don Rodrigo construyó sus cimientos sobre ese silencio."
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "old stone house fog",
+       "trecho": "Y nosotros, siglos después, seguimos viviendo a la sombra de esa primera decisión que nadie supo explicar."
+      }
+     ]
     },
     {
      "titulo": "La casona y el retrato",
@@ -60,7 +293,77 @@
      "intensidad": 4,
      "ambiente": "interior_silencio",
      "que_pasa": "1631: la casona de cantera y el ático 'más grande que la casa misma'. Los albañiles que nadie volvió a ver. El retrato al óleo de Don Rodrigo en la escalera, la mirada que sigue, y el detalle que Julián notó tarde: la caja de madera con sello de cera a los pies del patriarca.",
-     "texto": "La casona se levantó en mil seiscientos treinta y uno. Cantera gris, fría, cuadrada. Pero el ático… eso era otro asunto. Los planos decían que era “más grande que la casa misma”. Absurdo, ¿no? La física no funciona así en los sueños de los hombres ricos. Los albañiles trabajaron meses bajo la neblina. Cuando terminaron, se fueron. O eso dicen. Nadie los volvió a ver bajar la loma.\n\n[SFX:madera_cruje]\n\nHoy, la escalera principal huele a cera y polvo viejo. Colgado ahí, miabuelo Don Rodrigo. Barba negra, golilla blanca. Pintado hacia mil seiscientos cuarenta, con esa mirada fija que te arranca el aliento. Siempre me pareció que me estaba esperando. Que sabía quién era. Que conocía mi respiración antes de que yo diera el primer paso.\n\n[SFX:pasos]\n\nY está el detalle que me costó años entender. A los pies del óleo, medio escondida en la sombra del lienzo, hay una caja de madera. Pequeña, oscura. Con un sello de cera rojo oscuro. No es un adorno. Ni un recuerdo. Es una trampa visual. Una promesa.\n\n[SFX:llave_cerradura]\n\nLos viejos del pueblo no dicen “Valcárcel”. Dicen “los de la loma”. Y cuando miran ese retrato, no ven a un hombre. Ven una cuenta pendiente. La madera de la escalera cruje bajo mis pies, suena antigua, cansada. Como si la casa respirara descompasada.\n\n[SFX:susurros]\n\nNo sé por qué Don Rodrigo llegó. No sé por qué se fue. Pero esa caja, con su cera roja, está ahí. Silenciosa. Esperando. Y yo, a los treinta y cinco años, entiendo que mi vida no empezó en la ciudad. Empezó en esa sombra, bajo esa mirada que no parpadea."
+     "texto": "La casona se levantó en mil seiscientos treinta y uno. Cantera gris, fría, cuadrada. Pero el ático… eso era otro asunto. Los planos decían que era “más grande que la casa misma”. Absurdo, ¿no? La física no funciona así en los sueños de los hombres ricos. Los albañiles trabajaron meses bajo la neblina. Cuando terminaron, se fueron. O eso dicen. Nadie los volvió a ver bajar la loma.\n\n[SFX:madera_cruje]\n\nHoy, la escalera principal huele a cera y polvo viejo. Colgado ahí, miabuelo Don Rodrigo. Barba negra, golilla blanca. Pintado hacia mil seiscientos cuarenta, con esa mirada fija que te arranca el aliento. Siempre me pareció que me estaba esperando. Que sabía quién era. Que conocía mi respiración antes de que yo diera el primer paso.\n\n[SFX:pasos]\n\nY está el detalle que me costó años entender. A los pies del óleo, medio escondida en la sombra del lienzo, hay una caja de madera. Pequeña, oscura. Con un sello de cera rojo oscuro. No es un adorno. Ni un recuerdo. Es una trampa visual. Una promesa.\n\n[SFX:llave_cerradura]\n\nLos viejos del pueblo no dicen “Valcárcel”. Dicen “los de la loma”. Y cuando miran ese retrato, no ven a un hombre. Ven una cuenta pendiente. La madera de la escalera cruje bajo mis pies, suena antigua, cansada. Como si la casa respirara descompasada.\n\n[SFX:susurros]\n\nNo sé por qué Don Rodrigo llegó. No sé por qué se fue. Pero esa caja, con su cera roja, está ahí. Silenciosa. Esperando. Y yo, a los treinta y cinco años, entiendo que mi vida no empezó en la ciudad. Empezó en esa sombra, bajo esa mirada que no parpadea.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "old stone mansion exterior",
+       "trecho": "La casona se levantó en mil seiscientos treinta y uno. Cantera gris, fría, cuadrada. Pero el ático… eso era otro asunto. Los planos decían que era “más grande que la casa misma”. Absurdo, ¿no?"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "silhouetted workers foggy mountain",
+       "trecho": "La física no funciona así en los sueños de los hombres ricos. Los albañiles trabajaron meses bajo la neblina. Cuando terminaron, se fueron. O eso dicen. Nadie los volvió a ver bajar la loma."
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "rodrigo"
+       ],
+       "prompt_en": "oil portrait of 17th century nobleman, dark beard, white ruff, standing against a dim stone wall, candlelight casting soft shadows, no face detail",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje]\n\nHoy, la escalera principal huele a cera y polvo viejo. Colgado ahí, miabuelo Don Rodrigo. Barba negra, golilla blanca. Pintado hacia mil seiscientos cuarenta, con esa mirada fija que te arranca el aliento."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "hand reaching for old wooden box",
+       "trecho": "Siempre me pareció que me estaba esperando. Que sabía quién era. Que conocía mi respiración antes de que yo diera el primer paso. [SFX:pasos]\n\nY está el detalle que me costó años entender."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "closeup wax seal red",
+       "trecho": "A los pies del óleo, medio escondida en la sombra del lienzo, hay una caja de madera. Pequeña, oscura. Con un sello de cera rojo oscuro. No es un adorno. Ni un recuerdo. Es una trampa visual."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "old wooden stairs creaking",
+       "trecho": "Una promesa. [SFX:llave_cerradura]\n\nLos viejos del pueblo no dicen “Valcárcel”. Dicen “los de la loma”. Y cuando miran ese retrato, no ven a un hombre. Ven una cuenta pendiente."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "dusty attic dim light",
+       "trecho": "La madera de la escalera cruje bajo mis pies, suena antigua, cansada. Como si la casa respirara descompasada. [SFX:susurros]\n\nNo sé por qué Don Rodrigo llegó. No sé por qué se fue."
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "elias"
+       ],
+       "prompt_en": "vintage black‑and‑white photograph of elderly man in suit, standing in front of a colonial stone house, slightly faded, no facial details, framed on a wooden wall",
+       "busca_en": "",
+       "trecho": "Pero esa caja, con su cera roja, está ahí. Silenciosa. Esperando. Y yo, a los treinta y cinco años, entiendo que mi vida no empezó en la ciudad. Empezó en esa sombra, bajo esa mirada que no parpadea."
+      }
+     ]
     },
     {
      "titulo": "Las generaciones",
@@ -68,7 +371,79 @@
      "intensidad": 3,
      "ambiente": "lluvia",
      "que_pasa": "La Hacienda La Soledad: ganado, café, mezcal. La prosperidad imposible: pozos que no se secan, la epidemia de 1737 que no tocó la casa. El 'guardián' de cada generación. El incendio de 1858 entre Gaspar y Tomás, la desaparición de Tomás y el ala norte tapiada. Los revolucionarios que no entraron porque 'ya había alguien adentro'. Todo insinuado, nada explicado.",
-     "texto": "La hacienda La Soledad creció como una mancha oscura sobre la sierra. Ganado, café, mezcal. Una prosperidad que no encajaba con la geografía. En las sequías que dejaban el suelo agrietado hasta los huesos, los pozos de la casona seguían llenos de agua clara y fría. Y en la epidemia de mil setecientos treinta y siete, cuando la fiebre se llevó a la mitad del pueblo, nadie dentro de esas paredes enfermo. Se decía que el aire allí dentro tenía otro peso, otra textura.\n\nCada generación tuvo un guardián. Un hombre que no se casaba, no salía y cuidaba lo que había arriba. Los demás herederos se iban a la ciudad, a la vida ruidosa y fácil. Ellos se quedaban en el silencio. Hasta mil ochocientos cincuenta y ocho.\n\n[SFX:trueno]\n\nGaspar y Tomás se pelearon por la herencia. Esa noche, el ala norte ardió. El olor a madera quemada impregnó el pueblo durante meses. Tomás no apareció al amanecer. Nunca más. El ala fue tapiada con ladrillos frescos. Dicen que el calor de la pared, incluso en invierno, es distinto al resto de la casa.\n\n[SFX:madera_cruje]\n\nY luego vinieron los revolucionarios. Quemaron media sierra, las iglesias, las granjas. Pero pasaron frente a la casona y giraron sus caballos. Uno de ellos, un hombre con la barba sucia y los ojos en blanco, señaló la puerta y dijo: \"No entremos. Ya hay alguien adentro que nos mira\". Y se marcharon.\n\n[SFX:pasos]\n\nAquella noche, la casa no tuvo dueño. Tuvo ojos. Los viejos juran que las ventanas del segundo piso estaban iluminadas, aunque nadie encendía las velas. Que las sombras se movían detrás del vidrio. Que la casa estaba vigilando a quienes la habían dejado sola. Y yo, al pasar por el patio, siento que el suelo bajo mis pies no es piedra, sino piel. Que algo, allá arriba, ajusta su respiración para no ser detectado."
+     "texto": "La hacienda La Soledad creció como una mancha oscura sobre la sierra. Ganado, café, mezcal. Una prosperidad que no encajaba con la geografía. En las sequías que dejaban el suelo agrietado hasta los huesos, los pozos de la casona seguían llenos de agua clara y fría. Y en la epidemia de mil setecientos treinta y siete, cuando la fiebre se llevó a la mitad del pueblo, nadie dentro de esas paredes enfermo. Se decía que el aire allí dentro tenía otro peso, otra textura.\n\nCada generación tuvo un guardián. Un hombre que no se casaba, no salía y cuidaba lo que había arriba. Los demás herederos se iban a la ciudad, a la vida ruidosa y fácil. Ellos se quedaban en el silencio. Hasta mil ochocientos cincuenta y ocho.\n\n[SFX:trueno]\n\nGaspar y Tomás se pelearon por la herencia. Esa noche, el ala norte ardió. El olor a madera quemada impregnó el pueblo durante meses. Tomás no apareció al amanecer. Nunca más. El ala fue tapiada con ladrillos frescos. Dicen que el calor de la pared, incluso en invierno, es distinto al resto de la casa.\n\n[SFX:madera_cruje]\n\nY luego vinieron los revolucionarios. Quemaron media sierra, las iglesias, las granjas. Pero pasaron frente a la casona y giraron sus caballos. Uno de ellos, un hombre con la barba sucia y los ojos en blanco, señaló la puerta y dijo: \"No entremos. Ya hay alguien adentro que nos mira\". Y se marcharon.\n\n[SFX:pasos]\n\nAquella noche, la casa no tuvo dueño. Tuvo ojos. Los viejos juran que las ventanas del segundo piso estaban iluminadas, aunque nadie encendía las velas. Que las sombras se movían detrás del vidrio. Que la casa estaba vigilando a quienes la habían dejado sola. Y yo, al pasar por el patio, siento que el suelo bajo mis pies no es piedra, sino piel. Que algo, allá arriba, ajusta su respiración para no ser detectado.",
+     "planos": [
+      {
+       "n": 0,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "dark mountain estate silhouette fog",
+       "trecho": "La hacienda La Soledad creció como una mancha oscura sobre la sierra. Ganado, café, mezcal. Una prosperidad que no encajaba con la geografía."
+      },
+      {
+       "n": 1,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "clear water well stone cold",
+       "trecho": "En las sequías que dejaban el suelo agrietado hasta los huesos, los pozos de la casona seguían llenos de agua clara y fría."
+      },
+      {
+       "n": 2,
+       "type": "img",
+       "personajes": [],
+       "prompt_en": "Wide shot of a dark, empty colonial hallway with high ceilings, dust motes floating in a single thin beam of moonlight, atmosphere of eerie stillness and heavy air, cinematic lighting, 18th century aesthetic.",
+       "trecho": "Y en la epidemia de mil setecientos treinta y siete, cuando la fiebre se llevó a la mitad del pueblo, nadie dentro de esas paredes enfermo. Se decía que el aire allí dentro tenía otro peso, otra textura."
+      },
+      {
+       "n": 3,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "man silhouette walking dark corridor",
+       "trecho": "Cada generación tuvo un guardián. Un hombre que no se casaba, no salía y cuidaba lo que había arriba. Los demás herederos se iban a la ciudad, a la vida ruidosa y fácil."
+      },
+      {
+       "n": 4,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "wooden structure fire sparks rising",
+       "trecho": "Ellos se quedaban en el silencio. Hasta mil ochocientos cincuenta y ocho. [SFX:trueno]\n\nGaspar y Tomás se pelearon por la herencia. Esa noche, el ala norte ardió. El olor a madera quemada impregnó el pueblo durante meses."
+      },
+      {
+       "n": 5,
+       "type": "img",
+       "personajes": [],
+       "prompt_en": "Close up of a rough stone wall with fresh red bricks mixed in, looking cold and solid, contrast with warm flickering candlelight in the background out of focus, mysterious and heavy atmosphere.",
+       "trecho": "Tomás no apareció al amanecer. Nunca más. El ala fue tapiada con ladrillos frescos. Dicen que el calor de la pared, incluso en invierno, es distinto al resto de la casa. [SFX:madera_cruje]\n\nY luego vinieron los revolucionarios."
+      },
+      {
+       "n": 6,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "horse rider dark silhouette night",
+       "trecho": "Quemaron media sierra, las iglesias, las granjas. Pero pasaron frente a la casona y giraron sus caballos. Uno de ellos, un hombre con la barba sucia y los ojos en blanco, señaló la puerta y dijo: \"No entremos."
+      },
+      {
+       "n": 7,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "light glowing through window night",
+       "trecho": "Ya hay alguien adentro que nos mira\". Y se marcharon. [SFX:pasos]\n\nAquella noche, la casa no tuvo dueño. Tuvo ojos. Los viejos juran que las ventanas del segundo piso estaban iluminadas, aunque nadie encendía las velas."
+      },
+      {
+       "n": 8,
+       "type": "img",
+       "personajes": [],
+       "prompt_en": "First-person view looking down at cracked stone floor in a courtyard, subtle distortion suggesting texture of skin rather than stone, moonlight casting long shadows, unsettling and surreal mood.",
+       "trecho": "Que las sombras se movían detrás del vidrio. Que la casa estaba vigilando a quienes la habían dejado sola. Y yo, al pasar por el patio, siento que el suelo bajo mis pies no es piedra, sino piel."
+      },
+      {
+       "n": 9,
+       "type": "vid",
+       "personajes": [],
+       "busca_en": "shadow moving behind glass pane",
+       "trecho": "Que algo, allá arriba, ajusta su respiración para no ser detectado."
+      }
+     ]
     },
     {
      "titulo": "El tío Elías",
@@ -76,7 +451,103 @@
      "intensidad": 4,
      "ambiente": "interior_silencio",
      "que_pasa": "Elías: nacido en 1928, el guardián desde niño, nunca se casó, setenta años solo en la casona. Las fotos por toda la casa y los álbumes: en casi todas las fotos de familia, Elías está al fondo, serio, mirando a la cámara. El único recuerdo de Julián niño: 'Un día vas a entender'. La muerte frente a la ventana del ático. El testamento escrito a mano que le deja la casa a Julián, y no a otro.",
-     "texto": "Elías nació en mil novecientos veintiocho. Era el menor, el que no iban a llevarse. Desde niño, mientras sus hermanos jugaban en el patio, él “cuidaba el ático”. Nunca se casó. Setenta años solo en esa casa enorme, escuchando el viento golpear la cantera.\n\n[SFX:madera_cruje]\n\nLa casa está llena de sus fotos. En casi todas, Elías está al fondo. Serio. Mirando a la cámara con unos ojos grises que parecen atravesar el papel. Nunca sonríe. Nunca comparte el primer plano. Es un fantasma que antecede a su propia muerte, observando a la familia desde la penumbra de su esquina.\n\nYo lo vi una sola vez. Tenía ocho años. Estaba de pie junto a la ventana, de espaldas, inmóvil como una estatua de sal. Me giró la cabeza lentamente. Su rostro era hueso y sombra, tan delgado que parecía a punto de romperse. Me miró fijamente, sin parpadear, y dijo: “Un día vas a entender”.\n\nNo me dio más explicaciones. Solo volvió a mirar hacia afuera, hacia la neblina que devoraba la sierra.\n\n[SFX:reloj]\n\nMurió en dos mil veintiséis. Noventa y siete años. Lo encontraron sentado frente a la ventana del ático. La postura era erguida, casi rígida. No había signos de lucha. Solo el silencio. El testamento, escrito a mano con una letra temblorosa pero firme, dejaba la casa a mí. A Julián. No a mis primos, no a mis tíos vivos. A mí.\n\n[SFX:puerta_cruje]\n\n¿Por qué a mí? Nadie lo sabe. Los abogados reían nerviosos, pasando papeles. Los vecinos miraban desde la distancia, sin atreverse a cruzar el umbral. Yo acepté la llave de bronce pesada en la palma. Sentí el frío del metal recorrerme el brazo.\n\n[SFX:respiracion]\n\nDesde ese día, el silencio de la casona me pesa sobre los hombros. Cada paso que doy en el patio suena como una confesión. Cada sombra que se mueve en el segundo piso es su recuerdo. La casa no está vacía. Está esperando. Y yo, sin saberlo aún, soy la pieza que acaba de encajar en un rompecabezas que lleva cuatro siglos a medio armar."
+     "texto": "Elías nació en mil novecientos veintiocho. Era el menor, el que no iban a llevarse. Desde niño, mientras sus hermanos jugaban en el patio, él “cuidaba el ático”. Nunca se casó. Setenta años solo en esa casa enorme, escuchando el viento golpear la cantera.\n\n[SFX:madera_cruje]\n\nLa casa está llena de sus fotos. En casi todas, Elías está al fondo. Serio. Mirando a la cámara con unos ojos grises que parecen atravesar el papel. Nunca sonríe. Nunca comparte el primer plano. Es un fantasma que antecede a su propia muerte, observando a la familia desde la penumbra de su esquina.\n\nYo lo vi una sola vez. Tenía ocho años. Estaba de pie junto a la ventana, de espaldas, inmóvil como una estatua de sal. Me giró la cabeza lentamente. Su rostro era hueso y sombra, tan delgado que parecía a punto de romperse. Me miró fijamente, sin parpadear, y dijo: “Un día vas a entender”.\n\nNo me dio más explicaciones. Solo volvió a mirar hacia afuera, hacia la neblina que devoraba la sierra.\n\n[SFX:reloj]\n\nMurió en dos mil veintiséis. Noventa y siete años. Lo encontraron sentado frente a la ventana del ático. La postura era erguida, casi rígida. No había signos de lucha. Solo el silencio. El testamento, escrito a mano con una letra temblorosa pero firme, dejaba la casa a mí. A Julián. No a mis primos, no a mis tíos vivos. A mí.\n\n[SFX:puerta_cruje]\n\n¿Por qué a mí? Nadie lo sabe. Los abogados reían nerviosos, pasando papeles. Los vecinos miraban desde la distancia, sin atreverse a cruzar el umbral. Yo acepté la llave de bronce pesada en la palma. Sentí el frío del metal recorrerme el brazo.\n\n[SFX:respiracion]\n\nDesde ese día, el silencio de la casona me pesa sobre los hombros. Cada paso que doy en el patio suena como una confesión. Cada sombra que se mueve en el segundo piso es su recuerdo. La casa no está vacía. Está esperando. Y yo, sin saberlo aún, soy la pieza que acaba de encajar en un rompecabezas que lleva cuatro siglos a medio armar.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "elias"
+       ],
+       "prompt_en": "black and white faded photo of a young boy in early 20th century clothing, standing in a dusty attic corner, distant family portraits on walls, solemn mood",
+       "busca_en": "",
+       "trecho": "Elías nació en mil novecientos veintiocho. Era el menor, el que no iban a llevarse. Desde niño, mientras sus hermanos jugaban en el patio, él “cuidaba el ático”. Nunca se casó."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "wind howling stone house",
+       "trecho": "Setenta años solo en esa casa enorme, escuchando el viento golpear la cantera. [SFX:madera_cruje]\n\nLa casa está llena de sus fotos. En casi todas, Elías está al fondo. Serio."
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "elias"
+       ],
+       "prompt_en": "old sepia photograph of an elderly man with gray eyes, standing behind a family gathering, his back to the camera, muted colors",
+       "busca_en": "",
+       "trecho": "Mirando a la cámara con unos ojos grises que parecen atravesar el papel. Nunca sonríe. Nunca comparte el primer plano."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "shadowy hallway attic dusk",
+       "trecho": "Es un fantasma que antecede a su propia muerte, observando a la familia desde la penumbra de su esquina. Yo lo vi una sola vez. Tenía ocho años."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "silhouette figure window static",
+       "trecho": "Estaba de pie junto a la ventana, de espaldas, inmóvil como una estatua de sal. Me giró la cabeza lentamente. Su rostro era hueso y sombra, tan delgado que parecía a punto de romperse."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "elderly man whispering foggy window",
+       "trecho": "Me miró fijamente, sin parpadear, y dijo: “Un día vas a entender”. No me dio más explicaciones. Solo volvió a mirar hacia afuera, hacia la neblina que devoraba la sierra. [SFX:reloj]\n\nMurió en dos mil veintiséis."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "old wooden chair empty attic",
+       "trecho": "Noventa y siete años. Lo encontraron sentado frente a la ventana del ático. La postura era erguida, casi rígida. No había signos de lucha. Solo el silencio."
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "elias"
+       ],
+       "prompt_en": "handwritten vintage testamento on aged paper, ink slightly shaky, brass key lying beside it, dim candlelight",
+       "busca_en": "",
+       "trecho": "El testamento, escrito a mano con una letra temblorosa pero firme, dejaba la casa a mí. A Julián. No a mis primos, no a mis tíos vivos. A mí. [SFX:puerta_cruje]\n\n¿Por qué a mí? Nadie lo sabe."
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "lawyers nervous papers courtroom",
+       "trecho": "Los abogados reían nerviosos, pasando papeles. Los vecinos miraban desde la distancia, sin atreverse a cruzar el umbral. Yo acepté la llave de bronce pesada en la palma. Sentí el frío del metal recorrerme el brazo."
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "creaking wooden floor night",
+       "trecho": "[SFX:respiracion]\n\nDesde ese día, el silencio de la casona me pesa sobre los hombros. Cada paso que doy en el patio suena como una confesión. Cada sombra que se mueve en el segundo piso es su recuerdo."
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "",
+       "busca_en": "empty attic sunrise mist",
+       "trecho": "La casa no está vacía. Está esperando. Y yo, sin saberlo aún, soy la pieza que acaba de encajar en un rompecabezas que lleva cuatro siglos a medio armar."
+      }
+     ]
     },
     {
      "titulo": "La puerta detrás del armario",
@@ -84,7 +555,65 @@
      "intensidad": 4,
      "ambiente": "tormenta",
      "que_pasa": "Los primeros días de Julián en la casona: ruidos en el techo, el frío en el último piso, una carta sin remitente que llega a su nombre con un sello de cera roja. El armario del pasillo que estaba un poco separado de la pared. La puerta. La escalera angosta. El olor a papel y polvo.",
-     "texto": "[SFX:madera_cruje]\n\nLos primeros días fueron una tortura silenciosa. El aire del último piso no era solo frío; era denso, como si el tiempo mismo hubiera cristalizado en las paredes de cantera. Dormía con la ropa puesta, escudriñando la oscuridad, escuchando cómo la casa respiraba a mi alrededor. [SFX:pasos]\n\nUna mañana, mientras rompía el hielo del mundo exterior con el café, noté algo que me heló la sangre. Sobre el felpudo, una carta. Sin remitente. El papel era grueso, antiguo, y el sellado de cera roja olía a humedad y a secretos viejos. Mi nombre, escrito con una letra temblorosa, estaba ahí. No fue la primera vez que vi ese sello, pero sí la primera vez que fue para mí.\n\n[SFX:llave_cerradura]\n\nEsa tarde, el armario del pasillo del último piso me miró con desdén. Estaba separado de la pared un centímetro, apenas un espacio para pasar la yema de un dedo. Me agaché, empujé el mueble pesado contra mi pecho y sentí el aire moverse detrás de él. [SFX:puerta_cruje]\n\nAhí estaba. Una puerta de madera oscura, casi negra por el polvo acumulado durante siglos. Giré la manija oxidad y el chirrido se convirtió en un grito ahogado en mi garganta. Con un empujón suave, la madera cedió, revelando una escalera angosta que descendía hacia una oscuridad que olía a papel podrido, a tinta seca y a la tensión de algo que llevaba mucho tiempo guardado esperando ser abierto."
+     "texto": "[SFX:madera_cruje]\n\nLos primeros días fueron una tortura silenciosa. El aire del último piso no era solo frío; era denso, como si el tiempo mismo hubiera cristalizado en las paredes de cantera. Dormía con la ropa puesta, escudriñando la oscuridad, escuchando cómo la casa respiraba a mi alrededor. [SFX:pasos]\n\nUna mañana, mientras rompía el hielo del mundo exterior con el café, noté algo que me heló la sangre. Sobre el felpudo, una carta. Sin remitente. El papel era grueso, antiguo, y el sellado de cera roja olía a humedad y a secretos viejos. Mi nombre, escrito con una letra temblorosa, estaba ahí. No fue la primera vez que vi ese sello, pero sí la primera vez que fue para mí.\n\n[SFX:llave_cerradura]\n\nEsa tarde, el armario del pasillo del último piso me miró con desdén. Estaba separado de la pared un centímetro, apenas un espacio para pasar la yema de un dedo. Me agaché, empujé el mueble pesado contra mi pecho y sentí el aire moverse detrás de él. [SFX:puerta_cruje]\n\nAhí estaba. Una puerta de madera oscura, casi negra por el polvo acumulado durante siglos. Giré la manija oxidad y el chirrido se convirtió en un grito ahogado en mi garganta. Con un empujón suave, la madera cedió, revelando una escalera angosta que descendía hacia una oscuridad que olía a papel podrido, a tinta seca y a la tensión de algo que llevaba mucho tiempo guardado esperando ser abierto.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "Cinematic wide shot of a dark, empty attic room in an old stone house, dust particles floating in a single beam of moonlight, cold and desolate atmosphere, 2020s",
+       "busca_en": "dark empty attic dust moonlight",
+       "trecho": "[SFX:madera_cruje]\n\nLos primeros días fueron una tortura silenciosa. El aire del último piso no era solo frío; era denso, como si el tiempo mismo hubiera cristalizado en las paredes de cantera."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "Close up of a hand holding a ceramic mug of black coffee in a dimly lit kitchen, steam rising, background blurred and dark, tense mood, morning",
+       "busca_en": "steam coffee mug dark kitchen",
+       "trecho": "Dormía con la ropa puesta, escudriñando la oscuridad, escuchando cómo la casa respiraba a mi alrededor. [SFX:pasos]\n\nUna mañana, mientras rompía el hielo del mundo exterior con el café, noté algo que me heló la sangre."
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "prompt_en": "Close up of a thick, aged envelope with a red wax seal resting on a worn wool doormat, soft natural light from a nearby window, texture of old paper and wax, mysterious and still",
+       "busca_en": "",
+       "trecho": "Sobre el felpudo, una carta. Sin remitente. El papel era grueso, antiguo, y el sellado de cera roja olía a humedad y a secretos viejos. Mi nombre, escrito con una letra temblorosa, estaba ahí."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "Low angle shot of a tall, dark wooden wardrobe standing alone in a dim hallway, shadows stretching across the floor, dust in the air, ominous static atmosphere",
+       "busca_en": "dark wardrobe hallway shadow",
+       "trecho": "No fue la primera vez que vi ese sello, pero sí la primera vez que fue para mí. [SFX:llave_cerradura]\n\nEsa tarde, el armario del pasillo del último piso me miró con desdén."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "Close up of male hands pushing a heavy wooden cabinet against a stone wall, revealing a narrow dark gap behind it, dust falling, tense action, low light",
+       "busca_en": "hands pushing heavy furniture gap",
+       "trecho": "Estaba separado de la pared un centímetro, apenas un espacio para pasar la yema de un dedo. Me agaché, empujé el mueble pesado contra mi pecho y sentí el aire moverse detrás de él. [SFX:puerta_cruje]\n\nAhí estaba."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "Close up of a rusty iron handle on a dark wooden door being turned, the door creaking open slightly, revealing darkness beyond, atmospheric and suspenseful",
+       "busca_en": "rusty door handle opening dark",
+       "trecho": "Una puerta de madera oscura, casi negra por el polvo acumulado durante siglos. Giré la manija oxidad y el chirrido se convirtió en un grito ahogado en mi garganta."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "POV shot looking down a narrow, steep wooden staircase into deep darkness, dust swirling, feeling of descent into an underground or hidden space, ominous and quiet",
+       "busca_en": "staircase going down into darkness",
+       "trecho": "Con un empujón suave, la madera cedió, revelando una escalera angosta que descendía hacia una oscuridad que olía a papel podrido, a tinta seca y a la tensión de algo que llevaba mucho tiempo guardado esperando ser abierto."
+      }
+     ]
     },
     {
      "titulo": "El necrotorio de archivos",
@@ -92,7 +621,75 @@
      "intensidad": 5,
      "ambiente": "interior_silencio",
      "que_pasa": "El ático: enorme, imposible, estantes hasta el techo con cientos de cajas numeradas, unas del siglo XIX y otras de hace pocos años. El escritorio del tío con la lámpara y la lupa, el libro de registro con fechas de llegada, las notas a lápiz. Julián entiende: son casos, expedientes que alguien mandó durante décadas, todos con el mismo sello. Su tío nunca fue a la policía. Y lo peor: las cajas siguen llegando, ahora a su nombre.",
-     "texto": "El aire allí arriba era pesado, estancado, con el olor dulce de la descomposición lenta. Mis manos temblaban mientras encendía la lámpara de aceite que el tío dejó sobre un escritorio de nogal oscuro. El haz de luz amarillenta cortó la penumbra y reveló el horror metódico del lugar. No era un desván; era una biblioteca del miedo. [SFX:madera_cruje]\n\nEstantes de madera cruda subían hasta perderse en la oscuridad, cargados con cientos de cajas de cartón y madera. Algunas estaban tan viejas que el papel se desmoronaba al tacto; otras, con etiquetas recientes, parecían haber llegado ayer. Cada una tenía un número grabado a fuego. Sentí un nudo frío en el estómago. [SFX:respiracion]\n\nMe acerqué al escritorio. Allí estaba la lupa del tío, limpia, esperando. Junto a ella, un libro de registro encuadernado en cuero raído. Lo abrí con cuidado. Las páginas estaban llenas de su letra pequeña, precisa, registrando la fecha de llegada de cada caja. No había remitentes. Solo direcciones de correo que no existían y copos de nieve como simbología. El libro terminaba en el día exacto de su muerte. [SFX:pasos]\n\nPero no era el final. En la mesa, justo frente a la lámpara, había una caja nueva. El cartón era gris, húmedo. El mismo sello de cera roja, oscuro como sangre coagulada, estampaba el centro. Debajo, una etiqueta manuscrita con unos trazos temblorosos: \"Para Julián\". [SFX:estatica]\n\nLas cajas seguían llegando. Mi tío nunca fue a la policía. Y ahora, yo era el nuevo destinatario."
+     "texto": "El aire allí arriba era pesado, estancado, con el olor dulce de la descomposición lenta. Mis manos temblaban mientras encendía la lámpara de aceite que el tío dejó sobre un escritorio de nogal oscuro. El haz de luz amarillenta cortó la penumbra y reveló el horror metódico del lugar. No era un desván; era una biblioteca del miedo. [SFX:madera_cruje]\n\nEstantes de madera cruda subían hasta perderse en la oscuridad, cargados con cientos de cajas de cartón y madera. Algunas estaban tan viejas que el papel se desmoronaba al tacto; otras, con etiquetas recientes, parecían haber llegado ayer. Cada una tenía un número grabado a fuego. Sentí un nudo frío en el estómago. [SFX:respiracion]\n\nMe acerqué al escritorio. Allí estaba la lupa del tío, limpia, esperando. Junto a ella, un libro de registro encuadernado en cuero raído. Lo abrí con cuidado. Las páginas estaban llenas de su letra pequeña, precisa, registrando la fecha de llegada de cada caja. No había remitentes. Solo direcciones de correo que no existían y copos de nieve como simbología. El libro terminaba en el día exacto de su muerte. [SFX:pasos]\n\nPero no era el final. En la mesa, justo frente a la lámpara, había una caja nueva. El cartón era gris, húmedo. El mismo sello de cera roja, oscuro como sangre coagulada, estampaba el centro. Debajo, una etiqueta manuscrita con unos trazos temblorosos: \"Para Julián\". [SFX:estatica]\n\nLas cajas seguían llegando. Mi tío nunca fue a la policía. Y ahora, yo era el nuevo destinatario.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "dim attic interior, oil lamp lighting a wooden desk, dust motes in air, heavy atmosphere",
+       "busca_en": "attic oil lamp",
+       "trecho": "El aire allí arriba era pesado, estancado, con el olor dulce de la descomposición lenta. Mis manos temblaban mientras encendía la lámpara de aceite que el tío dejó sobre un escritorio de nogal oscuro."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "yellowed lamp light cutting through darkness, revealing rows of old boxes, eerie silence",
+       "busca_en": "lamp light attic",
+       "trecho": "El haz de luz amarillenta cortó la penumbra y reveló el horror metódico del lugar. No era un desván; era una biblioteca del miedo."
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "raw wooden shelves reaching into gloom, stacked cardboard boxes, some crumbling, some fresh",
+       "busca_en": "old wooden shelves boxes",
+       "trecho": "[SFX:madera_cruje]\n\nEstantes de madera cruda subían hasta perderse en la oscuridad, cargados con cientos de cajas de cartón y madera. Algunas estaban tan viejas que el papel se desmoronaba al tacto; otras, con etiquetas recientes, parecían haber llegado ayer."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "close-up of hand touching a box number burned into wood, cold breath visible",
+       "busca_en": "hand touching box",
+       "trecho": "Cada una tenía un número grabado a fuego. Sentí un nudo frío en el estómago. [SFX:respiracion]\n\nMe acerqué al escritorio. Allí estaba la lupa del tío, limpia, esperando. Junto a ella, un libro de registro encuadernado en cuero raído."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "old leather-bound ledger opened on a desk, inked handwritten entries, candle flicker",
+       "busca_en": "old ledger candle",
+       "trecho": "Lo abrí con cuidado. Las páginas estaban llenas de su letra pequeña, precisa, registrando la fecha de llegada de cada caja. No había remitentes. Solo direcciones de correo que no existían y copos de nieve como simbología."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "close-up of a dated entry ending on the day of death, ink smudged, snowflake symbols beside text",
+       "busca_en": "close up ledger entry",
+       "trecho": "El libro terminaba en el día exacto de su muerte. [SFX:pasos]\n\nPero no era el final. En la mesa, justo frente a la lámpara, había una caja nueva. El cartón era gris, húmedo."
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "elias"
+       ],
+       "prompt_en": "black‑and‑white faded photograph of an elderly man in a dark room, framed on a wall, eyes gazing away, no face detail",
+       "busca_en": "",
+       "trecho": "El mismo sello de cera roja, oscuro como sangre coagulada, estampaba el centro. Debajo, una etiqueta manuscrita con unos trazos temblorosos: \"Para Julián\". [SFX:estatica]\n\nLas cajas seguían llegando. Mi tío nunca fue a la policía."
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "prompt_en": "hand placing a new gray damp cardboard box on the desk, red wax seal prominent, label trembling",
+       "busca_en": "hand placing box",
+       "trecho": "Y ahora, yo era el nuevo destinatario."
+      }
+     ]
     },
     {
      "titulo": "El primer archivo",
@@ -100,7 +697,79 @@
      "intensidad": 4,
      "ambiente": "interior_silencio",
      "que_pasa": "Julián decide contarlo todo: abrirá una caja en cada video, caso por caso, y tal vez así entienda quién era su tío. Elige la primera caja: la CAJA número 7: adentro hay 5 sobres gruesos, cada uno con etiqueta y lacre; Julián toma el primero, el ARCHIVO NÚMERO 38, cuyo nombre es \"El Caso Monteverde: El eco del campanario\" (1924, San Miguel de la Cuesta, Perú). Lo que trae el sobre (describe SOLO estas pruebas, sin inventar otras): Un sobre grueso de papel manila, atado con cordel y sellado con lacre rojo, con la etiqueta escrita a mano. Adentro: un diario de bordes quemados, una foto sepia del capellán con la cara borrosa, tres cartas de deudas firmadas con una caligrafía idéntica, un trozo de tela de saco de yute con un olor a azufre, y una campana pequeña de bronce, grieta en medio, que al sacudirla suena apagada, como si la llenaran de algodón.. Premisa del caso (no la cuentes, solo insinúa el primer detalle): En una ciudad colonial aislada por la niebla, el capellán de la iglesia principal desaparece la noche antes de la fiesta de la Virgen, dejando tras de sí solo una campana rota y un diario manchado de vino tinto. La investigación revela una red de deudas y secretos que se hunde en las profundidades de la cripta, donde los muertos susurran lo que los vivos callan.. Julián dice en voz alta el número y el nombre completo del archivo. Describe cómo abre la caja, ve los sobres, elige el primero y rompe su lacre (el sello que se rompe, el olor, lo primero que ve) y corta en suspenso: el caso completo lo contará en el próximo video, que ya viene (Parte 1). Invita a suscribirse y a comentar qué creen que guardaba la familia. NUNCA digas 'adiós'; la última frase deja un escalofrío.",
-     "texto": "Buenas, amigos. Aquí estoy, en el ático que parece respirar con cada crujido de sus tablas, y tengo frente a mí una caja que nunca dejaba de llegar. El sello de cera roja, tan oscuro como la tinta de un manuscrito antiguo, lleva la misma marca que ha acompañado a mi tío Elías durante siete décadas. La etiqueta, escrita con una mano temblorosa, dice simplemente: “Para Julián”. \n\nTomo la caja con cuidado, como quien abre un cofre que guarda secretos de familia. El cartón está húmedo, como si la niebla de Real de Ánimas se hubiera colado dentro. La levanto, la siento pesada, no por su peso, sino por la historia que lleva dentro. \n\nAbro la tapa y descubro cinco sobres gruesos, cada uno atado con un cordel raído. El primero, el que he elegido, lleva la etiqueta “Archivo número 38 – El Caso Monteverde: El eco del campanario”. Rompo el lacre rojo; al romperse el sello, un perfume a polvo viejo y a azufre se desprende, como si el propio tiempo se hubiera condensado en ese instante. \n\nAl desdoblar el sobre, la luz de la lámpara revela su contenido: un diario de bordes quemados, cuya página central está manchada de un rojo profundo, casi como vino derramado; una foto sepia del capellán, la cara difuminada por la niebla del tiempo; tres cartas de deudas, todas firmadas con la misma caligrafía temblorosa; un trozo de tela de yute que huele a azufre, como si hubiera estado cerca de fuego; y una pequeña campana de bronce, con una grieta que atraviesa su cuerpo, que al sacudirla suena apagada, como si la hubieran llenado de algodón. \n\nEste es el primer fragmento de los archivos que voy a desentrañar, pieza a pieza, con la esperanza de entender qué guardaba mi tío y quién, tras el sello rojo, envía estas piezas del pasado. En el próximo video, les contaré todo lo que revela el diario, las cartas y la campana rota. Mientras tanto, suscríbanse, dejen sus teorías en los comentarios y recuerden: a veces el eco de un campanario es solo el susurro de los que nunca pudieron contar su historia."
+     "texto": "Buenas, amigos. Aquí estoy, en el ático que parece respirar con cada crujido de sus tablas, y tengo frente a mí una caja que nunca dejaba de llegar. El sello de cera roja, tan oscuro como la tinta de un manuscrito antiguo, lleva la misma marca que ha acompañado a mi tío Elías durante siete décadas. La etiqueta, escrita con una mano temblorosa, dice simplemente: “Para Julián”. \n\nTomo la caja con cuidado, como quien abre un cofre que guarda secretos de familia. El cartón está húmedo, como si la niebla de Real de Ánimas se hubiera colado dentro. La levanto, la siento pesada, no por su peso, sino por la historia que lleva dentro. \n\nAbro la tapa y descubro cinco sobres gruesos, cada uno atado con un cordel raído. El primero, el que he elegido, lleva la etiqueta “Archivo número 38 – El Caso Monteverde: El eco del campanario”. Rompo el lacre rojo; al romperse el sello, un perfume a polvo viejo y a azufre se desprende, como si el propio tiempo se hubiera condensado en ese instante. \n\nAl desdoblar el sobre, la luz de la lámpara revela su contenido: un diario de bordes quemados, cuya página central está manchada de un rojo profundo, casi como vino derramado; una foto sepia del capellán, la cara difuminada por la niebla del tiempo; tres cartas de deudas, todas firmadas con la misma caligrafía temblorosa; un trozo de tela de yute que huele a azufre, como si hubiera estado cerca de fuego; y una pequeña campana de bronce, con una grieta que atraviesa su cuerpo, que al sacudirla suena apagada, como si la hubieran llenado de algodón. \n\nEste es el primer fragmento de los archivos que voy a desentrañar, pieza a pieza, con la esperanza de entender qué guardaba mi tío y quién, tras el sello rojo, envía estas piezas del pasado. En el próximo video, les contaré todo lo que revela el diario, las cartas y la campana rota. Mientras tanto, suscríbanse, dejen sus teorías en los comentarios y recuerden: a veces el eco de un campanario es solo el susurro de los que nunca pudieron contar su historia.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "dark attic wooden floor creaking",
+       "trecho": "Buenas, amigos. Aquí estoy, en el ático que parece respirar con cada crujido de sus tablas, y tengo frente a mí una caja que nunca dejaba de llegar."
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "dark red wax seal macro close up",
+       "trecho": "El sello de cera roja, tan oscuro como la tinta de un manuscrito antiguo, lleva la misma marca que ha acompañado a mi tío Elías durante siete décadas."
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "hands opening old cardboard box",
+       "trecho": "La etiqueta, escrita con una mano temblorosa, dice simplemente: “Para Julián”. Tomo la caja con cuidado, como quien abre un cofre que guarda secretos de familia."
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "thick fog rolling over mountain village",
+       "trecho": "El cartón está húmedo, como si la niebla de Real de Ánimas se hubiera colado dentro. La levanto, la siento pesada, no por su peso, sino por la historia que lleva dentro."
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "stack of thick old envelopes tied with rope",
+       "trecho": "Abro la tapa y descubro cinco sobres gruesos, cada uno atado con un cordel raído. El primero, el que he elegido, lleva la etiqueta “Archivo número 38 – El Caso Monteverde: El eco del campanario”."
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "breaking red wax seal on envelope",
+       "trecho": "Rompo el lacre rojo; al romperse el sello, un perfume a polvo viejo y a azufre se desprende, como si el propio tiempo se hubiera condensado en ese instante."
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "cracked old bronze bell on table",
+       "trecho": "Al desdoblar el sobre, la luz de la lámpara revela su contenido: un diario de bordes quemados, cuya página central está manchada de un rojo profundo, casi como vino derramado; una foto sepia del capellán, la cara difuminada por la niebla del tiempo; tres cartas de deudas, todas firmadas con la misma caligrafía temblorosa; un trozo de tela de yute que huele a azufre, como si hubiera estado cerca de fuego; y una pequeña campana de bronce, con una grieta que atraviesa su cuerpo, que al sacudirla suena apagada, como si la hubieran llenado de algodón."
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "hands turning pages of old burnt diary",
+       "trecho": "Este es el primer fragmento de los archivos que voy a desentrañar, pieza a pieza, con la esperanza de entender qué guardaba mi tío y quién, tras el sello rojo, envía estas piezas del pasado."
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "dark church bell tower silhouette fog",
+       "trecho": "En el próximo video, les contaré todo lo que revela el diario, las cartas y la campana rota."
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "busca_en": "empty cobblestone street night fog",
+       "trecho": "Mientras tanto, suscríbanse, dejen sus teorías en los comentarios y recuerden: a veces el eco de un campanario es solo el susurro de los que nunca pudieron contar su historia."
+      }
+     ]
     }
    ],
    "meta": {
