@@ -6,7 +6,7 @@ from pathlib import Path
 from comum import run
 
 VOZ = "Charon"
-MODELOS = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts"]
+MODELOS = ["gemini-2.5-flash-preview-tts", "gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-lite-tts"]   # se o Google aposentar um, tenta o próximo (mesma voz Charon)
 ESTILOS = {
     "conversa": ("Lee en español latino neutro, a ritmo NORMAL de conversación, sin susurrar, sin voz jadeante, sin pausas largas: "
                  "cálido y cercano, como un youtuber que habla con amigos, con algo de humor y curiosidad"),
