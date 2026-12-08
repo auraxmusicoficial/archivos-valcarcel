@@ -80,3 +80,15 @@ def playlist(titulo, descricao):
 def na_playlist(pid, vid):
     _api("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet",
          {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+
+
+def legenda(vid, texto_srt, idioma="es", nome="Español"):
+    """Sobe a legenda (CC) do vídeo a partir do texto exato do roteiro."""
+    import uuid
+    b = uuid.uuid4().hex
+    meta = json.dumps({"snippet": {"videoId": vid, "language": idioma, "name": nome, "isDraft": False}})
+    corpo = (f"--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n--{b}\r\nContent-Type: application/octet-stream\r\n\r\n"
+             f"{texto_srt}\r\n--{b}--\r\n").encode("utf-8")
+    req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart", corpo,
+                                 {"Authorization": "Bearer " + token(), "Content-Type": f"multipart/related; boundary={b}"})
+    return json.load(urllib.request.urlopen(req, timeout=120))["id"]

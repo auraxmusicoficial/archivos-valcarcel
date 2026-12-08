@@ -328,7 +328,7 @@ def planejar_visual(caso, parte):
     d = caso["dossie"]
     for s in caso["partes"][str(parte)]["secoes"]:
         if not s.get("planos") or not s["planos"][0].get("trecho"):
-            s["planos"] = storyboard(d, s["texto"], s.get("modo", "historia"), alvo=30)
+            s["planos"] = storyboard(d, s["texto"], s.get("modo", "historia"), alvo=30, prop="unos siete de cada diez")
 
 
 # ---------- Shorts do caso (3 pares por caso, sempre a partir do caso longo) ----------

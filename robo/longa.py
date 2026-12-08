@@ -53,9 +53,42 @@ def videos_banco(q, rnd, usados):
 SEGUROS = ["candle flame dark", "fog forest night", "rain on window night", "fireplace fire dark", "moon clouds night", "dark old wooden door"]
 
 
-def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho="", epoca=""):
-    """Vídeo de banco que COMBINA com o trecho narrado: filtra temas e brilho, e a visão (Groq) escolhe entre os candidatos."""
+def escolher_video(q, trecho, epoca, rnd, usados):
+    """Procura um vídeo de banco para o trecho e só devolve se a visão CONFIRMAR que combina (senão None: vira imagem)."""
     import visao
+    if not ESCURO.search(q or ""):
+        q = f"{q} night"
+    cand = [x for x in videos_banco(q, rnd, usados)[:9]
+            if escuro_ok((x["videos"].get("medium") or x["videos"].get("large") or {}).get("thumbnail", ""))][:3]
+    if not cand:
+        return None
+    b = visao.melhor([(x["videos"].get("medium") or x["videos"].get("large"))["thumbnail"] for x in cand], f"{trecho} (looking for: {q})", epoca)
+    if b is None or b < 0:
+        return None
+    hit = cand[b]; usados.add(hit["id"])
+    v = hit["videos"].get("large") or hit["videos"].get("medium")
+    return {"id": hit["id"], "url": v["url"]}
+
+
+def _baixar_preparar(url, seg, saida, w, h):
+    bruto = Path(saida).with_suffix(".src.mp4")
+    baixar(url, bruto)
+    run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", bruto, "-t", f"{seg:.2f}", "-an", "-vf",
+         f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},setsar=1,"
+         "eq=brightness=-0.03:saturation=0.62:contrast=1.06:gamma=0.97,colorbalance=bs=0.05:bm=0.03:rh=-0.03,vignette=PI/5",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", saida])
+    bruto.unlink(missing_ok=True)
+    return saida
+
+
+def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho="", epoca="", escolhido=None):
+    """Vídeo de banco que COMBINA com o trecho narrado: filtra temas e brilho, e a visão escolhe entre os candidatos."""
+    import visao
+    if escolhido:   # já confirmado pela visão no planejamento
+        try:
+            return _baixar_preparar(escolhido["url"], seg, saida, w, h)
+        except Exception as e:
+            print("vídeo escolhido falhou, procuro outro:", e)
     if not ESCURO.search(q or ""):
         q = f"{q} night"
     for k, qq in enumerate([q] + rnd.sample(SEGUROS, 3)):
@@ -119,6 +152,12 @@ def emendar(clipes, seg_list, saida, tmp, xf=0.8, fps=FPS):
         lotes.append(sl)
     lista = Path(tmp) / "lotes.txt"; lista.write_text("".join(f"file '{l}'\n" for l in lotes))
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", saida])
+
+
+def srt(legendas):
+    def ts(x):
+        return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int((x % 1) * 1000):03d}"
+    return "\n".join(f"{i + 1}\n{ts(a)} --> {ts(b)}\n{t}\n" for i, (a, b, t) in enumerate(legendas))
 
 
 def ass_titulo(d, parte, t_ini, saida, total=None, proximo=None):
@@ -201,6 +240,14 @@ def render(caso, parte, pasta, tmp, rnd=None):
         t += dd + GAP
     total = t + 22.0   # 20 s finais livres para a tela final do YouTube
     print(f"voz pronta: {total / 60:.1f} min ({', '.join(motores)})")
+    # ---------- legenda (CC) com o texto exato do roteiro ----------
+    legendas = []
+    import caso as _C
+    for (ini_s, dd_s), s_ in zip(secs_t, P["secoes"]):
+        trs = [re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", x)).strip() for x in _C.trechos(s_["texto"], 14)]
+        trs = [x for x in trs if x]; tot = sum(len(x) for x in trs) or 1; tt0 = ini_s
+        for x in trs:
+            dur_x = dd_s * len(x) / tot; legendas.append((tt0, tt0 + dur_x, x)); tt0 += dur_x
     # ---------- visual ----------
     clipes, segs, usados, n = [], [], set(), 0
     for i, s in enumerate(P["secoes"]):
@@ -220,7 +267,8 @@ def render(caso, parte, pasta, tmp, rnd=None):
                 else:
                     ultimo = (i == len(P["secoes"]) - 1 and j == len(planos) - 1)
                     clipe_video("candle flame dark" if ultimo else (pl.get("busca_en") or "dark forest night"), seg, c, rnd, usados,
-                                trecho="" if ultimo else re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""), epoca=str(d.get("epoca", "")))
+                                trecho="" if ultimo else re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""), epoca=str(d.get("epoca", "")),
+                                escolhido=None if ultimo else pl.get("_video"))
                 if dur(c) < seg - 0.1:
                     c2 = c.with_suffix(".pad.mp4")
                     run(["ffmpeg", "-y", "-v", "error", "-i", c, "-vf", f"tpad=stop_mode=clone:stop_duration={seg:.2f}", "-t", f"{seg:.2f}",
@@ -300,4 +348,5 @@ def render(caso, parte, pasta, tmp, rnd=None):
     for (a, _), s in zip(secs_t, P["secoes"]):
         a = 0 if not capitulos else a
         capitulos.append(f"{int(a // 60)}:{int(a % 60):02d} {s.get('titulo', '')}")
+    P["_legendas"] = legendas
     return video, (cp if cp.exists() else None), capitulos, motores

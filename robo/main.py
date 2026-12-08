@@ -3,7 +3,7 @@
 2) CASO LONGO: cria o caso, gera retratos e cenas aos poucos (cota grátis diária), monta e agenda
    Parte 1 (terça 21h) e Parte 2 (sexta 21h). A Parte 2 comenta as teorias deixadas nos comentários da Parte 1.
 Uso: python3 main.py [teste]   (teste = monta 1 Short e não publica)"""
-import json, random, shutil, sys, traceback
+import json, random, re, shutil, sys, traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from comum import BRT, EST, RAIZ, dur, ler, salvar
@@ -106,6 +106,34 @@ def gerar_imagens(planos, pers, rts, d, pasta, prefixo, w, h):
         pl["_arquivo"] = rel
 
 
+def confirmar_videos(planos, d, semente=0):
+    """Antes de gerar imagens: cada plano de vídeo procura um vídeo de banco CONFIRMADO pela visão; se não achar, vira imagem."""
+    import longa
+    rnd = random.Random(semente); usados = set()
+    for pl in planos:
+        if pl.get("tipo") != "vid" or pl.get("_video") or pl.get("_conferido"):
+            continue
+        tr = re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or "")
+        h = longa.escolher_video(pl.get("busca_en") or "dark night", tr, str(d.get("epoca", "")), rnd, usados)
+        pl["_conferido"] = True
+        if h:
+            pl["_video"] = h
+        else:
+            pl["tipo"] = "img"; pl["personajes"] = []
+            pl["prompt_en"] = f"{pl.get('busca_en') or 'dark old room'}, dark eerie cinematic scene matching: {tr[:200]}"
+
+
+def subir_legenda(vid, legendas):
+    if not legendas:
+        return
+    try:
+        import longa
+        from youtube import legenda
+        legenda(vid, longa.srt(legendas)); print("legenda (CC) enviada")
+    except Exception as e:
+        print("AVISO legenda:", str(e)[:150])
+
+
 def retratos_todos(c):
     d = c["dossie"]
     pers = {p["id"]: p for p in d["personajes"]}
@@ -171,6 +199,7 @@ def fazer_short(teste=False):
         s["tipo"] = tipo; salvar(arq, s)
         sh_est["pendente_tipo"] = tipo; sh_est["pendente_arq"] = str(arq.relative_to(RAIZ)); salvar(EST / "shorts_estado.json", sh_est)
     s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") else "hoy, dentro de una casona colonial antigua de 1631")
+    confirmar_videos(s["planos"], {"epoca": s.get("epoca", "")}, 1); salvar(arq, s)
     pers, rts = retratos_todos(c)
     try:
         gerar_imagens(s["planos"], pers, rts, d, pc, f"sh/{arq.stem}_", 720, 1280)
@@ -218,6 +247,9 @@ def fazer_piloto(c1):
     rts = retratos(lore.FIXOS, "1612 to today", "Real de Ánimas, Mexico", LORE_RT)
     if not all(s.get("planos") for s in p["partes"]["1"]["secoes"]):
         CASO.planejar_visual(p, 1); salvar(PILOTO / "caso.json", p)
+    for k, s_ in enumerate(p["partes"]["1"]["secoes"]):
+        confirmar_videos(s_["planos"], d, k)
+    salvar(PILOTO / "caso.json", p)
     try:
         for i, s in enumerate(p["partes"]["1"]["secoes"]):
             gerar_imagens(s["planos"], pers, rts, d, PILOTO, f"img/{i}_", 1280, 720)
@@ -245,6 +277,7 @@ def fazer_piloto(c1):
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
     from youtube import enviar, capa as enviar_capa
     vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
+    subir_legenda(vid, p["partes"]["1"].get("_legendas"))
     if cp:
         try:
             enviar_capa(vid, cp)
@@ -317,6 +350,9 @@ def fazer_longo():
     pers, rts = retratos_todos(c)
     if not all(s.get("planos") for s in c["partes"][str(parte)]["secoes"]):
         CASO.planejar_visual(c, parte); salvar(pasta / "caso.json", c)
+    for k, s_ in enumerate(c["partes"][str(parte)]["secoes"]):
+        confirmar_videos(s_["planos"], d, k)
+    salvar(pasta / "caso.json", c)
     falta = 0
     try:
         for i, s in enumerate(c["partes"][str(parte)]["secoes"]):
@@ -385,6 +421,7 @@ def fazer_longo():
             f"Ahora siguen llegando... a mi nombre.\n💬 Deja tu teoría en los comentarios.\n🔔 Suscríbete a {lore.ARROBA}\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
     vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
+    subir_legenda(vid, c["partes"][str(parte)].get("_legendas"))
     if cp:
         try:
             enviar_capa(vid, cp)
