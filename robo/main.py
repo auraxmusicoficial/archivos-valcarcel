@@ -3,7 +3,7 @@
 2) CASO LONGO: cria o caso, gera retratos e cenas aos poucos (cota grátis diária), monta e agenda
    Parte 1 (terça 21h) e Parte 2 (sexta 21h). A Parte 2 comenta as teorias deixadas nos comentários da Parte 1.
 Uso: python3 main.py [teste]   (teste = monta 1 Short e não publica)"""
-import json, random, re, shutil, sys, traceback
+import json, os, random, re, shutil, sys, traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from comum import BRT, EST, RAIZ, dur, ler, salvar
@@ -142,6 +142,107 @@ def aprovar(video, vertical, titulo, longo, minimo, maximo):
         raise RuntimeError("REVISOR reprovou o vídeo, não vou subir: " + "; ".join(erros))
 
 
+# ---------------- orçamento de imagens (a cota grátis rende ~40 imagens por dia) ----------------
+LIMITE_IMG_PARTE = 45    # imagens NOVAS por parte de vídeo longo; o resto reaproveita a imagem mais parecida já feita
+LIMITE_IMG_SHORT = 4     # imagens NOVAS por Short; o resto vem do acervo do caso
+_VAZIAS = set("with from into that this their there over under near dark scene shot light very while inside outside wooden".split())
+
+
+def _palavras(t):
+    return {w for w in re.findall(r"[a-z]{4,}", str(t or "").lower()) if w not in _VAZIAS}
+
+
+ATMOSFERA = ["candle flame dark", "fog night forest", "rain window night", "old stone wall shadows", "storm clouds night", "moon clouds night"]
+ATMOSFERA_HOJE = ["candle flame dark", "rain window night", "dust light beam dark", "old wooden stairs dark"]
+_HOJE = set("attic envelope envelopes seal cardboard boxes archive archives ledger flashlight julian sweater".split())
+
+
+def _mundo(pl):
+    """'hoje' = Julián no sótão/casona hoje; 'caso' = a história na época do caso. Uma imagem nunca troca de mundo."""
+    if pl.get("_modo") in ("conversa",):
+        return "hoje"
+    if pl.get("_modo") == "historia":
+        return "caso"
+    return "hoje" if _palavras(pl.get("prompt_en")) & _HOJE else "caso"
+
+
+def _prioridade(pl, anterior_esc):
+    return (3 * len(pl.get("objetos") or []) + 2 * len([x for x in (pl.get("personajes") or []) if x not in ("elias", "rodrigo")])
+            + (2 if pl.get("escenario") and pl.get("escenario") != anterior_esc else 0) + 1)
+
+
+def orcamento(planos, limite, existe):
+    """Marca como reaproveitamento (_reuso) os planos de imagem menos importantes, para gerar no máximo `limite` imagens novas."""
+    imgs = [pl for pl in planos if pl.get("tipo") == "img"]
+    feitos = [pl for pl in imgs if existe(pl)]
+    resto = [pl for pl in imgs if not existe(pl)]
+    vagas = max(0, limite - len(feitos))
+    esc_ant, notas = None, []
+    for pl in imgs:
+        if pl in resto:
+            notas.append((_prioridade(pl, esc_ant), -len(notas), pl))
+        esc_ant = pl.get("escenario") or esc_ant
+    notas.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    for k, (_, _, pl) in enumerate(notas):
+        pl["_reuso"] = k >= vagas
+    return sum(1 for pl in resto if not pl["_reuso"])
+
+
+def reaproveitar(planos, acervo):
+    """Cada plano marcado _reuso recebe a imagem já feita mais parecida (mesmo lugar, mesmos personagens e objetos, mesma ação),
+    sem repetir a imagem do plano vizinho. acervo = [{"arq", "pers", "esc", "objs", "pal"}]."""
+    usos, ant = {}, None
+    for k, pl in enumerate(planos):
+        if pl.get("tipo") == "img" and pl.get("_reuso") and not pl.get("_arquivo") and acervo:
+            pers, objs, pal = set(pl.get("personajes") or []), set(pl.get("objetos") or []), _palavras(pl.get("prompt_en"))
+            prox = planos[k + 1].get("_arquivo") if k + 1 < len(planos) else None
+            mundo = _mundo(pl)
+            def nota(a):
+                j = len(pal & a["pal"]) / (len(pal | a["pal"]) or 1)
+                return (4 * bool(pl.get("escenario") and a["esc"] == pl.get("escenario")) + 3 * len(pers & a["pers"]) - 2 * len(a["pers"] - pers)
+                        + 2 * len(objs & a["objs"]) + 14 * j - 1.5 * usos.get(a["arq"], 0) - (10 if a["arq"] in (ant, prox) else 0)
+                        - (20 if a.get("mundo") and a["mundo"] != mundo else 0))
+            def parecido(a):
+                return (bool(pl.get("escenario") and a["esc"] == pl.get("escenario")) or bool(pers & a["pers"]) or bool(objs & a["objs"])
+                        or len(pal & a["pal"]) / (len(pal | a["pal"]) or 1) >= 0.12) and a.get("mundo", mundo) == mundo
+            bons = [a for a in acervo if parecido(a) and a["arq"] not in (ant, prox)]
+            if not bons:   # nada parecido de verdade: cena de atmosfera (melhor que uma imagem errada)
+                pl["tipo"] = "vid"; pl["busca_en"] = ATMOSFERA[k % len(ATMOSFERA)] if mundo == "caso" else ATMOSFERA_HOJE[k % len(ATMOSFERA_HOJE)]
+                continue
+            melhor = max(bons, key=nota)
+            pl["_arquivo"] = melhor["arq"]; usos[melhor["arq"]] = usos.get(melhor["arq"], 0) + 1
+        if pl.get("_arquivo"):
+            ant = pl["_arquivo"]
+
+
+def acervo_de(planos, base, pasta_raiz):
+    out = []
+    for pl in planos:
+        if pl.get("tipo") == "img" and pl.get("_arquivo") and not pl.get("_reuso") and (pasta_raiz / pl["_arquivo"]).exists():
+            out.append({"arq": os.path.relpath(pasta_raiz / pl["_arquivo"], base), "pers": set(pl.get("personajes") or []),
+                        "esc": pl.get("escenario"), "objs": set(pl.get("objetos") or []), "pal": _palavras(pl.get("prompt_en")),
+                        "mundo": _mundo(pl)})
+    return out
+
+
+def acervo_cenarios(d, base):
+    return [{"arq": os.path.relpath(f, base), "pers": set(), "esc": eid, "objs": set(), "mundo": "caso",
+             "pal": _palavras(next((e.get("descripcion_en") for e in d.get("escenarios", []) if e["id"] == eid), ""))}
+            for eid, f in (d.get("_cenarios") or {}).items() if Path(f).exists()]
+
+
+def acervo_shorts(base):
+    """Imagens verticais de todos os Shorts já feitos (de todos os casos)."""
+    out = []
+    for f in CASOS.glob("*/short_*.json"):
+        try:
+            sj = json.loads(f.read_text())
+        except Exception:
+            continue
+        out += acervo_de(sj.get("planos") or [], base, f.parent)
+    return out
+
+
 def subir_legenda(vid, legendas):
     if not legendas:
         return
@@ -268,10 +369,26 @@ def fazer_short(teste=False, alvo=None):
     s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") else "hoy, dentro de una casona colonial antigua de 1631")
     confirmar_videos(s["planos"], {"epoca": s.get("epoca", "")}, 1); salvar(arq, s)
     pers, rts = retratos_todos(c)
+    novas = orcamento(s["planos"], LIMITE_IMG_SHORT, lambda pl: bool(pl.get("_arquivo")) and not pl.get("_reuso"))
+    print(f"Short: {novas} imagens novas; o resto reaproveita o acervo")
     try:
-        gerar_imagens(s["planos"], pers, rts, d, pc, f"sh/{arq.stem}_", 720, 1280)
-    finally:
-        salvar(arq, s); git_salvar("valcarcel: imagens do Short")
+        _so_novas = [pl if not pl.get("_reuso") else {**pl, "tipo": "_pula"} for pl in s["planos"]]
+        gerar_imagens(_so_novas, pers, rts, d, pc, f"sh/{arq.stem}_", 720, 1280)
+        for pl, x in zip(s["planos"], _so_novas):
+            if x.get("_arquivo"):
+                pl["_arquivo"] = x["_arquivo"]
+            if x.get("tipo") == "vid":
+                pl["tipo"] = "vid"; pl.setdefault("busca_en", x.get("busca_en"))
+    except IMG.CotaEsgotada:   # cota acabou: em vez de atrasar o Short, completa com o acervo
+        print("cota de imagens acabou: completo o Short com imagens do acervo")
+        for pl in s["planos"]:
+            if pl.get("tipo") == "img" and not pl.get("_arquivo"):
+                pl["_reuso"] = True
+    reaproveitar(s["planos"], acervo_shorts(pc))
+    for pl in s["planos"]:   # sem nenhuma imagem possível: vira vídeo de banco
+        if pl.get("tipo") == "img" and not pl.get("_arquivo"):
+            pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark room")
+    salvar(arq, s); git_salvar("valcarcel: imagens do Short")
     import shorts
     pasta = RAIZ / "saida" / f"short_{alvo.strftime('%Y%m%d%H')}"; pasta.mkdir(parents=True, exist_ok=True)
     parte = {"resumo1": 1, "resumo2": 2}.get(tipo, 0)
@@ -539,24 +656,46 @@ def produzir_parte(c, parte):
     for k, s_ in enumerate(c["partes"][str(parte)]["secoes"]):
         confirmar_videos(s_["planos"], d, k)
     salvar(pasta / "caso.json", c)
+    todos = []
+    for i, s in enumerate(c["partes"][str(parte)]["secoes"]):
+        for j, pl in enumerate(s["planos"]):
+            pl["_alvo"] = f"img/p{parte}_{i}_{j}.jpg"; pl["_modo"] = s.get("modo"); todos.append(pl)
+    novas = orcamento(todos, LIMITE_IMG_PARTE, lambda pl: (pasta / pl["_alvo"]).exists())
+    print(f"Parte {parte}: faltam {novas} imagens novas (máximo {LIMITE_IMG_PARTE} por parte); o resto reaproveita as mais parecidas")
     falta = 0
     try:
-        for i, s in enumerate(c["partes"][str(parte)]["secoes"]):
-            for j, pl in enumerate(s["planos"]):
-                if pl.get("tipo") != "img":
-                    continue
-                rel = f"img/p{parte}_{i}_{j}.jpg"
-                if not (pasta / rel).exists():
-                    (pasta / "img").mkdir(exist_ok=True)
-                    try:
-                        IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel, d=d, cenarios=d.get("_cenarios"))
-                    except IMG.CotaEsgotada:
-                        raise
-                    except Exception as e:
-                        print("cena falhou, vira vídeo de banco:", e); pl["tipo"] = "vid"; pl.setdefault("busca_en", "dark old room"); continue
-                pl["_arquivo"] = rel
+        for pl in todos:
+            if pl.get("tipo") != "img" or pl.get("_reuso"):
+                continue
+            rel = pl["_alvo"]
+            if not (pasta / rel).exists():
+                (pasta / "img").mkdir(exist_ok=True)
+                try:
+                    IMG.cena(pl, pers, rts, d.get("epoca"), d.get("lugar"), pasta / rel, d=d, cenarios=d.get("_cenarios"))
+                except IMG.CotaEsgotada:
+                    raise
+                except Exception as e:
+                    print("cena falhou, reaproveito outra imagem:", e); pl["_reuso"] = True; continue
+            pl["_arquivo"] = rel
     except IMG.CotaEsgotada:
-        falta = sum(1 for s in c["partes"][str(parte)]["secoes"] for pl in s["planos"] if pl.get("tipo") == "img" and not pl.get("_arquivo"))
+        falta = sum(1 for pl in todos if pl.get("tipo") == "img" and not pl.get("_reuso") and not pl.get("_arquivo"))
+        try:
+            perto = slot_para(c, parte) - agora() < timedelta(hours=36)
+        except Exception:
+            perto = False
+        if perto:   # o vídeo vai ao ar logo: não atrasa, completa com as imagens já feitas
+            print(f"cota acabou e o vídeo vai ao ar em menos de 36 h: completo {falta} cenas reaproveitando imagens"); falta = 0
+            for pl in todos:
+                if pl.get("tipo") == "img" and not pl.get("_arquivo"):
+                    pl["_reuso"] = True
+    if not falta:
+        acervo = acervo_de(todos, pasta, pasta) + acervo_cenarios(d, pasta)
+        if parte == 2:
+            acervo += acervo_de([x for s_ in c["partes"]["1"]["secoes"] for x in s_.get("planos", [])], pasta, pasta)
+        reaproveitar(todos, acervo)
+        for pl in todos:
+            if pl.get("tipo") == "img" and not pl.get("_arquivo"):
+                pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark room")
     salvar(pasta / "caso.json", c); git_salvar(f"valcarcel: imagens {cid} parte {parte}")
     if falta:
         print(f"cota de imagens do dia acabou; faltam {falta} cenas da Parte {parte} (continua na próxima rodada)"); return False
