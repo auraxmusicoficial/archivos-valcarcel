@@ -76,10 +76,20 @@ def problemas(d):
     return None
 
 
-def dossie(rnd, usados, ligacao=None):
+ESPECIAL_180 = ("ESTE ES EL ARCHIVO 180, EL MÁS ATERRADOR DEL CANAL. Viene en un sobre NEGRO cerrado con cadena y candado (no con lacre). "
+                "Es un caso SIN RESOLUCIÓN: el responsable NUNCA fue identificado y todo sugiere que lo que pasó podría seguir pasando. "
+                "Horror lento, real y cercano, que el público no pueda sacarse de la cabeza; sigue siendo NO explícito. "
+                "PROHIBIDO usar cualquier elemento de películas conocidas (nada de aviones, accidentes en carretera, kilómetros, cadenas de "
+                "accidentes ni visiones de la muerte): el número ciento ochenta es solo el número del archivo. "
+                "El final debe ser 'abierto': todas las pistas pagadas, pero sin culpable, y una última imagen que indique que no terminó.")
+
+
+def dossie(rnd, usados, ligacao=None, especial180=False):
     tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
     epoca = rnd.choice(lore.EPOCAS); lugar = rnd.choice(lore.LUGARES)
     final = "resuelto con un giro increíble" if rnd.random() < 0.7 else "abierto e inquietante (sin explicación total, pero con todas las pistas pagadas)"
+    if especial180:
+        final = "abierto: el responsable nunca fue identificado y todo indica que no terminó"
     p = (f"Crea el expediente de un caso NUEVO para el canal.\nTipo: {tipo} — {desc_tipo}.\nÉpoca: {epoca}.\nLugar: {lugar}.\n"
          f"Final: {final}.\nEntre 4 y 7 personajes, todos con función. Ningún nombre ni apellido de esta lista (ya usados): "
          f"{', '.join(usados[-200:]) or 'ninguno'}.\n"
@@ -88,6 +98,7 @@ def dossie(rnd, usados, ligacao=None):
              f"lugar años después, una carta firmada por alguien de ese caso. La historia nueva se entiende SOLA, sin haber visto la anterior; la "
              f"conexión no revela el final del caso anterior ni nada del remitente. Describe la conexión en el campo extra 'conexion'.\n"
              f"Archivo anterior: {json.dumps(ligacao, ensure_ascii=False)}\n") if ligacao else "")
+         + (ESPECIAL_180 + "\n" if especial180 else "")
          + f"Responde SOLO en JSON con este formato:\n{ESQUEMA_DOSSIE}")
     for t in range(4):
         d = _json(p)
@@ -322,8 +333,11 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None):
-    d = dossie(rnd, usados, ligacao); print("dossiê:", d.get("titulo"))
+def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False):
+    serie = serie or {}
+    d = dossie(rnd, usados, ligacao, especial180); print("dossiê:", d.get("titulo"))
+    if especial180:
+        d["especial180"] = True; d["final"] = "abierto"
     if ligacao:
         d["ligacao"] = {"numero": ligacao["numero"], "titulo": ligacao["titulo"], "videos": ligacao.get("videos", []),
                         "como": d.get("conexion", "")}
@@ -339,9 +353,21 @@ def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None):
                 extra = (f"Julián toma la CAJA número {d.get('caja_numero', 'siete')} (tiene {d.get('sobres_en_caja', 'cinco')} sobres gruesos) y saca "
                          f"el sobre del ARCHIVO NÚMERO {numero}: lee en voz alta la etiqueta, {d.get('titulo', '')}, y el año; rompe el lacre y va "
                          "sacando las pruebas una a una (las del expediente). Y menciona de pasada este detalle del misterio del tío: " + pista)
+            if i == 0 and parte == 1 and especial180:
+                extra = ("Julián, nervioso, toma el SOBRE NEGRO cerrado con cadena y candado, el archivo número ciento ochenta. Recuerda la nota del "
+                         "tío ('No abrir. Nunca supe quién fue. Y no terminó.') y usa la llave antigua que encontró semanas atrás. El candado cede. "
+                         f"Lee la etiqueta: {d.get('titulo', '')}, y el año. Saca las pruebas una a una, con miedo. Menciona de pasada: " + pista)
+            elif i == 0 and parte == 1 and serie.get("inicio_p1"):
+                extra += " " + serie["inicio_p1"]
             if i == 0 and parte == 2:
                 extra = f"Recuerda al público que es la segunda parte del archivo número {numero}, {d.get('titulo', '').split(':')[0]}."
-            if i == len(secs) - 1 and parte == 2:
+            if i == len(secs) - 1 and parte == 2 and especial180:
+                extra = ("Termina sin resolución: el responsable nunca fue identificado. Julián, afectado, dice que el tío tenía razón: no terminó. "
+                         "Cierra con un detalle inquietante de hoy en el ático que sugiere que aquello sigue. Invita a comentar qué creen que pasó. "
+                         "NUNCA digas 'adiós'.")
+            elif i == len(secs) - 1 and parte == 2 and serie.get("fim_p2"):
+                extra = (serie["fim_p2"] + " Luego invita a suscribirse y comentar. NUNCA digas 'adiós' ni 'hasta la próxima'.")
+            elif i == len(secs) - 1 and parte == 2:
                 extra = ("Termina mencionando que ya llegó otra caja, que la abrirá en el próximo video, e invita a suscribirse y comentar. "
                          "NUNCA digas 'adiós' ni 'hasta la próxima'; la última frase deja intriga.")
             if i == len(secs) - 1 and parte == 1 and d.get("ligacao"):
@@ -420,10 +446,10 @@ CTA_UNICO = ["Suscríbete al canal: cada semana abro un archivo nuevo.", "Suscr�
              "Suscríbete al canal y abramos juntos la próxima caja... si te atreves."]
 
 
-def short_unico(tipo, d=None, ja_saiu=False, historico=()):
-    ctx = ""
+def short_unico(tipo, d=None, ja_saiu=False, historico=(), extra=""):
+    ctx = extra + " " if extra else ""
     if d:
-        ctx = (f"Caso actual: {d.get('titulo')} — archivo número {d.get('numero')}, {d.get('epoca')}, {d.get('lugar')}. Premisa: {d.get('premisa')}. "
+        ctx += (f"Caso actual: {d.get('titulo')} — archivo número {d.get('numero')}, {d.get('epoca')}, {d.get('lugar')}. Premisa: {d.get('premisa')}. "
                f"Personajes: {', '.join(p['nombre'] + ' (' + p.get('rol', '') + ')' for p in d.get('personajes', []))}. Caja: {d.get('caja')}. "
                + ("La Parte 1 ya está en el canal. " if ja_saiu else "El caso todavía no se publicó: solo insinúa, sin spoilers. "))
     p = (f"Escribe UN Short vertical narrado por Julián (entre 160 y 230 palabras, un minuto a un minuto y medio, con calma y ambiente). "

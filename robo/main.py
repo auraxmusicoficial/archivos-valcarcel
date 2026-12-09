@@ -206,7 +206,10 @@ def fazer_short(teste=False):
         else:
             ctx = d if tipo in ("pregunta", "curiosidad") else None
             ja_saiu = bool(c.get("status", {}).get("1")) and datetime.fromisoformat(c["status"]["1"]["publica"].replace("Z", "+00:00")) <= alvo
-            s = CASO.short_unico(tipo, ctx, ja_saiu, sh_est.get("historico", [])[-8:])
+            n_casos = ler(EST / "pista.json", {"i": 0})["i"]
+            dica = ("Si encaja, menciona el SOBRE NEGRO del archivo ciento ochenta, cerrado con cadena y candado, que Julián encontró y todavía "
+                    "no se atreve a abrir (sin revelar su contenido)." if tipo == "casa" and 7 <= n_casos <= 9 else "")
+            s = CASO.short_unico(tipo, ctx, ja_saiu, sh_est.get("historico", [])[-8:], extra=dica)
         s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
                                        "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
                                       s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=14, vertical=True,
@@ -308,6 +311,21 @@ def fazer_piloto(c1):
 
 
 # ---------------------------------------------------------------- CASO LONGO
+# O ARQUIVO 180 (combinado com Felipe em 09/12/2026): envelope PRETO, fechado com corrente e cadeado, sem solução, o mais aterrorizante.
+# Chega aos poucos, ligado à história: no 7º caso Julián encontra o envelope; no 8º a chave antiga (pista do tio) entra no cadeado;
+# no 9º ele lê a nota do tio no livro de registro; no 10º abre.
+SERIE_180 = {
+    7: {"fim_p2": ("Antes de despedirse, Julián cuenta en voz baja que, al guardar los sobres de esta caja, encontró uno distinto al fondo: un "
+                   "sobre NEGRO, sin lacre, cerrado con una cadena fina y un candado pequeño, con el número ciento ochenta escrito a mano. "
+                   "No tiene la llave. Dice que no sabe si quiere encontrarla.")},
+    8: {"fim_p2": ("Antes de despedirse, Julián cuenta que se acordó del sobre negro del archivo ciento ochenta y probó en el candado la llave "
+                   "antigua que encontró (la de la pista de este video). Entró. Giró a medias. Y la sacó sin abrir. Todavía no.")},
+    9: {"inicio_p1": ("Al abrir el libro de registro del tío para buscar este archivo, Julián ve, junto al número ciento ochenta, una nota a lápiz "
+                      "con la letra temblorosa de Elías: 'No abrir. Nunca supe quién fue. Y no terminó.' Lo comenta con inquietud, sin explicar."),
+        "fim_p2": "Antes de despedirse, Julián anuncia que el próximo archivo será el ciento ochenta, el sobre negro. Que ya no puede seguir evitándolo."},
+}
+
+
 def caso_atual():
     at = ler(EST / "atual.json", {})
     if at.get("caso"):
@@ -317,7 +335,13 @@ def caso_atual():
     usados = ler(EST / "nomes_usados.json", [])
     idx = ler(EST / "pista.json", {"i": 0})["i"]
     rnd = random.Random(agora().strftime("%Y%m%d%H%M"))
-    num = ler(EST / "numero.json", {"n": 31})["n"] + rnd.randint(3, 17)   # número da caixa (o ático tem centenas)
+    k = idx + 1   # este será o k-ésimo caso do canal
+    num = ler(EST / "numero.json", {"n": 31})["n"] + rnd.randint(3, 17)   # número do arquivo (o ático tem centenas)
+    if k < 10:
+        num = min(num, 172)   # o 180 é reservado
+    serie, especial = SERIE_180.get(k, {}), (k == 10)
+    if especial:
+        num = 180
     salvar(EST / "numero.json", {"n": num})
     cx = ler(EST / "caixa.json", {"caja": 0, "sobres": 0, "usados": 0})   # cada caixa tem vários envelopes (um caso cada)
     if cx["usados"] >= cx["sobres"]:
@@ -327,7 +351,8 @@ def caso_atual():
     lig = None
     if len(fichas) >= 4 and rnd.random() < 0.35 and not (fichas[-1].get("ligado")):   # do 5º caso em diante, ~1 em 3 se liga a um anterior
         lig = rnd.choice(fichas[:-1] if len(fichas) > 1 else fichas)
-    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx, ligacao=lig)
+    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx, ligacao=None if especial else lig,
+                   serie=serie, especial180=especial)
     import unicodedata
     ap = unicodedata.normalize("NFKD", c["dossie"].get("apellido_caso") or "caso").encode("ascii", "ignore").decode().lower()
     cid = agora().strftime("%Y%m%d") + "-" + ("".join(ch for ch in ap if ch.isalnum())[:20] or "caso")
