@@ -1,0 +1,176 @@
+{
+ "titulo": "El retrato que guarda un secreto rojo en la casona Valcárcel",
+ "texto": "Una sombra [SFX:pasos] se desliza sobre el lienzo de Don Rodrigo, y la cera roja de una caja apenas se asoma bajo el borde del cuadro. [SFX:puerta_cruje] El silencio de la estancia [SFX:respiracion] se rompe con el leve crujido de la madera, como si el propio polvo susurrara una advertencia. [SFX:madera_cruje] La luz mortecina del atardecer atraviesa la ventana y dibuja una línea roja en la pared, marcando el punto exacto donde la cera selló el secreto. [SFX:reloj] Cada generación de Valcárcel ha evitado la mirada del retrato, pero el guardián de la casa, el tío Elías, siempre lo observaba desde el fondo de la foto, como si esperara que alguien descifrara el mensaje oculto. [SFX:susurros] En los archivos, los sobres numerados describen extrañas coincidencias: una carta sin remitente, una llave oxidada, y una nota escrita con tinta que se desvanece al contacto con la luz. [SFX:llave_cerradura] ¿Qué habrá dentro de esa caja [SFX:golpe_seco] sellada con cera roja, y por qué el retrato parece protegerla? [SFX:campana] Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [
+    "elias",
+    "rodrigo"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "dimly lit attic, vintage oil portrait of a 17th century nobleman on the wall, a shadow gliding across the canvas, low angle, soft amber light from a single lamp",
+   "trecho": "Una sombra [SFX:pasos] se desliza sobre el lienzo de Don Rodrigo,"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "prompt_en": "close-up of a red wax seal on the edge of an old wooden box, dust particles floating, warm candlelight highlighting the seal's texture",
+   "trecho": "y la cera roja de una caja apenas se asoma bajo el borde del cuadro."
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "busca_en": "old wooden floor creak",
+   "trecho": "[SFX:puerta_cruje] El silencio de la estancia [SFX:respiracion] se rompe con el leve crujido de la madera,",
+   "_conferido": true,
+   "prompt_en": "old wooden floor creak, dark eerie cinematic scene matching:  El silencio de la estancia  se rompe con el leve crujido de la madera,"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "wide shot of the attic's narrow staircase, dust motes illuminated by a shaft of late afternoon light, the air appears heavy with silence",
+   "trecho": "como si el propio polvo susurrara una advertencia."
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "sunset light streaming through a cracked attic window, casting a thin red line across a stone wall, atmosphere smoky and still",
+   "trecho": "[SFX:madera_cruje] La luz mortecina del atardecer atraviesa la ventana y dibuja una línea roja en la pared,"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o4"
+   ],
+   "prompt_en": "detail of an antique pocket watch lying on a wooden table, stopped at three thirty‑three, faint glow from a nearby oil lamp",
+   "trecho": "marcando el punto exacto donde la cera selló el secreto."
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "busca_en": "old portrait avoidance",
+   "trecho": "[SFX:reloj] Cada generación de Valcárcel ha evitado la mirada del retrato,",
+   "_conferido": true,
+   "_video": {
+    "id": 207982,
+    "url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "sepia‑toned photograph on a table, showing an elderly man in a dark suit standing behind the portrait, his back turned, hands clasped",
+   "trecho": "pero el guardián de la casa, el tío Elías,"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "close‑up of the oil portrait, the man's eyes seem to follow, a faint red tint glows around the edge as if hinting at a hidden message",
+   "trecho": "siempre lo observaba desde el fondo de la foto,"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "prompt_en": "hand reaching for the sealed red‑wax envelope on a stack of aged letters, the attic's gloom emphasizing the act",
+   "trecho": "como si esperara que alguien descifrara el mensaje oculto."
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "padre alejandro monteverde",
+    "don isaías fuentes"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o2"
+   ],
+   "prompt_en": "crypt under a stone church, priest in dark cassock holding a broken bronze bell, candlelight flickering, shadows on the vaulted walls",
+   "trecho": "[SFX:susurros] En los archivos, los sobres numerados describen extrañas coincidencias: una carta sin remitente,"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "señor rafael peralta"
+   ],
+   "escenario": "e5",
+   "objetos": [
+    "o3"
+   ],
+   "prompt_en": "abandoned mine entrance at dusk, a rugged man in a wide‑brimmed hat holding a jute sack emitting a faint sulphur smell, lantern dimly lit",
+   "trecho": "una llave oxidada,"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [
+    "señora rosaura quesada"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o5"
+   ],
+   "prompt_en": "elegant mansion interior, woman in a high‑collared dress examining a sepia photographic plate on a mahogany desk, light from a stained‑glass window",
+   "trecho": "y una nota escrita con tinta que se desvanece al contacto con la luz."
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "busca_en": "mysterious box opening",
+   "trecho": "[SFX:llave_cerradura] ¿Qué habrá dentro de esa caja [SFX:golpe_seco] sellada con cera roja, y por qué el retrato parece protegerla?",
+   "_conferido": true,
+   "prompt_en": "mysterious box opening, dark eerie cinematic scene matching:  ¿Qué habrá dentro de esa caja  sellada con cera roja, y por qué el retrato parece protegerla?"
+  },
+  {
+   "n": 14,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "Julián’s hands, never showing his face, placing the opened envelope onto a dusty ledger, the attic’s gloom intensifying, a subtle invitation written in the air",
+   "trecho": "[SFX:campana] Suscríbete al canal y abramos juntos la próxima caja... si te atreves."
+  }
+ ],
+ "tipo": "familia",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}

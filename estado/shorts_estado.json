@@ -2,5 +2,7 @@
  "julian": true,
  "historico": [
   "Descubrí un ático secreto en la casona de los Valcárcel"
- ]
+ ],
+ "pendente_tipo": "familia",
+ "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json"
 }
