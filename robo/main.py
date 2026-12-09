@@ -784,7 +784,9 @@ def conferir_shorts():
     for a in arts["artifacts"]:
         if a["expired"] or a["name"] != "videos":
             continue
-        z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(a["archive_download_url"], headers=h)).read()))
+        import subprocess
+        zb = subprocess.run(["curl", "-sSL", "-H", f"Authorization: Bearer {tk}", a["archive_download_url"]], capture_output=True).stdout
+        z = zipfile.ZipFile(io.BytesIO(zb))
         for nome in z.namelist():
             m = re.search(r"short_(\d{10})/short\.mp4$", nome)
             if not m or m.group(1) in vistos:
