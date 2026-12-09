@@ -774,7 +774,39 @@ def autoteste():
     print("CONFERÊNCIA COM TEXTO ERRADO (tem que reprovar):", qa.fala(a, errado, voz.VAZOU))
 
 
+def conferir_shorts():
+    """Baixa os vídeos de Shorts já feitos (artefatos do GitHub) e confere se a voz bate com o roteiro. Não publica nada."""
+    import io, zipfile, urllib.request, qa, voz
+    repo, tk = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GH_TOKEN")
+    h = {"Authorization": f"Bearer {tk}", "Accept": "application/vnd.github+json"}
+    arts = json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/artifacts?per_page=10", headers=h)))
+    vistos = set()
+    for a in arts["artifacts"]:
+        if a["expired"] or a["name"] != "videos":
+            continue
+        z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(a["archive_download_url"], headers=h)).read()))
+        for nome in z.namelist():
+            m = re.search(r"short_(\d{10})/short\.mp4$", nome)
+            if not m or m.group(1) in vistos:
+                continue
+            vistos.add(m.group(1))
+            js = list(CASOS.glob(f"*/short_*_{m.group(1)}.json"))
+            if not js:
+                continue
+            sj = json.loads(js[0].read_text())
+            out = RAIZ / "saida" / "conferir"; out.mkdir(parents=True, exist_ok=True)
+            mp4 = out / f"{m.group(1)}.mp4"; mp4.write_bytes(z.read(nome))
+            wav = out / f"{m.group(1)}.wav"
+            import subprocess
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp4), "-ac", "1", "-ar", "16000", str(wav)], check=True)
+            ok, motivo = qa.fala(wav, sj["texto"], voz.VAZOU)
+            ouvido = qa.transcrever(wav) or ""
+            print(f"SHORT {m.group(1)} | {sj.get('titulo')}\n  RESULTADO: {'OK' if ok else 'PROBLEMA'} — {motivo}\n  OUVIDO: {ouvido[:1500]}\n")
+
+
 def main():
+    if "conferir" in sys.argv:
+        return conferir_shorts()
     if "autoteste" in sys.argv:
         return autoteste()
     teste = "teste" in sys.argv

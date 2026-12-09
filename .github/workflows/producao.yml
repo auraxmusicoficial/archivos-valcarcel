@@ -14,6 +14,7 @@ on:
     - cron: "11 3 * * *"
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: producao
   cancel-in-progress: false
@@ -36,6 +37,7 @@ jobs:
         env:
           SEGREDOS: ${{ secrets.SEGREDOS }}
           SO: ${{ github.event.inputs.so }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           eval "$(python3 -c "import json,os,shlex;d=json.loads(os.environ['SEGREDOS']);print('\n'.join(f'export {k}={shlex.quote(str(v))}' for k,v in d.items()))")"
           cd robo && python3 main.py $SO
