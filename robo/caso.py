@@ -66,11 +66,11 @@ PROIBIDOS = re.compile(r"\b(juli[aá]n|el[ií]as|valc[aá]rcel)\b", re.I)
 LORE = re.compile(r"\b(el[ií]as|valc[aá]rcel|remitente|sobrino)\b", re.I)
 
 
-def problemas(d):
+def problemas(d, permitir_lore=False):
     erros = [p.get("nombre") for p in d.get("personajes", []) if PROIBIDOS.search(p.get("nombre", ""))]
     if erros:
         return f"personajes con nombres prohibidos: {erros}"
-    for campo in ("verdad", "giro", "linea_tiempo", "pistas", "imagen_final", "gancho_parte1"):
+    for campo in (() if permitir_lore else ("verdad", "giro", "linea_tiempo", "pistas", "imagen_final", "gancho_parte1")):
         if LORE.search(json.dumps(d.get(campo, ""), ensure_ascii=False)):
             return f"el campo {campo} mezcla el caso con el tío Elías/Julián/el remitente"
     return None
@@ -84,7 +84,7 @@ ESPECIAL_180 = ("ESTE ES EL ARCHIVO 180, EL MÁS ATERRADOR DEL CANAL. Viene en u
                 "El final debe ser 'abierto': todas las pistas pagadas, pero sin culpable, y una última imagen que indique que no terminó.")
 
 
-def dossie(rnd, usados, ligacao=None, especial180=False):
+def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir_lore=False):
     tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
     epoca = rnd.choice(lore.EPOCAS); lugar = rnd.choice(lore.LUGARES)
     final = "resuelto con un giro increíble" if rnd.random() < 0.7 else "abierto e inquietante (sin explicación total, pero con todas las pistas pagadas)"
@@ -99,10 +99,12 @@ def dossie(rnd, usados, ligacao=None, especial180=False):
              f"conexión no revela el final del caso anterior ni nada del remitente. Describe la conexión en el campo extra 'conexion'.\n"
              f"Archivo anterior: {json.dumps(ligacao, ensure_ascii=False)}\n") if ligacao else "")
          + (ESPECIAL_180 + "\n" if especial180 else "")
+         + (f"\nGUÍA DE LA SERIE PARA ESTE CASO (obligatoria y SECRETA: respeta los límites de revelación):\n{guia_serie}\n" if guia_serie else "")
+
          + f"Responde SOLO en JSON con este formato:\n{ESQUEMA_DOSSIE}")
     for t in range(4):
         d = _json(p)
-        erro = problemas(d)
+        erro = problemas(d, permitir_lore)
         if not erro:
             break
         print("dossiê rejeitado:", erro); p += f"\nATENCIÓN: el intento anterior fue rechazado ({erro}). Corrígelo."
@@ -140,7 +142,7 @@ def revisar(d):
          + json.dumps(d, ensure_ascii=False))
     try:
         n = _json(p, max_tokens=7000)
-        if n.get("personajes") and n.get("verdad") and not problemas(n):
+        if n.get("personajes") and n.get("verdad") and not problemas(n, d.get("_permitir_lore", False)):
             return n
     except Exception as e:
         print("revisão falhou, sigo com o original:", e)
@@ -333,9 +335,10 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False):
+def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False, guia_serie="", permitir_lore=False):
     serie = serie or {}
-    d = dossie(rnd, usados, ligacao, especial180); print("dossiê:", d.get("titulo"))
+    d = dossie(rnd, usados, ligacao, especial180, guia_serie, permitir_lore); print("dossiê:", d.get("titulo"))
+    d["_permitir_lore"] = permitir_lore
     if especial180:
         d["especial180"] = True; d["final"] = "abierto"
     if ligacao:

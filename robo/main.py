@@ -63,7 +63,7 @@ def playlists_links():
     return txt
 
 
-def colocar_em_playlists(vid, caso_id=None, nome_caso=None):
+def colocar_em_playlists(vid, caso_id=None, nome_caso=None, temporada=1):
     """Todo vídeo longo entra na playlist geral (em ordem) e, se for caso, na playlist do caso (Parte 1 e Parte 2)."""
     from youtube import playlist, na_playlist
     pl = ler(EST / "playlists.json", {})
@@ -72,6 +72,10 @@ def colocar_em_playlists(vid, caso_id=None, nome_caso=None):
             pl["todos"] = playlist("Los Archivos Valcárcel · Todos los archivos, en orden",
                                    "Empieza por el episodio piloto y sigue caso por caso. Historias de FICCIÓN.")
         na_playlist(pl["todos"], vid)
+        tk = f"temporada_{temporada}"
+        if not pl.get(tk):
+            pl[tk] = playlist(f"Los Archivos Valcárcel · Temporada {temporada}", f"Temporada {temporada} de Los Archivos Valcárcel, en orden. Historias de FICCIÓN.")
+        na_playlist(pl[tk], vid)
         if caso_id:
             casos = pl.setdefault("casos", {})
             if not casos.get(caso_id):
@@ -374,6 +378,48 @@ def caso_atual():
     return novo_caso()
 
 
+def guia_serie(k):
+    """Instruções da Bíblia Mestra para o k-ésimo caso: só a peça e os limites daquele momento (nunca a bíblia inteira)."""
+    import biblia
+    try:
+        b = biblia.ler()
+    except Exception as e:
+        print("AVISO bíblia:", e); return "", False, {}
+    if not b:
+        return "", False, {}
+    t, pos = biblia.temporada_de(k)
+    base = "LÍMITES DE REVELACIÓN DE LA SERIE:\n" + b["reglas"] + "\n"
+    info = {"temporada": t, "posicion": pos}
+    if t == 1:
+        if k == 10:
+            return base + "ESTE CASO ES EL ARCHIVO 180 Y DEBE SEGUIR EXACTAMENTE ESTE ARGUMENTO (sin resolución):\n" + b["caso180"], False, info
+        return "", False, info
+    if t > 10:
+        return base + "Fase posterior al Archivo 180 (se detalla más adelante). Caso independiente.", False, info
+    T = b["temporadas"][str(t)]; info["cor"] = T["cor"]
+    if pos < 10:
+        plano = biblia.ler("plano_temporadas") or {}
+        if str(t) not in plano:
+            m = CASO._json(
+                f"Temporada {t} de la serie (sobre {T['cor']}). Misterio de la temporada: {T['misterio']}\nVerdad (SECRETA, se revela solo en el "
+                f"caso 10): {T['verdad']}\n\nCrea 9 PIEZAS, una para cada caso 1 a 9 de la temporada (casos independientes de épocas y lugares "
+                "distintos). Cada pieza es un detalle pequeño, concreto y ambiguo (objeto, nombre, fecha, frase, símbolo) que el público atento "
+                "conecta con el misterio, pero que SOLA no explica nada ni revela la verdad. Que vayan acercándose a la verdad poco a poco. "
+                'Responde SOLO JSON: {"piezas": ["...", "..."]}', max_tokens=2500)
+            plano[str(t)] = (m.get("piezas") or [])[:9]; biblia.salvar(plano, "plano_temporadas")
+        pz = (plano[str(t)] + [""] * 9)[pos - 1]
+        return (base + f"Este caso pertenece a la TEMPORADA {t} (sobre {T['cor']}). Es un caso completo e independiente, pero incluye de forma "
+                f"natural esta PIEZA del misterio de la temporada, sin explicarla ni resaltarla demasiado: {pz}\nMisterio que el público va "
+                f"armando (NO lo resuelvas aquí): {T['misterio']}"), False, info
+    extra = ""
+    if t == 10:
+        extra = ("\nESTE ES EL GRAN FINAL DE LA SERIE: revela TODA la verdad del Archivo 180, con todas las piezas encajando:\n" + b["verdad180"]
+                 + "\nY abre el misterio mayor:\n" + b["mayor"])
+    return (base + f"FINAL DE LA TEMPORADA {t}: este archivo viene en un SOBRE {T['cor']}, cerrado con cadena y candado como el 180. Debe RESOLVER "
+            f"el misterio de la temporada ({T['misterio']}) con esta verdad: {T['verdad']}\nY entrega esta pieza del Archivo 180, sin explicar el "
+            f"resto: {T['pieza180']}{extra}"), True, info
+
+
 def novo_caso():
     usados = ler(EST / "nomes_usados.json", [])
     idx = ler(EST / "pista.json", {"i": 0})["i"]
@@ -394,8 +440,16 @@ def novo_caso():
     lig = None
     if len(fichas) >= 4 and rnd.random() < 0.35 and not (fichas[-1].get("ligado")):   # do 5º caso em diante, ~1 em 3 se liga a um anterior
         lig = rnd.choice(fichas[:-1] if len(fichas) > 1 else fichas)
-    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx, ligacao=None if especial else lig,
-                   serie=serie, especial180=especial)
+    gs, perm, info = guia_serie(k)
+    try:   # apelidos reservados para a série (só o robô sabe quais são)
+        import biblia as _b
+        if not especial:
+            usados = usados + [n for n in (_b.ler() or {}).get("reservados", []) if n not in usados]
+    except Exception:
+        pass
+    c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx, ligacao=None if (especial or gs) else lig,
+                   serie=serie, especial180=especial, guia_serie=gs, permitir_lore=perm)
+    c["k"], c["temporada"] = k, info.get("temporada", 1)
     import unicodedata
     ap = unicodedata.normalize("NFKD", c["dossie"].get("apellido_caso") or "caso").encode("ascii", "ignore").decode().lower()
     cid = agora().strftime("%Y%m%d") + "-" + ("".join(ch for ch in ap if ch.isalnum())[:20] or "caso")
@@ -537,7 +591,7 @@ def produzir_parte(c, parte):
         except Exception as e:
             print("AVISO capa (precisa do canal verificado):", e)
     st[str(parte)] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"]}
-    colocar_em_playlists(vid, cid, f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '')}")
+    colocar_em_playlists(vid, cid, f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '')}", c.get("temporada", 1))
     pub = ler(EST / "publicados.json", []); pub.append({"tipo": "longo", "caso": cid, "parte": parte, **st[str(parte)]})
     salvar(EST / "publicados.json", pub)
     if parte == 2:

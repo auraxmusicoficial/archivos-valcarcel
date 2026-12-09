@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-      - run: pip install -q pillow numpy opencv-python-headless onnxruntime kokoro-onnx soundfile
+      - run: pip install -q pillow numpy opencv-python-headless onnxruntime kokoro-onnx soundfile cryptography
       - run: mkdir -p ~/.fonts && cp fontes/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
       - uses: actions/cache@v4
         with:
