@@ -10,7 +10,11 @@ from comum import BRT, EST, RAIZ, dur, ler, salvar
 import caso as CASO, imagens as IMG, lore
 
 HORA_SHORT = (19, 0)
-SLOTS_LONGO = {1: (21, 0), 4: (21, 0)}   # terça e sexta (weekday: seg=0)
+# a partir de 14/12/2026 (combinado com Felipe em 09/12): 2 casos por semana = 4 vídeos longos (seg, qua, sex, dom às 21h) e 2 Shorts por dia
+INICIO_RITMO = datetime(2026, 12, 14, 0, 0, tzinfo=BRT)
+SLOTS_LONGO = {0: (21, 0), 2: (21, 0), 4: (21, 0), 6: (21, 0)}
+HORAS_SHORT_RITMO = [(12, 0), (19, 0)]
+HORIZONTE = timedelta(days=8)   # mantém a próxima semana inteira pronta e agendada
 CASOS = EST / "casos"; LORE_RT = EST / "lore" / "retratos"; PILOTO = EST / "piloto"
 # primeira semana (combinado com Felipe em 07/12/2026): piloto quarta, Arquivo 1 Parte 1 sexta, Parte 2 domingo — depois terça e sexta
 PILOTO_SLOT = datetime(2026, 12, 9, 21, 0, tzinfo=BRT)
@@ -158,27 +162,52 @@ def retratos_todos(c):
     return pers, rts
 
 
-def escolher_tipo_short(alvo, c, sh_estado):
-    """Qual Short sai nesse dia: resumo do caso quando a parte longa já saiu; senão, engajamento em rodízio."""
-    st = c.get("status", {})
+def casos_fila():
+    return [c for c in (ler(CASOS / cid / "caso.json", None) for cid in ler(EST / "fila_casos.json", [])) if c]
+
+
+def _pub(c, k):
+    st = c.get("status", {}).get(k)
+    return datetime.fromisoformat(st["publica"].replace("Z", "+00:00")) if st else None
+
+
+def escolher_tipo_short(alvo, sh_estado):
+    """Qual Short sai nesse horário (e de qual caso): resumo da Parte 2 depois que ela saiu; resumo da Parte 1 no dia dela;
+    senão, engajamento em rodízio sobre o caso que está no ar."""
     if not sh_estado.get("julian"):
-        return "julian"
-    pub = lambda k: datetime.fromisoformat(st[k]["publica"].replace("Z", "+00:00")) if st.get(k) else None
-    if pub("2") and pub("2") <= alvo and not sh_estado.get(f"{c['id']}:resumo2") and sh_estado.get(f"{c['id']}:resumo1"):
-        return "resumo2"
-    if pub("1") and pub("1") <= alvo + timedelta(hours=3) and not sh_estado.get(f"{c['id']}:resumo1"):
-        return "resumo1"
+        return "julian", caso_atual()
+    for c in casos_fila():
+        if _pub(c, "2") and _pub(c, "2") <= alvo and sh_estado.get(f"{c['id']}:resumo1") and not sh_estado.get(f"{c['id']}:resumo2"):
+            return "resumo2", c
+    for c in casos_fila():
+        if _pub(c, "1") and _pub(c, "1") <= alvo + timedelta(hours=10) and not sh_estado.get(f"{c['id']}:resumo1"):
+            return "resumo1", c
     i = sh_estado.get("rodizio", 0)
-    return ROTACAO[i % len(ROTACAO)]
+    return ROTACAO[i % len(ROTACAO)], caso_atual()
 
 
-def fazer_short(teste=False):
-    alvo = agora().replace(hour=HORA_SHORT[0], minute=HORA_SHORT[1], second=0, microsecond=0)
-    if alvo < agora() + timedelta(hours=1, minutes=30):
-        alvo += timedelta(days=1)
+def horarios_short():
+    """Próximos horários de Short ainda sem vídeo (até 36 h à frente)."""
+    out, pub = [], {p.get("publica") for p in ler(EST / "publicados.json", []) if p.get("tipo") == "short"}
+    for dia in range(0, 3):
+        base = (agora() + timedelta(days=dia)).replace(second=0, microsecond=0)
+        horas = HORAS_SHORT_RITMO if base >= INICIO_RITMO else [HORA_SHORT]
+        for hh, mm in horas:
+            t = base.replace(hour=hh, minute=mm)
+            if agora() + timedelta(hours=1, minutes=30) < t < agora() + timedelta(hours=36) and iso(t) not in pub:
+                out.append(t)
+    return sorted(out)
+
+
+def fazer_short(teste=False, alvo=None):
+    if alvo is None:
+        hs = horarios_short()
+        if not hs:
+            return print("Shorts dos próximos horários já agendados")
+        alvo = hs[0]
     pub = ler(EST / "publicados.json", [])
     if not teste and any(p.get("tipo") == "short" and p.get("publica") == iso(alvo) for p in pub):
-        return print("Short de", alvo.strftime("%d/%m"), "já agendado")
+        return print("Short de", alvo.strftime("%d/%m %H:%M"), "já agendado")
     if not teste:
         try:
             from youtube import ja_agendado
@@ -186,10 +215,14 @@ def fazer_short(teste=False):
                 return print("Short já está no YouTube para", alvo)
         except Exception as e:
             print("AVISO conferência YouTube:", e)
-    c = caso_atual(); d = c["dossie"]; pc = CASOS / c["id"]
     sh_est = ler(EST / "shorts_estado.json", {})
-    tipo = sh_est.get("pendente_tipo") or escolher_tipo_short(alvo, c, sh_est)
-    arq = Path(RAIZ / sh_est["pendente_arq"] if sh_est.get("pendente_arq") else pc / f"short_{tipo}_{alvo.strftime('%Y%m%d')}.json")
+    pend = (sh_est.get("pendentes") or {}).get(iso(alvo))
+    if pend:
+        tipo, c = pend["tipo"], ler(CASOS / pend["caso"] / "caso.json", None)
+    else:
+        tipo, c = escolher_tipo_short(alvo, sh_est)
+    d = c["dossie"]; pc = CASOS / c["id"]
+    arq = Path(RAIZ / pend["arq"]) if pend else pc / f"short_{tipo}_{alvo.strftime('%Y%m%d%H')}.json"
     s = ler(arq, None)
     if s and not s.get("planos"):   # texto pronto mas sem storyboard: refaz só o storyboard
         s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
@@ -215,7 +248,8 @@ def fazer_short(teste=False):
                                       s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=14, vertical=True,
                                       prop="unos siete de cada diez")
         s["tipo"] = tipo; salvar(arq, s)
-        sh_est["pendente_tipo"] = tipo; sh_est["pendente_arq"] = str(arq.relative_to(RAIZ)); salvar(EST / "shorts_estado.json", sh_est)
+        sh_est.setdefault("pendentes", {})[iso(alvo)] = {"tipo": tipo, "caso": c["id"], "arq": str(arq.relative_to(RAIZ))}
+        salvar(EST / "shorts_estado.json", sh_est)
     s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") else "hoy, dentro de una casona colonial antigua de 1631")
     confirmar_videos(s["planos"], {"epoca": s.get("epoca", "")}, 1); salvar(arq, s)
     pers, rts = retratos_todos(c)
@@ -224,7 +258,7 @@ def fazer_short(teste=False):
     finally:
         salvar(arq, s); git_salvar("valcarcel: imagens do Short")
     import shorts
-    pasta = RAIZ / "saida" / f"short_{alvo.strftime('%Y%m%d')}"; pasta.mkdir(parents=True, exist_ok=True)
+    pasta = RAIZ / "saida" / f"short_{alvo.strftime('%Y%m%d%H')}"; pasta.mkdir(parents=True, exist_ok=True)
     parte = {"resumo1": 1, "resumo2": 2}.get(tipo, 0)
     video, motor = shorts.render(s, s["planos"], pc, pasta / "short.mp4", pasta / "tmp", parte, semente=int(alvo.strftime("%d%m")))
     print(f"Short pronto ({tipo}): {s.get('titulo')} ({dur(video):.0f}s, voz {motor})")
@@ -234,7 +268,7 @@ def fazer_short(teste=False):
     if parte:   # resumo do caso: mesmo padrão do episódio
         tit = f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '').split(':')[0]} · Parte {parte}"
     tit = f"{tit} #shorts"[:100]
-    desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro uno.\n"
+    desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro nuevos archivos.\n"
             f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.{playlists_links()}\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
@@ -247,8 +281,9 @@ def fazer_short(teste=False):
     else:
         sh_est["rodizio"] = sh_est.get("rodizio", 0) + 1
     sh_est["historico"] = sh_est.get("historico", []) + [s.get("titulo", "")]
-    sh_est.pop("pendente_tipo", None); sh_est.pop("pendente_arq", None); salvar(EST / "shorts_estado.json", sh_est)
-    shutil.rmtree(pc / "sh", ignore_errors=True)
+    (sh_est.get("pendentes") or {}).pop(iso(alvo), None); salvar(EST / "shorts_estado.json", sh_est)
+    for f in (pc / "sh").glob(f"{arq.stem}_*.jpg"):
+        f.unlink(missing_ok=True)
     git_salvar("valcarcel: Short agendado"); print("Short agendado:", tit, alvo)
 
 
@@ -327,11 +362,19 @@ SERIE_180 = {
 
 
 def caso_atual():
-    at = ler(EST / "atual.json", {})
-    if at.get("caso"):
-        c = ler(CASOS / at["caso"] / "caso.json", None)
-        if c and not c.get("finalizado"):
+    """O caso que está no ar agora (o primeiro da fila cuja Parte 2 ainda não foi ao ar); se não houver, cria um novo."""
+    fila = ler(EST / "fila_casos.json", None)
+    if fila is None:   # migração: o caso que já existia vira o primeiro da fila
+        at = ler(EST / "atual.json", {}); fila = [at["caso"]] if at.get("caso") else []; salvar(EST / "fila_casos.json", fila)
+    agora_utc = datetime.now(timezone.utc)
+    for c in casos_fila():
+        p2 = _pub(c, "2")
+        if not p2 or p2 > agora_utc:
             return c
+    return novo_caso()
+
+
+def novo_caso():
     usados = ler(EST / "nomes_usados.json", [])
     idx = ler(EST / "pista.json", {"i": 0})["i"]
     rnd = random.Random(agora().strftime("%Y%m%d%H%M"))
@@ -360,6 +403,7 @@ def caso_atual():
     (CASOS / cid).mkdir(parents=True, exist_ok=True); salvar(CASOS / cid / "caso.json", c)
     salvar(EST / "nomes_usados.json", usados + [p["nombre"] for p in c["dossie"].get("personajes", [])])
     salvar(EST / "pista.json", {"i": idx + 1}); salvar(EST / "atual.json", {"caso": cid})
+    salvar(EST / "fila_casos.json", ler(EST / "fila_casos.json", []) + [cid])
     git_salvar(f"valcarcel: novo caso {cid}")
     return c
 
@@ -378,15 +422,50 @@ def teorias(vid):
         print("AVISO comentários:", e); return []
 
 
-def fazer_longo():
-    c = caso_atual(); cid = c["id"]; pasta = CASOS / cid; d = c["dossie"]
-    if not fazer_piloto(c):
+def ultimo_longo():
+    ts = [datetime.fromisoformat(p["publica"].replace("Z", "+00:00")).astimezone(BRT)
+          for p in ler(EST / "publicados.json", []) if p.get("tipo") in ("longo", "piloto")]
+    return max(ts) if ts else None
+
+
+def proxima_tarefa():
+    """Próxima parte a produzir, em ordem: casos da fila (Parte 1 e depois 2); se todos prontos, cria um caso novo."""
+    for c in casos_fila():
+        st = c.get("status", {})
+        for parte in (1, 2):
+            if not st.get(str(parte)):
+                return c, parte
+    return novo_caso(), 1
+
+
+def fazer_longo(max_partes=2):
+    c0 = caso_atual()
+    if not fazer_piloto(c0):
         return
+    for _ in range(max_partes):
+        ult = ultimo_longo()
+        if ult and ult > agora() + HORIZONTE:
+            return print("a próxima semana já está pronta e agendada até", ult.strftime("%d/%m %H:%M"))
+        c, parte = proxima_tarefa()
+        if not produzir_parte(c, parte):
+            return
+
+
+def slot_para(c, parte):
+    """Horário da parte: 1ª semana fixa (Arquivo 38: sexta 11 e domingo 13); depois seg/qua/sex/dom às 21h, sempre após o último agendado."""
+    st = c.get("status", {})
+    publicados = [p for p in ler(EST / "publicados.json", []) if p.get("tipo") == "longo"]
+    if not publicados and parte == 1:
+        return max(PRIMEIRO_P1, proximo_slot(agora() + timedelta(hours=2, minutes=30)))
+    if len(publicados) == 1 and parte == 2 and st.get("1"):
+        return max(PRIMEIRO_P2, proximo_slot(agora() + timedelta(hours=2, minutes=30)))
+    base = max(ultimo_longo() or agora(), agora() + timedelta(hours=2, minutes=30), INICIO_RITMO - timedelta(minutes=1))
+    return proximo_slot(base + timedelta(minutes=1))
+
+
+def produzir_parte(c, parte):
+    cid = c["id"]; pasta = CASOS / cid; d = c["dossie"]
     st = c.setdefault("status", {})
-    parte = 1 if not st.get("1") else 2
-    if parte == 2 and not st.get("2_slot"):
-        s1 = datetime.fromisoformat(st["1"]["publica"].replace("Z", "+00:00")).astimezone(BRT)
-        st["2_slot"] = iso(PRIMEIRO_P2 if abs((s1 - PRIMEIRO_P1).total_seconds()) < 3600 else proximo_slot(s1 + timedelta(hours=1)))
     pers, rts = retratos_todos(c)
     if not all(s.get("planos") for s in c["partes"][str(parte)]["secoes"]):
         CASO.planejar_visual(c, parte); salvar(pasta / "caso.json", c)
@@ -413,19 +492,9 @@ def fazer_longo():
         falta = sum(1 for s in c["partes"][str(parte)]["secoes"] for pl in s["planos"] if pl.get("tipo") == "img" and not pl.get("_arquivo"))
     salvar(pasta / "caso.json", c); git_salvar(f"valcarcel: imagens {cid} parte {parte}")
     if falta:
-        return print(f"cota de imagens do dia acabou; faltam {falta} cenas da Parte {parte} (continua na próxima rodada)")
-    # quando publicar
-    if parte == 1:
-        slot = proximo_slot(agora() + timedelta(hours=2, minutes=30))
-        if not ler(EST / "publicados.json", []) or not any(x.get("tipo") == "longo" for x in ler(EST / "publicados.json", [])):
-            slot = max(slot, PRIMEIRO_P1)   # primeiro arquivo: sexta 11/12
-    else:
-        slot = datetime.fromisoformat(st["2_slot"].replace("Z", "+00:00")).astimezone(BRT)
-        s1 = datetime.fromisoformat(st["1"]["publica"].replace("Z", "+00:00")).astimezone(BRT)
-        if agora() < s1 + timedelta(hours=18) and agora() < slot - timedelta(hours=30):
-            return print("Parte 2 espera os comentários da Parte 1 (monta mais perto do horário)")
-        if slot < agora() + timedelta(hours=2, minutes=30):
-            slot = proximo_slot(agora() + timedelta(hours=2, minutes=30))
+        print(f"cota de imagens do dia acabou; faltam {falta} cenas da Parte {parte} (continua na próxima rodada)"); return False
+    slot = slot_para(c, parte)
+    if parte == 2 and _pub(c, "1") and _pub(c, "1") <= datetime.now(timezone.utc):   # Parte 1 já no ar: comenta as teorias, se houver
         tt = teorias(st["1"]["video_id"])
         if len(tt) >= 2 and not st.get("2_teorias"):
             from ia import gerar
@@ -482,6 +551,7 @@ def fazer_longo():
         shutil.rmtree(pasta / "img", ignore_errors=True)   # as cenas do longo já foram usadas; ficam retratos e cenas dos Shorts
     salvar(pasta / "caso.json", c)
     git_salvar(f"valcarcel: {cid} parte {parte} agendada"); print("agendado para", slot)
+    return True
 
 
 def main():
@@ -489,7 +559,7 @@ def main():
     if teste:
         return fazer_short(teste=True)
     so = sys.argv[1] if len(sys.argv) > 1 else ""
-    for nome, f in (("short", fazer_short), ("longo", fazer_longo)):
+    for nome, f in (("short", fazer_short), ("short", fazer_short), ("longo", fazer_longo)):
         if so and so != nome:
             continue
         try:
