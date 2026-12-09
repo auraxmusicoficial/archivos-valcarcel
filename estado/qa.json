@@ -28,5 +28,50 @@
   "quando": "2026-12-09T17:26",
   "tipo": "vídeo",
   "msg": "parte1.mp4: REPROVADO — tela preta de 12s (em 0s)"
+ },
+ {
+  "quando": "2026-12-09T17:59",
+  "tipo": "texto",
+  "msg": "ainda suspeito (avisado, não cortado): protagonista"
+ },
+ {
+  "quando": "2026-12-09T18:07",
+  "tipo": "voz",
+  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-09T18:08",
+  "tipo": "voz",
+  "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-09T18:08",
+  "tipo": "voz",
+  "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-09T18:10",
+  "tipo": "voz",
+  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-lite-tts)"
+ },
+ {
+  "quando": "2026-12-09T18:11",
+  "tipo": "voz",
+  "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-lite-tts)"
+ },
+ {
+  "quando": "2026-12-09T18:11",
+  "tipo": "voz",
+  "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-lite-tts)"
+ },
+ {
+  "quando": "2026-12-09T19:49",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-09T19:50",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: REPROVADO — tela preta de 7s (em 502s)"
  }
 ]
