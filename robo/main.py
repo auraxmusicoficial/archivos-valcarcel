@@ -131,6 +131,17 @@ def confirmar_videos(planos, d, semente=0):
             pl["prompt_en"] = f"{pl.get('busca_en') or 'dark old room'}, dark eerie cinematic scene matching: {tr[:200]}"
 
 
+def aprovar(video, vertical, titulo, longo, minimo, maximo):
+    """Revisor final: se o vídeo tiver erro grave, NÃO sobe (o robô refaz na próxima rodada)."""
+    import qa
+    erros = qa.video(video, vertical=vertical, titulo=titulo, longo=longo)
+    d_ = dur(video)
+    if not (minimo <= d_ <= maximo):
+        erros.append(f"duração fora do esperado: {d_:.0f}s")
+    if erros:
+        raise RuntimeError("REVISOR reprovou o vídeo, não vou subir: " + "; ".join(erros))
+
+
 def subir_legenda(vid, legendas):
     if not legendas:
         return
@@ -274,6 +285,7 @@ def fazer_short(teste=False, alvo=None):
     tit = f"{tit} #shorts"[:100]
     desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro nuevos archivos.\n"
             f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.{playlists_links()}\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
+    aprovar(video, True, tit, False, 15, 185)
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
     pub.append({"tipo": "short", "subtipo": tipo, "caso": c["id"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
@@ -332,6 +344,7 @@ def fazer_piloto(c1):
     link_pl = f"\n\n📂 Todos los archivos, en orden: https://www.youtube.com/playlist?list={pl['todos']}" if pl.get("todos") else ""
     desc = (m["descricao"] + link_pl + f"\n\n💬 ¿Qué crees que guardaba mi familia en ese ático?\n🔔 Suscríbete a {lore.ARROBA}: cada semana abro un archivo.\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
+    aprovar(video, False, m["titulo"][:100], False, 360, 3600)
     from youtube import enviar, capa as enviar_capa
     vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
     subir_legenda(vid, p["partes"]["1"].get("_legendas"))
@@ -583,6 +596,7 @@ def produzir_parte(c, parte):
     desc = (f"{m.get('descricao', '')}{link1}{playlists_links()}\n\n🗝️ Mi tío Elías Valcárcel guardó cientos de cajas en su ático. Alguien se las mandó durante décadas. "
             f"Ahora siguen llegando... a mi nombre.\n💬 Deja tu teoría en los comentarios.\n🔔 Suscríbete a {lore.ARROBA}\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
+    aprovar(video, False, m["titulo"][:100], True, 480, 3600)
     vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
     subir_legenda(vid, c["partes"][str(parte)].get("_legendas"))
     if cp:
@@ -608,7 +622,22 @@ def produzir_parte(c, parte):
     return True
 
 
+def autoteste():
+    """Testa o revisor com as chaves de verdade: texto com erros de propósito, voz e conferência da voz. Não publica nada."""
+    import qa, voz
+    ruim = ("Narrador: La campana sonó a medianoche. (pausa) [SFX:campana] Nadie en el pueblo se atrevió a subir al campanario. "
+            "Say this in a calm voice. La puerta de la torre estaba abierta [música tensa] y en el suelo había una vela todavía encendida.")
+    t = qa.texto(ruim, "historia"); print("TEXTO REVISADO:", t)
+    out = RAIZ / "saida" / "autoteste"; out.mkdir(parents=True, exist_ok=True)
+    a, motor = voz.falar(t, "historia", out / "voz.wav"); print("VOZ:", motor, f"{dur(a):.1f}s")
+    print("CONFERÊNCIA DA VOZ:", qa.fala(a, t, voz.VAZOU))
+    errado = "El tren llegó a la estación de Guanajuato con tres horas de retraso y ningún pasajero bajó."
+    print("CONFERÊNCIA COM TEXTO ERRADO (tem que reprovar):", qa.fala(a, errado, voz.VAZOU))
+
+
 def main():
+    if "autoteste" in sys.argv:
+        return autoteste()
     teste = "teste" in sys.argv
     if teste:
         return fazer_short(teste=True)

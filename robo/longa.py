@@ -221,13 +221,14 @@ def capa(d, m, parte, imagem, saida):
 
 
 def render(caso, parte, pasta, tmp, rnd=None):
-    import voz, trilha, profundidade
+    import voz, trilha, profundidade, qa
     rnd = rnd or random.Random(f"{caso['id']}-{parte}")
     d = caso["dossie"]; P = caso["partes"][str(parte)]; tmp = Path(tmp); tmp.mkdir(parents=True, exist_ok=True)
     falas, t, curva, sfx_ev, golpes, secs_t = [], 0.6, [], [], [], []
     motores = set()
     for i, s in enumerate(P["secoes"]):
         a = tmp / f"voz{i}.wav"
+        s["texto"] = qa.texto(s["texto"], s.get("modo", "historia"))   # revisor: nada de rubrica/instrução na fala nem na legenda
         _, motor = voz.falar(s["texto"], s.get("modo", "historia"), a); motores.add(motor)
         dd = dur(a); falas.append((t, a)); secs_t.append((t, dd))
         inten = int(s.get("intensidade") or 3)

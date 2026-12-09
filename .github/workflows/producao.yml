@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       so:
-        description: "vazio = tudo; short = só o Short; longo = só o caso longo; teste = monta 1 Short sem publicar"
+        description: "vazio = tudo; short = só o Short; longo = só o caso longo; teste = monta 1 Short sem publicar; autoteste = testa o revisor (não publica)"
         required: false
         default: ""
   schedule:

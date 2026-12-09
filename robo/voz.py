@@ -70,8 +70,10 @@ def _gemini(texto, modo, saida_wav):
                     if seg < esperado * 0.55 or seg > esperado * 1.9:
                         ultimo = f"duração estranha {seg:.0f}s (esperado ~{esperado:.0f}s)"; time.sleep(5); continue
                     w = wave.open(str(saida_wav), "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm); w.close()
-                    if vazou(saida_wav):
-                        ultimo = "a voz leu a instrução em voz alta"; print("AVISO:", ultimo, "- gerando de novo"); time.sleep(4); continue
+                    import qa
+                    ok, motivo = qa.fala(saida_wav, texto, VAZOU)
+                    if not ok:
+                        ultimo = motivo; qa._log("voz", f"{motivo} — gerando de novo ({m})"); time.sleep(4); continue
                     return saida_wav
                 ultimo = "sem áudio: " + str(r)[:150]; time.sleep(8)
             except urllib.error.HTTPError as e:

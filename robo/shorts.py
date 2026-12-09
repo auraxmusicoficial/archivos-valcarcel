@@ -40,6 +40,8 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     import voz, trilha, profundidade
     from longa import emendar, clipe_video
     rnd = random.Random(semente); tmp = Path(tmp); tmp.mkdir(parents=True, exist_ok=True)
+    import qa
+    short["texto"] = qa.texto(short["texto"], "short")   # revisor: nada de rubrica/instrução na fala nem na legenda
     a = tmp / "voz.wav"; _, motor = voz.falar(short["texto"], "historia", a)
     dv = dur(a); ini = 0.3; total = ini + dv + 3.4
     pesos = [max(20, len(re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or "x" * 150))) for pl in planos]
