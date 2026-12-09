@@ -1,0 +1,170 @@
+{
+ "titulo": "¿Quién ocultó la verdad del capellán desaparecido? – Caso Monteverde",
+ "texto": "Una campana rota yace en el altar, su sonido ahogado como un susurro que se pierde en la niebla. [SFX:campana] El día anterior a la fiesta de la Virgen, el Padre Alejandro Monteverde desapareció, [SFX:puerta_golpe] dejando solo un diario manchado de vino tinto y un sobre de papel manila atado con cordel. [SFX:puerta_cruje] Dentro, una foto borrosa, tres cartas de deuda idénticas, un trozo de yute que huele a azufre y una campana con una grieta que suena como si estuviera llena de algodón. [SFX:susurros]\n\nDon Isaías Fuentes asegura haber visto al padre entrar a la cripta esa noche; la Sra. Rosaura Quesada guarda un secreto que nadie se atreve a preguntar; el Señor Rafael Peralta, visible como antagonista, [SFX:gruñido] parece tener más que perder. Pero Mateo, el joven sacristán, siempre está al servicio, sin levantar sospechas. [SFX:pasos]\n\n¿Quién crees que realmente ocultó al Padre Monteverde y por qué? ¿Qué harías tú si encontrases esas cartas de deuda en una cripta olvidada? Deja tus teorías en los comentarios; el siguiente sobre podría revelar la pieza que falta. Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "prompt_en": "close-up of a cracked bronze church bell lying on an altar, dim candlelight, mist drifting through the stone arches, vertical frame",
+   "trecho": "Una campana rota yace en el altar, su sonido ahogado como un susurro que se pierde en la niebla.",
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "prompt_en": "Father Alejandro Monteverde entering a dim crypt, torch in hand, dust motes in air, shot from behind his shoulder, vertical composition",
+   "trecho": "[SFX:campana] El día anterior a la fiesta de la Virgen, el Padre Alejandro Monteverde desapareció,",
+   "_arquivo": "sh/short_pregunta_2026121019_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o2",
+    "o4"
+   ],
+   "prompt_en": "Close-up of a leather-bound diary stained with red wine beside a red-wax sealed envelope tied with twine, placed on a stone slab inside the crypt, soft torchlight",
+   "trecho": "[SFX:puerta_golpe] dejando solo un diario manchado de vino tinto y un sobre de papel manila atado con cordel.",
+   "_arquivo": "sh/short_pregunta_2026121019_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o5"
+   ],
+   "prompt_en": "sepia photographic plate partially developed, showing a blurred figure, resting on a wooden crate in the crypt, low light, vertical angle",
+   "trecho": "[SFX:puerta_cruje] Dentro, una foto borrosa, tres cartas de deuda idénticas,",
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o3",
+    "o1"
+   ],
+   "prompt_en": "bundle of coarse jute emitting a faint sulphur smell, next to a cracked bronze bell that resonates like cotton, both illuminated by a flickering lantern in the crypt",
+   "trecho": "un trozo de yute que huele a azufre y una campana con una grieta que suena como si estuviera llena de algodón.",
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "busca_en": "man entering crypt",
+   "trecho": "[SFX:susurros]\n\nDon Isaías Fuentes asegura haber visto al padre entrar a la cripta esa noche; la Sra.",
+   "_conferido": true,
+   "prompt_en": "man entering crypt, dark eerie cinematic scene matching: \n\nDon Isaías Fuentes asegura haber visto al padre entrar a la cripta esa noche; la Sra.",
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "prompt_en": "Rosaura Quesada standing in a dimly lit mansion hallway, hand hovering over an old wooden door, shadows cast by a single oil lamp, vertical shot",
+   "trecho": "Rosaura Quesada guarda un secreto que nadie se atreve a preguntar;",
+   "_arquivo": "sh/short_pregunta_2026121019_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "prompt_en": "Don Isaías Fuentes confronting Rafael Peralta in a cluttered photography studio, vintage camera equipment on tables, tension in body language, side view",
+   "trecho": "el Señor Rafael Peralta, visible como antagonista, [SFX:gruñido] parece tener más que perder.",
+   "_arquivo": "sh/short_pregunta_2026121019_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e5",
+   "objetos": [],
+   "prompt_en": "Mateo the sacristan quietly sliding a wooden crate into the darkness of an abandoned mine shaft, torchlight revealing only his silhouette, vertical framing",
+   "trecho": "Pero Mateo, el joven sacristán, siempre está al servicio, sin levantar sospechas.",
+   "_arquivo": "sh/short_pregunta_2026121019_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "busca_en": "church interior night",
+   "trecho": "[SFX:pasos]\n\n¿Quién crees que realmente ocultó al Padre Monteverde y por qué?",
+   "_conferido": true,
+   "_video": {
+    "id": 26073,
+    "url": "https://cdn.pixabay.com/video/2019/08/15/26073-355469043_large.mp4"
+   }
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "busca_en": "hand opening envelope",
+   "trecho": "¿Qué harías tú si encontrases esas cartas de deuda en una cripta olvidada?",
+   "_conferido": true,
+   "prompt_en": "hand opening envelope, dark eerie cinematic scene matching: ¿Qué harías tú si encontrases esas cartas de deuda en una cripta olvidada?",
+   "_arquivo": "sh/short_pregunta_2026121019_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "prompt_en": "sepia photograph of Elías Valcárcel hanging on a cracked wall of the church, his back turned, faint light from a candle behind him, vertical composition",
+   "trecho": "Deja tus teorías en los comentarios; el siguiente sobre podría revelar la pieza que falta.",
+   "_arquivo": "sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "prompt_en": "broken bronze bell hanging crookedly from the church belfry, mist seeping through the stone, distant echo, vertical shot",
+   "trecho": "Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  }
+ ],
+ "tipo": "pregunta",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}

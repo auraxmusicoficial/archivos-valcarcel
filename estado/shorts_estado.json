@@ -6,6 +6,12 @@
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
- "pendentes": {},
+ "pendentes": {
+  "2026-12-10T22:00:00Z": {
+   "tipo": "pregunta",
+   "caso": "20261207-monteverde",
+   "arq": "estado/casos/20261207-monteverde/short_pregunta_2026121019.json"
+  }
+ },
  "rodizio": 1
 }
