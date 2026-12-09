@@ -4,5 +4,12 @@
   "Descubrí un ático secreto en la casona de los Valcárcel"
  ],
  "pendente_tipo": "familia",
- "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json"
+ "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
+ "pendentes": {
+  "2026-12-09T22:00:00Z": {
+   "tipo": "familia",
+   "caso": "20261207-monteverde",
+   "arq": "estado/casos/20261207-monteverde/short_familia_2026120919.json"
+  }
+ }
 }

@@ -1,0 +1,166 @@
+{
+ "titulo": "El incendio de 1858 y la noche en que Tomás Valcárcel desapareció",
+ "texto": "[SFX:puerta_golpe] El fuego se alzó en la ala norte de la casona mientras la lluvia golpeaba los cristales, y en medio del humo, Tomás Valcárcel salió a la puerta con la mirada fija. [SFX:pasos] Los ladrillos crujían bajo sus botas, y el calor le quemaba la espalda, pero no volvió a cruzar el umbral. [SFX:cuervo] Esa noche, un cuervo sobrevoló la terraza y quedó inmóvil, como si esperara una respuesta. [SFX:reloj] El reloj de la torre marcó la una y media cuando la llama consumió la chimenea del ala norte, sellando el silencio de la casa. [SFX:madera_cruje] Cuando los sirvientes intentaron abrir la puerta principal, la madera crujió como si una mano invisible la empujara de vuelta. [SFX:susurros] Desde el ático, entre los archivos polvorientos, se escucharon susurros que parecían repetir el nombre de Tomás una y otra vez. [SFX:latido] El latido de mi propio corazón se acelera al imaginar qué secretos guardó esa noche. ¿Qué fue lo que realmente le arrebató el fuego a Tomás Valcárcel? Suscríbete... y ayúdame a entender qué guardaba mi tío.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "old stone manor north wing interior, flames licking wooden beams, rain streaming down large glass windows, dim candlelight, vertical framing",
+   "trecho": "[SFX:puerta_golpe] El fuego se alzó en la ala norte de la casona mientras la lluvia golpeaba los cristales,",
+   "_arquivo": "sh/short_familia_2026120919_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "smoke swirling in a dark hallway, faint light from fire ahead, perspective from ground level, vertical shot",
+   "trecho": "y en medio del humo,",
+   "_arquivo": "sh/short_familia_2026120919_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "rodrigo"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "portrait oil painting of a 17th‑century nobleman in a stone hallway, frame slightly ajar, shadowed background, vertical composition",
+   "trecho": "Tomás Valcárcel salió a la puerta con la mirada fija.",
+   "_arquivo": "sh/short_familia_2026120919_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "old wooden floorboards creaking, boots stepping forward, close‑up of soles on dusty stone, firelight flickering behind",
+   "trecho": "[SFX:pasos] Los ladrillos crujían bajo sus botas, y el calor le quemaba la espalda,",
+   "_arquivo": "sh/short_familia_2026120919_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "dark doorway untraversed, firelight reflected on the threshold, hand reaching out but stopping, vertical angle",
+   "trecho": "pero no volvió a cruzar el umbral.",
+   "_arquivo": "sh/short_familia_2026120919_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "busca_en": "crow perched silent",
+   "trecho": "[SFX:cuervo] Esa noche, un cuervo sobrevoló la terraza y quedó inmóvil, como si esperara una respuesta.",
+   "_conferido": true,
+   "_video": {
+    "id": 182946,
+    "url": "https://cdn.pixabay.com/video/2023/09/30/182946-869947258_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "prompt_en": "church tower interior, broken bronze bell hanging crooked, clock hands frozen at one thirty, low candlelight, vertical view",
+   "trecho": "[SFX:reloj] El reloj de la torre marcó la una y media cuando la llama consumió la chimenea del ala norte,",
+   "_arquivo": "sh/short_familia_2026120919_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "massive wooden door straining, grain cracking as unseen force pushes, close‑up on warped wood, vertical framing",
+   "trecho": "sellando el silencio de la casa. [SFX:madera_cruje] Cuando los sirvientes intentaron abrir la puerta principal,",
+   "_arquivo": "sh/short_familia_2026120919_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "prompt_en": "dusty attic filled with stacked boxes, narrow staircase leading up, faint light from a single lamp, vertical perspective",
+   "trecho": "la madera crujió como si una mano invisible la empujara de vuelta.",
+   "_arquivo": "sh/short_familia_2026120919_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "prompt_en": "sepia photograph of an elderly man standing beside a red‑wax sealed envelope on a wooden table, hands hidden, vertical composition",
+   "trecho": "[SFX:susurros] Desde el ático, entre los archivos polvorientos,",
+   "_arquivo": "sh/short_familia_2026120919_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "busca_en": "whispering wind attic",
+   "trecho": "se escucharon susurros que parecían repetir el nombre de Tomás una y otra vez.",
+   "_conferido": true,
+   "prompt_en": "whispering wind attic, dark eerie cinematic scene matching: se escucharon susurros que parecían repetir el nombre de Tomás una y otra vez.",
+   "_arquivo": "sh/short_familia_2026120919_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "close‑up of a hand gripping a leather‑bound journal, heart rate visualized by faint pulse light emanating from the page, vertical shot",
+   "trecho": "[SFX:latido] El latido de mi propio corazón se acelera al imaginar qué secretos guardó esa noche.",
+   "_arquivo": "sh/short_familia_2026120919_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "busca_en": "stormy night window",
+   "trecho": "¿Qué fue lo que realmente le arrebató el fuego a Tomás Valcárcel? Suscríbete...",
+   "_conferido": true,
+   "prompt_en": "stormy night window, dark eerie cinematic scene matching: ¿Qué fue lo que realmente le arrebató el fuego a Tomás Valcárcel? Suscríbete...",
+   "_arquivo": "sh/short_familia_2026120919_12.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "prompt_en": "old family album opened on a wooden desk, sepia photo of Elías Valcárcel visible, hands turning the page, vertical framing",
+   "trecho": "y ayúdame a entender qué guardaba mi tío.",
+   "_arquivo": "sh/short_familia_2026120919_13.jpg"
+  }
+ ],
+ "tipo": "familia",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
