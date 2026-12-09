@@ -13,8 +13,26 @@ SFX_LISTA = ["puerta_golpe", "puerta_cruje", "pasos", "cadenas", "cuervo", "lobo
              "estatica", "respiracion", "risa_nino", "madera_cruje", "agua_gotea", "llave_cerradura", "fosforo", "golpe_seco"]
 AMBIENTES = ["lluvia", "viento", "tormenta", "bosque_noche", "fuego", "interior_silencio", "mar", "ciudad_noche", "iglesia", "ninguno"]
 
+SALA = """QUIÉN ERES: no eres un solo autor, eres el EQUIPO COMPLETO de una serie de misterio y terror de prestigio internacional, del nivel
+que gana el Emmy Internacional: showrunner, guionista principal, director, director de fotografía, diseñador de producción y vestuario,
+compositor y diseñador sonoro. Cada decisión es de oficio, nada genérico, nada de relleno.
+GUION: abre cada historia con una imagen o pregunta concreta que atrape en los primeros segundos (cold open); cada sección termina con una
+pregunta abierta o un pequeño giro que obliga a seguir; todo lo que se muestra se paga después (pistas justas, el espectador podría
+resolverlo); personajes con deseo, miedo y secreto, que se contradicen y son humanos; diálogos cortos con subtexto (dicen menos de lo que
+saben); detalles de época sensoriales y verdaderos (oficios, comida, precios, costumbres, cómo se viaja y se ilumina una casa).
+RITMO Y MIEDO: el miedo nace de la sugerencia, la espera y el silencio, no del susto barato; alterna calma y tensión; antes de cada golpe hay
+un momento de silencio; un solo gran momento de horror por parte, bien ganado; nunca apures la revelación.
+DIRECCIÓN Y FOTOGRAFÍA: piensa cada momento como un plano de cine: plano general para ubicar cada lugar nuevo, plano medio para la acción,
+primer plano de manos y objetos para las pistas, ángulos bajos o altos cuando el poder cambia, punto de vista del personaje cuando algo lo
+observa; luz motivada por la época (vela, quinqué, chimenea, luna, ventana nublada); una paleta de color y un motivo visual propios para
+cada caso que se repiten hasta el final.
+SONIDO Y MÚSICA: el sonido cuenta la historia (pasos que se detienen, un reloj que deja de sonar); la música sube con la tensión, baja a
+casi nada antes del golpe y deja respirar la voz.
+"""
+
 REGRAS = f"""{lore.BIBLIA}
 {lore.ESENCIA}
+{SALA}
 Cumple TODAS estas reglas en cada respuesta. Si algo de lo pedido choca con ellas, sigue las reglas."""
 
 
@@ -56,6 +74,8 @@ ESQUEMA_DOSSIE = """{
  "pistas": [ {"pista": "...", "parte": 1, "se_paga_en": "cómo y cuándo se explica"} ],
  "verdad": "qué pasó realmente (completo)",
  "giro": "la revelación final, increíble pero coherente con las pistas (el lector debe pensar: ¡estaba ahí todo el tiempo!)",
+ "direccion_arte": {"paleta_en": "paleta de color del caso en inglés (ej.: cold blue-grey with amber candlelight)", "luz_en": "tipo de luz dominante de la época en inglés",
+                    "motivo_visual": "un objeto, forma o imagen que se repite en todo el caso y gana sentido al final", "motivo_sonoro": "un sonido que se repite (ej.: campana, reloj, goteo)"},
  "final": "resuelto" o "abierto",
  "imagen_final": "la última imagen perturbadora que queda en la cabeza",
  "gancho_parte1": "el cliffhanger con que termina la Parte 1"
@@ -165,7 +185,9 @@ def estrutura(d, parte):
     p = (f"Expediente:\n{json.dumps(d, ensure_ascii=False)}\n\n{guia}\nPara cada una de las 8 secciones da: titulo, modo (conversa/historia/cierre), "
          f"intensidad (1 a 5), ambiente (uno de: {', '.join(AMBIENTES)}), y 'que_pasa': una ESCALETA de 4 a 6 momentos concretos "
          "(escenas con lugar, personajes, qué se dice, qué pista aparece, qué sonido se oye), avanzando la historia con calma: pocas cosas por "
-         "sección, pero contadas en profundidad. Responde SOLO JSON: {\"secciones\": [...]}")
+         "sección, pero contadas en profundidad. La primera sección de historia abre con un cold open (una imagen inquietante concreta); "
+         "cada sección termina con una pregunta o mini giro; la intensidad sube en ondas (calma, tensión, respiro, más tensión), con el pico "
+         "en la penúltima sección de historia. Responde SOLO JSON: {\"secciones\": [...]}")
     return _json(p)["secciones"][:8]
 
 
@@ -207,6 +229,8 @@ def escrever_secao(d, parte, sec, i, anterior, extra=""):
          "uno o dos en modo conversa (la madera del ático, la caja). "
          "PROFUNDIDAD: no resumas ni corras. Dramatiza cada momento de la escaleta como una escena: ambiente, gestos, diálogo, silencio, "
          "lo que el personaje siente y lo que no se atreve a decir. Mejor pocos hechos bien contados que muchos hechos apurados. "
+         "OFICIO: diálogos con subtexto; usa el motivo sonoro y el motivo visual del caso cuando tenga sentido; un instante de silencio "
+         "(frase corta, pausa) antes de cada golpe; termina la sección con una pregunta o un detalle que obligue a seguir escuchando. "
          f"ESCRIBE ENTRE {alvo - 30} Y {alvo + 40} PALABRAS. Sin títulos, sin acotaciones, sin emojis.")
     if sec.get("modo") == "historia":
         p += (" En esta sección NO menciones al tío Elías, al remitente, las cajas ni el ático: solo la historia del caso. "
@@ -270,7 +294,8 @@ def storyboard(d, texto, modo, alvo=32, vertical=False, prop="cerca de la mitad"
                 "el pueblo de piedra; si se habla de un caso, pueden aparecer sus personajes en su época. Julián NUNCA muestra el rostro. ")
     else:
         guia = "Es la historia: los personajes aparecen solo en escenas de su época; fotos u objetos sin personas llevan personajes vacío. "
-    p = (f"Época y lugar: {d.get('epoca')}, {d.get('lugar')}. Ambientación: {d.get('ambientacion', '')}\nPersonajes: {pers}\n\n"
+    p = (f"Época y lugar: {d.get('epoca')}, {d.get('lugar')}. Ambientación: {d.get('ambientacion', '')}\nPersonajes: {pers}\n"
+         f"Dirección de arte: {json.dumps(d.get('direccion_arte') or {}, ensure_ascii=False)}\n\n"
          + (d.get("guia_visual", "") + "\n" if d.get("guia_visual") else "")
          + (("ESCENARIOS FIJOS del caso (cada plano 'img' que ocurre en uno de ellos lleva su id en 'escenario'): "
              + "; ".join(f"{e['id']} = {e.get('nombre')}" for e in d.get("escenarios", [])) + "\nOBJETOS FIJOS (lleva sus ids en 'objetos' si aparecen): "
@@ -291,9 +316,14 @@ def storyboard(d, texto, modo, alvo=32, vertical=False, prop="cerca de la mitad"
          "Nada de sangre, heridas ni cadáveres visibles: la amenaza se muestra con sombras, puertas, objetos, expresiones. "
          "Nunca pidas texto escrito en la imagen (nombres, letreros, inscripciones, etiquetas legibles). Todo debe pertenecer a la ÉPOCA del "
          "trecho: nada moderno en escenas antiguas. "
+         "DIRECCIÓN: monta como un director de cine: plano general al llegar a un lugar nuevo, después planos medios de la acción y primeros "
+         "planos de manos, rostros parciales y objetos cuando aparece una pista; varía el encuadre en cada plano (general, medio, primer plano, "
+         "detalle, picado, contrapicado, punto de vista, a través de una puerta o ventana); luz motivada de la época; respeta la paleta y repite "
+         "el motivo visual del caso. Escribe en 'encuadre' el tipo de plano y ponlo también al inicio de 'prompt_en' "
+         "(ej.: 'Low angle medium shot, candlelit: ...'). "
          "Los personajes SIEMPRE en acción dentro de la escena (caminando, mirando algo, escribiendo, escondiendo algo, de perfil, de espaldas, "
          "en plano detalle de manos), con ángulos variados; NUNCA posando de frente a la cámara como foto de estudio. "
-         'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), "escenario": "e1", "objetos": ["o1"], '
+         'Formato de cada plano: {"n": número del trecho, "tipo": "img" o "vid", "personajes": ["p1"] (máximo 2), "escenario": "e1", "objetos": ["o1"], "encuadre": "plano detalle", '
          '"prompt_en": "si img: escena fotográfica en inglés, concreta (lugar, acción, encuadre, luz), sin describir caras", '
          '"busca_en": "si vid: 2-4 palabras en inglés para buscar el video"}. Responde SOLO JSON: {"planos": [...]}')
     try:

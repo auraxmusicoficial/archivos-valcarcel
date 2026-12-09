@@ -5,7 +5,7 @@
 3) Post semanal para a aba Comunidade (o YouTube não deixa robô postar lá): texto + enquete salvos em comunidade/,
    prontos para o Felipe copiar e colar (sábado).
 (Fixar comentário e curtir comentário não existem na API do YouTube.)"""
-import json, re, time, urllib.request
+import json, os, re, time, urllib.request
 from datetime import datetime, timedelta, timezone
 from comum import BRT, EST, RAIZ, ler, salvar
 from ia import gerar
@@ -196,3 +196,8 @@ if __name__ == "__main__":
             etapa()
         except Exception as e:
             print("etapa falhou:", etapa.__name__, e)
+    try:   # legendas e títulos em 5 línguas (en, pt, fr, it, de)
+        import idiomas
+        idiomas.rodar(forcar=os.environ.get("FORCAR") == "1")
+    except Exception as e:
+        print("etapa falhou: idiomas", e)

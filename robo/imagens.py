@@ -141,6 +141,9 @@ def cena(plano, pers, retratos, epoca, lugar, saida, w=1280, h=720, d=None, cena
     for oid in (plano.get("objetos") or [])[:3]:
         if oid in objs:
             lugar_txt += f" The {objs[oid].get('nombre')} looks exactly like this: {objs[oid].get('descripcion_en')}."
+    arte = d.get("direccion_arte") or {}
+    if arte.get("paleta_en") or arte.get("luz_en"):
+        lugar_txt += f" Color palette: {_txt(arte.get('paleta_en'))[:110]}. Lighting: {_txt(arte.get('luz_en'))[:90]}."
     guia = d.get("guia_epoca_en") or {}
     if guia:
         lugar_txt += f" Must NOT contain: {_txt(guia.get('prohibido'))[:260]}. Period-accurate: {_txt(guia.get('permitido'))[:320]}."

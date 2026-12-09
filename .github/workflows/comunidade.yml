@@ -17,6 +17,7 @@ jobs:
       - name: Comentarios y post semanal
         env:
           SEGREDOS: ${{ secrets.SEGREDOS }}
+          FORCAR: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: |
           eval "$(python3 -c "import json,os,shlex;d=json.loads(os.environ['SEGREDOS']);print('\n'.join(f'export {k}={shlex.quote(str(v))}' for k,v in d.items()))")"
           cd robo && python3 comunidade.py
