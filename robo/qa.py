@@ -15,7 +15,7 @@ EST = Path(__file__).resolve().parent.parent / "estado"
 ROTULOS = r"(juli[aá]n|narrador|narraci[oó]n|voz(?: en off)?|locutor|personaje|sfx|efecto|m[uú]sica|sonido|nota|acotaci[oó]n)"
 INSTRUCAO = re.compile(r"\b(cold open|cliffhanger|storyboard|escaleta|acotaci[oó]n|voz en off|modo (historia|conversa|cierre)|"
                        r"secci[oó]n \d|parte \d de|intensidad \d|\d+ palabras|fin de la secci[oó]n|efecto de sonido|"
-                       r"say this|read this|in spanish|whisper|narrator)\b", re.I)
+                       r"say this|read this|in spanish|whisper|narrator|antagonista|protagonista|personaje secundario|funci[oó]n en la trama)\b", re.I)
 INGLES = re.compile(r"\b(the|and|with|you|this|that|from|into|while|she|he|they|is|are|was)\b", re.I)
 
 
@@ -112,7 +112,8 @@ def texto(t, modo="historia", nomes=()):
         p = ("Eres el revisor final de un guion que una voz artificial va a leer TAL CUAL en YouTube. Encuentra SOLO fragmentos que NO deben "
              "decirse en voz alta: instrucciones o comentarios para la producción, acotaciones, nombres de quien habla antes del diálogo, "
              "notas tipo 'aquí va música', texto en inglés, títulos de sección, metacomentarios de la IA ('aquí tienes', 'claro'), "
-             "listas de palabras sueltas, o un párrafo repetido."
+             "listas de palabras sueltas, un párrafo repetido, o etiquetas de la ficha técnica que un narrador nunca diría "
+             "(ej.: 'visible como antagonista', 'el protagonista', 'personaje secundario', 'sospechoso principal', 'función en la trama')."
              + (" En esta parte de la historia el narrador NO saluda ni se presenta: un saludo también es un fragmento a cortar." if modo == "historia" else "")
              + " NO marques diálogos de los personajes, descripciones, ni marcas [SFX:...]. Copia cada fragmento EXACTAMENTE como está. "
              'Responde SOLO JSON: {"cortar": ["fragmento exacto", ...]} (lista vacía si todo está bien).\n\nGUION:\n' + t)
