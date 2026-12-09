@@ -2,7 +2,7 @@
 Cada personagem ganha um RETRATO de referência (512x512) uma vez; toda cena com ele manda esse retrato como imagem de referência,
 então o rosto fica igual em todas as cenas e nas duas partes do caso. Conta o uso do dia e para sozinho quando a cota acaba."""
 import base64, json, os, subprocess, time, zlib
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from comum import BRT, EST, ler, salvar
 
@@ -23,12 +23,21 @@ def _uso():
 
 
 def _registrar(esgotou=False):
-    hoje, u = _uso(); u["n"] += 0 if esgotou else 1; u["esgotou"] = u.get("esgotou") or esgotou
+    hoje, u = _uso(); u["n"] += 0 if esgotou else 1
+    if esgotou:
+        u["esgotou"] = True; u["esgotou_em"] = datetime.now(BRT).isoformat()
     salvar(EST / "cf_uso.json", u)
 
 
 def cota_ok():
-    return not _uso()[1].get("esgotou")
+    """A cota da Cloudflare não renova num horário fixo que dê para confiar: depois de esgotar, tenta de novo a cada 2 horas."""
+    u = _uso()[1]
+    if not u.get("esgotou"):
+        return True
+    try:
+        return datetime.now(BRT) - datetime.fromisoformat(u["esgotou_em"]) > timedelta(hours=2)
+    except Exception:
+        return True
 
 
 def gerar(prompt, saida, w, h, refs=(), seed=None):
