@@ -222,7 +222,12 @@
        "_alvo": "img/p1_0_0.jpg",
        "_modo": "conversa",
        "_reuso": true,
-       "busca_en": "candle flame dark"
+       "busca_en": "candle flame dark",
+       "_conferido": true,
+       "_video": {
+        "id": 105673,
+        "url": "https://cdn.pixabay.com/video/2022/01/26/105673-670934801_large.mp4"
+       }
       },
       {
        "n": 1,
@@ -235,7 +240,12 @@
        "_alvo": "img/p1_0_1.jpg",
        "_modo": "conversa",
        "_reuso": true,
-       "busca_en": "rain window night"
+       "busca_en": "rain window night",
+       "_conferido": true,
+       "_video": {
+        "id": 242826,
+        "url": "https://cdn.pixabay.com/video/2024/11/23/242826_large.mp4"
+       }
       },
       {
        "n": 2,
@@ -297,14 +307,15 @@
        "n": 6,
        "tipo": "vid",
        "personajes": [],
-       "prompt_en": "three handwritten debt letters stacked, ink still wet, parchment texture visible, faint candlelight highlighting the script",
+       "prompt_en": "dust light beam dark, dark eerie cinematic scene matching: Tres cartas de deuda, todas firmadas con la misma caligrafía, la tinta aún húmeda.",
        "trecho": "Tres cartas de deuda, todas firmadas con la misma caligrafía, la tinta aún húmeda.",
        "escenario": null,
        "objetos": [],
        "_alvo": "img/p1_0_6.jpg",
        "_modo": "conversa",
        "_reuso": true,
-       "busca_en": "dust light beam dark"
+       "busca_en": "dust light beam dark",
+       "_conferido": true
       },
       {
        "n": 7,
@@ -346,7 +357,12 @@
        "_alvo": "img/p1_0_9.jpg",
        "_modo": "conversa",
        "_reuso": true,
-       "busca_en": "rain window night"
+       "busca_en": "rain window night",
+       "_conferido": true,
+       "_video": {
+        "id": 74388,
+        "url": "https://cdn.pixabay.com/video/2021/05/18/74388-552236080_large.mp4"
+       }
       },
       {
        "n": 10,
@@ -924,7 +940,12 @@
        "_alvo": "img/p1_2_18.jpg",
        "_modo": "historia",
        "_reuso": true,
-       "busca_en": "fog night forest"
+       "busca_en": "fog night forest",
+       "_conferido": true,
+       "_video": {
+        "id": 99536,
+        "url": "https://cdn.pixabay.com/video/2021/12/02/99536-653120296_large.mp4"
+       }
       },
       {
        "n": 19,
@@ -2211,7 +2232,12 @@
        "objetos": [],
        "_alvo": "img/p1_6_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 334255,
+        "url": "https://cdn.pixabay.com/video/2026/02/12/334255_large.mp4"
+       }
       },
       {
        "n": 16,
