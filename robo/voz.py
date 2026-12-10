@@ -72,6 +72,8 @@ def _gemini(texto, modo, saida_wav):
                     w = wave.open(str(saida_wav), "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm); w.close()
                     import qa
                     ok, motivo = qa.fala(saida_wav, texto, VAZOU)
+                    if not ok and ("instrução" in motivo or "começo" in motivo or "a mais" in motivo) and qa.aparar(saida_wav, texto):
+                        ok, motivo = qa.fala(saida_wav, texto, VAZOU)   # confere de novo depois do corte
                     if not ok:
                         ultimo = motivo; qa._log("voz", f"{motivo} — gerando de novo ({m})"); time.sleep(4); continue
                     return saida_wav

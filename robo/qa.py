@@ -155,6 +155,54 @@ def transcrever(wav):
             pass
 
 
+def _segmentos(wav):
+    """Transcrição com tempos: [(início, fim, texto)]."""
+    k = os.environ.get("GROQ_KEY")
+    mp3 = str(wav) + ".seg.mp3"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-b:a", "32k", mp3], check=True)
+    try:
+        out = subprocess.run(["curl", "-sS", "--max-time", "180", "https://api.groq.com/openai/v1/audio/transcriptions",
+                              "-H", f"Authorization: Bearer {k}", "-F", "model=whisper-large-v3-turbo", "-F", f"file=@{mp3}",
+                              "-F", "language=es", "-F", "response_format=verbose_json"], capture_output=True, text=True).stdout
+        return [(float(x["start"]), float(x["end"]), x["text"]) for x in json.loads(out).get("segments", [])]
+    finally:
+        try:
+            os.remove(mp3)
+        except OSError:
+            pass
+
+
+def aparar(wav, esperado):
+    """Conserto: a voz leu a instrução antes (ou depois) do texto. Corta só esse pedaço do áudio, mantendo a mesma voz.
+    Devolve True se cortou algo."""
+    try:
+        segs = _segmentos(wav)
+    except Exception as e:
+        print("não consegui os tempos da fala:", str(e)[:80]); return False
+    if len(segs) < 2:
+        return False
+    a = _norm(esperado)
+    ini_a, fim_a = a[:10], a[-10:]
+    def palavras(lista):
+        return [w for x in lista for w in _norm(x[2])]
+    i0 = None
+    for i in range(min(5, len(segs))):
+        if SequenceMatcher(None, palavras(segs[i:])[:len(ini_a)], ini_a, autojunk=False).ratio() >= 0.6:
+            i0 = i; break
+    j0 = None
+    for j in range(len(segs) - 1, max(-1, len(segs) - 6), -1):
+        if SequenceMatcher(None, palavras(segs[:j + 1])[-len(fim_a):], fim_a, autojunk=False).ratio() >= 0.6:
+            j0 = j; break
+    if i0 is None or j0 is None or j0 < i0 or (i0 == 0 and j0 == len(segs) - 1):
+        return False
+    t0 = max(0.0, segs[i0][0] - 0.12); t1 = segs[j0][1] + 0.35
+    tmp = str(wav) + ".cut.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ss", f"{t0:.2f}", "-to", f"{t1:.2f}", "-af", "afade=t=in:d=0.08", tmp], check=True)
+    os.replace(tmp, wav)
+    _log("voz", f"conserto: cortei {t0:.1f}s do início" + (f" e o que vinha depois de {t1:.1f}s" if j0 < len(segs) - 1 else "") + " (instrução lida em voz alta)")
+    return True
+
+
 def fala(wav, esperado, vazou_rx=None):
     """(ok, motivo). Compara o que foi falado com o texto do roteiro."""
     try:

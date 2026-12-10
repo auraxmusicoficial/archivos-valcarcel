@@ -26,7 +26,7 @@ def escuro_ok(url_thumb):
         from PIL import Image, ImageStat
         dados = subprocess.run(["curl", "-sL", "--max-time", "30", url_thumb], capture_output=True).stdout
         im = Image.open(io.BytesIO(dados)).convert("L").resize((64, 36))
-        return ImageStat.Stat(im).mean[0] < 105
+        return 30 < ImageStat.Stat(im).mean[0] < 105   # nem dia de sol, nem quase preto (o público veria tela preta)
     except Exception:
         return True
 IMPACTO = {"puerta_golpe", "golpe_seco", "grito", "vidrio_roto", "trueno", "golpes_puerta"}
@@ -70,6 +70,37 @@ def escolher_video(q, trecho, epoca, rnd, usados):
     return {"id": hit["id"], "url": v["url"]}
 
 
+def _luz(arq):
+    """Brilho médio (0-255) e fração de quadros quase pretos do clipe."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(arq), "-vf", "fps=2,signalstats,metadata=print", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    v = [float(x) for x in re.findall(r"signalstats.YAVG=([\d.]+)", r)]
+    alto = [float(x) for x in re.findall(r"signalstats.YHIGH=([\d.]+)", r)]
+    baixo = [float(x) for x in re.findall(r"signalstats.YLOW=([\d.]+)", r)]
+    contraste = sum(a - b for a, b in zip(alto, baixo)) / len(alto) if alto else 100
+    if not v:
+        return 100, 0, 100
+    return sum(v) / len(v), sum(1 for x in v if x < 28) / len(v), contraste
+
+
+def conferir_luz(saida):
+    """Clipe escuro demais vira tela preta para quem assiste: clareia uma vez; se continuar preto, recusa."""
+    media, pretos, contraste = _luz(saida)
+    if media >= 34 and pretos < 0.3:
+        return saida
+    if contraste < 35:   # quadro chapado (só preto): clarear viraria cinza liso
+        Path(saida).unlink(missing_ok=True); raise ValueError(f"clipe quase preto (brilho {media:.0f})")
+    tmp = Path(saida).with_suffix(".luz.mp4")
+    run(["ffmpeg", "-y", "-v", "error", "-i", saida, "-vf", "eq=brightness=0.06:gamma=1.45:contrast=1.04", "-c:v", "libx264",
+         "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", tmp])
+    media2, pretos2, _ = _luz(tmp)
+    if media2 < 34 or pretos2 >= 0.3:
+        tmp.unlink(missing_ok=True); Path(saida).unlink(missing_ok=True)
+        raise ValueError(f"clipe quase preto (brilho {media:.0f})")
+    tmp.replace(saida); print(f"clipe escuro clareado ({media:.0f} -> {media2:.0f})")
+    return saida
+
+
 def _baixar_preparar(url, seg, saida, w, h):
     bruto = Path(saida).with_suffix(".src.mp4")
     baixar(url, bruto)
@@ -78,7 +109,7 @@ def _baixar_preparar(url, seg, saida, w, h):
          "eq=brightness=-0.03:saturation=0.62:contrast=1.06:gamma=0.97,colorbalance=bs=0.05:bm=0.03:rh=-0.03,vignette=PI/5",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", saida])
     bruto.unlink(missing_ok=True)
-    return saida
+    return conferir_luz(saida)
 
 
 def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho="", epoca="", escolhido=None):
@@ -113,7 +144,7 @@ def clipe_video(q, seg, saida, rnd, usados, w=W, h=H, trecho="", epoca="", escol
                      "eq=brightness=-0.03:saturation=0.62:contrast=1.06:gamma=0.97,colorbalance=bs=0.05:bm=0.03:rh=-0.03,vignette=PI/5",
                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", saida])
                 usados.add(hit["id"]); bruto.unlink(missing_ok=True)
-                return saida
+                return conferir_luz(saida)
             except Exception as e:
                 print("vídeo de banco falhou:", e)
     raise RuntimeError("sem vídeo de banco para " + q)
