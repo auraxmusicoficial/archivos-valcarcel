@@ -190,12 +190,37 @@ def post_semanal():
     print("post semanal salvo em", f)
 
 
+
+def estatisticas():
+    """Números do canal e de cada vídeo -> estado/estatisticas.json."""
+    import urllib.request
+    from youtube import token
+    h = {"Authorization": "Bearer " + token()}
+    def get(u):
+        return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=60))
+    ch = get("https://www.googleapis.com/youtube/v3/channels?part=statistics&mine=true")["items"][0]["statistics"]
+    ids = [x["video_id"] for x in ler(EST / "publicados.json", []) if x.get("video_id")]
+    lista = []
+    for i in range(0, len(ids), 50):
+        for v in get("https://www.googleapis.com/youtube/v3/videos?part=statistics,snippet,status&id=" + ",".join(ids[i:i + 50])).get("items", []):
+            st = v.get("statistics", {})
+            lista.append({"id": v["id"], "titulo": v["snippet"]["title"][:70], "publicado": v["snippet"].get("publishedAt"),
+                          "status": v["status"].get("privacyStatus"), "views": int(st.get("viewCount", 0)),
+                          "likes": int(st.get("likeCount", 0)), "coment": int(st.get("commentCount", 0))})
+    salvar(EST / "estatisticas.json", {"inscritos": ch.get("subscriberCount"), "views_total": ch.get("viewCount"), "lista": lista})
+    print(f"ESTATISTICAS: {ch.get('subscriberCount')} inscritos, {ch.get('viewCount')} views")
+
+
 if __name__ == "__main__":
     for etapa in (trailer_piloto, primeiros_comentarios, responder, post_semanal):
         try:
             etapa()
         except Exception as e:
             print("etapa falhou:", etapa.__name__, e)
+    try:
+        estatisticas()
+    except Exception as e:
+        print("etapa falhou: estatísticas", e)
     try:   # legendas e títulos em 5 línguas (en, pt, fr, it, de)
         import idiomas
         idiomas.rodar(forcar=os.environ.get("FORCAR") == "1")
