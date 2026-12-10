@@ -158,5 +158,25 @@
   "quando": "2026-12-10T12:44",
   "tipo": "vídeo",
   "msg": "parte1.mp4: REPROVADO — tela preta de 6s (em 500s)"
+ },
+ {
+  "quando": "2026-12-10T15:26",
+  "tipo": "texto",
+  "msg": "ainda suspeito (avisado, não cortado): protagonista"
+ },
+ {
+  "quando": "2026-12-10T15:38",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Dejo la foto aquí, sobre la mesa, porque me están sudando la; IA cortou: ¿Qué creen que pasó realmente en esa cripta? ¿Por qué Mateo ; IA cortou: En la segunda parte, el eco del campanario finalmente dirá l"
+ },
+ {
+  "quando": "2026-12-10T17:10",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-10T17:11",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: REPROVADO — tela preta de 8s (em 511s)"
  }
 ]
