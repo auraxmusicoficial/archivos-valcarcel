@@ -128,5 +128,35 @@
   "quando": "2026-12-10T06:47",
   "tipo": "vídeo",
   "msg": "parte1.mp4: REPROVADO — tela preta de 6s (em 487s)"
+ },
+ {
+  "quando": "2026-12-10T10:53",
+  "tipo": "texto",
+  "msg": "corrigido (conversa): IA cortou: En el margen de la caja, una nota a lápiz del tío Elías: Est"
+ },
+ {
+  "quando": "2026-12-10T10:53",
+  "tipo": "texto",
+  "msg": "ainda suspeito (avisado, não cortado): protagonista"
+ },
+ {
+  "quando": "2026-12-10T10:59",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Imaginen el cuadro: una iglesia antigua, neblina afuera y tr"
+ },
+ {
+  "quando": "2026-12-10T11:03",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Dejo la foto aquí, sobre la mesa, porque me están sudando la; IA cortou: ¿Qué creen que pasó realmente en esa cripta? ¿Por qué Mateo ; IA cortou: En la segunda parte, el eco del campanario finalmente dirá l"
+ },
+ {
+  "quando": "2026-12-10T12:43",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-10T12:44",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: REPROVADO — tela preta de 6s (em 500s)"
  }
 ]
