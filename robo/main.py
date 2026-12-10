@@ -807,6 +807,18 @@ def conferir_shorts():
 
 
 def main():
+    if "novocaso" in sys.argv:   # adianta o próximo caso (só cria o roteiro; não gera imagem nem publica)
+        if len(casos_fila()) < 2:
+            c = novo_caso(); P = c["partes"]
+            print("CASO:", c["id"], "|", c["dossie"].get("titulo"), "|", c["dossie"].get("epoca"), "|", c["dossie"].get("lugar"))
+            print("ARTE:", json.dumps(c["dossie"].get("direccion_arte"), ensure_ascii=False))
+            for k_, p_ in P.items():
+                print(f"PARTE {k_}:", p_.get("meta", {}).get("titulo"), "|", [(s_.get("modo"), len(s_["texto"].split())) for s_ in p_["secoes"]])
+            h = next(s_ for s_ in P["1"]["secoes"] if s_.get("modo") == "historia")
+            print("AMOSTRA:", h["texto"][:900])
+        else:
+            print("já há casos suficientes na fila")
+        return
     if "conferir" in sys.argv:
         return conferir_shorts()
     if "autoteste" in sys.argv:
