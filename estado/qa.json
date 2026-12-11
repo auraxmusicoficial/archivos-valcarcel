@@ -268,5 +268,15 @@
   "quando": "2026-12-11T11:09",
   "tipo": "texto",
   "msg": "corrigido (cierre): IA cortou: Si les gustan estos expedientes, suscríbanse y cuéntenme qué"
+ },
+ {
+  "quando": "2026-12-11T16:42",
+  "tipo": "voz",
+  "msg": "conserto: cortei 12.1s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-11T16:42",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Si les gustan estos expedientes, suscríbanse y cuéntenme qué; IA cortou: Los leo siempre en los comentarios."
  }
 ]
