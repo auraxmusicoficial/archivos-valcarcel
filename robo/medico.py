@@ -400,6 +400,9 @@ def main():
             PROBLEMAS["auth:youtube"] = ("🔴 Autorização do YouTube vencida",
                                          "Não consegui entrar no YouTube com a autorização do robô. Nada será publicado até renovar. "
                                          "Leve este aviso ao Claude (ou veja no Google Cloud se o app está *Em produção*).")
+    if os.environ.get("MEDICO_TESTE") == "1":   # testa se o aviso chega por e-mail (fecha sozinho na rodada seguinte)
+        PROBLEMAS["teste"] = ("✅ Teste do robô médico", "Este é só um teste: se você recebeu este e-mail, os avisos do robô médico estão chegando. "
+                              "Não precisa fazer nada; na próxima rodada (até 2 horas) ele fecha este aviso sozinho.")
     try:
         avisos()
     except Exception as e:
