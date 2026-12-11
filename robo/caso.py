@@ -107,6 +107,7 @@ ESPECIAL_180 = ("ESTE ES EL ARCHIVO 180, EL MÁS ATERRADOR DEL CANAL. Viene en u
 def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir_lore=False, fichas=None):
     tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
     epoca = rnd.choice(lore.EPOCAS); lugar = rnd.choice(lore.LUGARES)
+    motor = rnd.choice(lore.MOTORES) if not especial180 else ""
     real = ""
     if fichas:
         try:
@@ -118,7 +119,8 @@ def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir
     if especial180:
         final = "abierto: el responsable nunca fue identificado y todo indica que no terminó"
     p = (f"Crea el expediente de un caso NUEVO para el canal.\nTipo: {tipo} — {desc_tipo}.\nÉpoca: {epoca}.\nLugar: {lugar}.\n"
-         f"Final: {final}.\nEntre 4 y 7 personajes, todos con función. Ningún nombre ni apellido de esta lista (ya usados): "
+         + (f"Motor dramático humano (aunque el caso sea sobrenatural, debajo late un conflicto humano): {motor}.\n" if motor else "")
+         + f"Final: {final}.\nEntre 4 y 7 personajes, todos con función. Ningún nombre ni apellido de esta lista (ya usados): "
          f"{', '.join(usados[-200:]) or 'ninguno'}.\n"
          + (("CONEXIÓN CON UN ARCHIVO ANTERIOR (sutil, que dé escalofríos): este caso tiene UNA conexión pequeña con el archivo ya contado "
              f"que aparece abajo: por ejemplo un apellido de la familia de un personaje anterior, un objeto que reaparece en otra época, el mismo "
@@ -138,6 +140,14 @@ def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir
     for t in range(4):
         d = _json(p)
         erro = problemas(d, permitir_lore)
+        if not erro and fichas:
+            try:
+                import municao
+                vest = municao.vestigios(d, fichas)
+                if vest:
+                    erro = f"aparecen nombres o lugares de la fuente de inspiración ({', '.join(vest)}); invéntalos de nuevo"
+            except Exception as e:
+                print("conferência de vestígios indisponível:", str(e)[:80])
         if not erro and fichas and t < 3:
             try:
                 import municao
@@ -453,6 +463,12 @@ PARES = [
 ]
 
 
+CURIOSIDAD = ("REGLA DE CURIOSIDAD (obligatoria): abre con una pregunta o una imagen que el cerebro NECESITA cerrar; cada tres o cuatro frases "
+              "suma un detalle nuevo e inquietante; nunca entregues la respuesta completa; usa algo cotidiano que el espectador también tiene "
+              "(un espejo, el celular, una ventana de noche, un pasillo) para que sienta que podría pasarle a él; termina con una frase que lo "
+              "haga mirar a su alrededor o necesitar la continuación. ")
+
+
 def par_shorts(d, k):
     foco, destino = PARES[k % len(PARES)]
     p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\n"
@@ -462,7 +478,7 @@ def par_shorts(d, k):
          "suscribirse: el robot las añade solo. Short 1: la primera frase después de la presentación es un gancho impactante y concreto; "
          "construye la tensión paso a paso y termina en el momento más tenso, con una pregunta o una frase que deja en suspenso. "
          "Short 2: retoma en una frase, sube el miedo y termina con una revelación parcial que deja con ganas de más. "
-         "Usa SOLO los personajes del expediente. "
+         "Usa SOLO los personajes del expediente. " + CURIOSIDAD +
          f"Inserta entre seis y nueve marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
          'Responde SOLO JSON: {"shorts": [{"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}, {...}]}')
     m = _json(p, max_tokens=5000)
@@ -509,7 +525,7 @@ def short_unico(tipo, d=None, ja_saiu=False, historico=(), extra=""):
                f"Personajes: {', '.join(p['nombre'] + ' (' + p.get('rol', '') + ')' for p in d.get('personajes', []))}. Caja: {d.get('caja')}. "
                + ("La Parte 1 ya está en el canal. " if ja_saiu else "El caso todavía no se publicó: solo insinúa, sin spoilers. "))
     p = (f"Escribe UN Short vertical narrado por Julián (entre 160 y 230 palabras, un minuto a un minuto y medio, con calma y ambiente). "
-         f"Tema: {TIPOS_SHORT[tipo]}\n{ctx}\nNo repitas temas de estos Shorts anteriores: {list(historico)}.\n"
+         f"Tema: {TIPOS_SHORT[tipo]}\n{ctx}\nNo repitas temas de estos Shorts anteriores: {list(historico)}.\n" + CURIOSIDAD +
          "La primera frase es un gancho fuerte y concreto (nunca 'hola' ni 'qué tal'). NO escribas la llamada a suscribirse (el robot la añade). "
          f"Inserta entre seis y nueve marcas [SFX:nombre] donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
          'Responde SOLO JSON: {"titulo": "título YouTube con gancho, máx 70 caracteres", "texto": "..."}')

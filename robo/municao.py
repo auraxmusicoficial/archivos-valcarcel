@@ -104,7 +104,8 @@ def construir(alvo=200):
         existentes = {f["texto"].lower()[:60] for f in m["fichas"]}
         for f in r.get("fichas", []):
             txt = (f.get("texto") or "").strip()
-            if 20 < len(txt) < 300 and txt.lower()[:60] not in existentes and f.get("tipo") in TIPOS:
+            if 20 < len(txt) < 300 and txt.lower()[:60] not in existentes and f.get("tipo") in TIPOS and limpa(
+                    {"texto": txt, "fuente": f.get("fuente", ""), "region": f.get("region", "")}):
                 m["fichas"].append({"id": f"f{len(m['fichas']) + 1:04d}", "tipo": f["tipo"], "texto": txt,
                                     "region": f.get("region", ""), "fuente": f.get("fuente", "")})
                 existentes.add(txt.lower()[:60])
@@ -112,6 +113,45 @@ def construir(alvo=200):
         salvar(m); time.sleep(2)
     print(f"banco de munição: {len(m['fichas'])} fichas (+{len(m['fichas']) - n0})")
     return m
+
+
+_COMUNS = set("leyenda leyendas mito mitos historia historias fantasma fantasmas casa pueblo ciudad iglesia noche muerte muerto muerta "
+               "mujer hombre niño niña diablo bruja brujas brujo espíritu espíritus alma almas santo santa virgen señor señora don doña "
+               "aparición aparecido".split())
+
+
+def _nomes_da_fonte(f):
+    """Palavras que identificam a fonte: o título (nomes de lenda, lugar, pessoa) e a região."""
+    # na Wikipédia em espanhol só a 1ª palavra do título e os nomes próprios têm maiúscula: a 1ª palavra não conta
+    titulo = re.sub(r"\s*\(.*?\)", "", f.get("fuente", "")).split()
+    txt = " ".join(titulo if len(titulo) == 1 else titulo[1:]) + " " + f.get("region", "")   # título de 1 palavra = é o próprio nome
+    return {w.lower() for w in re.findall(r"[A-ZÁÉÍÓÚÑ][a-záéíóúñü]{3,}", txt) if w.lower() not in _COMUNS}
+
+
+def limpa(f):
+    """Ficha só passa se não tiver nome próprio, ano nem palavra do título da fonte."""
+    t = f["texto"].strip()
+    if re.search(r"\b1[5-9]\d\d\b|\b20[0-2]\d\b", t):
+        return False
+    frases = re.split(r"(?<=[.!?;:])\s+", t)
+    for fr in frases:   # palavra com maiúscula que não abre a frase = nome próprio
+        for w in fr.split()[1:]:
+            if re.match(r"[A-ZÁÉÍÓÚÑ][a-záéíóúñü]+", w.strip("¿¡\"'(«")):
+                return False
+    low = t.lower()
+    return not any(n in low for n in _nomes_da_fonte(f))
+
+
+def vestigios(d, fichas):
+    """Nomes/lugares da fonte de inspiração que vazaram para o caso (devem ser zero)."""
+    texto = json.dumps(d, ensure_ascii=False).lower()
+    achados = set()
+    for f in fichas:
+        for n in _nomes_da_fonte(f):
+            if re.search(r"\b" + re.escape(n) + r"\b", texto):
+                achados.add(n)
+    regiao_caso = str(d.get("lugar", "")).lower()
+    return sorted(a for a in achados if a not in regiao_caso)   # o país do próprio caso pode coincidir com a região da ficha
 
 
 # ------------------------------------------------------------------ 2) baralho

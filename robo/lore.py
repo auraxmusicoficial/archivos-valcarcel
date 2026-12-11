@@ -83,7 +83,21 @@ TIPOS_CASO = [
     ("sobrenatural", "algo que no tiene explicación lógica; las pistas parecen racionales hasta que dejan de serlo"),
     ("suspense", "una situación que se cierra lentamente sobre los personajes: encierro, acoso, una presencia que se acerca"),
     ("quien_fue", "un 'quién lo hizo' con varios sospechosos bien definidos; el culpable es el menos sospechado, pero las pistas estaban ahí"),
+    ("sobrenatural_lugar", "algo inexplicable pasó en un lugar concreto y, según quienes viven o pasan por ahí, SIGUE pasando hasta hoy: testimonios "
+     "que no coinciden, gente que jura haberlo visto y gente que se burla; la duda (¿es verdad?, ¿es sugestión?, ¿es mentira?) nunca se cierra "
+     "del todo, y al final queda la sensación de que podría pasarle a quien escucha"),
+    ("drama_familiar", "un secreto de familia que estalla: herencia, hijo no reconocido, hermanos criados por separado, rivalidad entre hermanos; "
+     "el horror nace de lo que las personas son capaces de hacer por dinero, orgullo o vergüenza"),
+    ("venganza", "una venganza preparada durante años con paciencia; la víctima y el verdugo no son quienes parecen al principio"),
+    ("pasion_prohibida", "un amor prohibido o una traición (patrón y empleada, cuñados, la amante de alguien poderoso) que termina en tragedia "
+     "y deja una marca que no se borra en la casa o en el pueblo"),
 ]
+
+MOTORES = ["una venganza que esperó años", "una herencia disputada", "un hijo no reconocido que vuelve", "patrón y empleada", "hermanos criados en "
+           "familias distintas que no saben que lo son", "una traición entre socios", "celos que nadie vio venir", "una deuda que se cobra de "
+           "otra forma", "una promesa rota en un lecho de muerte", "una culpa escondida durante décadas", "un pacto que alguien no cumplió",
+           "la envidia entre hermanos", "un matrimonio arreglado", "una desaparición que la familia nunca denunció", "un testamento falso",
+           "un amor prohibido", "un niño cambiado al nacer", "un crimen que el pueblo entero calló"]
 
 EPOCAS = [
     "1850-1899 (siglo XIX: velas, carruajes, haciendas, conventos, minas)",
@@ -148,6 +162,9 @@ La fuerza está en: atmósfera, detalles concretos (olores, sonidos, objetos), p
 - Cualquier contenido sexual, desnudez o violencia sexual (ni insinuada).
 - Violencia contra niños o animales mostrada o descrita. Un niño puede estar en peligro o desaparecer, pero nunca se describe daño.
 - Suicidio o autolesión descritos o explicados como método; si un personaje muere así, se menciona con respeto y sin detalles.
+- EFECTO "MIRAR ATRÁS": cada caso deja al espectador con la sensación de que podría pasarle a él: detalles cotidianos que él también tiene
+  (un espejo, el teléfono que suena de madrugada, la ventana de noche, un pasillo oscuro, un ruido en la casa); en los casos sobrenaturales
+  el final deja abierta la posibilidad de que siga ocurriendo, sin explicación tranquilizadora total.
 - Explicar el crimen con una enfermedad mental ("estaba loco", "personalidad múltiple", "esquizofrénico") o burlarse de discapacidades.
 - Odio, burla o estereotipos negativos sobre etnias, pueblos indígenas, religiones, nacionalidades, género u orientación.
 - Satanismo glorificado, rituales explicados paso a paso, "cómo invocar" o cualquier instrucción que el público pueda imitar.
