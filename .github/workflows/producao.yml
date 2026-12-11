@@ -18,10 +18,12 @@ permissions:
 concurrency:
   group: producao
   cancel-in-progress: false
+env:
+  PYTHONUNBUFFERED: "1"   # mensagens do robô aparecem na hora (e ficam no registro mesmo se a rodada for interrompida)
 jobs:
   produzir:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - run: for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && break; echo 'instalação falhou, tento de novo'; sleep 30; done

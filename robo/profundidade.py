@@ -115,32 +115,38 @@ def clipe(caminho, saida, segundos, periodo="manha", semente=0, W=W, H=H):
             zoom, dx, dy = 1.02 + 0.03 * e, 0, (0.5 - e) * 2 * mx_y
         par = 18.0   # força da paralaxe: o que está perto anda mais
         ox = min(max(ox0 + dx, 0), iw - W); oy = min(max(oy0 + dy, 0), ih - H)
-        d = cv2.resize(prof, (iw, ih))[int(oy):int(oy) + H, int(ox):int(ox) + W] if k == 0 else d
-        mx = cx + (xx - cx) / (zoom + 0.06 * d * e) + ox - (dx * 0.6) * d + par * d * (e - 0.5) * (1 if estilo != 3 else 0.3)
-        my = cy + (yy - cy) / (zoom + 0.06 * d * e) + oy - (dy * 0.6) * d
+        if k == 0:   # tudo o que não muda entre os quadros é calculado uma vez só (mesmo visual, bem mais rápido)
+            d = cv2.resize(prof, (iw, ih))[int(oy):int(oy) + H, int(ox):int(ox) + W]
+            h2, w2 = H // 2, W // 2   # o mapa de movimento é suave: calcula em meia resolução e amplia
+            d2 = cv2.resize(d, (w2, h2), interpolation=cv2.INTER_AREA)
+            xx2 = cv2.resize(xx, (w2, h2), interpolation=cv2.INTER_AREA) - cx
+            yy2 = cv2.resize(yy, (w2, h2), interpolation=cv2.INTER_AREA) - cy
+            vin = ((1 - 0.55 * np.clip(((xx - cx) / (W * 0.62)) ** 2 + ((yy - cy) / (H * 0.62)) ** 2, 0, 1))[..., None]
+                   if periodo == "terror" else np.ones((H, W, 1), np.float32)).astype(np.float32)
+            luz_v = ((raios_base * queda * 0.05)[..., None] * cor_luz[None, None, :] / 255.0 * 255 * 0.9 * vin).astype(np.float32)
+            cor_p = np.array((200, 200, 200) if periodo == "terror" else (150, 215, 255), np.float32) * (0.22 if periodo == "terror" else 0.30)
+        den = 1.0 / (zoom + 0.06 * d2 * e)
+        mx = cv2.resize(cx + xx2 * den + ox - (dx * 0.6) * d2 + par * d2 * (e - 0.5) * (1 if estilo != 3 else 0.3), (W, H))
+        my = cv2.resize(cy + yy2 * den + oy - (dy * 0.6) * d2, (W, H))
         quadro = cv2.remap(img, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+        quadro *= vin
         # raios de luz que respiram
         resp = 0.55 + 0.45 * math.sin(2 * math.pi * (k / FPS) / 7.0 + semente)
-        luz = (raios_base * queda * (0.05 * resp))[..., None] * cor_luz[None, None, :] / 255.0   # luz bem sutil (visual realista, 06/12)
-        quadro = quadro + luz * 255 * 0.9
-        # poeira dourada / brilho
-        camada = np.zeros((H, W), np.float32)
+        quadro += luz_v * resp
+        # poeira: desenhada em 1/4 do tamanho, desfocada e ampliada
         tt = k / FPS
+        camada = np.zeros((H // 4, W // 4), np.float32)
         px = (p["x"] + p["vx"] * tt + 18 * np.sin(p["f"] + tt * 0.7)) % W
         py = (p["y"] + p["vy"] * tt) % H
         for x, y, r, f in zip(px, py, p["r"], p["f"]):
-            cv2.circle(camada, (int(x), int(y)), int(r), 0.55 + 0.45 * math.sin(f + tt * 2.2), -1, cv2.LINE_AA)
+            cv2.circle(camada, (int(x / 4), int(y / 4)), max(1, int(r / 4 + 0.5)), 0.55 + 0.45 * math.sin(f + tt * 2.2), -1, cv2.LINE_AA)
         if estrelas is not None:
             for x, y, f in zip(*estrelas):
-                camada[int(y), int(x)] = max(camada[int(y), int(x)], 0.5 + 0.5 * math.sin(f + tt * 3.0))
-        camada = cv2.GaussianBlur(camada, (0, 0), 2.2)
-        cor_p = (200, 200, 200) if periodo == "terror" else (150, 215, 255)
-        quadro = quadro + camada[..., None] * np.array(cor_p, np.float32)[None, None, :] * (0.22 if periodo == "terror" else 0.30)
-        if periodo == "terror":   # vinheta escura + leve tremulação de luz (vela/lâmpada)
-            if k == 0:
-                vin = (1 - 0.55 * np.clip(((xx - cx) / (W * 0.62)) ** 2 + ((yy - cy) / (H * 0.62)) ** 2, 0, 1))[..., None]
-            trem = 1.0 - 0.04 * max(0.0, math.sin(tt * 9.1 + semente) * math.sin(tt * 3.7))
-            quadro = quadro * vin * trem
+                camada[min(int(y / 4), H // 4 - 1), min(int(x / 4), W // 4 - 1)] = 0.5 + 0.5 * math.sin(f + tt * 3.0)
+        camada = cv2.resize(cv2.GaussianBlur(camada, (0, 0), 0.6), (W, H), interpolation=cv2.INTER_LINEAR)
+        quadro += camada[..., None] * cor_p * vin
+        if periodo == "terror":   # leve tremulação de luz (vela/lâmpada)
+            quadro *= 1.0 - 0.04 * max(0.0, math.sin(tt * 9.1 + semente) * math.sin(tt * 3.7))
         proc.stdin.write(np.clip(quadro, 0, 255).astype(np.uint8).tobytes())
     proc.stdin.close(); proc.wait()
     return saida

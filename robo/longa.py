@@ -282,6 +282,8 @@ def render(caso, parte, pasta, tmp, rnd=None):
             dur_x = dd_s * len(x) / tot; legendas.append((tt0, tt0 + dur_x, x)); tt0 += dur_x
     # ---------- visual ----------
     clipes, segs, usados, n = [], [], set(), 0
+    from concurrent.futures import ThreadPoolExecutor
+    pool, futs = ThreadPoolExecutor(2), {}   # fotos animadas em paralelo (2 processadores); vídeos de banco seguem em sequência
     for i, s in enumerate(P["secoes"]):
         ini, dd = secs_t[i]
         fim = (secs_t[i + 1][0] if i + 1 < len(secs_t) else total)
@@ -295,13 +297,13 @@ def render(caso, parte, pasta, tmp, rnd=None):
             try:
                 img = pl.get("_arquivo")
                 if pl.get("tipo") == "img" and img and Path(pasta / img).exists():
-                    profundidade.clipe(pasta / img, c, seg, "terror", semente=n, W=W, H=H)
+                    futs[len(clipes)] = pool.submit(profundidade.clipe, pasta / img, c, seg, "terror", n, W, H)
                 else:
                     ultimo = (i == len(P["secoes"]) - 1 and j == len(planos) - 1)
                     clipe_video("candle flame dark" if ultimo else (pl.get("busca_en") or "dark forest night"), seg, c, rnd, usados,
                                 trecho="" if ultimo else re.sub(r"\[[^\]]*\]", "", pl.get("trecho") or ""), epoca=str(d.get("epoca", "")),
                                 escolhido=None if ultimo else pl.get("_video"))
-                if dur(c) < seg - 0.1:
+                if len(clipes) not in futs and dur(c) < seg - 0.1:
                     c2 = c.with_suffix(".pad.mp4")
                     run(["ffmpeg", "-y", "-v", "error", "-i", c, "-vf", f"tpad=stop_mode=clone:stop_duration={seg:.2f}", "-t", f"{seg:.2f}",
                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", c2]); c2.replace(c)
@@ -311,6 +313,15 @@ def render(caso, parte, pasta, tmp, rnd=None):
                     raise
                 import shutil; shutil.copy(clipes[-1], c)
             clipes.append(c); segs.append(cada); n += 1
+    pool.shutdown(wait=True)
+    for idx, fu in sorted(futs.items()):
+        try:
+            fu.result()
+        except Exception as e:
+            print("plano falhou, repito o anterior:", e)
+            if idx == 0:
+                raise
+            import shutil; shutil.copy(clipes[idx - 1], clipes[idx])
     emendar(clipes, segs, tmp / "visual.mp4", tmp)
     # ---------- áudio ----------
     lista = tmp / "vozes.txt"
