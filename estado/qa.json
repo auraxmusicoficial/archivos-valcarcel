@@ -238,5 +238,10 @@
   "quando": "2026-12-11T04:55",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-11T05:20",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Si les gustan estos expedientes, suscríbanse y cuéntenme qué; IA cortou: Los leo siempre en los comentarios."
  }
 ]
