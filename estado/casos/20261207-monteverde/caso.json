@@ -5347,7 +5347,12 @@
        "trecho": "El tío Elías escribió al margen, con ese pulso firme que conservó hasta los noventa años: \"Este también lo vi antes de que pasara\". [SFX:reloj].",
        "_alvo": "img/p2_7_6.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 107243,
+        "url": "https://cdn.pixabay.com/video/2022/02/09/107243-678130082_large.mp4"
+       }
       },
       {
        "n": 7,
@@ -5393,7 +5398,12 @@
        "trecho": "Mi tío apenas era un niño en esa época, y vivía aquí, en Real de Ánimas, a miles de kilómetros de San Miguel de la Cuesta.",
        "_alvo": "img/p2_7_9.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 32248,
+        "url": "https://cdn.pixabay.com/video/2020/02/11/32248-390923737_large.mp4"
+       }
       },
       {
        "n": 10,
@@ -5407,7 +5417,12 @@
        "trecho": "¿Se refería a que lo vio en sus sueños? ¿O es que estas cajas no son solo registros del pasado, sino advertencias que mi familia lleva custodiando siglos? [SFX:madera_cruje].",
        "_alvo": "img/p2_7_10.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 6714,
+        "url": "https://cdn.pixabay.com/video/2016/12/09/6714-195124800_large.mp4"
+       }
       },
       {
        "n": 11,
@@ -5478,12 +5493,13 @@
        "escenario": null,
        "objetos": [],
        "encuadre": "plano medio",
-       "prompt_en": "Medium shot: A desk in a dark room. A new wooden box sits on top of it, unopened. The camera focuses on the label on the box, which is blurred to keep the text unreadable, but the shape of the name is visible. The atmosphere is tense and anticipatory.",
+       "prompt_en": "old stone wall shadows, dark eerie cinematic scene matching: La próxima caja ya está aquí, sobre el escritorio, y el nombre que leo en la etiqueta me ha dejado inquieto. .",
        "busca_en": "old stone wall shadows",
        "trecho": "La próxima caja ya está aquí, sobre el escritorio, y el nombre que leo en la etiqueta me ha dejado inquieto. [SFX:campana].",
        "_alvo": "img/p2_7_15.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true
       }
      ]
     }
