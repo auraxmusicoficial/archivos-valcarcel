@@ -8,7 +8,8 @@ from comum import BRT, EST, ler, salvar
 
 MODELO = "@cf/black-forest-labs/flux-2-klein-4b"
 ESTILO = ("ultra realistic photograph, 35mm film still from a dark mystery horror movie, low-key moody lighting, deep shadows, muted desaturated "
-          "colors, subtle film grain, real skin texture, period accurate details. Era: {epoca}. Place: {lugar}. ")
+          "colors, subtle film grain, real skin texture, period accurate details. Composition with breathing room: every head and face fully inside "
+          "the frame with clear space above the head, main subject away from the edges. Era: {epoca}. Place: {lugar}. ")
 NAO = (" Absolutely no written text, no letters, no words, no signs, no inscriptions, no watermark, no blood, no gore, no wounds, no nudity, not a painting, not a drawing, not 3D render.")
 
 
@@ -89,7 +90,8 @@ def conferir(arquivo, contexto):
                 '{"anachronism": true/false (any object, clothing, vehicle, building or technology that did NOT exist in that era/place, e.g. jeans, '
                 'zippers, sneakers, plastic, modern cars, electric street lights in a rural 1800s village, modern buildings), '
                 '"posed": true/false (a person standing or sitting stiffly facing the camera like a studio portrait, instead of acting in the scene), '
-                '"text": true/false (readable printed words or letters in the image)}')
+                '"text": true/false (readable printed words or letters in the image), '
+                '"cut": true/false (the head or face of a main person is cut off by the top or side edge of the image)}')
     corpo = {"contents": [{"parts": [{"text": pergunta}, {"inline_data": {"mime_type": "image/jpeg",
              "data": base64.b64encode(Path(arquivo).read_bytes()).decode()}}]}],
              "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
@@ -97,7 +99,7 @@ def conferir(arquivo, contexto):
         r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={k}",
                                    json.dumps(corpo).encode(), {"Content-Type": "application/json"})
         j = json.loads(json.load(urllib.request.urlopen(r, timeout=90))["candidates"][0]["content"]["parts"][0]["text"])
-        ruim = [x for x in ("anachronism", "posed", "text") if j.get(x)]
+        ruim = [x for x in ("anachronism", "posed", "text", "cut") if j.get(x)]
         if ruim:
             print("imagem reprovada:", Path(arquivo).name, ruim)
         return not ruim

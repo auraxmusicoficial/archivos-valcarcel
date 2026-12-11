@@ -40,9 +40,33 @@ def mapa_profundidade(img):
 
 def preparar(caminho, W=W, H=H):
     img = cv2.imread(str(caminho))
-    esc = max(W * 1.18 / img.shape[1], H * 1.18 / img.shape[0])   # margem para a câmera andar
+    esc = max(W * 1.08 / img.shape[1], H * 1.08 / img.shape[0])   # margem pequena para a câmera andar (não corta cabeças)
     img = cv2.resize(img, (int(img.shape[1] * esc), int(img.shape[0] * esc)), interpolation=cv2.INTER_LANCZOS4)
     return img
+
+
+def foco(img):
+    """Onde estão os rostos (centro x, y e topo da cabeça). Sem rosto: um pouco acima do centro, onde costumam ficar as cabeças."""
+    ih, iw = img.shape[:2]
+    try:
+        cinza = cv2.equalizeHist(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY))
+        achados = []
+        import os
+        for nome in ("haarcascade_frontalface_default.xml", "haarcascade_profileface.xml"):
+            arq = os.path.join(getattr(getattr(cv2, "data", None), "haarcascades", ""), nome)
+            if not os.path.exists(arq):
+                continue   # esta versão do OpenCV veio sem o detector: segue com o enquadramento puxado para cima
+            c = cv2.CascadeClassifier(arq)
+            for (x, y, w, h) in c.detectMultiScale(cinza, 1.1, 6, minSize=(int(ih * 0.06), int(ih * 0.06))):
+                achados.append((x, y, w, h))
+        if achados:
+            x0 = min(a[0] for a in achados); x1 = max(a[0] + a[2] for a in achados)
+            y0 = min(a[1] for a in achados); y1 = max(a[1] + a[3] for a in achados)
+            topo = max(0, y0 - (y1 - y0) * 0.6)   # cabelo/chapéu acima do rosto
+            return (x0 + x1) / 2, (topo + y1) / 2 + (y1 - y0) * 0.4, topo
+    except Exception:
+        pass
+    return iw / 2, None, None
 
 
 def particulas(rnd, n, w, h):
@@ -72,18 +96,25 @@ def clipe(caminho, saida, segundos, periodo="manha", semente=0, W=W, H=H):
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
                              "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(saida)],
                             stdin=subprocess.PIPE)
+    fx, fy, topo = foco(img)
+    ox0 = min(max(fx - W / 2, 0), iw - W)
+    # sem rosto detectado: o corte sai mais de baixo (chão/pernas) e quase nada de cima, onde ficam as cabeças
+    oy0 = (ih - H) * 0.25 if fy is None else min(max(fy - H / 2, 0), ih - H)
+    if topo is not None:   # garante espaço acima da cabeça mesmo no zoom máximo
+        oy0 = min(oy0, max(0, topo - H * 0.08))
+    mx_x = min(35, ox0, iw - W - ox0); mx_y = min(30, oy0, ih - H - oy0)   # o deslize nunca passa da borda
     for k in range(n):
         t = k / max(1, n - 1); e = 0.5 - 0.5 * math.cos(math.pi * t)   # suave no começo e no fim
         if estilo == 0:   # aproxima
-            zoom, dx, dy = 1.0 + 0.10 * e, 0, 0
+            zoom, dx, dy = 1.0 + 0.06 * e, 0, 0
         elif estilo == 1:  # afasta
-            zoom, dx, dy = 1.10 - 0.10 * e, 0, 0
+            zoom, dx, dy = 1.06 - 0.06 * e, 0, 0
         elif estilo == 2:  # desliza para o lado
-            zoom, dx, dy = 1.05, (e - 0.5) * 70, 0
+            zoom, dx, dy = 1.03, (e - 0.5) * 2 * mx_x, 0
         else:              # sobe devagar
-            zoom, dx, dy = 1.04 + 0.04 * e, 0, (0.5 - e) * 60
-        par = 26.0   # força da paralaxe: o que está perto anda mais
-        ox = (iw - W) / 2 + dx; oy = (ih - H) / 2 + dy
+            zoom, dx, dy = 1.02 + 0.03 * e, 0, (0.5 - e) * 2 * mx_y
+        par = 18.0   # força da paralaxe: o que está perto anda mais
+        ox = min(max(ox0 + dx, 0), iw - W); oy = min(max(oy0 + dy, 0), ih - H)
         d = cv2.resize(prof, (iw, ih))[int(oy):int(oy) + H, int(ox):int(ox) + W] if k == 0 else d
         mx = cx + (xx - cx) / (zoom + 0.06 * d * e) + ox - (dx * 0.6) * d + par * d * (e - 0.5) * (1 if estilo != 3 else 0.3)
         my = cy + (yy - cy) / (zoom + 0.06 * d * e) + oy - (dy * 0.6) * d
