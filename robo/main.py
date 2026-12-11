@@ -35,8 +35,9 @@ def iso(dt):
 
 def git_salvar(msg):
     import subprocess
-    subprocess.run(f"git add estado sfx && git -c user.name=robo -c user.email=robo@users.noreply.github.com commit -qm '{msg}' "
-                   "&& git pull -q --rebase -X theirs && git push -q", shell=True, cwd=RAIZ)
+    g = "git -c user.name=robo -c user.email=robo@users.noreply.github.com"   # identidade também no pull (o rebase cria commits)
+    subprocess.run(f"git add estado sfx; {g} commit -qm '{msg}'; for i in 1 2 3; do {g} pull -q --rebase -X theirs && git push -q && break; sleep 5; done",
+                   shell=True, cwd=RAIZ)
 
 
 def proximo_slot(depois):
@@ -806,7 +807,38 @@ def conferir_shorts():
             print(f"SHORT {m.group(1)} | {sj.get('titulo')}\n  RESULTADO: {'OK' if ok else 'PROBLEMA'} — {motivo}\n  OUVIDO: {ouvido[:1500]}\n")
 
 
+def reparar():
+    """Grava no estado as partes que o YouTube já tem agendadas mas o registro se perdeu (falha ao salvar)."""
+    import urllib.request
+    from youtube import token
+    h = {"Authorization": "Bearer " + token()}
+    g = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=60))
+    up = g("https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true")["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids = ",".join(i["contentDetails"]["videoId"] for i in g(
+        f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=25&playlistId={up}")["items"])
+    vids = g(f"https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id={ids}")["items"]
+    pub = ler(EST / "publicados.json", []); conhecidos = {x.get("video_id") for x in pub}
+    for c in casos_fila():
+        st = c.setdefault("status", {})
+        for parte in ("1", "2"):
+            m = c["partes"][parte].get("meta", {})
+            for v in vids:
+                if v["id"] in conhecidos or v["snippet"]["title"] != (m.get("titulo") or "")[:100]:
+                    continue
+                quando = v["status"].get("publishAt") or v["snippet"]["publishedAt"]
+                st[parte] = {"video_id": v["id"], "publica": quando, "titulo": v["snippet"]["title"]}
+                pub.append({"tipo": "longo", "caso": c["id"], "parte": int(parte), **st[parte]}); conhecidos.add(v["id"])
+                print(f"REPARO: {c['id']} parte {parte} = {v['id']} ({quando})")
+        if st.get("1") and st.get("2"):
+            c["finalizado"] = True
+        salvar(CASOS / c["id"] / "caso.json", c)
+    salvar(EST / "publicados.json", pub)
+    git_salvar("valcarcel: reparo do registro das partes agendadas")
+
+
 def main():
+    if "reparar" in sys.argv:
+        return reparar()
     if "novocaso" in sys.argv:   # adianta o próximo caso (só cria o roteiro; não gera imagem nem publica)
         if len(casos_fila()) < 2:
             c = novo_caso(); P = c["partes"]
