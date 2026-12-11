@@ -1,0 +1,374 @@
+{
+ "titulo": "La campana que sonó sola a las 3:33 AM | Caso Monteverde 1",
+ "texto": "Archivo número 38. El Caso Monteverde. Año 1924. A las tres y treinta y tres de la madrugada, el bronce de la torre mayor tañó una sola vez, seco y quebrado, como si alguien hubiera golpeado una campana rellena de algodón. [SFX:campana] Era octubre de mil novecientos veinticuatro. San Miguel de la Cuesta dormía bajo una niebla helada que bajaba de los socavones mineros. Nadie debía estar despierto la víspera de la gran fiesta de la Virgen, salvo el capellán, el padre Alejandro Monteverde. Un sacerdote de mirada calculadora y pasos apresurados que, según murmuraban en el pueblo, rezaba menos de lo que contaba monedas. Don Isaías Fuentes, el fotógrafo local, estaba en su gabinete limpiando placas de vidrio cuando escuchó el estruendo amortiguado. Miró por la ventana hacia la iglesia colonial. [SFX:madera_cruje] Entre la bruma espesa distinguió una luz trémula bailando en el ventanuco a ras de suelo: la cripta subterránea. Al cruzar la plaza desierta, empujó el cancel de roble. [SFX:puerta_cruje] El templo olía a cera rancia y a un agrio hedor a azufre. Frente al retablo mayor no había nadie, pero desde el fondo del pasillo se oyeron pasos lentos, arrastrados. [SFX:pasos] No era el párroco. De las sombras emergió Mateo, el joven sacristán de rostro pálido, balanceando un manojo de llaves de hierro oxidado. [SFX:llave_cerradura] «El padre no va a salir hoy, don Isaías», susurró Mateo con una calma helada. «Dijo que bajaría a los muertos». El fotógrafo bajó los escalones hacia el sótano y empujó la reja de hierro. La lámpara iluminó el suelo empedrado: un cáliz volcado, un diario con bordes quemados y un rastro de ceniza fresca que terminaba frente a una pared de piedra sellada desde adentro. [SFX:golpe_seco] ¿Quién había encerrado al padre Alejandro en la oscuridad? Suscríbete al canal para ver la parte dos.",
+ "cartela": {
+  "numero": 38,
+  "nome": "El Caso Monteverde",
+  "ano": "1924"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Title card",
+   "prompt_en": "Vintage parchment style title card reading \"Archivo número 38. El Caso Monteverde. Año 1924\" with sepia tones and subtle grain",
+   "busca_en": "candle flame dark",
+   "trecho": "Archivo número 38. El Caso Monteverde. Año 1924.",
+   "_reuso": true
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "clock tower night, dark eerie cinematic scene matching: A las tres y treinta y tres de la madrugada,",
+   "busca_en": "clock tower night",
+   "trecho": "A las tres y treinta y tres de la madrugada,",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close up detail",
+   "prompt_en": "Close up of a cracked bronze church bell hanging in a dimly lit tower, rust and dust visible, candlelight flickering on metal",
+   "busca_en": "",
+   "trecho": "el bronce de la torre mayor tañó una sola vez, seco y quebrado,",
+   "_reuso": false,
+   "_arquivo": "sh/short_resumo1_2026121119_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "",
+   "busca_en": "foggy mountain town night",
+   "trecho": "como si alguien hubiera golpeado una campana rellena de algodón.",
+   "_conferido": true,
+   "_video": {
+    "id": 150784,
+    "url": "https://cdn.pixabay.com/video/2023/02/15/150784-799174132_large.mp4"
+   }
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Establishing wide shot",
+   "prompt_en": "Wide view of San Miguel de la Cuesta perched on a steep slope, eucalyptus trees lining the hill, mist rolling off the mines, 1920s stone streets lit by oil lamps",
+   "busca_en": "storm clouds night",
+   "trecho": "[SFX:campana] Era octubre de mil novecientos veinticuatro.",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Pan shot",
+   "prompt_en": "mist over mining shaft, dark eerie cinematic scene matching: San Miguel de la Cuesta dormía bajo una niebla helada que bajaba de los socavones mineros.",
+   "busca_en": "mist over mining shaft",
+   "trecho": "San Miguel de la Cuesta dormía bajo una niebla helada que bajaba de los socavones mineros.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide interior shot",
+   "prompt_en": "Empty nave of the colonial church at night, candles sputtering, shadows across wooden pews, the altar bathed in a thin veil of light",
+   "busca_en": "",
+   "trecho": "Nadie debía estar despierto la víspera de la gran fiesta de la Virgen,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot from behind",
+   "prompt_en": "Father Alejandro Monteverde standing near the altar, his back to the camera, hands clasped, candlelight glinting on his rosary, expression hidden",
+   "busca_en": "",
+   "trecho": "salvo el capellán, el padre Alejandro Monteverde.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_1.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close up",
+   "prompt_en": "Close up of Father Alejandro's hand sliding a few coins into his pocket, the metal clink audible, oil lamp flame trembling",
+   "busca_en": "",
+   "trecho": "Un sacerdote de mirada calculadora y pasos apresurados que, según murmuraban en el pueblo,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Don Isaías Fuentes in his modest photography studio, polishing a glass plate with a soft cloth, vintage lantern casting warm light",
+   "busca_en": "",
+   "trecho": "rezaba menos de lo que contaba monedas.",
+   "_reuso": false,
+   "_arquivo": "sh/short_resumo1_2026121119_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Close up detail",
+   "prompt_en": "Sepia photographic plate resting on a wooden table, faint image of a street corner emerging, dust particles caught in the lamplight",
+   "busca_en": "",
+   "trecho": "Don Isaías Fuentes, el fotógrafo local, estaba en su gabinete limpiando placas de vidrio cuando escuchó el estruendo amortiguado.",
+   "_reuso": false,
+   "_arquivo": "sh/short_resumo1_2026121119_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Point of view shot",
+   "prompt_en": "window view church night, dark eerie cinematic scene matching: Miró por la ventana hacia la iglesia colonial.",
+   "busca_en": "window view church night",
+   "trecho": "Miró por la ventana hacia la iglesia colonial.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot through window",
+   "prompt_en": "Don Isaías looking out of a cracked stained‑glass window, the faint glow of the crypt entrance visible beneath the fog, his silhouette outlined by lantern light",
+   "busca_en": "",
+   "trecho": "[SFX:madera_cruje] Entre la bruma espesa distinguió una luz trémula bailando en el ventanuco a ras de suelo: la cripta subterránea.",
+   "_reuso": false,
+   "_arquivo": "sh/short_resumo1_2026121119_12.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle shot",
+   "prompt_en": "Isaías pushing open a massive oak door (cancel de roble) into the plaza, the heavy wood groaning, cobblestones wet with dew",
+   "busca_en": "",
+   "trecho": "Al cruzar la plaza desierta, empujó el cancel de roble.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close up",
+   "prompt_en": "",
+   "busca_en": "candlelit church interior",
+   "trecho": "[SFX:puerta_cruje] El templo olía a cera rancia y a un agrio hedor a azufre.",
+   "_conferido": true,
+   "_video": {
+    "id": 173348,
+    "url": "https://cdn.pixabay.com/video/2023/07/26/173348-849202575_large.mp4"
+   }
+  },
+  {
+   "n": 15,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot from behind the altar",
+   "prompt_en": "Empty retablo mayor, shadows lengthening, a faint set of footsteps echoing down the nave, dust swirling in the beam of a single candle",
+   "busca_en": "",
+   "trecho": "Frente al retablo mayor no había nadie, pero desde el fondo del pasillo se oyeron pasos lentos, arrastrados.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 16,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Silhouette shot",
+   "prompt_en": "Dark doorway of the crypt, a lone figure’s silhouette barely visible, the faint outline of a man in a priest’s habit, but the shape is ambiguous",
+   "busca_en": "",
+   "trecho": "[SFX:pasos] No era el párroco.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 17,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Mateo, the young sacristan, standing in the crypt holding a rusted iron keyring, his pale face partially lit by a trembling lantern, eyes fixed on the darkness",
+   "busca_en": "",
+   "trecho": "De las sombras emergió Mateo, el joven sacristán de rostro pálido, balanceando un manojo de llaves de hierro oxidado.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 18,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close up",
+   "prompt_en": "Mateo whispering, lips barely moving, breath visible in the cold air, lantern casting a thin halo around his head",
+   "busca_en": "",
+   "trecho": "[SFX:llave_cerradura] «El padre no va a salir hoy, don Isaías», susurró Mateo con una calma helada.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_8.jpg"
+  },
+  {
+   "n": 19,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Mateo gesturing toward a dark stairwell, indicating that the priest had planned to descend, the stone steps slick with moisture",
+   "busca_en": "",
+   "trecho": "«Dijo que bajaría a los muertos».",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 20,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Point of view shot",
+   "prompt_en": "Isaías descending the stone steps into the crypt, lantern swinging, his hand brushing the cold iron railing",
+   "busca_en": "",
+   "trecho": "El fotógrafo bajó los escalones hacia el sótano y empujó la reja de hierro.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 21,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close up detail",
+   "prompt_en": "An overturned chalice on the stone floor, spilled wine darkening the dust, a faint scorch mark beside it",
+   "busca_en": "",
+   "trecho": "La lámpara iluminó el suelo empedrado: un cáliz volcado,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_1.jpg"
+  },
+  {
+   "n": 22,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "Close up",
+   "prompt_en": "A pocket watch lying on the floor, its hands frozen at 3:33 AM, the metal case tarnished, a thin layer of ash covering the crystal",
+   "busca_en": "",
+   "trecho": "un diario con bordes quemados y un rastro de ceniza fresca que terminaba frente a una pared de piedra sellada desde adentro.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 23,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close up detail",
+   "prompt_en": "Red wax sealed envelope lying against a stone wall, the seal embossed with a faint monogram, candlelight catching the red glaze",
+   "busca_en": "",
+   "trecho": "[SFX:golpe_seco] ¿Quién había encerrado al padre Alejandro en la oscuridad?",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_10.jpg"
+  },
+  {
+   "n": 24,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Fade out shot",
+   "prompt_en": "old film subscribe text, dark eerie cinematic scene matching: Suscríbete al canal para ver la parte dos.",
+   "busca_en": "old film subscribe text",
+   "trecho": "Suscríbete al canal para ver la parte dos.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  }
+ ],
+ "tipo": "resumo1",
+ "epoca": "1924"
+}
