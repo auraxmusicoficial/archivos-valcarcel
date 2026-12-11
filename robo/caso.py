@@ -104,9 +104,16 @@ ESPECIAL_180 = ("ESTE ES EL ARCHIVO 180, EL MÁS ATERRADOR DEL CANAL. Viene en u
                 "El final debe ser 'abierto': todas las pistas pagadas, pero sin culpable, y una última imagen que indique que no terminó.")
 
 
-def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir_lore=False):
+def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir_lore=False, fichas=None):
     tipo, desc_tipo = rnd.choice(lore.TIPOS_CASO)
     epoca = rnd.choice(lore.EPOCAS); lugar = rnd.choice(lore.LUGARES)
+    real = ""
+    if fichas:
+        try:
+            import municao
+            real = municao.contexto(epoca, lugar)
+        except Exception as e:
+            print("pesquisa da época indisponível:", str(e)[:80])
     final = "resuelto con un giro increíble" if rnd.random() < 0.7 else "abierto e inquietante (sin explicación total, pero con todas las pistas pagadas)"
     if especial180:
         final = "abierto: el responsable nunca fue identificado y todo indica que no terminó"
@@ -120,15 +127,31 @@ def dossie(rnd, usados, ligacao=None, especial180=False, guia_serie="", permitir
              f"Archivo anterior: {json.dumps(ligacao, ensure_ascii=False)}\n") if ligacao else "")
          + (ESPECIAL_180 + "\n" if especial180 else "")
          + (f"\nGUÍA DE LA SERIE PARA ESTE CASO (obligatoria y SECRETA: respeta los límites de revelación):\n{guia_serie}\n" if guia_serie else "")
+         + (("\nMUNICIÓN DEL INVESTIGADOR (ingredientes sacados de leyendas, creencias y misterios reales de todo el mundo hispano): "
+             "construye el caso ALREDEDOR de estos elementos, combinándolos de forma sorprendente en una historia 100% NUEVA. Prohibido "
+             "recontar la leyenda de origen, usar su criatura, sus nombres o su trama: toma solo la idea y transfórmala para esta época y lugar.\n"
+             + "\n".join(f"- ({f['tipo']}) {f['texto']}" for f in fichas) + "\n") if fichas else "")
+         + (("\nCONTEXTO HISTÓRICO REAL de ese lugar y época (úsalo para detalles verdaderos: oficios, costumbres, cómo se vivía, hechos de "
+             "fondo; NO conviertas un hecho real con víctimas reales en el caso, y no uses nombres de personas reales):\n" + real + "\n") if real else "")
 
          + f"Responde SOLO en JSON con este formato:\n{ESQUEMA_DOSSIE}")
     for t in range(4):
         d = _json(p)
         erro = problemas(d, permitir_lore)
+        if not erro and fichas and t < 3:
+            try:
+                import municao
+                motivo = municao.parecido_demais(d, fichas)
+                if motivo:
+                    erro = f"la historia se parece demasiado a una leyenda o hecho de origen ({motivo}); cambia la trama y el final"
+            except Exception as e:
+                print("conferência de originalidade indisponível:", str(e)[:80])
         if not erro:
             break
         print("dossiê rejeitado:", erro); p += f"\nATENCIÓN: el intento anterior fue rechazado ({erro}). Corrígelo."
     d["tipo"] = d.get("tipo") or tipo
+    if fichas:
+        d["municion"] = [f["id"] for f in fichas]
     return d
 
 
@@ -365,9 +388,9 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False, guia_serie="", permitir_lore=False):
+def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False, guia_serie="", permitir_lore=False, fichas=None):
     serie = serie or {}
-    d = dossie(rnd, usados, ligacao, especial180, guia_serie, permitir_lore); print("dossiê:", d.get("titulo"))
+    d = dossie(rnd, usados, ligacao, especial180, guia_serie, permitir_lore, fichas=fichas); print("dossiê:", d.get("titulo"))
     d["_permitir_lore"] = permitir_lore
     if especial180:
         d["especial180"] = True; d["final"] = "abierto"

@@ -578,7 +578,17 @@ def novo_caso():
             usados = usados + [n for n in (_b.ler() or {}).get("reservados", []) if n not in usados]
     except Exception:
         pass
+    fichas = []
+    if not especial:   # munição do investigador (o Arquivo 180 segue só a Bíblia)
+        try:
+            import municao
+            municao.construir()   # completa o banco se faltar ficha
+            fichas = municao.sortear(rnd)
+            print("munição sorteada:", [f["texto"][:60] for f in fichas])
+        except Exception as e:
+            print("munição indisponível, sigo sem:", str(e)[:100])
     c = CASO.criar(rnd, usados, lore.PISTAS[idx % len(lore.PISTAS)], numero=num, caixa=cx, ligacao=None if (especial or gs) else lig,
+                   fichas=fichas,
                    serie=serie, especial180=especial, guia_serie=gs, permitir_lore=perm)
     c["k"], c["temporada"] = k, info.get("temporada", 1)
     import unicodedata
@@ -851,6 +861,14 @@ def reparar():
 
 
 def main():
+    if "municao" in sys.argv:   # monta/completa o banco de fichas do investigador e mostra um sorteio de exemplo (sem gastar fichas)
+        import municao
+        m = municao.construir()
+        from collections import Counter
+        print("TIPOS:", dict(Counter(f["tipo"] for f in m["fichas"]))); print("REGIÕES:", dict(Counter(f["region"] for f in m["fichas"]).most_common(12)))
+        for f in random.sample(m["fichas"], min(12, len(m["fichas"]))):
+            print("FICHA:", f["tipo"], "|", f["texto"], "|", f["fuente"])
+        return
     if "reparar" in sys.argv:
         return reparar()
     if "novocaso" in sys.argv:   # adianta o próximo caso (só cria o roteiro; não gera imagem nem publica)
