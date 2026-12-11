@@ -736,6 +736,8 @@ def produzir_parte(c, parte):
     desc = (f"{m.get('descricao', '')}{link1}{playlists_links()}\n\n🗝️ Mi tío Elías Valcárcel guardó cientos de cajas en su ático. Alguien se las mandó durante décadas. "
             f"Ahora siguen llegando... a mi nombre.\n💬 Deja tu teoría en los comentarios.\n🔔 Suscríbete a {lore.ARROBA}\n\n"
             + "\n".join(capitulos) + f"\n\n{AVISO}\n\n#historiasdeterror #misterio #terror")
+    if "kokoro" in motores and slot - agora() > timedelta(hours=30):
+        raise RuntimeError("REVISOR: a voz reserva entrou numa seção (narrador mudaria de voz); refaço na próxima rodada")
     aprovar(video, False, m["titulo"][:100], True, 480, 3600)
     vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
     subir_legenda(vid, c["partes"][str(parte)].get("_legendas"))
@@ -832,7 +834,18 @@ def reparar():
         if st.get("1") and st.get("2"):
             c["finalizado"] = True
         salvar(CASOS / c["id"] / "caso.json", c)
-    salvar(EST / "publicados.json", pub)
+    if "refazer2" in sys.argv:   # apaga a Parte 2 agendada para o robô montar de novo (ex.: voz misturada)
+        for c in casos_fila():
+            st = c.get("status", {})
+            if st.get("2") and st["2"]["publica"] > agora().astimezone(timezone.utc).isoformat():
+                vid = st["2"]["video_id"]
+                req = urllib.request.Request(f"https://www.googleapis.com/youtube/v3/videos?id={vid}", headers=h, method="DELETE")
+                urllib.request.urlopen(req, timeout=60)
+                print(f"REPARO: Parte 2 {vid} apagada do YouTube para ser refeita")
+                st.pop("2"); c["finalizado"] = False
+                pub = [x for x in pub if x.get("video_id") != vid]
+                salvar(CASOS / c["id"] / "caso.json", c)
+        salvar(EST / "publicados.json", pub)
     git_salvar("valcarcel: reparo do registro das partes agendadas")
 
 

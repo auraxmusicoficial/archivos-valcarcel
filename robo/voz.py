@@ -83,6 +83,8 @@ def _gemini(texto, modo, saida_wav):
                 if e.code == 429:
                     time.sleep(35 if t < 2 else 0)
                     continue
+                if e.code >= 500:   # servidor do Gemini caiu/sobrecarregado: espera e tenta de novo (não troca de voz à toa)
+                    time.sleep(45); continue
                 break
             except Exception as e:
                 ultimo = f"{m}: {e}"; time.sleep(8)
@@ -112,8 +114,13 @@ def falar(texto, modo, saida):
     try:
         _gemini(t, modo, bruto); motor = "gemini"
     except Exception as e:
-        print("AVISO voz Gemini falhou, uso a reserva (Kokoro):", e)
-        _kokoro(t, bruto); motor = "kokoro"
+        print("voz Gemini falhou, espero 2 min e tento mais uma vez antes da reserva:", e)
+        time.sleep(120)
+        try:
+            _gemini(t, modo, bruto); motor = "gemini"
+        except Exception as e2:
+            print("AVISO voz Gemini falhou, uso a reserva (Kokoro):", e2)
+            _kokoro(t, bruto); motor = "kokoro"
     run(["ffmpeg", "-y", "-v", "error", "-i", bruto, "-af", "highpass=f=70,bass=g=2:f=110,acompressor=threshold=-18dB:ratio=2.5,"
          "aecho=0.8:0.5:40:0.08,loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-ac", "1", saida])
     bruto.unlink(missing_ok=True)
