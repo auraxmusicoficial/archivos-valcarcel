@@ -2,7 +2,8 @@
  "julian": true,
  "historico": [
   "Descubrí un ático secreto en la casona de los Valcárcel",
-  "El incendio de 1858 y la noche en que Tomás Valcárcel desapareció"
+  "El incendio de 1858 y la noche en que Tomás Valcárcel desapareció",
+  "La campana que sonó sola a las 3:33 AM | Caso Monteverde 1"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -11,12 +12,8 @@
    "tipo": "pregunta",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_pregunta_2026121019.json"
-  },
-  "2026-12-11T22:00:00Z": {
-   "tipo": "resumo1",
-   "caso": "20261207-monteverde",
-   "arq": "estado/casos/20261207-monteverde/short_resumo1_2026121119.json"
   }
  },
- "rodizio": 1
+ "rodizio": 1,
+ "20261207-monteverde:resumo1": true
 }

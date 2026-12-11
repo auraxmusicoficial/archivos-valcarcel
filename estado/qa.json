@@ -228,5 +228,15 @@
   "quando": "2026-12-10T19:24",
   "tipo": "vídeo",
   "msg": "parte1.mp4: REPROVADO — tela preta de 7s (em 458s)"
+ },
+ {
+  "quando": "2026-12-11T04:47",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: Archivo número 38. El Caso Monteverde. Año 1924.; IA cortou: Suscríbete al canal para ver la parte dos."
+ },
+ {
+  "quando": "2026-12-11T04:55",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
