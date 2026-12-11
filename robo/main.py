@@ -825,7 +825,8 @@ def reparar():
         for parte in ("1", "2"):
             m = c["partes"][parte].get("meta", {})
             for v in vids:
-                if v["id"] in conhecidos or v["snippet"]["title"] != (m.get("titulo") or "")[:100]:
+                t_meta = (m.get("titulo") or "").strip()
+                if v["id"] in conhecidos or not t_meta or t_meta not in v["snippet"]["title"]:
                     continue
                 quando = v["status"].get("publishAt") or v["snippet"]["publishedAt"]
                 st[parte] = {"video_id": v["id"], "publica": quando, "titulo": v["snippet"]["title"]}
