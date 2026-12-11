@@ -2687,7 +2687,192 @@
        "sonido": "susurro del viento entre eucaliptos"
       }
      ],
-     "texto": "Qué bueno que siguen aquí. Bienvenidos a la segunda parte del archivo número treinta y ocho, el Caso Monteverde. Acabo de abrir de nuevo esta caja de nogal y el olor a azufre sigue siendo pesadísimo, casi se puede masticar. [SFX:madera_cruje] Pero lo que me tiene dándole vueltas a la cabeza es una nota al margen del diario del capellán. Mi tío Elías escribió a lápiz: \"Este también lo vi antes de que pasara\". Es inquietante, ¿no creen? ¿Cómo podía Elías saber lo que ocurrió en un pueblo peruano décadas antes de que la caja llegara a sus manos? Déjenme sus teorías en los comentarios, porque esto se está poniendo denso.\n\nRegresemos a octubre de mil novecientos veinticuatro. San Miguel de la Cuesta amaneció devorada por una niebla blanca que bajaba de los cerros, ocultando los eucaliptos que crujen como si hablaran entre ellos. [SFX:susurros] El aire pesa. La campana mayor de la iglesia, esa que solía convocar a los mineros, tiene una grieta profunda que la dejó muda. [SFX:campana] Don Isaías, el fotógrafo, observa su última placa de vidrio con una lupa, ignorando el dolor punzante en sus sienes. [SFX:respiracion] Hay una sombra en la foto, una figura encorvada detrás del Padre Monteverde que nadie vio en el momento del disparo. [SFX:pasos] El pueblo está en silencio, pero bajo el suelo de piedra de la iglesia, algo vibró con fuerza, un eco seco que venía de las profundidades de la cripta, como si la tierra estuviera reclamando su espacio. [SFX:golpe_seco] La gente se persigna al pasar por la plaza. Saben que el capellán no se fue por su cuenta. [SFX:puerta_cruje]"
+     "texto": "Qué bueno que siguen aquí. Bienvenidos a la segunda parte del archivo número treinta y ocho, el Caso Monteverde. Acabo de abrir de nuevo esta caja de nogal y el olor a azufre sigue siendo pesadísimo, casi se puede masticar. [SFX:madera_cruje] Pero lo que me tiene dándole vueltas a la cabeza es una nota al margen del diario del capellán. Mi tío Elías escribió a lápiz: \"Este también lo vi antes de que pasara\". Es inquietante, ¿no creen? ¿Cómo podía Elías saber lo que ocurrió en un pueblo peruano décadas antes de que la caja llegara a sus manos? Déjenme sus teorías en los comentarios, porque esto se está poniendo denso.\n\nRegresemos a octubre de mil novecientos veinticuatro. San Miguel de la Cuesta amaneció devorada por una niebla blanca que bajaba de los cerros, ocultando los eucaliptos que crujen como si hablaran entre ellos. [SFX:susurros] El aire pesa. La campana mayor de la iglesia, esa que solía convocar a los mineros, tiene una grieta profunda que la dejó muda. [SFX:campana] Don Isaías, el fotógrafo, observa su última placa de vidrio con una lupa, ignorando el dolor punzante en sus sienes. [SFX:respiracion] Hay una sombra en la foto, una figura encorvada detrás del Padre Monteverde que nadie vio en el momento del disparo. [SFX:pasos] El pueblo está en silencio, pero bajo el suelo de piedra de la iglesia, algo vibró con fuerza, un eco seco que venía de las profundidades de la cripta, como si la tierra estuviera reclamando su espacio. [SFX:golpe_seco] La gente se persigna al pasar por la plaza. Saben que el capellán no se fue por su cuenta. [SFX:puerta_cruje]",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot, dimly lit attic with wooden beams and a lone oil lamp casting soft light",
+       "prompt_en": "Medium shot of a dark attic filled with old wooden crates, a brass oil lamp on a table, dust motes in the air, hands of a man in a dark sweater reaching for a nailed wooden box, warm amber glow",
+       "trecho": "Qué bueno que siguen aquí. Bienvenidos a la segunda parte del archivo número treinta y ocho, el Caso Monteverde.",
+       "_alvo": "img/p2_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_8.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail of a red wax sealed envelope lying on top of an opened crate",
+       "prompt_en": "Close-up of a thick parchment envelope sealed with dark red wax, the wax imprint faint, placed on a rough wooden crate, soft light from a nearby lamp highlighting the texture",
+       "trecho": "Acabo de abrir de nuevo esta caja de nogal y el olor a azufre sigue siendo pesadísimo, casi se puede masticar.",
+       "_alvo": "img/p2_0_1.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Point‑of‑view shot of a handwritten marginal note in an old leather‑bound diary, the pen nib visible",
+       "prompt_en": "POV of a weathered leather diary opened to a page, a pencil marginal note visible, ink slightly smudged, candlelight flickering over the paper",
+       "trecho": "[SFX:madera_cruje] Pero lo que me tiene dándole vueltas a la cabeza es una nota al margen del diario del capellán.",
+       "_alvo": "img/p2_0_2.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_7.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot of hands turning a page, the faint outline of a signature “Elías” visible",
+       "prompt_en": "Medium shot of a man's hands flipping a diary page, a faint handwritten signature 'Elías' appears, warm lamp light creating deep shadows",
+       "trecho": "Mi tío Elías escribió a lápiz: \"Este también lo vi antes de que pasara\". Es inquietante, ¿no creen?",
+       "_alvo": "img/p2_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Low angle tracking shot",
+       "busca_en": "dusty attic ambience",
+       "trecho": "¿Cómo podía Elías saber lo que ocurrió en un pueblo peruano décadas antes de que la caja llegara a sus manos?",
+       "_conferido": true,
+       "prompt_en": "dusty attic ambience, dark eerie cinematic scene matching: ¿Cómo podía Elías saber lo que ocurrió en un pueblo peruano décadas antes de que la caja llegara a sus manos?",
+       "_alvo": "img/p2_0_4.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_11.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Wide shot, slow pan",
+       "busca_en": "foggy mountain sunrise",
+       "trecho": "Déjenme sus teorías en los comentarios, porque esto se está poniendo denso. Regresemos a octubre de mil novecientos veinticuatro.",
+       "_conferido": true,
+       "_video": {
+        "id": 88207,
+        "url": "https://cdn.pixabay.com/video/2021/09/11/88207-602915574_large.mp4"
+       },
+       "_alvo": "img/p2_0_5.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot through a small attic window, white mist swirling outside, faint outline of eucalypt trees",
+       "prompt_en": "Medium shot looking out a cracked attic window, dense white fog rolling over a hillside of eucalyptus trees, dim early morning light filtering through",
+       "trecho": "San Miguel de la Cuesta amaneció devorada por una niebla blanca que bajaba de los cerros, ocultando los eucaliptos que crujen como si hablaran entre ellos. [SFX:susurros] El aire pesa.",
+       "_alvo": "img/p2_0_6.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_8.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up of a broken bronze bell fragment resting on a wooden table",
+       "prompt_en": "Close-up of a cracked bronze bell piece with a jagged edge, lying on a rough wooden tabletop, soft lamplight highlighting the metal grain",
+       "trecho": "La campana mayor de la iglesia, esa que solía convocar a los mineros, tiene una grieta profunda que la dejó muda.",
+       "_alvo": "img/p2_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [
+        "o5"
+       ],
+       "encuadre": "Medium shot of a sepia photographic plate in a wooden frame, magnifying glass held above it",
+       "prompt_en": "Medium shot of a sepia‑toned photographic plate framed in wood, a brass magnifying glass hovering over it, faint reflections from the lamp",
+       "trecho": "[SFX:campana] Don Isaías, el fotógrafo, observa su última placa de vidrio con una lupa, ignorando el dolor punzante en sus sienes.",
+       "_alvo": "img/p2_0_8.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Close-up of a shadow cast on a wall by a hand holding a candle, the silhouette resembles a hunched figure",
+       "prompt_en": "Close-up of a candle flame casting a dark, elongated shadow on the attic wall, the shape reminiscent of a hunched figure, low light emphasizing the silhouette",
+       "trecho": "[SFX:respiracion] Hay una sombra en la foto, una figura encorvada detrás del Padre Monteverde que nadie vio en el momento del disparo.",
+       "_alvo": "img/p2_0_9.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_11.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "High angle static shot",
+       "busca_en": "creaking floorboard echo",
+       "trecho": "[SFX:pasos] El pueblo está en silencio, pero bajo el suelo de piedra de la iglesia, algo vibró con fuerza, un eco seco que venía de las profundidades de la cripta, como si la tierra estuviera reclamando su espacio.",
+       "_conferido": true,
+       "prompt_en": "creaking floorboard echo, dark eerie cinematic scene matching:  El pueblo está en silencio, pero bajo el suelo de piedra de la iglesia, algo vibró con fuerza, un eco seco que venía de las profundidades de la cripta, como si la tierra estuviera reclamando su espac",
+       "_alvo": "img/p2_0_10.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "Detail shot of an old pocket watch stopped at 3:33 AM, placed beside the envelope",
+       "prompt_en": "Detail shot of a tarnished pocket watch frozen at 3:33 AM, lying on a wooden crate next to a red wax sealed envelope, soft amber light emphasizing the watch hands",
+       "trecho": "[SFX:golpe_seco] La gente se persigna al pasar por la plaza. Saben que el capellán no se fue por su cuenta. [SFX:puerta_cruje]",
+       "_alvo": "img/p2_0_11.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_11.jpg"
+      }
+     ]
     },
     {
      "titulo": "Revisión de la Cripta",
@@ -2715,7 +2900,332 @@
        "sonido": "silencio intermitente"
       }
      ],
-     "texto": "Ese crujido no venía de la puerta principal, sino de la entrada lateral que baja directamente hacia la oscuridad, donde el aire se vuelve espeso y difícil de tragar. La humedad en la cripta de San Miguel de la Cuesta no es solo agua filtrada; es un peso físico que se asienta en los pulmones, cargado de un rancio olor a incienso viejo, cera fría y algo más... algo químico, punzante. [SFX:pasos] Mateo, el sacristán, camina delante con esa humildad fingida que solo poseen los que guardan secretos demasiado grandes para su cuerpo menudo. Sus llaves tintinean rítmicamente contra su muslo, un sonido metálico y seco que rebota en las paredes de cantera antes de ser tragado por las sombras. [SFX:llave_cerradura]\n\nCuando llegamos al corazón de la cripta, la imagen que describe el expediente es desconcertante. La puerta que debería resguardar los restos de los antiguos párrocos no fue forzada desde fuera; fue sellada desde el interior con bloques de piedra caliza, de esas que se extraen de las minas profundas, apiladas con una precisión quirúrgica. [SFX:golpe_seco] Mateo se detiene en seco y señala el bloqueo con un dedo largo, casi traslúcido. \"El Padre decía que la tierra siempre reclama lo que es suyo\", murmura, y su voz suena como el roce de dos papeles secos en una habitación vacía. [SFX:respiracion] Al acercarse a las piedras, se percibe ese aroma que mencionaba la caja: azufre. No es el azufre de los sermones sobre el infierno, es el olor de la minería, del polvo explosivo que los hombres de este pueblo llevan incrustado bajo las uñas. [SFX:madera_cruje]\n\nPero lo más inquietante no son las piedras, sino lo que cuelga del techo abovedado. Las cuerdas que suben directamente al campanario están rígidas, tensas hasta el punto de parecer cables de acero. [SFX:cadenas] Detrás de una columna tallada con ángeles de rostros desgastados, Mateo muestra un ingenio de madera y metal. Es un sistema de poleas y pesas de plomo, oculto hábilmente entre las sombras de las vigas superiores. [SFX:silla_arrastre] \"Es un mecanismo de ayuda\", dice Mateo sin levantar la vista del suelo. \"La campana mayor es demasiado pesada para un solo hombre\". Pero al observar de cerca, se nota que las poleas han sido aceitadas y modificadas recientemente. [SFX:pasos]\n\nA las tres y treinta y tres de la mañana, cuando el pueblo dormía bajo la niebla, este mecanismo se activó solo. [SFX:campana] No fue un llamado a la fe, fue un eco mecánico, una distracción programada para que todo el pueblo mirara hacia la torre mientras, aquí abajo, el destino del Padre Monteverde quedaba sellado tras una pared de piedra. El silencio en la cripta vuelve a ser absoluto, interrumpido solo por el goteo constante de una filtración que parece contar los segundos que le quedan a la luz. [SFX:agua_gotea] Mateo acaricia la cuerda tensa con una devoción que hiela la sangre, mientras su respiración se vuelve pesada en la penumbra. [SFX:respiracion]"
+     "texto": "Ese crujido no venía de la puerta principal, sino de la entrada lateral que baja directamente hacia la oscuridad, donde el aire se vuelve espeso y difícil de tragar. La humedad en la cripta de San Miguel de la Cuesta no es solo agua filtrada; es un peso físico que se asienta en los pulmones, cargado de un rancio olor a incienso viejo, cera fría y algo más... algo químico, punzante. [SFX:pasos] Mateo, el sacristán, camina delante con esa humildad fingida que solo poseen los que guardan secretos demasiado grandes para su cuerpo menudo. Sus llaves tintinean rítmicamente contra su muslo, un sonido metálico y seco que rebota en las paredes de cantera antes de ser tragado por las sombras. [SFX:llave_cerradura]\n\nCuando llegamos al corazón de la cripta, la imagen que describe el expediente es desconcertante. La puerta que debería resguardar los restos de los antiguos párrocos no fue forzada desde fuera; fue sellada desde el interior con bloques de piedra caliza, de esas que se extraen de las minas profundas, apiladas con una precisión quirúrgica. [SFX:golpe_seco] Mateo se detiene en seco y señala el bloqueo con un dedo largo, casi traslúcido. \"El Padre decía que la tierra siempre reclama lo que es suyo\", murmura, y su voz suena como el roce de dos papeles secos en una habitación vacía. [SFX:respiracion] Al acercarse a las piedras, se percibe ese aroma que mencionaba la caja: azufre. No es el azufre de los sermones sobre el infierno, es el olor de la minería, del polvo explosivo que los hombres de este pueblo llevan incrustado bajo las uñas. [SFX:madera_cruje]\n\nPero lo más inquietante no son las piedras, sino lo que cuelga del techo abovedado. Las cuerdas que suben directamente al campanario están rígidas, tensas hasta el punto de parecer cables de acero. [SFX:cadenas] Detrás de una columna tallada con ángeles de rostros desgastados, Mateo muestra un ingenio de madera y metal. Es un sistema de poleas y pesas de plomo, oculto hábilmente entre las sombras de las vigas superiores. [SFX:silla_arrastre] \"Es un mecanismo de ayuda\", dice Mateo sin levantar la vista del suelo. \"La campana mayor es demasiado pesada para un solo hombre\". Pero al observar de cerca, se nota que las poleas han sido aceitadas y modificadas recientemente. [SFX:pasos]\n\nA las tres y treinta y tres de la mañana, cuando el pueblo dormía bajo la niebla, este mecanismo se activó solo. [SFX:campana] No fue un llamado a la fe, fue un eco mecánico, una distracción programada para que todo el pueblo mirara hacia la torre mientras, aquí abajo, el destino del Padre Monteverde quedaba sellado tras una pared de piedra. El silencio en la cripta vuelve a ser absoluto, interrumpido solo por el goteo constante de una filtración que parece contar los segundos que le quedan a la luz. [SFX:agua_gotea] Mateo acaricia la cuerda tensa con una devoción que hiela la sangre, mientras su respiración se vuelve pesada en la penumbra. [SFX:respiracion]",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "dark stone door handle creaking close up, dark eerie cinematic scene matching: Ese crujido no venía de la puerta principal, sino de la entrada lateral que baja directamente hacia la oscuridad, donde el aire se vuelve espeso y difícil de tragar.",
+       "busca_en": "dark stone door handle creaking close up",
+       "trecho": "Ese crujido no venía de la puerta principal, sino de la entrada lateral que baja directamente hacia la oscuridad, donde el aire se vuelve espeso y difícil de tragar.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, dimly lit 1920s crypt interior, oppressive humidity visible as mist, smell of old incense suggested by smoke hanging in air, stone walls, cinematic lighting",
+       "busca_en": "",
+       "trecho": "La humedad en la cripta de San Miguel de la Cuesta no es solo agua filtrada; es un peso físico que se asienta en los pulmones, cargado de un rancio olor a incienso viejo, cera fría y algo más...",
+       "_alvo": "img/p2_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_16.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Mateo the sacristan walking forward with fake humility, small body, 1920s clerical vestments, crypt background, moody lighting",
+       "busca_en": "",
+       "trecho": "algo químico, punzante. [SFX:pasos] Mateo, el sacristán, camina delante con esa humildad fingida que solo poseen los que guardan secretos demasiado grandes para su cuerpo menudo.",
+       "_alvo": "img/p2_1_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_5.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "old metal keys jingling against rough fabric, dark eerie cinematic scene matching: Sus llaves tintinean rítmicamente contra su muslo, un sonido metálico y seco que rebota en las paredes de cantera antes de ser tragado por las sombras.",
+       "busca_en": "old metal keys jingling against rough fabric",
+       "trecho": "Sus llaves tintinean rítmicamente contra su muslo, un sonido metálico y seco que rebota en las paredes de cantera antes de ser tragado por las sombras.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_13.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, center of the crypt, Mateo standing in the middle, looking around, 1924 atmosphere, stone arches, mysterious fog",
+       "busca_en": "",
+       "trecho": "[SFX:llave_cerradura]\n\nCuando llegamos al corazón de la cripta, la imagen que describe el expediente es desconcertante.",
+       "_alvo": "img/p2_1_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_7_3.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, heavy stone door sealed from inside with precise limestone blocks, no forced entry marks, 1920s crypt architecture, cold light",
+       "busca_en": "",
+       "trecho": "La puerta que debería resguardar los restos de los antiguos párrocos no fue forzada desde fuera; fue sellada desde el interior con bloques de piedra caliza, de esas que se extraen de las minas profundas, apiladas con una precisión quirúrgica.",
+       "_alvo": "img/p2_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Mateo stopping abruptly, pointing with a long translucent finger at the stone blockage, serious expression, 1920s clothing",
+       "busca_en": "",
+       "trecho": "[SFX:golpe_seco] Mateo se detiene en seco y señala el bloqueo con un dedo largo, casi traslúcido.",
+       "_alvo": "img/p2_1_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_13.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up, Mateo's face murmuring, dry lips, shadowed eyes, crypt background blurred, somber lighting, 1920s era",
+       "busca_en": "",
+       "trecho": "\"El Padre decía que la tierra siempre reclama lo que es suyo\", murmura, y su voz suena como el roce de dos papeles secos en una habitación vacía.",
+       "_alvo": "img/p2_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "yellowish smoke rising from dark stone surface, dark eerie cinematic scene matching:  Al acercarse a las piedras, se percibe ese aroma que mencionaba la caja: azufre.",
+       "busca_en": "yellowish smoke rising from dark stone surface",
+       "trecho": "[SFX:respiracion] Al acercarse a las piedras, se percibe ese aroma que mencionaba la caja: azufre.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up, rough limestone blocks with faint yellowish sulfur residue, texture of mining dust, dark and gritty, 1920s aesthetic",
+       "busca_en": "",
+       "trecho": "No es el azufre de los sermones sobre el infierno, es el olor de la minería, del polvo explosivo que los hombres de este pueblo llevan incrustado bajo las uñas.",
+       "_alvo": "img/p2_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "picado",
+       "prompt_en": "Low angle shot looking up at the vaulted ceiling of the crypt, mysterious shadows, 1920s stone architecture, ominous atmosphere",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje]\n\nPero lo más inquietante no son las piedras, sino lo que cuelga del techo abovedado.",
+       "_alvo": "img/p2_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_13.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up, thick ropes rising to the bell tower, taut like steel cables, hanging in the dark crypt, dramatic lighting",
+       "busca_en": "",
+       "trecho": "Las cuerdas que suben directamente al campanario están rígidas, tensas hasta el punto de parecer cables de acero.",
+       "_alvo": "img/p2_1_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Mateo revealing a hidden mechanism behind a carved angel column, wood and metal wheels, 1920s crypt setting",
+       "busca_en": "",
+       "trecho": "[SFX:cadenas] Detrás de una columna tallada con ángeles de rostros desgastados, Mateo muestra un ingenio de madera y metal.",
+       "_alvo": "img/p2_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up, complex system of pulleys and lead weights hidden in upper beams, intricate machinery, dust and shadows, 1920s technology",
+       "busca_en": "",
+       "trecho": "Es un sistema de poleas y pesas de plomo, oculto hábilmente entre las sombras de las vigas superiores.",
+       "_alvo": "img/p2_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up, Mateo looking down at the floor while speaking, eyes cast down, 1920s clerical collar visible, crypt background",
+       "busca_en": "",
+       "trecho": "[SFX:silla_arrastre] \"Es un mecanismo de ayuda\", dice Mateo sin levantar la vista del suelo. \"La campana mayor es demasiado pesada para un solo hombre\".",
+       "_alvo": "img/p2_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_13.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close up, pulley wheel with fresh grease marks and modifications, oily texture, dark background, 1920s industrial detail",
+       "busca_en": "",
+       "trecho": "Pero al observar de cerca, se nota que las poleas han sido aceitadas y modificadas recientemente.",
+       "_alvo": "img/p2_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_16.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objects": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "old mechanical gear turning slowly in darkness",
+       "trecho": "[SFX:pasos]\n\nA las tres y treinta y tres de la mañana, cuando el pueblo dormía bajo la niebla, este mecanismo se activó solo.",
+       "_conferido": true,
+       "_video": {
+        "id": 212000,
+        "url": "https://cdn.pixabay.com/video/2024/05/14/212000_large.mp4"
+       },
+       "_alvo": "img/p2_1_16.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "contrapicado",
+       "prompt_en": "High angle looking up at the bell tower mechanism from the crypt, ropes vibrating, night sky visible through cracks, 1920s mystery",
+       "busca_en": "",
+       "trecho": "[SFX:campana] No fue un llamado a la fe, fue un eco mecánico, una distracción programada para que todo el pueblo mirara hacia la torre mientras, aquí abajo, el destino del Padre Monteverde quedaba sellado tras una pared de piedra.",
+       "_alvo": "img/p2_1_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "water drop falling into dark stone puddle",
+       "trecho": "El silencio en la cripta vuelve a ser absoluto, interrumpido solo por el goteo constante de una filtración que parece contar los segundos que le quedan a la luz.",
+       "_conferido": true,
+       "_video": {
+        "id": 217710,
+        "url": "https://cdn.pixabay.com/video/2024/06/22/217710_large.mp4"
+       },
+       "_alvo": "img/p2_1_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up, Mateo's hand caressing the taut rope, heavy breathing visible in cold air, dark crypt, 1920s atmosphere, chilling mood",
+       "busca_en": "",
+       "trecho": "[SFX:agua_gotea] Mateo acaricia la cuerda tensa con una devoción que hiela la sangre, mientras su respiración se vuelve pesada en la penumbra. [SFX:respiracion]",
+       "_alvo": "img/p2_1_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_16.jpg"
+      }
+     ]
     },
     {
      "titulo": "La Carta de Deuda",
@@ -2743,7 +3253,360 @@
        "sonido": "crujido de madera"
       }
      ],
-     "texto": "A veces, el papel tiene memoria. Y no hablo solo de lo que se escribe en él, sino de lo que absorbe del ambiente, de los secretos que se le pegan como si fuera piel. Rafael Peralta no es un hombre que crea en fantasmas, pero esa tarde, el aire en su oficina se volvió casi irrespirable. El banquero, con su traje de tres piezas impecable y el sudor frío perlado en la frente, se inclina sobre su escritorio de roble. El tic-tac del gran reloj de pared parece más fuerte que de costumbre, golpeando el silencio de la habitación como un martillo contra un yunque. [SFX:reloj]. Sobre el tapete de cuero verde, descansan las cartas de deuda de los Monteverde, esos papeles que deberían ser su triunfo final sobre la viuda. Peralta las toca con la punta de los dedos, con esa codicia que siempre lo ha definido, pero de pronto se detiene en seco. Un aroma extraño, una mezcla nauseabunda de moho y algo mineral, brota del papel de forma violenta. [SFX:respiracion]. \"Qué demonios es esto...\", susurra para sí mismo, acercando una de las hojas a la lámpara de aceite. La tinta de la firma del Padre Alejandro parece fresca, casi líquida, como si el papel estuviese sudando o llorando. [SFX:madera_cruje]. No es el olor de su oficina; es el olor de la tierra removida, de la piedra fría y olvidada de la cripta que descansa bajo la nave central de la iglesia. Peralta frunce el ceño, sintiendo por primera vez que el poder que creía tener sobre la familia Monteverde se está transformando en una soga alrededor de su propio cuello.\n\nMientras tanto, el expediente nos revela lo que ocurrió en la penumbra de la cripta apenas unas horas antes. Mateo, el sacristán que todos ignoran por su aparente mansedumbre, se mueve entre las sombras con una precisión que hiela la sangre. Sus manos largas y diestras manipulan los documentos con una frialdad absoluta. [SFX:pasos]. No hay rastro de la humildad que muestra ante los feligreses cada mañana. Mateo frota con saña los bordes de las cartas contra las paredes sudorosas del sótano sagrado, asegurándose de que el papel absorba cada gota de humedad y ese hedor a encierro eterno. [SFX:agua_gotea]. En sus dedos queda un rastro fino de polvo amarillento, azufre puro de las viejas minas, que impregna las fibras del papel como una marca de condena invisible. [SFX:madera_cruje]. Con un movimiento mecánico, coloca las cartas en un sobre que luego ocultará para que sea encontrado en el despacho del banquero. [SFX:golpe_seco]. \"Todo en su sitio\", susurra Mateo, y su voz suena como el roce de dos lápidas. [SFX:susurros]. Sabe que el pueblo no buscará a un humilde servidor cuando tenga a un banquero ambicioso con pruebas incriminatorias en la mano. Mateo gira la pesada llave, y el sonido del metal encajando parece la sentencia de muerte de Peralta. [SFX:llave_cerradura]. El sacristán sube las escaleras, desapareciendo en la niebla que ya empieza a devorar los muros de San Miguel. [SFX:puerta_cruje]."
+     "texto": "A veces, el papel tiene memoria. Y no hablo solo de lo que se escribe en él, sino de lo que absorbe del ambiente, de los secretos que se le pegan como si fuera piel. Rafael Peralta no es un hombre que crea en fantasmas, pero esa tarde, el aire en su oficina se volvió casi irrespirable. El banquero, con su traje de tres piezas impecable y el sudor frío perlado en la frente, se inclina sobre su escritorio de roble. El tic-tac del gran reloj de pared parece más fuerte que de costumbre, golpeando el silencio de la habitación como un martillo contra un yunque. [SFX:reloj]. Sobre el tapete de cuero verde, descansan las cartas de deuda de los Monteverde, esos papeles que deberían ser su triunfo final sobre la viuda. Peralta las toca con la punta de los dedos, con esa codicia que siempre lo ha definido, pero de pronto se detiene en seco. Un aroma extraño, una mezcla nauseabunda de moho y algo mineral, brota del papel de forma violenta. [SFX:respiracion]. \"Qué demonios es esto...\", susurra para sí mismo, acercando una de las hojas a la lámpara de aceite. La tinta de la firma del Padre Alejandro parece fresca, casi líquida, como si el papel estuviese sudando o llorando. [SFX:madera_cruje]. No es el olor de su oficina; es el olor de la tierra removida, de la piedra fría y olvidada de la cripta que descansa bajo la nave central de la iglesia. Peralta frunce el ceño, sintiendo por primera vez que el poder que creía tener sobre la familia Monteverde se está transformando en una soga alrededor de su propio cuello.\n\nMientras tanto, el expediente nos revela lo que ocurrió en la penumbra de la cripta apenas unas horas antes. Mateo, el sacristán que todos ignoran por su aparente mansedumbre, se mueve entre las sombras con una precisión que hiela la sangre. Sus manos largas y diestras manipulan los documentos con una frialdad absoluta. [SFX:pasos]. No hay rastro de la humildad que muestra ante los feligreses cada mañana. Mateo frota con saña los bordes de las cartas contra las paredes sudorosas del sótano sagrado, asegurándose de que el papel absorba cada gota de humedad y ese hedor a encierro eterno. [SFX:agua_gotea]. En sus dedos queda un rastro fino de polvo amarillento, azufre puro de las viejas minas, que impregna las fibras del papel como una marca de condena invisible. [SFX:madera_cruje]. Con un movimiento mecánico, coloca las cartas en un sobre que luego ocultará para que sea encontrado en el despacho del banquero. [SFX:golpe_seco]. \"Todo en su sitio\", susurra Mateo, y su voz suena como el roce de dos lápidas. [SFX:susurros]. Sabe que el pueblo no buscará a un humilde servidor cuando tenga a un banquero ambicioso con pruebas incriminatorias en la mano. Mateo gira la pesada llave, y el sonido del metal encajando parece la sentencia de muerte de Peralta. [SFX:llave_cerradura]. El sacristán sube las escaleras, desapareciendo en la niebla que ya empieza a devorar los muros de San Miguel. [SFX:puerta_cruje].",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "Dusty wooden table with an old parchment lying open, candlelight flickering, shadows of distant eucalypt leaves on the wall",
+       "trecho": "A veces, el papel tiene memoria.",
+       "_alvo": "img/p2_2_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old stone wall shadows",
+       "trecho": "Y no hablo solo de lo que se escribe en él, sino de lo que absorbe del ambiente, de los secretos que se le pegan como si fuera piel.",
+       "_conferido": true,
+       "prompt_en": "old paper rustling, dark eerie cinematic scene matching: Y no hablo solo de lo que se escribe en él, sino de lo que absorbe del ambiente, de los secretos que se le pegan como si fuera piel.",
+       "_alvo": "img/p2_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, dim lantern light",
+       "prompt_en": "Rafael Peralta standing behind a mahogany desk in a cramped photography studio, his back to the camera, a faint haze of smoke curling around his shoulders",
+       "trecho": "Rafael Peralta no es un hombre que crea en fantasmas, pero esa tarde, el aire en su oficina se volvió casi irrespirable.",
+       "_alvo": "img/p2_2_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Close-up medium shot",
+       "prompt_en": "Rafael Peralta leaning over the desk, fingertips grazing a stack of ledgers, his crisp three‑piece suit illuminated by a single oil lamp",
+       "trecho": "El banquero, con su traje de tres piezas impecable y el sudor frío perlado en la frente, se inclina sobre su escritorio de roble.",
+       "_alvo": "img/p2_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_11.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Grand brass wall clock, pendulum swinging, its tick‑tack echoing louder than usual in the dim studio",
+       "trecho": "El tic-tac del gran reloj de pared parece más fuerte que de costumbre, golpeando el silencio de la habitación como un martillo contra un yunque. [SFX:reloj].",
+       "_alvo": "img/p2_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_2.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Green leather rug covering the floor, scattered with faded debt letters bearing the Monteverde name, illuminated by a weak lantern",
+       "trecho": "Sobre el tapete de cuero verde, descansan las cartas de deuda de los Monteverde, esos papeles que deberían ser su triunfo final sobre la viuda.",
+       "_alvo": "img/p2_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_11.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Close-up medium shot",
+       "prompt_en": "Rafael Peralta's hand hovering over the letters, fingers poised, a look of greedy anticipation on his profile",
+       "trecho": "Peralta las toca con la punta de los dedos, con esa codicia que siempre lo ha definido, pero de pronto se detiene en seco.",
+       "_alvo": "img/p2_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_2.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old stone wall shadows",
+       "trecho": "Un aroma extraño, una mezcla nauseabunda de moho y algo mineral, brota del papel de forma violenta. [SFX:respiracion].",
+       "_conferido": true,
+       "prompt_en": "steam rising paper, dark eerie cinematic scene matching: Un aroma extraño, una mezcla nauseabunda de moho y algo mineral, brota del papel de forma violenta. .",
+       "_alvo": "img/p2_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Close-up over‑the‑shoulder shot",
+       "prompt_en": "Rafael Peralta holding a yellowed sheet under the glow of an oil lamp, his breath forming a faint mist",
+       "trecho": "\"Qué demonios es esto...\", susurra para sí mismo, acercando una de las hojas a la lámpara de aceite.",
+       "_alvo": "img/p2_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_11.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Extreme close-up",
+       "prompt_en": "Red wax seal on an envelope, the wax slightly softened, droplets of condensation on its surface",
+       "trecho": "La tinta de la firma del Padre Alejandro parece fresca, casi líquida, como si el papel estuviese sudando o llorando. [SFX:madera_cruje].",
+       "_alvo": "img/p2_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide establishing shot, low light",
+       "prompt_en": "Stone crypt beneath the church, vaulted ceilings dripping with moisture, a faint mineral smell drifting upward",
+       "trecho": "No es el olor de su oficina; es el olor de la tierra removida, de la piedra fría y olvidada de la cripta que descansa bajo la nave central de la iglesia.",
+       "_alvo": "img/p2_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_12.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Medium shot, side profile",
+       "prompt_en": "Rafael Peralta clutching his temple, eyes wide, the weight of unseen pressure evident in his posture",
+       "trecho": "Peralta frunce el ceño, sintiendo por primera vez que el poder que creía tener sobre la familia Monteverde se está transformando en una soga alrededor de su propio cuello.",
+       "_alvo": "img/p2_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "rain window night",
+       "trecho": "Mientras tanto, el expediente nos revela lo que ocurrió en la penumbra de la cripta apenas unas horas antes.",
+       "_conferido": true,
+       "prompt_en": "old manuscript pages turning, dark eerie cinematic scene matching: Mientras tanto, el expediente nos revela lo que ocurrió en la penumbra de la cripta apenas unas horas antes.",
+       "_alvo": "img/p2_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, candlelight",
+       "prompt_en": "Mateo the sacristan moving silently through the crypt, his long coat trailing, a faint silhouette against the stone walls",
+       "trecho": "Mateo, el sacristán que todos ignoran por su aparente mansedumbre, se mueve entre las sombras con una precisión que hiela la sangre.",
+       "_alvo": "img/p2_2_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up hands",
+       "prompt_en": "Mateo's rough, calloused hands handling brittle parchment with deliberate coldness",
+       "trecho": "Sus manos largas y diestras manipulan los documentos con una frialdad absoluta. [SFX:pasos]. No hay rastro de la humildad que muestra ante los feligreses cada mañana.",
+       "_alvo": "img/p2_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, side view",
+       "prompt_en": "Mateo pressing the letters against the damp stone walls, his face unseen, only a shadowed profile illuminated by a single lantern",
+       "trecho": "Mateo frota con saña los bordes de las cartas contra las paredes sudorosas del sótano sagrado, asegurándose de que el papel absorba cada gota de humedad y ese hedor a encierro eterno.",
+       "_alvo": "img/p2_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_5.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Fine yellow‑brown dust coating Mateo's fingertips, faint sulphur scent emanating from the powdery residue",
+       "trecho": "[SFX:agua_gotea]. En sus dedos queda un rastro fino de polvo amarillento, azufre puro de las viejas minas, que impregna las fibras del papel como una marca de condena invisible. [SFX:madera_cruje].",
+       "_alvo": "img/p2_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up medium shot",
+       "prompt_en": "Mateo sliding the sealed red‑wax envelope into a hidden niche behind a stone slab",
+       "trecho": "Con un movimiento mecánico, coloca las cartas en un sobre que luego ocultará para que sea encontrado en el despacho del banquero. [SFX:golpe_seco].",
+       "_alvo": "img/p2_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "soft whisper echo",
+       "trecho": "\"Todo en su sitio\", susurra Mateo, y su voz suena como el roce de dos lápidas. [SFX:susurros].",
+       "_conferido": true,
+       "_video": {
+        "id": 249590,
+        "url": "https://cdn.pixabay.com/video/2024/12/29/249590_large.mp4"
+       },
+       "_alvo": "img/p2_2_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, low light",
+       "prompt_en": "Mateo looking over his shoulder, a faint smile playing on his lips as he imagines the town's indifference",
+       "trecho": "Sabe que el pueblo no buscará a un humilde servidor cuando tenga a un banquero ambicioso con pruebas incriminatorias en la mano.",
+       "_alvo": "img/p2_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_16.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Heavy iron key turning in the lock of a rusted bronze door, the broken bell hanging nearby, its metal clinking softly",
+       "trecho": "Mateo gira la pesada llave, y el sonido del metal encajando parece la sentencia de muerte de Peralta. [SFX:llave_cerradura].",
+       "_alvo": "img/p2_2_20.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_20.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "busca_en": "moon clouds night",
+       "trecho": "El sacristán sube las escaleras, desapareciendo en la niebla que ya empieza a devorar los muros de San Miguel. [SFX:puerta_cruje].",
+       "_conferido": true,
+       "prompt_en": "misty mountain stairwell, dark eerie cinematic scene matching: El sacristán sube las escaleras, desapareciendo en la niebla que ya empieza a devorar los muros de San Miguel. .",
+       "_alvo": "img/p2_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "El Foto y la Sombra",
@@ -2771,7 +3634,414 @@
        "sonido": "susurro de la niebla"
       }
      ],
-     "texto": "La cámara de Isaías vibra bajo sus manos mientras la luz se filtra a través del humo de la lámpara de aceite. “Mira, señora, esa sombra no es del banquero. No es mía. Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo… no marca la hora de su muerte. Marca la hora en que el Sacristán cerró la puerta.” Sus palabras se hunden en el aire, y un sonido metálico interrumpe el silencio: [SFX:camara_disparo] y el leve crujido de la cámara al abrirse. La foto se proyecta en la pared de la vieja habitación, mostrando a un hombre de sombra, con una mano que alzo, sosteniendo… un sobre de papel. La luz se desvía y la silueta se alarga, revelando la forma rectangular del objeto. “Es un sobre. No un gesto de fe.” murmura Isaías, casi como si temiera que la sombra la juzgara.\n\nJulián se inclina hacia adelante, sus ojos siguiendo el contorno de la sombra. El murmullo de la niebla parece envolver la habitación, como un susurro que no se atreve a ser escuchado: [SFX:susurros]. “¿Y si la sombra es la mano del Sacristán, Mateo?” pregunta. Isaías asiente, como si ya supiera la respuesta que le cuesta decir. “Ese es el sobre que guardó. Los títulos de la mina. Los que el Padre escondió en la cripta.” La cámara hace un pequeño ruido de cristal al tocar la mesa: [SFX:vidrio_roto] y el eco de la palabra “títulos” se repite en la habitación, como un eco de la propia cripta.\n\nEl aire se torna más denso, casi como si los muros del estudio se cerraran sobre ellos. Una puerta de madera golpea el suelo con un sonido seco: [SFX:puerta_golpe]. “La puerta de la cripta está bloqueada. Mateo la cerró con piedra. Y la campana suena, pero no es el Padre quien la hizo. Es el Sacristán con su propio mecanismo.” La voz de Julián se vuelve más baja, casi un susurro, y el sonido de una llave girando en una cerradura se hace presente: [SFX:llave_cerradura]. El metal chispea como si fuera la sentencia de alguien que no puede escapar.\n\nMientras el sonido de la llave se desvanece, una sensación de peso en el aire, como si una sombra se hubiera alargado más allá de la foto. “Mateo, el hombre más silencioso, el más devoto, tiene la llave de la verdad en sus manos.” Isaías susurra, “no es la fe lo que lo mueve, es la posesión.” El silencio se rompe con un leve golpe seco, como una campana que retumba en la distancia: [SFX:golpe_seco]. “Ese golpe es la última nota de la campana. No es un eco, es la confesión.” La voz de Julián se vuelve más firme. “Y la sombra… la sombra es la mano que sostiene el sobre. La sombra es la mano que cerró la puerta. La sombra es Mateo.”\n\nEl sonido de pasos se escucha a lo lejos, como si alguien caminara por los pasillos de la iglesia: [SFX:pasos]. La niebla se hace más espesa, y el aire parece vibrar con la respiración del pueblo. “No se trata de la cámara ni del fotógrafo, ni de las deudas que se pagan con sangre. Se trata de un hombre que guardó la llave de la mina, y de una sombra que no se puede ver, pero se siente.” Una última chispa de metal, un golpe de cerradura, y la puerta se cierra con un suspiro que parece la última palabra de un secreto: [SFX:puerta_cruje]. La sombra se desvanece en la niebla, y la historia queda en el aire, como un eco que nadie puede atrapar."
+     "texto": "La cámara de Isaías vibra bajo sus manos mientras la luz se filtra a través del humo de la lámpara de aceite. “Mira, señora, esa sombra no es del banquero. No es mía. Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo… no marca la hora de su muerte. Marca la hora en que el Sacristán cerró la puerta.” Sus palabras se hunden en el aire, y un sonido metálico interrumpe el silencio: [SFX:camara_disparo] y el leve crujido de la cámara al abrirse. La foto se proyecta en la pared de la vieja habitación, mostrando a un hombre de sombra, con una mano que alzo, sosteniendo… un sobre de papel. La luz se desvía y la silueta se alarga, revelando la forma rectangular del objeto. “Es un sobre. No un gesto de fe.” murmura Isaías, casi como si temiera que la sombra la juzgara.\n\nJulián se inclina hacia adelante, sus ojos siguiendo el contorno de la sombra. El murmullo de la niebla parece envolver la habitación, como un susurro que no se atreve a ser escuchado: [SFX:susurros]. “¿Y si la sombra es la mano del Sacristán, Mateo?” pregunta. Isaías asiente, como si ya supiera la respuesta que le cuesta decir. “Ese es el sobre que guardó. Los títulos de la mina. Los que el Padre escondió en la cripta.” La cámara hace un pequeño ruido de cristal al tocar la mesa: [SFX:vidrio_roto] y el eco de la palabra “títulos” se repite en la habitación, como un eco de la propia cripta.\n\nEl aire se torna más denso, casi como si los muros del estudio se cerraran sobre ellos. Una puerta de madera golpea el suelo con un sonido seco: [SFX:puerta_golpe]. “La puerta de la cripta está bloqueada. Mateo la cerró con piedra. Y la campana suena, pero no es el Padre quien la hizo. Es el Sacristán con su propio mecanismo.” La voz de Julián se vuelve más baja, casi un susurro, y el sonido de una llave girando en una cerradura se hace presente: [SFX:llave_cerradura]. El metal chispea como si fuera la sentencia de alguien que no puede escapar.\n\nMientras el sonido de la llave se desvanece, una sensación de peso en el aire, como si una sombra se hubiera alargado más allá de la foto. “Mateo, el hombre más silencioso, el más devoto, tiene la llave de la verdad en sus manos.” Isaías susurra, “no es la fe lo que lo mueve, es la posesión.” El silencio se rompe con un leve golpe seco, como una campana que retumba en la distancia: [SFX:golpe_seco]. “Ese golpe es la última nota de la campana. No es un eco, es la confesión.” La voz de Julián se vuelve más firme. “Y la sombra… la sombra es la mano que sostiene el sobre. La sombra es la mano que cerró la puerta. La sombra es Mateo.”\n\nEl sonido de pasos se escucha a lo lejos, como si alguien caminara por los pasillos de la iglesia: [SFX:pasos]. La niebla se hace más espesa, y el aire parece vibrar con la respiración del pueblo. “No se trata de la cámara ni del fotógrafo, ni de las deudas que se pagan con sangre. Se trata de un hombre que guardó la llave de la mina, y de una sombra que no se puede ver, pero se siente.” Una última chispa de metal, un golpe de cerradura, y la puerta se cierra con un suspiro que parece la última palabra de un secreto: [SFX:puerta_cruje]. La sombra se desvanece en la niebla, y la historia queda en el aire, como un eco que nadie puede atrapar.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Primer plano de manos",
+       "prompt_en": "Close-up of hands holding an antique brass camera, light filtering through smoke from an oil lamp, 1924 Peru, dim workshop atmosphere, realistic photography",
+       "busca_en": "",
+       "trecho": "La cámara de Isaías vibra bajo sus manos mientras la luz se filtra a través del humo de la lámpara de aceite. “Mira, señora, esa sombra no es del banquero.",
+       "_alvo": "img/p2_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano medio",
+       "prompt_en": "Medium shot of an elderly man pointing at a shadow on a wall, intense expression, dark room lit by single lamp, 1924 Peru, cinematic lighting",
+       "busca_en": "",
+       "trecho": "No es mía. Fíjese en la mano. Sostiene algo. Y el reloj del Padre, que está en el pozo… no marca la hora de su muerte.",
+       "_alvo": "img/p2_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_15.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Primer plano de objeto",
+       "prompt_en": "Close-up of a vintage camera aperture opening, metallic sound implied, dark background, dust particles in light beam, 1924 style",
+       "busca_en": "",
+       "trecho": "Marca la hora en que el Sacristán cerró la puerta.” Sus palabras se hunden en el aire, y un sonido metálico interrumpe el silencio: [SFX:camara_disparo] y el leve crujido de la cámara al abrirse.",
+       "_alvo": "img/p2_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano detalle",
+       "prompt_en": "Detail shot of a projected shadow on a rough adobe wall, silhouette of a man holding a rectangular object, sepia tone, 1924 atmosphere",
+       "busca_en": "",
+       "trecho": "La foto se proyecta en la pared de la vieja habitación, mostrando a un hombre de sombra, con una mano que alzo, sosteniendo… un sobre de papel.",
+       "_alvo": "img/p2_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_2.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Primer plano",
+       "prompt_en": "Close-up of the rectangular shadow object on the wall, light shifting to reveal the shape clearly, dark and mysterious, 1924",
+       "busca_en": "",
+       "trecho": "La luz se desvía y la silueta se alarga, revelando la forma rectangular del objeto. “Es un sobre.",
+       "_alvo": "img/p2_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano medio",
+       "prompt_en": "Medium shot of an old photographer leaning forward, eyes tracking a shadow, serious face, dim lighting, 1924 Peru studio",
+       "busca_en": "",
+       "trecho": "No un gesto de fe.” murmura Isaías, casi como si temiera que la sombra la juzgara. Julián se inclina hacia adelante, sus ojos siguiendo el contorno de la sombra.",
+       "_alvo": "img/p2_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_21.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano general",
+       "prompt_en": "",
+       "busca_en": "fog drifting through window dark room",
+       "trecho": "El murmullo de la niebla parece envolver la habitación, como un susurro que no se atreve a ser escuchado: [SFX:susurros].",
+       "_conferido": true,
+       "_video": {
+        "id": 103810,
+        "url": "https://cdn.pixabay.com/video/2022/01/08/103810-664525222_large.mp4"
+       },
+       "_alvo": "img/p2_3_6.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano medio",
+       "prompt_en": "Medium shot of the photographer nodding slowly, fearful expression, looking at the shadow, low angle, 1924",
+       "busca_en": "",
+       "trecho": "“¿Y si la sombra es la mano del Sacristán, Mateo?” pregunta. Isaías asiente, como si ya supiera la respuesta que le cuesta decir. “Ese es el sobre que guardó.",
+       "_alvo": "img/p2_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_15.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano detalle",
+       "prompt_en": "Close-up of a dark stone crypt entrance, heavy atmosphere, dust in air, 1924 Peru, mysterious and cold",
+       "busca_en": "",
+       "trecho": "Los títulos de la mina.",
+       "_alvo": "img/p2_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Primer plano de objeto",
+       "prompt_en": "Close-up of a glass plate touching a wooden table, slight vibration, dark room, 1924, focus on the impact point",
+       "busca_en": "",
+       "trecho": "Los que el Padre escondió en la cripta.” La cámara hace un pequeño ruido de cristal al tocar la mesa: [SFX:vidrio_roto] y el eco de la palabra “títulos” se repite en la habitación, como un eco de la propia cripta.",
+       "_alvo": "img/p2_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_2.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano detalle",
+       "prompt_en": "Close-up of a heavy wooden door slamming shut against stone, dust rising, dark and claustrophobic, 1924",
+       "busca_en": "",
+       "trecho": "El aire se torna más denso, casi como si los muros del estudio se cerraran sobre ellos. Una puerta de madera golpea el suelo con un sonido seco: [SFX:puerta_golpe].",
+       "_alvo": "img/p2_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_20.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Plano medio",
+       "prompt_en": "Medium shot of a broken bronze bell in a dark corner, hanging loosely, shadows surrounding it, 1924 church crypt",
+       "busca_en": "",
+       "trecho": "“La puerta de la cripta está bloqueada. Mateo la cerró con piedra. Y la campana suena, pero no es el Padre quien la hizo.",
+       "_alvo": "img/p2_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Primer plano de manos",
+       "prompt_en": "Close-up of a hand turning an old iron key in a rusted lock, tension in the fingers, dim light, 1924",
+       "busca_en": "",
+       "trecho": "Es el Sacristán con su propio mecanismo.” La voz de Julián se vuelve más baja, casi un susurro, y el sonido de una llave girando en una cerradura se hace presente: [SFX:llave_cerradura].",
+       "_alvo": "img/p2_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_20.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Primer plano",
+       "prompt_en": "Extreme close-up of metal key turning, sparks flying slightly, dark and gritty, 1924, high contrast",
+       "busca_en": "",
+       "trecho": "El metal chispea como si fuera la sentencia de alguien que no puede escapar.",
+       "_alvo": "img/p2_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano general",
+       "prompt_en": "long shadow creeping across stone floor, dark eerie cinematic scene matching: Mientras el sonido de la llave se desvanece, una sensación de peso en el aire, como si una sombra se hubiera alargado más allá de la foto.",
+       "busca_en": "long shadow creeping across stone floor",
+       "trecho": "Mientras el sonido de la llave se desvanece, una sensación de peso en el aire, como si una sombra se hubiera alargado más allá de la foto.",
+       "_conferido": true,
+       "_alvo": "img/p2_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_7_3.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano medio",
+       "prompt_en": "Medium shot of the photographer whispering, intense look, half-hidden in shadow, 1924 studio, somber mood",
+       "busca_en": "",
+       "trecho": "“Mateo, el hombre más silencioso, el más devoto, tiene la llave de la verdad en sus manos.” Isaías susurra, “no es la fe lo que lo mueve,",
+       "_alvo": "img/p2_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Plano general",
+       "prompt_en": "Wide shot of a dark church interior, a bell in the distance, faint light from high windows, dust motes, 1924",
+       "busca_en": "",
+       "trecho": "es la posesión.” El silencio se rompe con un leve golpe seco, como una campana que retumba en la distancia: [SFX:golpe_seco]. “Ese golpe es la última nota de la campana.",
+       "_alvo": "img/p2_3_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Primer plano",
+       "prompt_en": "Close-up of the projected shadow hand holding the envelope shape, sharp focus, dark background, 1924",
+       "busca_en": "",
+       "trecho": "No es un eco, es la confesión.” La voz de Julián se vuelve más firme. “Y la sombra… la sombra es la mano que sostiene el sobre.",
+       "_alvo": "img/p2_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_0.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano detalle",
+       "prompt_en": "Close-up of a stone door being sealed with loose rocks, hands visible in shadow, 1924, ominous",
+       "busca_en": "",
+       "trecho": "La sombra es la mano que cerró la puerta.",
+       "_alvo": "img/p2_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano medio de espaldas",
+       "prompt_en": "Medium shot from behind of an elderly sacristan in dark robes, standing in a church aisle, backlit by faint light, 1924",
+       "busca_en": "",
+       "trecho": "La sombra es Mateo.”\n\nEl sonido de pasos se escucha a lo lejos, como si alguien caminara por los pasillos de la iglesia: [SFX:pasos].",
+       "_alvo": "img/p2_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano general",
+       "prompt_en": "",
+       "busca_en": "thick fog rolling into church interior",
+       "trecho": "La niebla se hace más espesa, y el aire parece vibrar con la respiración del pueblo.",
+       "_conferido": true,
+       "_video": {
+        "id": 46348,
+        "url": "https://cdn.pixabay.com/video/2020/08/04/46348-447447981_large.mp4"
+       },
+       "_alvo": "img/p2_3_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Plano medio",
+       "prompt_en": "Medium shot of the photographer looking directly at the camera, serious and resolute, dim light, 1924",
+       "busca_en": "",
+       "trecho": "“No se trata de la cámara ni del fotógrafo, ni de las deudas que se pagan con sangre.",
+       "_alvo": "img/p2_3_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_21.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Primer plano de objeto",
+       "prompt_en": "Close-up of a metal lock clicking shut, finality in the motion, dark and cold, 1924",
+       "busca_en": "",
+       "trecho": "Se trata de un hombre que guardó la llave de la mina, y de una sombra que no se puede ver, pero se siente.” Una última chispa de metal,",
+       "_alvo": "img/p2_3_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_13.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano detalle",
+       "prompt_en": "Close-up of a door closing slowly, a sigh of air, dust settling, 1924, very dark",
+       "busca_en": "",
+       "trecho": "un golpe de cerradura, y la puerta se cierra con un suspiro que parece la última palabra de un secreto: [SFX:puerta_cruje].",
+       "_alvo": "img/p2_3_23.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 24,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano general",
+       "prompt_en": "",
+       "busca_en": "shadow fading into thick fog",
+       "trecho": "La sombra se desvanece en la niebla, y la historia queda en el aire, como un eco que nadie puede atrapar.",
+       "_conferido": true,
+       "_video": {
+        "id": 133657,
+        "url": "https://cdn.pixabay.com/video/2022/10/05/133657-757794960_large.mp4"
+       },
+       "_alvo": "img/p2_3_24.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "El Reloj del Padre",
@@ -2798,7 +4068,378 @@
        "sonido": "goteo de agua"
       }
      ],
-     "texto": "Aquí lo tengo, entre mis dedos, y les juro que se siente más frío que el resto de los objetos de la caja. El reloj de bolsillo del Padre Monteverde es pesado, de un oro que ha perdido su brillo bajo la pátina del tiempo y la humedad de San Miguel de la Cuesta. El cristal tiene una grieta limpia que lo divide en dos, y las manecillas… bueno, las manecillas están clavadas con una terquedad absoluta en las tres con treinta y tres de la mañana. [SFX:reloj]. Durante décadas, en el pueblo se dijo que esa fue la hora en que el espíritu del capellán abandonó su cuerpo por un decreto del cielo, pero al mirar este mecanismo, uno entiende que no hubo nada divino en ese silencio. Fue una firma, un punto final puesto por una mano humana.\n\nEsa madrugada de mil novecientos veinticuatro, la niebla no solo envolvía las torres de la iglesia, sino que se arrastraba por el suelo de la cripta como un animal herido. [SFX:agua_gotea]. Mateo, el sacristán, estaba allí abajo, moviéndose con una soltura que nadie le conocía. Ya no era el muchacho callado que agachaba la cabeza ante el banquero; era el dueño de la llave. Sus manos, curtidas por el trabajo rudo, sostenían el sobre amarillento con los títulos de la mina mientras observaba al Padre Monteverde a través de los barrotes de la celda interna. El capellán, reducido a un manojo de nervios y sotana sucia, sollozaba en la penumbra.\n\n—Mateo, por lo que más quieras, abre esto —suplicó el Padre con la voz rota por el pánico.\n\nEl sacristán no dijo una sola palabra. Con una frialdad que congela la sangre, sacó el reloj del bolsillo del cura, lo observó a la luz de un fósforo y, con un movimiento seco, lo estrelló contra la esquina de un sarcófago de cantera hasta que el tic-tac se detuvo para siempre. [SFX:golpe_seco]. Fue el anuncio de su muerte en vida.\n\nMateo se dio la vuelta y comenzó a caminar hacia la salida. [SFX:pasos]. Cada una de sus pisadas resonaba en las bóvedas como un martillazo. Al llegar a la puerta exterior, giró la pesada llave de hierro. [SFX:llave_cerradura]. Pero para asegurarse de que nadie escuchara los gritos, arrastró una piedra enorme, cargada con el peso muerto de las profundidades de la mina, y la encajó contra la madera. [SFX:madera_cruje]. El olor a azufre que desprendía la roca llenó el aire, mezclándose con el incienso rancio.\n\nMientras el Padre golpeaba el metal desesperado, Mateo comenzó a subir la escalera de caracol. [SFX:pasos]. Su respiración era pausada, casi relajada. [SFX:respiracion]. Su corazón latía con una fuerza nueva, rítmica y oscura. [SFX:latido]. Al llegar arriba, tiró con fuerza del sistema de cuerdas que él mismo había preparado. La campana mayor tronó en la noche, despertando a los mineros y a las viudas. [SFX:campana]. No era un toque de oración; era el grito de triunfo de un hombre que acababa de sepultar un secreto bajo toneladas de piedra y silencio."
+     "texto": "Aquí lo tengo, entre mis dedos, y les juro que se siente más frío que el resto de los objetos de la caja. El reloj de bolsillo del Padre Monteverde es pesado, de un oro que ha perdido su brillo bajo la pátina del tiempo y la humedad de San Miguel de la Cuesta. El cristal tiene una grieta limpia que lo divide en dos, y las manecillas… bueno, las manecillas están clavadas con una terquedad absoluta en las tres con treinta y tres de la mañana. [SFX:reloj]. Durante décadas, en el pueblo se dijo que esa fue la hora en que el espíritu del capellán abandonó su cuerpo por un decreto del cielo, pero al mirar este mecanismo, uno entiende que no hubo nada divino en ese silencio. Fue una firma, un punto final puesto por una mano humana.\n\nEsa madrugada de mil novecientos veinticuatro, la niebla no solo envolvía las torres de la iglesia, sino que se arrastraba por el suelo de la cripta como un animal herido. [SFX:agua_gotea]. Mateo, el sacristán, estaba allí abajo, moviéndose con una soltura que nadie le conocía. Ya no era el muchacho callado que agachaba la cabeza ante el banquero; era el dueño de la llave. Sus manos, curtidas por el trabajo rudo, sostenían el sobre amarillento con los títulos de la mina mientras observaba al Padre Monteverde a través de los barrotes de la celda interna. El capellán, reducido a un manojo de nervios y sotana sucia, sollozaba en la penumbra.\n\n—Mateo, por lo que más quieras, abre esto —suplicó el Padre con la voz rota por el pánico.\n\nEl sacristán no dijo una sola palabra. Con una frialdad que congela la sangre, sacó el reloj del bolsillo del cura, lo observó a la luz de un fósforo y, con un movimiento seco, lo estrelló contra la esquina de un sarcófago de cantera hasta que el tic-tac se detuvo para siempre. [SFX:golpe_seco]. Fue el anuncio de su muerte en vida.\n\nMateo se dio la vuelta y comenzó a caminar hacia la salida. [SFX:pasos]. Cada una de sus pisadas resonaba en las bóvedas como un martillazo. Al llegar a la puerta exterior, giró la pesada llave de hierro. [SFX:llave_cerradura]. Pero para asegurarse de que nadie escuchara los gritos, arrastró una piedra enorme, cargada con el peso muerto de las profundidades de la mina, y la encajó contra la madera. [SFX:madera_cruje]. El olor a azufre que desprendía la roca llenó el aire, mezclándose con el incienso rancio.\n\nMientras el Padre golpeaba el metal desesperado, Mateo comenzó a subir la escalera de caracol. [SFX:pasos]. Su respiración era pausada, casi relajada. [SFX:respiracion]. Su corazón latía con una fuerza nueva, rítmica y oscura. [SFX:latido]. Al llegar arriba, tiró con fuerza del sistema de cuerdas que él mismo había preparado. La campana mayor tronó en la noche, despertando a los mineros y a las viudas. [SFX:campana]. No era un toque de oración; era el grito de triunfo de un hombre que acababa de sepultar un secreto bajo toneladas de piedra y silencio.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Close-up of a red wax sealed envelope lying on a damp stone floor of a crypt, candlelight flickering, fog swirling around the edges",
+       "trecho": "Aquí lo tengo, entre mis dedos, y les juro que se siente más frío que el resto de los objetos de la caja.",
+       "_alvo": "img/p2_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of Father Alejandro Monteverde holding a heavy gold pocket watch, his gloved hand turning it slowly, dim lantern light from a nearby altar",
+       "trecho": "El reloj de bolsillo del Padre Monteverde es pesado, de un oro que ha perdido su brillo bajo la pátina del tiempo y la humedad de San Miguel de la Cuesta.",
+       "_alvo": "img/p2_4_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "Extreme close-up",
+       "prompt_en": "Extreme close-up of the cracked crystal of the pocket watch, split cleanly down the middle, the hands frozen at three thirty‑three",
+       "trecho": "El cristal tiene una grieta limpia que lo divide en dos, y las manecillas…",
+       "_alvo": "img/p2_4_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Low angle medium shot of the frozen hands of the watch, illuminated by a single candle, the shadows of the church's vaulted ceiling looming above",
+       "trecho": "bueno, las manecillas están clavadas con una terquedad absoluta en las tres con treinta y tres de la mañana. [SFX:reloj].",
+       "_alvo": "img/p2_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "empty church interior night",
+       "trecho": "Durante décadas, en el pueblo se dijo que esa fue la hora en que el espíritu del capellán abandonó su cuerpo por un decreto del cielo, pero al mirar este mecanismo, uno entiende que no hubo nada divino en ese silencio.",
+       "_conferido": true,
+       "_video": {
+        "id": 7335,
+        "url": "https://cdn.pixabay.com/video/2017/01/13/7335-199430355_large.mp4"
+       },
+       "_alvo": "img/p2_4_4.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a handwritten signature and a final period on a parchment, ink slightly smudged, candlelight catching the edge of the paper",
+       "trecho": "Fue una firma, un punto final puesto por una mano humana.",
+       "_alvo": "img/p2_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "misty crypt stone",
+       "trecho": "Esa madrugada de mil novecientos veinticuatro, la niebla no solo envolvía las torres de la iglesia, sino que se arrastraba por el suelo de la cripta como un animal herido.",
+       "_conferido": true,
+       "prompt_en": "misty crypt stone, dark eerie cinematic scene matching: Esa madrugada de mil novecientos veinticuatro, la niebla no solo envolvía las torres de la iglesia, sino que se arrastraba por el suelo de la cripta como un animal herido.",
+       "_alvo": "img/p2_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_12.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot from behind",
+       "prompt_en": "Medium shot from behind Mateo the sacristan moving through a dim crypt, his lantern casting long shadows on the stone walls",
+       "trecho": "[SFX:agua_gotea]. Mateo, el sacristán, estaba allí abajo, moviéndose con una soltura que nadie le conocía.",
+       "_alvo": "img/p2_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_13.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle full shot",
+       "prompt_en": "Low angle full shot of Mateo standing confidently in the crypt, holding an iron key, the faint glow of a distant torch behind him",
+       "trecho": "Ya no era el muchacho callado que agachaba la cabeza ante el banquero; era el dueño de la llave.",
+       "_alvo": "img/p2_4_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_5.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of Mateo's rough hands clutching a yellowed envelope with a red wax seal, the faint scent of sulphur hinted in the air",
+       "trecho": "Sus manos, curtidas por el trabajo rudo, sostenían el sobre amarillento con los títulos de la mina mientras observaba al Padre Monteverde a través de los barrotes de la celda interna.",
+       "_alvo": "img/p2_4_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of Father Monteverde huddled in a wooden cell, his cassock stained, eyes wide with panic, a single candle sputtering",
+       "trecho": "El capellán, reducido a un manojo de nervios y sotana sucia, sollozaba en la penumbra.",
+       "_alvo": "img/p2_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_12.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Two‑shot over the shoulder",
+       "prompt_en": "Over‑the‑shoulder shot of Mateo listening to the trembling priest begging, Mateo's face obscured in shadow, hands gripping the cell bars",
+       "trecho": "—Mateo, por lo que más quieras, abre esto —suplicó el Padre con la voz rota por el pánico. El sacristán no dijo una sola palabra.",
+       "_alvo": "img/p2_4_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of Mateo's gloved fingers lifting the pocket watch from the priest's chest, a flickering match lighting his face",
+       "trecho": "Con una frialdad que congela la sangre, sacó el reloj del bolsillo del cura, lo observó a la luz de un fósforo y, con un movimiento seco,",
+       "_alvo": "img/p2_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of Mateo striking the watch against a rough stone sarcophagus, the metal shattering and the ticking ceasing",
+       "trecho": "lo estrelló contra la esquina de un sarcófago de cantera hasta que el tic-tac se detuvo para siempre. [SFX:golpe_seco]. Fue el anuncio de su muerte en vida.",
+       "_alvo": "img/p2_4_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "stone hallway echo footsteps",
+       "trecho": "Mateo se dio la vuelta y comenzó a caminar hacia la salida. [SFX:pasos]. Cada una de sus pisadas resonaba en las bóvedas como un martillazo.",
+       "_conferido": true,
+       "prompt_en": "stone hallway echo footsteps, dark eerie cinematic scene matching: Mateo se dio la vuelta y comenzó a caminar hacia la salida. . Cada una de sus pisadas resonaba en las bóvedas como un martillazo.",
+       "_alvo": "img/p2_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_16.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of an iron key turning in a massive wooden door, the metal glinting in the low lantern light",
+       "trecho": "Al llegar a la puerta exterior, giró la pesada llave de hierro. [SFX:llave_cerradura].",
+       "_alvo": "img/p2_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_20.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of Mateo dragging a huge stone slab from the mine entrance, dust swirling, his silhouette backlit by a distant lantern",
+       "trecho": "Pero para asegurarse de que nadie escuchara los gritos, arrastró una piedra enorme, cargada con el peso muerto de las profundidades de la mina, y la encajó contra la madera.",
+       "_alvo": "img/p2_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e5",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of the stone slab's surface releasing a cloud of sulphur‑smelling dust, the faint glow of an oil lamp catching the particles",
+       "trecho": "[SFX:madera_cruje]. El olor a azufre que desprendía la roca llenó el aire, mezclándose con el incienso rancio.",
+       "_alvo": "img/p2_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "spiral staircase dim",
+       "trecho": "Mientras el Padre golpeaba el metal desesperado, Mateo comenzó a subir la escalera de caracol. [SFX:pasos]. Su respiración era pausada, casi relajada. [SFX:respiracion].",
+       "_conferido": true,
+       "prompt_en": "spiral staircase dim, dark eerie cinematic scene matching: Mientras el Padre golpeaba el metal desesperado, Mateo comenzó a subir la escalera de caracol. . Su respiración era pausada, casi relajada. .",
+       "_alvo": "img/p2_4_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_1.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Low angle medium shot of Mateo ascending a narrow spiral stone staircase, his breath visible in the cold air, lantern swinging",
+       "trecho": "Su corazón latía con una fuerza nueva, rítmica y oscura. [SFX:latido]. Al llegar arriba, tiró con fuerza del sistema de cuerdas que él mismo había preparado.",
+       "_alvo": "img/p2_4_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_16.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Wide shot",
+       "busca_en": "large bronze bell ringing night",
+       "trecho": "La campana mayor tronó en la noche, despertando a los mineros y a las viudas. [SFX:campana].",
+       "_conferido": true,
+       "_video": {
+        "id": 144742,
+        "url": "https://cdn.pixabay.com/video/2022/12/30/144742-785265007_large.mp4"
+       },
+       "_alvo": "img/p2_4_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e5",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of the massive bronze bell swinging violently, its sound echoing through the mine shaft, Mateo standing beside it with a grim smile",
+       "trecho": "No era un toque de oración; era el grito de triunfo de un hombre que acababa de sepultar un secreto bajo toneladas de piedra y silencio.",
+       "_alvo": "img/p2_4_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_21.jpg"
+      }
+     ]
     },
     {
      "titulo": "El Misterio del Azufre",
@@ -2825,7 +4466,342 @@
        "sonido": "silencio denso"
       }
      ],
-     "texto": "El olor a azufre se coló en mis narices como una brisa de la mina que nunca se fue. La tela de yute, esa pieza de tela que había sido un simple saco de yute, ahora llevaba una capa de olor que se había disuelto en el aire de la caja. Cuando la sacé y la deslicé entre mis dedos, un susurro casi inaudible me recordó a las antiguas minas de la zona, donde el azufre se usaba para marcar las piedras que daban la salida de la tierra. [SFX:susurros]\n\n—¿Te has dado cuenta de eso?—pregunté a la cámara, mientras la tela crujía bajo mis dedos. [SFX:madera_cruje] —Ese olor, ese pequeño rastro de química, es la huella invisible que Mateo, el sacristán, dejó en las piedras de la cripta. Si lo miras de cerca, las piedras no son simplemente rocas; son una señal, un código que solo él entendió.\n\nMientras hablaba, un leve crujido de la madera del armario me sacó de mi reverie. [SFX:puerta_cruje] La puerta del armario, que había estado cerrada por años, parecía susurrar con la misma voz que el viento que se cuela por los muros de la iglesia. Mateo, con la mirada fría y la voz tan silenciosa como una sombra, se deslizó por la cripta y me miró.\n\n—La química es una ciencia de la invisibilidad, Julián—dijo Mateo, su voz un eco de las paredes. [SFX:respiracion]—En el polvo de la mina, el azufre no solo marca, sino que también protege. Las piedras que bloquean la entrada de la cripta llevan mi señal. Si alguien intenta abrir la puerta, la piedra se moverá como si fuera una mano invisible. \n\nYo sentí que la presión del aire se espesaba, como si la propia cripta quisiera impedir que la verdad se escapara. [SFX:agua_gotea] —Y la piedra es la guardiana, la guardiana de los secretos que el padre guardaba en su corazón—añadí, intentando mantener la calma, aunque mi voz temblaba un poco.\n\nEl silencio en la cripta era denso, un manto de polvo y recuerdos. Mateo me explicó cómo había usado el azufre, una mezcla que, al tocar la piedra, reaccionaba con el aire y dejaba una capa que, al pasar el tiempo, se convertía en una marca que solo la luz de la luna podía revelar. [SFX:grito_lejano] La luna, al reflejarse en la superficie de la piedra, mostraba un patrón que parecía un mapa, una ruta que llevaba a la cripta y a los títulos de la mina.\n\n—No era el azufre lo que buscaba, sino la señal—me dijo. —El azufre era la herramienta, y la piedra la pieza del rompecabezas. Si la piedra se mueve, el mundo lo percibe. Si el mundo lo percibe, la verdad se hace visible. \n\nYo respiré hondo, sintiendo el peso de la historia en mis manos, mientras la campana de la iglesia resonaba en la distancia, como un eco que no era de oración, sino de triunfo. [SFX:campana] Y en ese sonido, el eco del azufre se mezcló con la promesa de un secreto que, aunque oculto, siempre estaba a punto de ser descubierto."
+     "texto": "El olor a azufre se coló en mis narices como una brisa de la mina que nunca se fue. La tela de yute, esa pieza de tela que había sido un simple saco de yute, ahora llevaba una capa de olor que se había disuelto en el aire de la caja. Cuando la sacé y la deslicé entre mis dedos, un susurro casi inaudible me recordó a las antiguas minas de la zona, donde el azufre se usaba para marcar las piedras que daban la salida de la tierra. [SFX:susurros]\n\n—¿Te has dado cuenta de eso?—pregunté a la cámara, mientras la tela crujía bajo mis dedos. [SFX:madera_cruje] —Ese olor, ese pequeño rastro de química, es la huella invisible que Mateo, el sacristán, dejó en las piedras de la cripta. Si lo miras de cerca, las piedras no son simplemente rocas; son una señal, un código que solo él entendió.\n\nMientras hablaba, un leve crujido de la madera del armario me sacó de mi reverie. [SFX:puerta_cruje] La puerta del armario, que había estado cerrada por años, parecía susurrar con la misma voz que el viento que se cuela por los muros de la iglesia. Mateo, con la mirada fría y la voz tan silenciosa como una sombra, se deslizó por la cripta y me miró.\n\n—La química es una ciencia de la invisibilidad, Julián—dijo Mateo, su voz un eco de las paredes. [SFX:respiracion]—En el polvo de la mina, el azufre no solo marca, sino que también protege. Las piedras que bloquean la entrada de la cripta llevan mi señal. Si alguien intenta abrir la puerta, la piedra se moverá como si fuera una mano invisible. \n\nYo sentí que la presión del aire se espesaba, como si la propia cripta quisiera impedir que la verdad se escapara. [SFX:agua_gotea] —Y la piedra es la guardiana, la guardiana de los secretos que el padre guardaba en su corazón—añadí, intentando mantener la calma, aunque mi voz temblaba un poco.\n\nEl silencio en la cripta era denso, un manto de polvo y recuerdos. Mateo me explicó cómo había usado el azufre, una mezcla que, al tocar la piedra, reaccionaba con el aire y dejaba una capa que, al pasar el tiempo, se convertía en una marca que solo la luz de la luna podía revelar. [SFX:grito_lejano] La luna, al reflejarse en la superficie de la piedra, mostraba un patrón que parecía un mapa, una ruta que llevaba a la cripta y a los títulos de la mina.\n\n—No era el azufre lo que buscaba, sino la señal—me dijo. —El azufre era la herramienta, y la piedra la pieza del rompecabezas. Si la piedra se mueve, el mundo lo percibe. Si el mundo lo percibe, la verdad se hace visible. \n\nYo respiré hondo, sintiendo el peso de la historia en mis manos, mientras la campana de la iglesia resonaba en la distancia, como un eco que no era de oración, sino de triunfo. [SFX:campana] Y en ese sonido, el eco del azufre se mezcló con la promesa de un secreto que, aunque oculto, siempre estaba a punto de ser descubierto.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "Close-up of a cracked, dusty mine entrance, the stone wall covered in a faint sulphur scent, evening light filtering through a low cloud cover, no modern objects",
+       "trecho": "El olor a azufre se coló en mis narices como una brisa de la mina que nunca se fue.",
+       "_alvo": "img/p2_5_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e5.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "detail",
+       "prompt_en": "Detail of a red wax sealed envelope lying on a rough wooden table, the wax slightly melted, subtle sulphur aroma visible, dim candlelight",
+       "trecho": "La tela de yute, esa pieza de tela que había sido un simple saco de yute, ahora llevaba una capa de olor que se había disuelto en el aire de la caja.",
+       "_alvo": "img/p2_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot of a hand sliding the envelope between fingers, the envelope's edge crinkling, soft ambient light from a nearby lantern",
+       "trecho": "Cuando la sacé y la deslicé entre mis dedos, un susurro casi inaudible me recordó a las antiguas minas de la zona, donde el azufre se usaba para marcar las piedras que daban la salida de la tierra.",
+       "_alvo": "img/p2_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "hand sliding envelope",
+       "trecho": "[SFX:susurros]\n\n—¿Te has dado cuenta de eso?—pregunté a la cámara, mientras la tela crujía bajo mis dedos.",
+       "_conferido": true,
+       "prompt_en": "hand sliding envelope, dark eerie cinematic scene matching: \n\n—¿Te has dado cuenta de eso?—pregunté a la cámara, mientras la tela crujía bajo mis dedos.",
+       "_alvo": "img/p2_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "hand sliding envelope",
+       "trecho": "[SFX:madera_cruje] —Ese olor, ese pequeño rastro de química, es la huella invisible que Mateo, el sacristán, dejó en las piedras de la cripta.",
+       "_conferido": true,
+       "prompt_en": "hand sliding envelope, dark eerie cinematic scene matching:  —Ese olor, ese pequeño rastro de química, es la huella invisible que Mateo, el sacristán, dejó en las piedras de la cripta.",
+       "_alvo": "img/p2_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_2.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "low angle medium shot",
+       "prompt_en": "Low angle medium shot of Mateo the Sacristan standing in a dimly lit crypt, his silhouette against stone walls, his face partially obscured, faint dust motes in the air",
+       "trecho": "Si lo miras de cerca, las piedras no son simplemente rocas; son una señal, un código que solo él entendió.",
+       "_alvo": "img/p2_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot of Mateo speaking, his lips moving silently, the crypt walls echoing, a subtle glow from a hidden candle",
+       "trecho": "Mientras hablaba, un leve crujido de la madera del armario me sacó de mi reverie.",
+       "_alvo": "img/p2_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_13.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "prompt_en": "Wide shot of the crypt interior, stone arches, a faint shadow moving along the floor, the atmosphere thick with silence",
+       "trecho": "[SFX:puerta_cruje] La puerta del armario, que había estado cerrada por años, parecía susurrar con la misma voz que el viento que se cuela por los muros de la iglesia.",
+       "_alvo": "img/p2_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_16.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot of Mateo's hand pointing to a stone pillar, his expression cold, the crypt's dim light casting long shadows",
+       "trecho": "Mateo, con la mirada fría y la voz tan silenciosa como una sombra, se deslizó por la cripta y me miró.",
+       "_alvo": "img/p2_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_7_3.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "hand pointing stone pillar",
+       "trecho": "—La química es una ciencia de la invisibilidad, Julián—dijo Mateo, su voz un eco de las paredes.",
+       "_conferido": true,
+       "prompt_en": "hand pointing stone pillar, dark eerie cinematic scene matching: —La química es una ciencia de la invisibilidad, Julián—dijo Mateo, su voz un eco de las paredes.",
+       "_alvo": "img/p2_5_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "Close-up of Mateo's face, his eyes reflecting the crypt's gloom, his lips forming words, the stone walls looming behind him",
+       "trecho": "[SFX:respiracion]—En el polvo de la mina, el azufre no solo marca, sino que también protege. Las piedras que bloquean la entrada de la cripta llevan mi señal.",
+       "_alvo": "img/p2_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_11.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "crypt stone walls",
+       "trecho": "Si alguien intenta abrir la puerta, la piedra se moverá como si fuera una mano invisible.",
+       "_conferido": true,
+       "prompt_en": "crypt stone walls, dark eerie cinematic scene matching: Si alguien intenta abrir la puerta, la piedra se moverá como si fuera una mano invisible.",
+       "_alvo": "img/p2_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "stone walls moving",
+       "trecho": "Yo sentí que la presión del aire se espesaba, como si la propia cripta quisiera impedir que la verdad se escapara.",
+       "_conferido": true,
+       "prompt_en": "stone walls moving, dark eerie cinematic scene matching: Yo sentí que la presión del aire se espesaba, como si la propia cripta quisiera impedir que la verdad se escapara.",
+       "_alvo": "img/p2_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_13.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "crypt silence",
+       "trecho": "[SFX:agua_gotea] —Y la piedra es la guardiana, la guardiana de los secretos que el padre guardaba en su corazón—añadí, intentando mantener la calma, aunque mi voz temblaba un poco.",
+       "_conferido": true,
+       "prompt_en": "crypt silence, dark eerie cinematic scene matching:  —Y la piedra es la guardiana, la guardiana de los secretos que el padre guardaba en su corazón—añadí, intentando mantener la calma, aunque mi voz temblaba un poco.",
+       "_alvo": "img/p2_5_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_16.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "dusty crypt",
+       "trecho": "El silencio en la cripta era denso, un manto de polvo y recuerdos.",
+       "_conferido": true,
+       "prompt_en": "dusty crypt, dark eerie cinematic scene matching: El silencio en la cripta era denso, un manto de polvo y recuerdos.",
+       "_alvo": "img/p2_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot of Mateo explaining sulphur use, his hand gesturing, the crypt walls reflecting faint light, the atmosphere tense",
+       "trecho": "Mateo me explicó cómo había usado el azufre, una mezcla que, al tocar la piedra, reaccionaba con el aire y dejaba una capa que, al pasar el tiempo, se convertía en una marca que solo la luz de la luna podía revelar.",
+       "_alvo": "img/p2_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "sulphur dust",
+       "trecho": "[SFX:grito_lejano] La luna, al reflejarse en la superficie de la piedra, mostraba un patrón que parecía un mapa, una ruta que llevaba a la cripta y a los títulos de la mina.",
+       "_conferido": true,
+       "_video": {
+        "id": 7954,
+        "url": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_large.mp4"
+       },
+       "_alvo": "img/p2_5_16.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "moonlit stone",
+       "trecho": "—No era el azufre lo que buscaba, sino la señal—me dijo. —El azufre era la herramienta, y la piedra la pieza del rompecabezas.",
+       "_conferido": true,
+       "prompt_en": "moonlit stone, dark eerie cinematic scene matching: —No era el azufre lo que buscaba, sino la señal—me dijo. —El azufre era la herramienta, y la piedra la pieza del rompecabezas.",
+       "_alvo": "img/p2_5_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "moonlit stone",
+       "trecho": "Si la piedra se mueve, el mundo lo percibe. Si el mundo lo percibe, la verdad se hace visible.",
+       "_conferido": true,
+       "prompt_en": "moonlit stone, dark eerie cinematic scene matching: Si la piedra se mueve, el mundo lo percibe. Si el mundo lo percibe, la verdad se hace visible.",
+       "_alvo": "img/p2_5_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_1.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot of a broken bronze bell hanging in the church courtyard, its surface cracked, dust settling, a faint echo in the background",
+       "trecho": "Yo respiré hondo, sintiendo el peso de la historia en mis manos, mientras la campana de la iglesia resonaba en la distancia, como un eco que no era de oración, sino de triunfo.",
+       "_alvo": "img/p2_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot of Father Alejandro Monteverde standing near the broken bell, his profile against the church wall, a solemn expression, the bell's silence looming",
+       "trecho": "[SFX:campana] Y en ese sonido, el eco del azufre se mezcló con la promesa de un secreto que, aunque oculto, siempre estaba a punto de ser descubierto.",
+       "_alvo": "img/p2_5_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_6.jpg"
+      }
+     ]
     },
     {
      "titulo": "El Eco Final",
@@ -2853,7 +4829,379 @@
        "sonido": "piedra girando"
       }
      ],
-     "texto": "¿Saben? Siempre he pensado que los fotógrafos de antes eran como cirujanos de la realidad. Cortaban un trozo de tiempo y lo obligaban a quedarse quieto bajo el ácido. Don Isaías, con sus migrañas y sus ojos cansados, hizo exactamente eso en la penumbra de su estudio. Pero lo que encontró no fue una imagen artística, fue una sentencia de muerte revelada en plata y sombras.\n\nSan Miguel de la Cuesta, mil novecientos veinticuatro. El aire en el cuarto oscuro de Isaías es pesado, cargado de vapores químicos que pican en la garganta. [SFX:agua_gotea]. La luz roja baña la placa de vidrio mientras la imagen emerge lentamente del líquido. Entonces, lo ve. No es una mancha ni un error de la lente. Es Mateo, el sacristán, capturado en lo más alto del campanario. Sus ojos, que siempre miraban al suelo con humildad, ahora miran directo a la cámara con una frialdad que congela la sangre. En su mano derecha aprieta un sobre de papel amarillo, grueso, con el sello lacrado de la mina Monteverde. Es el botín que la viuda Quesada tanto temía perder.\n\nRetrocedamos a esa noche, a las tres y treinta y tres de la madrugada. [SFX:reloj]. El pueblo duerme bajo una niebla que parece devorar las casas de piedra, pero en la torre de la iglesia, un mecanismo de poleas y contrapesos diseñado con precisión quirúrgica comienza a moverse. [SFX:madera_cruje]. La cuerda se tensa sin que nadie la toque, movida por el peso de una bolsa de arena. De pronto, el badajo golpea el bronce frío. [SFX:campana]. El sonido no es una llamada a misa; es un cronómetro de muerte que resuena en todo el valle.\n\nMientras los vecinos se persignan en sus camas, en la profundidad de la cripta, el Padre Monteverde golpea la piedra con los nudillos en carne viva. [SFX:golpe_seco]. —¡Mateo! ¡Abre, por el amor de Dios! —grita el cura, su voz perdiéndose en el salitre de los muros. [SFX:respiracion]. Pero arriba, el sacristán no siente piedad. Con una calma aterradora, Mateo introduce la llave en la cerradura pesada del acceso exterior. [SFX:llave_cerradura]. Empuja la gran losa de cantera que ha sido preparada durante semanas. [SFX:madera_cruje]. La piedra gira sobre su eje, encajando perfectamente y sellando el destino del párroco. El olor a azufre, usado para lubricar los rieles ocultos de la piedra, inunda el pasillo como un perfume infernal.\n\nMateo se limpia las manos en su delantal negro, escuchando los últimos susurros que suben por las rendijas del suelo. [SFX:susurros]. Son súplicas de perdón, promesas de oro y maldiciones que se ahogan en la falta de oxígeno. El sacristán ajusta el sobre bajo su brazo y camina hacia la salida, sus pasos resonando en la nave vacía con una cadencia tranquila, casi rítmica. [SFX:pasos]. Al llegar al umbral, se detiene un segundo, mira hacia el altar en sombras y cierra la puerta principal con un golpe definitivo. [SFX:golpe_seco]. San Miguel se queda en un silencio absoluto, sin saber que su pastor ya no está en el púlpito, sino sepultado vivo bajo sus pies."
+     "texto": "¿Saben? Siempre he pensado que los fotógrafos de antes eran como cirujanos de la realidad. Cortaban un trozo de tiempo y lo obligaban a quedarse quieto bajo el ácido. Don Isaías, con sus migrañas y sus ojos cansados, hizo exactamente eso en la penumbra de su estudio. Pero lo que encontró no fue una imagen artística, fue una sentencia de muerte revelada en plata y sombras.\n\nSan Miguel de la Cuesta, mil novecientos veinticuatro. El aire en el cuarto oscuro de Isaías es pesado, cargado de vapores químicos que pican en la garganta. [SFX:agua_gotea]. La luz roja baña la placa de vidrio mientras la imagen emerge lentamente del líquido. Entonces, lo ve. No es una mancha ni un error de la lente. Es Mateo, el sacristán, capturado en lo más alto del campanario. Sus ojos, que siempre miraban al suelo con humildad, ahora miran directo a la cámara con una frialdad que congela la sangre. En su mano derecha aprieta un sobre de papel amarillo, grueso, con el sello lacrado de la mina Monteverde. Es el botín que la viuda Quesada tanto temía perder.\n\nRetrocedamos a esa noche, a las tres y treinta y tres de la madrugada. [SFX:reloj]. El pueblo duerme bajo una niebla que parece devorar las casas de piedra, pero en la torre de la iglesia, un mecanismo de poleas y contrapesos diseñado con precisión quirúrgica comienza a moverse. [SFX:madera_cruje]. La cuerda se tensa sin que nadie la toque, movida por el peso de una bolsa de arena. De pronto, el badajo golpea el bronce frío. [SFX:campana]. El sonido no es una llamada a misa; es un cronómetro de muerte que resuena en todo el valle.\n\nMientras los vecinos se persignan en sus camas, en la profundidad de la cripta, el Padre Monteverde golpea la piedra con los nudillos en carne viva. [SFX:golpe_seco]. —¡Mateo! ¡Abre, por el amor de Dios! —grita el cura, su voz perdiéndose en el salitre de los muros. [SFX:respiracion]. Pero arriba, el sacristán no siente piedad. Con una calma aterradora, Mateo introduce la llave en la cerradura pesada del acceso exterior. [SFX:llave_cerradura]. Empuja la gran losa de cantera que ha sido preparada durante semanas. [SFX:madera_cruje]. La piedra gira sobre su eje, encajando perfectamente y sellando el destino del párroco. El olor a azufre, usado para lubricar los rieles ocultos de la piedra, inunda el pasillo como un perfume infernal.\n\nMateo se limpia las manos en su delantal negro, escuchando los últimos susurros que suben por las rendijas del suelo. [SFX:susurros]. Son súplicas de perdón, promesas de oro y maldiciones que se ahogan en la falta de oxígeno. El sacristán ajusta el sobre bajo su brazo y camina hacia la salida, sus pasos resonando en la nave vacía con una cadencia tranquila, casi rítmica. [SFX:pasos]. Al llegar al umbral, se detiene un segundo, mira hacia el altar en sombras y cierra la puerta principal con un golpe definitivo. [SFX:golpe_seco]. San Miguel se queda en un silencio absoluto, sin saber que su pastor ya no está en el púlpito, sino sepultado vivo bajo sus pies.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "old dark studio, dark eerie cinematic scene matching: ¿Saben? Siempre he pensado que los fotógrafos de antes eran como cirujanos de la realidad. Cortaban un trozo de tiempo y lo obligaban a quedarse quieto bajo el ácido.",
+       "busca_en": "rain window night",
+       "trecho": "¿Saben? Siempre he pensado que los fotógrafos de antes eran como cirujanos de la realidad. Cortaban un trozo de tiempo y lo obligaban a quedarse quieto bajo el ácido.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, dim lantern light: Isaías standing in his cluttered photography studio, shadows of equipment on walls",
+       "prompt_en": "Isaías in 1924 photography studio, dim lantern, wooden tables, glass plates, smoke",
+       "busca_en": "",
+       "trecho": "Don Isaías, con sus migrañas y sus ojos cansados, hizo exactamente eso en la penumbra de su estudio.",
+       "_alvo": "img/p2_6_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ],
+       "encuadre": "Close-up detail, soft backlight: sepia photographic plate emerging in chemical tray, faint ghostly image forming",
+       "prompt_en": "sepia glass plate in chemical tray, faint image appearing, 1920s darkroom, red safelight",
+       "busca_en": "",
+       "trecho": "Pero lo que encontró no fue una imagen artística, fue una sentencia de muerte revelada en plata y sombras. San Miguel de la Cuesta, mil novecientos veinticuatro.",
+       "_alvo": "img/p2_6_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "chemical fumes darkroom, dark eerie cinematic scene matching: El aire en el cuarto oscuro de Isaías es pesado, cargado de vapores químicos que pican en la garganta. .",
+       "busca_en": "chemical fumes darkroom",
+       "trecho": "El aire en el cuarto oscuro de Isaías es pesado, cargado de vapores químicos que pican en la garganta. [SFX:agua_gotea].",
+       "_conferido": true,
+       "_alvo": "img/p2_6_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e4.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e4",
+       "objetos": [],
+       "encuadre": "Medium shot, red safelight glow: the plate illuminated, revealing a crisp silhouette",
+       "prompt_en": "photographic plate under red light, silhouette becoming visible, 1924 studio",
+       "busca_en": "",
+       "trecho": "La luz roja baña la placa de vidrio mientras la imagen emerge lentamente del líquido. Entonces, lo ve. No es una mancha ni un error de la lente.",
+       "_alvo": "img/p2_6_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_7_1.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "High angle medium shot, moonlit: Mateo perched on the bell tower, looking down the nave",
+       "prompt_en": "Mateo sacristan on church bell tower, night, moonlight, stone steps",
+       "busca_en": "",
+       "trecho": "Es Mateo, el sacristán, capturado en lo más alto del campanario.",
+       "_alvo": "img/p2_6_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, tight on eyes: Mateo's cold stare, pupils dilated, background blurred",
+       "prompt_en": "close-up of Mateo's eyes, cold stare, night shadows",
+       "busca_en": "",
+       "trecho": "Sus ojos, que siempre miraban al suelo con humildad, ahora miran directo a la cámara con una frialdad que congela la sangre.",
+       "_alvo": "img/p2_6_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_7.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, candlelight: Mateo clutching a thick yellow envelope sealed with red wax, the seal glints",
+       "prompt_en": "Mateo holding wax-sealed yellow envelope, candlelight, stone interior",
+       "busca_en": "",
+       "trecho": "En su mano derecha aprieta un sobre de papel amarillo, grueso, con el sello lacrado de la mina Monteverde. Es el botín que la viuda Quesada tanto temía perder.",
+       "_alvo": "img/p2_6_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Establishing shot",
+       "prompt_en": "",
+       "busca_en": "misty night village",
+       "trecho": "Retrocedamos a esa noche, a las tres y treinta y tres de la madrugada. [SFX:reloj].",
+       "_conferido": true,
+       "_video": {
+        "id": 327388,
+        "url": "https://cdn.pixabay.com/video/2026/01/13/327388_large.mp4"
+       },
+       "_alvo": "img/p2_6_8.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, low angle: interior of church tower, intricate pulley system beginning to move on its own",
+       "prompt_en": "church tower interior, pulley mechanism moving, 1924, stone walls",
+       "busca_en": "",
+       "trecho": "El pueblo duerme bajo una niebla que parece devorar las casas de piedra, pero en la torre de la iglesia, un mecanismo de poleas y contrapesos diseñado con precisión quirúrgica comienza a moverse.",
+       "_alvo": "img/p2_6_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_0.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail, soft focus: bronze bell swaying, rope tension visible, the clapper about to strike",
+       "prompt_en": "bronze bell in church tower, rope tension, imminent strike, candlelight",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje]. La cuerda se tensa sin que nadie la toque, movida por el peso de una bolsa de arena. De pronto, el badajo golpea el bronce frío. [SFX:campana].",
+       "_alvo": "img/p2_6_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "",
+       "busca_en": "echoing bell toll night",
+       "trecho": "El sonido no es una llamada a misa; es un cronómetro de muerte que resuena en todo el valle.",
+       "_conferido": true,
+       "_video": {
+        "id": 144742,
+        "url": "https://cdn.pixabay.com/video/2022/12/30/144742-785265007_large.mp4"
+       },
+       "_alvo": "img/p2_6_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle close-up, torchlight: Padre Monteverde pounding stone with fists, dust flying",
+       "prompt_en": "Father Alejandro Monteverde in crypt, torchlight, fists striking stone",
+       "busca_en": "",
+       "trecho": "Mientras los vecinos se persignan en sus camas, en la profundidad de la cripta, el Padre Monteverde golpea la piedra con los nudillos en carne viva. [SFX:golpe_seco]. —¡Mateo!",
+       "_alvo": "img/p2_6_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, chiaroscuro: Padre shouting, voice echoing against damp walls",
+       "prompt_en": "Father Alejandro shouting in dark crypt, echo, stone walls, candle shadows",
+       "busca_en": "",
+       "trecho": "¡Abre, por el amor de Dios! —grita el cura, su voz perdiéndose en el salitre de los muros. [SFX:respiracion]. Pero arriba, el sacristán no siente piedad.",
+       "_alvo": "img/p2_6_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_9.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: Mateo inserting a rusted key into a massive stone door, muscles tense",
+       "prompt_en": "Mateo inserting key into stone door, crypt, low light",
+       "busca_en": "",
+       "trecho": "Con una calma aterradora, Mateo introduce la llave en la cerradura pesada del acceso exterior. [SFX:llave_cerradura]. Empuja la gran losa de cantera que ha sido preparada durante semanas. [SFX:madera_cruje].",
+       "_alvo": "img/p2_6_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up detail, dust motes: stone slab rotating on hidden axis, grinding sound implied",
+       "prompt_en": "stone slab turning on hidden axle, dust, dim torchlight",
+       "busca_en": "",
+       "trecho": "La piedra gira sobre su eje, encajando perfectamente y sellando el destino del párroco.",
+       "_alvo": "img/p2_6_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_17.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Medium shot, sulphur haze: a burlap sack emitting a strong sulphur odor sits on a wooden crate",
+       "prompt_en": "jute sack with sulphur smell on crate, crypt hallway, faint greenish haze",
+       "busca_en": "",
+       "trecho": "El olor a azufre, usado para lubricar los rieles ocultos de la piedra, inunda el pasillo como un perfume infernal.",
+       "_alvo": "img/p2_6_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up, over the shoulder: Mateo wiping his black apron, eyes scanning the dim corridor",
+       "prompt_en": "Mateo cleaning black apron, corridor shadows, 1924 crypt",
+       "busca_en": "",
+       "trecho": "Mateo se limpia las manos en su delantal negro, escuchando los últimos susurros que suben por las rendijas del suelo. [SFX:susurros].",
+       "_alvo": "img/p2_6_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_13.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "whispering wind underground, dark eerie cinematic scene matching: Son súplicas de perdón, promesas de oro y maldiciones que se ahogan en la falta de oxígeno.",
+       "busca_en": "rain window night",
+       "trecho": "Son súplicas de perdón, promesas de oro y maldiciones que se ahogan en la falta de oxígeno.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Tracking shot, steady: Mateo walking down the empty nave, envelope under his arm, footsteps echoing",
+       "prompt_en": "Mateo walking through empty church nave, envelope under arm, echoing steps",
+       "busca_en": "",
+       "trecho": "El sacristán ajusta el sobre bajo su brazo y camina hacia la salida, sus pasos resonando en la nave vacía con una cadencia tranquila, casi rítmica. [SFX:pasos].",
+       "_alvo": "img/p2_6_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, side profile: Mateo pausing at the altar doorway, hand on the heavy wooden door, about to shut it",
+       "prompt_en": "Mateo at altar doorway, hand on heavy door, night shadows",
+       "busca_en": "",
+       "trecho": "Al llegar al umbral, se detiene un segundo, mira hacia el altar en sombras y cierra la puerta principal con un golpe definitivo. [SFX:golpe_seco].",
+       "_alvo": "img/p2_6_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_5.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "",
+       "busca_en": "silent empty village night",
+       "trecho": "San Miguel se queda en un silencio absoluto, sin saber que su pastor ya no está en el púlpito, sino sepultado vivo bajo sus pies.",
+       "_conferido": true,
+       "_video": {
+        "id": 149897,
+        "url": "https://cdn.pixabay.com/video/2023/02/09/149897-797491512_large.mp4"
+       },
+       "_alvo": "img/p2_6_21.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "Cierre y Misterio del Tío",
@@ -2880,7 +5228,264 @@
        "sonido": "campana distante"
       }
      ],
-     "texto": "Vaya historia, ¿verdad? A veces el silencio no es paz, es solo una forma de esconder el ruido de un crimen que nadie quiere nombrar. Me quedo pensando en esa foto, la última que tomó don Isaías antes de que el brillo del magnesio le robara la vista de un ojo. Esa mano pálida de Mateo, el sacristán, asomando en la esquina del campanario con el sobre de los títulos de la mina. Un hombre que pasó años limpiando el polvo de los santos mientras planeaba cómo enterrar vivo a su propio confesor en la oscuridad de la cripta. [SFX:madera_cruje].\n\nPero lo que más me inquieta no es la ambición de Mateo, ni el cuerpo del padre Monteverde que, según el archivo, sigue ahí abajo, en algún túnel que el tiempo borró de los mapas. Es esta nota que encontré al final del legajo, justo antes de cerrar la carpeta. El tío Elías escribió al margen, con ese pulso firme que conservó hasta los noventa años: \"Este también lo vi antes de que pasara\". [SFX:reloj]. Me pregunto si mientras el sacristán giraba la llave para dejar al padre en las sombras, mi tío ya sentía el frío desde aquí, desde esta misma silla. [SFX:susurros].\n\n¿Cómo que lo vio antes? El caso es de 1924. Mi tío apenas era un niño en esa época, y vivía aquí, en Real de Ánimas, a miles de kilómetros de San Miguel de la Cuesta. ¿Se refería a que lo vio en sus sueños? ¿O es que estas cajas no son solo registros del pasado, sino advertencias que mi familia lleva custodiando siglos? [SFX:madera_cruje]. Cada vez que creo entender quién era realmente el tío Elías, el ático me devuelve una pregunta nueva.\n\nSiento que el aire aquí arriba se ha vuelto más pesado hoy. [SFX:golpes_puerta]. Escucharon eso, ¿verdad? Es abajo, en la entrada principal. Siempre llegan a esta hora, cuando la neblina empieza a lamer las ventanas de la casona. Es el repartidor. Otra caja de madera con el mismo sello de cera roja, esperando a que rompa el lacre. [SFX:llave_cerradura]. Si les gustan estos expedientes, suscríbanse y cuéntenme qué creen que significa la nota del tío. Los leo siempre en los comentarios. La próxima caja ya está aquí, sobre el escritorio, y el nombre que leo en la etiqueta me ha dejado inquieto. [SFX:campana]."
+     "texto": "Vaya historia, ¿verdad? A veces el silencio no es paz, es solo una forma de esconder el ruido de un crimen que nadie quiere nombrar. Me quedo pensando en esa foto, la última que tomó don Isaías antes de que el brillo del magnesio le robara la vista de un ojo. Esa mano pálida de Mateo, el sacristán, asomando en la esquina del campanario con el sobre de los títulos de la mina. Un hombre que pasó años limpiando el polvo de los santos mientras planeaba cómo enterrar vivo a su propio confesor en la oscuridad de la cripta. [SFX:madera_cruje].\n\nPero lo que más me inquieta no es la ambición de Mateo, ni el cuerpo del padre Monteverde que, según el archivo, sigue ahí abajo, en algún túnel que el tiempo borró de los mapas. Es esta nota que encontré al final del legajo, justo antes de cerrar la carpeta. El tío Elías escribió al margen, con ese pulso firme que conservó hasta los noventa años: \"Este también lo vi antes de que pasara\". [SFX:reloj]. Me pregunto si mientras el sacristán giraba la llave para dejar al padre en las sombras, mi tío ya sentía el frío desde aquí, desde esta misma silla. [SFX:susurros].\n\n¿Cómo que lo vio antes? El caso es de 1924. Mi tío apenas era un niño en esa época, y vivía aquí, en Real de Ánimas, a miles de kilómetros de San Miguel de la Cuesta. ¿Se refería a que lo vio en sus sueños? ¿O es que estas cajas no son solo registros del pasado, sino advertencias que mi familia lleva custodiando siglos? [SFX:madera_cruje]. Cada vez que creo entender quién era realmente el tío Elías, el ático me devuelve una pregunta nueva.\n\nSiento que el aire aquí arriba se ha vuelto más pesado hoy. [SFX:golpes_puerta]. Escucharon eso, ¿verdad? Es abajo, en la entrada principal. Siempre llegan a esta hora, cuando la neblina empieza a lamer las ventanas de la casona. Es el repartidor. Otra caja de madera con el mismo sello de cera roja, esperando a que rompa el lacre. [SFX:llave_cerradura]. Si les gustan estos expedientes, suscríbanse y cuéntenme qué creen que significa la nota del tío. Los leo siempre en los comentarios. La próxima caja ya está aquí, sobre el escritorio, y el nombre que leo en la etiqueta me ha dejado inquieto. [SFX:campana].",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general atmosférico",
+       "prompt_en": null,
+       "busca_en": "dark foggy mountain valley night",
+       "trecho": "Vaya historia, ¿verdad? A veces el silencio no es paz, es solo una forma de esconder el ruido de un crimen que nadie quiere nombrar.",
+       "_conferido": true,
+       "_video": {
+        "id": 42396,
+        "url": "https://cdn.pixabay.com/video/2020/06/17/42396-431511598_large.mp4"
+       },
+       "_alvo": "img/p2_7_0.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e4",
+       "objetos": [
+        "o5"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, 1924 period: Don Isaías Fuentes, an elderly man with a missing eye, sitting in his dim photography studio. He is holding a sepia photographic plate up to the light, looking at it with his remaining eye with a mix of pain and focus. Dust motes dance in the single beam of gaslight. The room is cluttered with old cameras and chemical jars.",
+       "busca_en": null,
+       "trecho": "Me quedo pensando en esa foto, la última que tomó don Isaías antes de que el brillo del magnesio le robara la vista de un ojo.",
+       "_alvo": "img/p2_7_1.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_7_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano detalle",
+       "prompt_en": "Close-up detail shot, low angle: A pale, gaunt hand belonging to Mateo the Sacristan emerges from the shadowy edge of a stone bell tower window. The hand is clutching a red wax sealed envelope tightly. The background is a murky, foggy night sky. The lighting is cold and moonlit, emphasizing the tension and the secrecy of the gesture.",
+       "busca_en": null,
+       "trecho": "Esa mano pálida de Mateo, el sacristán, asomando en la esquina del campanario con el sobre de los títulos de la mina.",
+       "_alvo": "img/p2_7_2.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_7_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano contrapicado",
+       "prompt_en": "Low angle shot looking up: Mateo, wearing his dark sacristan robe, stands in the center of a gothic stone crypt. He is looking down with a cold, calculating expression. The crypt is illuminated by flickering candlelight from the sides. Shadows stretch long across the stone floor. The atmosphere is oppressive and silent.",
+       "busca_en": null,
+       "trecho": "Un hombre que pasó años limpiando el polvo de los santos mientras planeaba cómo enterrar vivo a su propio confesor en la oscuridad de la cripta. [SFX:madera_cruje].",
+       "_alvo": "img/p2_7_3.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_7_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e5",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, 1924 period: The entrance to an abandoned mine shaft carved into the side of a rocky cliff. It is night, and thick fog rolls in from the mountain, obscuring the darkness inside the tunnel. A rusted ladder hangs precariously on the side. The scene is desolate, cold, and eerie.",
+       "busca_en": null,
+       "trecho": "Pero lo que más me inquieta no es la ambición de Mateo, ni el cuerpo del padre Monteverde que, según el archivo, sigue ahí abajo, en algún túnel que el tiempo borró de los mapas.",
+       "_alvo": "img/p2_7_4.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "cenarios/e5.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up: A hand (Julián's, implied) holding an open manila folder. Inside, a note with faint pencil writing sits on top of other documents. The lighting is warm, coming from a desk lamp, casting soft shadows. The focus is sharp on the paper texture and the ink.",
+       "busca_en": null,
+       "trecho": "Es esta nota que encontré al final del legajo, justo antes de cerrar la carpeta.",
+       "_alvo": "img/p2_7_5.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_7_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up detail: A piece of paper with handwriting in the margin. The letters are firm and old-fashioned. A magnifying glass rests on the corner of the page, reflecting the warm desk lamp light. The depth of field is shallow, blurring the background documents.",
+       "busca_en": "candle flame dark",
+       "trecho": "El tío Elías escribió al margen, con ese pulso firme que conservó hasta los noventa años: \"Este también lo vi antes de que pasara\". [SFX:reloj].",
+       "_alvo": "img/p2_7_6.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "scenario": "e2",
+       "objetos": [
+        "o4"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: A dark, stone corridor in a crypt. A pocket watch lies open on the cold stone floor, its hands stopped at 3:33. A single shaft of moonlight from a high window illuminates the watch and the dust. The rest of the scene is in deep shadow, creating a sense of abandoned time.",
+       "busca_en": null,
+       "trecho": "Me pregunto si mientras el sacristán giraba la llave para dejar al padre en las sombras, mi tío ya sentía el frío desde aquí, desde esta misma silla. [SFX:susurros].",
+       "_alvo": "img/p2_7_7.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_1.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general atmosférico",
+       "prompt_en": "mist rolling through old town night, dark eerie cinematic scene matching: ¿Cómo que lo vio antes? El caso es de 1924.",
+       "busca_en": "rain window night",
+       "trecho": "¿Cómo que lo vio antes? El caso es de 1924.",
+       "_conferido": true,
+       "_alvo": "img/p2_7_8.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot: A view from a high window looking out at a distant, foggy landscape. In the foreground, the blurred silhouette of a window frame. The outside world is a monochrome haze of grey and black, suggesting distance and isolation. It is night.",
+       "busca_en": "old stone wall shadows",
+       "trecho": "Mi tío apenas era un niño en esa época, y vivía aquí, en Real de Ánimas, a miles de kilómetros de San Miguel de la Cuesta.",
+       "_alvo": "img/p2_7_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up: A stack of old, numbered wooden boxes in a dark attic. The boxes are worn, with labels that are faded. One box is slightly ajar, revealing a glimpse of red wax seals inside. The lighting is dim, coming from a small window, creating long shadows between the stacks of boxes.",
+       "busca_en": "dust light beam dark",
+       "trecho": "¿Se refería a que lo vio en sus sueños? ¿O es que estas cajas no son solo registros del pasado, sino advertencias que mi familia lleva custodiando siglos? [SFX:madera_cruje].",
+       "_alvo": "img/p2_7_10.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general atmosférico",
+       "prompt_en": "heavy fog pressing against window glass, dark eerie cinematic scene matching: Cada vez que creo entender quién era realmente el tío Elías, el ático me devuelve una pregunta nueva. Siento que el aire aquí arriba se ha vuelto más pesado hoy.",
+       "busca_en": "moon clouds night",
+       "trecho": "Cada vez que creo entender quién era realmente el tío Elías, el ático me devuelve una pregunta nueva. Siento que el aire aquí arriba se ha vuelto más pesado hoy.",
+       "_conferido": true,
+       "_alvo": "img/p2_7_11.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general atmosférico",
+       "prompt_en": "doorbell ring sound visualization dark door, dark eerie cinematic scene matching: . Escucharon eso, ¿verdad? Es abajo, en la entrada principal. Siempre llegan a esta hora, cuando la neblina empieza a lamer las ventanas de la casona. Es el repartidor.",
+       "busca_en": "candle flame dark",
+       "trecho": "[SFX:golpes_puerta]. Escucharon eso, ¿verdad? Es abajo, en la entrada principal. Siempre llegan a esta hora, cuando la neblina empieza a lamer las ventanas de la casona. Es el repartidor.",
+       "_conferido": true,
+       "_alvo": "img/p2_7_12.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up: A wooden box sitting on a cluttered desk. The box has a prominent red wax seal on the lid. A hand reaches in to break the seal. The lighting is warm and intimate, highlighting the texture of the wood and the glossy wax.",
+       "busca_en": null,
+       "trecho": "Otra caja de madera con el mismo sello de cera roja, esperando a que rompa el lacre. [SFX:llave_cerradura].",
+       "_alvo": "img/p2_7_13.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_8.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general atmosférico",
+       "prompt_en": "candle flame flickering in dark room, dark eerie cinematic scene matching: Si les gustan estos expedientes, suscríbanse y cuéntenme qué creen que significa la nota del tío. Los leo siempre en los comentarios.",
+       "busca_en": "rain window night",
+       "trecho": "Si les gustan estos expedientes, suscríbanse y cuéntenme qué creen que significa la nota del tío. Los leo siempre en los comentarios.",
+       "_conferido": true,
+       "_alvo": "img/p2_7_14.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: A desk in a dark room. A new wooden box sits on top of it, unopened. The camera focuses on the label on the box, which is blurred to keep the text unreadable, but the shape of the name is visible. The atmosphere is tense and anticipatory.",
+       "busca_en": "old stone wall shadows",
+       "trecho": "La próxima caja ya está aquí, sobre el escritorio, y el nombre que leo en la etiqueta me ha dejado inquieto. [SFX:campana].",
+       "_alvo": "img/p2_7_15.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      }
+     ]
     }
    ],
    "meta": {
