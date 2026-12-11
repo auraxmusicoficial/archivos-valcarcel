@@ -243,5 +243,25 @@
   "quando": "2026-12-11T05:20",
   "tipo": "texto",
   "msg": "corrigido (cierre): IA cortou: Si les gustan estos expedientes, suscríbanse y cuéntenme qué; IA cortou: Los leo siempre en los comentarios."
+ },
+ {
+  "quando": "2026-12-11T10:51",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: ¿Quién crees que realmente tomó la decisión de silenciar al ; IA cortou: Deja tu teoría en los comentarios; la respuesta está escondi; IA cortou: Suscríbete... y ayúdame a entender qué guardaba mi tío."
+ },
+ {
+  "quando": "2026-12-11T10:51",
+  "tipo": "texto",
+  "msg": "a IA cortaria demais; uso só as correções automáticas"
+ },
+ {
+  "quando": "2026-12-11T10:59",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-11T10:59",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
