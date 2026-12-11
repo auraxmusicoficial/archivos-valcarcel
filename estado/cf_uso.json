@@ -1,5 +1,6 @@
 {
  "dia": "2026-12-11",
  "n": 53,
- "esgotou": false
+ "esgotou": true,
+ "esgotou_em": "2026-12-11T07:51:29.563765-03:00"
 }

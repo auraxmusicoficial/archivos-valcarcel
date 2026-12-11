@@ -1,0 +1,202 @@
+{
+ "titulo": "¿Quién oculta la verdad tras la campana rota? | Caso Monteverde 2",
+ "texto": "La noche antes de la fiesta, el capellán Alejandro desapareció, dejando solo una campana partida y un diario manchado de vino. [SFX:puerta_cruje] [SFX:puerta_golpe] La niebla de San Miguel de la Cuesta se cerró como un velo, [SFX:trueno] y en la cripta los susurros de los muertos comenzaron a resonar entre las lápidas. [SFX:susurros] Don Isaías asegura haber visto a la Sra. Rosaura merodeando el altar, mientras el Señor Peralta, siempre visible, ocultaba una deuda que nadie conocía. [SFX:pasos] Mateo, el joven sacristán, parece el más inocente, pero su mano temblorosa quedó marcada por la misma tela de yute que huele a azufre. [SFX:fosforo] Cada pista del sobre manila, atado con cordel y sellado con lacre rojo, nos lleva más profundo a la red de secretos que se arrastra bajo la iglesia. [SFX:campana] ¿Quién crees que realmente tomó la decisión de silenciar al capellán [SFX:latido] y por qué? Deja tu teoría en los comentarios; la respuesta está escondida entre la sombra de la campana y el eco de los muertos. Suscríbete... y ayúdame a entender qué guardaba mi tío.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, dark and atmospheric: Rafael Peralta walking quickly away from the church entrance in 1924 Peru, wearing a dark suit, back to the camera, fog swirling around his ankles, stone pavement, no face visible, cinematic lighting from a distant streetlamp, gritty texture.",
+   "trecho": "La noche antes de la fiesta, el capellán Alejandro desapareció,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close-up, low angle: A broken bronze bell lying on stone steps inside an old adobe church, red wine stains splattered nearby, dust particles floating in a beam of moonlight, 1924 era aesthetic, cold color palette, focus on the fracture of the metal.",
+   "trecho": "dejando solo una campana partida y un diario manchado de vino.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "thick fog rolling over stone church roof night, dark eerie cinematic scene matching:   La niebla de San Miguel de la Cuesta se cerró como un velo,",
+   "busca_en": "thick fog rolling over stone church roof night",
+   "trecho": "[SFX:puerta_cruje] [SFX:puerta_golpe] La niebla de San Miguel de la Cuesta se cerró como un velo,",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "contrapicado",
+   "prompt_en": "Low angle shot looking up into a dimly lit crypt, rows of old stone tombs, shadows stretching unnaturally long, dust motes dancing in the air, eerie silence implied by stillness, 1924 Peru, candlelight flickering from a distant sconce, dark and moody.",
+   "trecho": "[SFX:trueno] y en la cripta los susurros de los muertos comenzaron a resonar entre las lápidas.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, side profile: Don Isaías Fuentes in his photography studio, holding a sepia photographic plate up to the light, examining it with a magnifying glass, intense focus, 1924 vintage equipment, warm tungsten light, background cluttered with old cameras and darkroom trays.",
+   "trecho": "[SFX:susurros] Don Isaías asegura haber visto a la Sra.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_7.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of a woman's hands gripping the edge of an altar cloth, wearing silk gloves with a dark pattern, fabric of a 1924 dress visible, shadow of the figure looming behind, church interior, dramatic chiaroscuro lighting, tension in the fingers.",
+   "trecho": "Rosaura merodeando el altar, mientras el Señor Peralta, siempre visible, ocultaba una deuda que nadie conocía.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, low angle: Rafael Peralta standing in the doorway of a grand mansion, looking out into the fog, silhouette against the dark interior, heavy curtains, 1924 Peruvian highland architecture, ominous mood, no face visible, just the outline of his shoulders and hat.",
+   "trecho": "[SFX:pasos] Mateo, el joven sacristán, parece el más inocente,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close-up: Mateo the sacristan's hands trembling as he holds a rough jute sack, faint yellowish dust (sulphur) visible on the fabric, church floor in background, candlelight casting deep shadows on his face (only eyes visible looking down), 1924 attire.",
+   "trecho": "pero su mano temblorosa quedó marcada por la misma tela de yute que huele a azufre.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_8.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up: A manila envelope tied with heavy cord and sealed with a red wax stamp, resting on a stone tomb in a crypt, dust particles floating, light beam highlighting the texture of the paper and the wax, mysterious and tactile.",
+   "trecho": "[SFX:fosforo] Cada pista del sobre manila, atado con cordel y sellado con lacre rojo,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_2.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "punto de vista",
+   "prompt_en": "Point of view shot looking down a narrow, dark tunnel beneath the church, walls made of stone and adobe, a single lantern swinging slightly, revealing the curve of the passage into darkness, sense of depth and unknown, 1924 era.",
+   "trecho": "nos lleva más profundo a la red de secretos que se arrastra bajo la iglesia.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close-up: A silver pocket watch lying open on a stone surface, hands stopped at 3:33, glass cracked, dust covering the face, light reflecting off the metal, mysterious and static, 1924 antique style.",
+   "trecho": "[SFX:campana] ¿Quién crees que realmente tomó la decisión de silenciar al capellán [SFX:latido] y por qué?",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot: The crypt interior, vast and empty, shadows pooling in the corners, a single candle burning on a distant altar, creating a pool of warm light in the cold blue darkness, sense of isolation and waiting, 1924 Peru.",
+   "trecho": "Deja tu teoría en los comentarios;",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "contrapicado",
+   "prompt_en": "Low angle shot: The broken bronze bell hanging from the church ceiling, swaying slightly, casting a long, distorted shadow on the stone wall, fog entering through a high window, dramatic lighting, sense of finality and silence.",
+   "trecho": "la respuesta está escondida entre la sombra de la campana y el eco de los muertos.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up: Hands of a man (Julián, no face visible) holding an old, yellowed family photograph of a stern man (Elias) in a dark suit, standing in front of the attic window with fog outside, 1920s style photo, warm indoor light contrasting with the cold blue fog, nostalgic and mysterious.",
+   "trecho": "Suscríbete... y ayúdame a entender qué guardaba mi tío.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  }
+ ],
+ "tipo": "pregunta",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}

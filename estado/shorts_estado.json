@@ -12,6 +12,11 @@
    "tipo": "pregunta",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_pregunta_2026121019.json"
+  },
+  "2026-12-12T22:00:00Z": {
+   "tipo": "pregunta",
+   "caso": "20261207-monteverde",
+   "arq": "estado/casos/20261207-monteverde/short_pregunta_2026121219.json"
   }
  },
  "rodizio": 1,
