@@ -288,5 +288,45 @@
   "quando": "2026-12-11T22:21",
   "tipo": "texto",
   "msg": "corrigido (cierre): IA cortou: Si les gustan estos expedientes, suscríbanse y cuéntenme qué; IA cortou: Los leo siempre en los comentarios.; IA cortou: La próxima caja ya está aquí, sobre el escritorio, y el nomb"
+ },
+ {
+  "quando": "2026-12-12T04:39",
+  "tipo": "voz",
+  "msg": "conserto: cortei 12.2s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-12T04:46",
+  "tipo": "voz",
+  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-12T04:46",
+  "tipo": "voz",
+  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-12T04:47",
+  "tipo": "voz",
+  "msg": "conserto: cortei 12.9s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-12T04:47",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: ¿Saben?; IA cortou: San Miguel de la Cuesta, mil novecientos veinticuatro."
+ },
+ {
+  "quando": "2026-12-12T04:49",
+  "tipo": "voz",
+  "msg": "conserto: cortei 13.1s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-12T04:49",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Si les gustan estos expedientes, suscríbanse y cuéntenme qué; IA cortou: Los leo siempre en los comentarios."
+ },
+ {
+  "quando": "2026-12-12T04:50",
+  "tipo": "voz",
+  "msg": "conserto: cortei 10.6s do início (instrução lida em voz alta)"
  }
 ]
