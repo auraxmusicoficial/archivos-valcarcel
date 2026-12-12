@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 12/12/2026 14:08 (Brasília)
+Atualizado em 12/12/2026 16:09 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 12/12 19:00 — ¿Quién oculta la verdad tras la campana rota? | Caso Monteverde 2 #shorts
@@ -8,7 +8,7 @@ Atualizado em 12/12/2026 14:08 (Brasília)
 - nada: estava tudo certo
 
 ## Observações
-- producao.yml já está rodando ou na fila; não disparei de novo (a rodada anterior falhou por um problema passageiro)
+- nenhuma
 
 ## Avisos abertos
 - 🟠 Falta o vídeo longo de 13/12 às 21:00
