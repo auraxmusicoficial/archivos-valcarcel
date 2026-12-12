@@ -1,0 +1,280 @@
+{
+ "titulo": "¿Qué hizo la foto del tío aparecer en el espejo de la cocina?",
+ "texto": "¿Alguna vez una foto ha decidido mudarse sola? [SFX:puerta_cruje] Esta madrugada, [SFX:trueno] mientras el viento susurraba entre los pinos, [SFX:susurros] escuché las campanas de la iglesia repicar a las tres y diez, como si un reloj invisible marcara una hora prohibida. Subí al ático, [SFX:pasos] donde la luz de la lámpara temblaba, y encontré una nueva caja sin remitente, sellada con la misma cera roja que siempre acompaña a los archivos.\n\nAl abrirla, el primer sobre contenía una hoja de registro recién escrita: una nota a lápiz que decía \"No mires detrás del espejo\". [SFX:reloj] Me quedé pensando en el espejo de la cocina, aquel que siempre refleja la niebla del amanecer, y decidí comprobarlo.\n\nCuando el espejo se volvió a encender con la luz tenue, la imagen que reflejaba no era la mía ni la de la cocina, sino la del tío Elías, sentado en la ventana del ático, con la mirada fija y una sonrisa que nunca mostró en vida. [SFX:campana] No había ninguna foto allí, ni en la pared ni en el álbum. [SFX:grito]\n\nLa nota, la caja, la campana y ahora el reflejo: algo está siguiendo una ruta que sólo la casa conoce. ¿Qué más podría estar observándote desde el otro lado del vidrio? Suscríbete al canal: cada semana abro un archivo nuevo.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primo plano extremo",
+   "prompt_en": "Extreme close-up, dark and moody: A hand holding a vintage sepia photographic plate, the glass surface slightly cracked, reflecting a distorted, indistinct shadow in the background, dust particles floating in a single beam of light, shallow depth of field, cinematic lighting.",
+   "trecho": "¿Alguna vez una foto ha decidido mudarse sola?",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general atmosférico",
+   "busca_en": "wind blowing dark pine forest night",
+   "trecho": "[SFX:puerta_cruje] Esta madrugada, [SFX:trueno] mientras el viento susurraba entre los pinos,",
+   "_conferido": true,
+   "prompt_en": "wind blowing dark pine forest night, dark eerie cinematic scene matching:  Esta madrugada,  mientras el viento susurraba entre los pinos,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "plano detalle",
+   "busca_en": "old bronze church bell swinging fog",
+   "trecho": "[SFX:susurros] escuché las campanas de la iglesia repicar a las tres y diez,",
+   "_conferido": true,
+   "prompt_en": "old bronze church bell swinging fog, dark eerie cinematic scene matching:  escuché las campanas de la iglesia repicar a las tres y diez,",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up shot, dim light: An antique pocket watch lying on a wooden desk, the hands frozen at 3:33, a blurred reflection of a church steeple visible in the cracked glass, dust motes dancing in the air, cold blue tones.",
+   "trecho": "como si un reloj invisible marcara una hora prohibida.",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121319_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, low angle: A figure seen from behind, wearing a dark coat, standing at the top of a narrow spiral staircase in an attic, lit only by the flickering flame of an oil lamp on a desk, shadows casting long patterns on the wooden walls.",
+   "trecho": "Subí al ático, [SFX:pasos] donde la luz de la lámpara temblaba,",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle de manos",
+   "prompt_en": "Close-up on hands, warm lamplight: Male hands opening a large, weathered cardboard box filled with papers, the red wax seal on the lid is broken, revealing a thick envelope inside, texture of old cardboard and dust visible.",
+   "trecho": "y encontré una nueva caja sin remitente,",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano contrapicado",
+   "prompt_en": "Low angle shot, dramatic lighting: A thick manila envelope held up against a dark background, the red wax seal prominent and glossy, the paper looks delicate and aged, light catching the edges of the wax.",
+   "trecho": "sellada con la misma cera roja que siempre acompaña a los archivos.",
+   "_reuso": true,
+   "busca_en": "dust light beam dark"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up: A piece of old paper with faint, illegible pencil scribbles, the paper is yellowed and brittle, a quill pen rests beside it, soft focus on the texture of the fibers, candlelight flickering.",
+   "trecho": "Al abrirla, el primer sobre contenía una hoja de registro recién escrita:",
+   "_reuso": true,
+   "busca_en": "fog night forest"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano inserto",
+   "prompt_en": "Insert shot, dark and mysterious: A hand holding a small slip of paper with a single, cryptic symbol or line of text in pencil, the background is a blur of dark wood and shadows, focus sharp on the paper.",
+   "trecho": "una nota a lápiz que decía \"No mires detrás del espejo\".",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "busca_en": "fog rolling through kitchen window",
+   "trecho": "[SFX:reloj] Me quedé pensando en el espejo de la cocina,",
+   "_conferido": true,
+   "prompt_en": "fog rolling through kitchen window, dark eerie cinematic scene matching:  Me quedé pensando en el espejo de la cocina,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, silhouette: A person standing in front of a large, ornate antique mirror in a dimly lit room, back to the camera, the mirror reflecting only darkness and fog, tension in the posture.",
+   "trecho": "aquel que siempre refleja la niebla del amanecer, y decidí comprobarlo.",
+   "_reuso": true,
+   "busca_en": "storm clouds night"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up on the mirror surface, eerie lighting: The glass is clear but the reflection is distorted, showing a faint, ghostly outline of a room that is not the current one, dust particles floating in the reflection.",
+   "trecho": "Cuando el espejo se volvió a encender con la luz tenue,",
+   "_reuso": true,
+   "busca_en": "moon clouds night"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano en el reflejo",
+   "prompt_en": "Shot through the mirror: A reflection of an elderly man (Elías) sitting by a window, distinct from the person filming, the lighting in the reflection is different (cooler, moonlight), his posture rigid and still, looking directly out.",
+   "trecho": "la imagen que reflejaba no era la mía ni la de la cocina,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "primer plano del reflejo",
+   "prompt_en": "Close-up of the reflection in the mirror: The elderly man's face, serious and unsmiling, eyes fixed on the viewer, subtle details of wrinkles and age, the background in the reflection is a window with heavy curtains, no modern elements.",
+   "trecho": "sino la del tío Elías, sentado en la ventana del ático,",
+   "_reuso": true,
+   "busca_en": "fog night forest"
+  },
+  {
+   "n": 14,
+   "tipo": "vid",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio reflejado",
+   "prompt_en": "Medium shot in the mirror: The reflection of Elías sitting by the window, his face is completely expressionless, a faint, uncanny smile that does not match the stillness of his body, the light in the reflection is static and unnaturally bright.",
+   "trecho": "con la mirada fija y una sonrisa que nunca mostró en vida.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 15,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano detalle de álbum",
+   "prompt_en": "Close-up on an open leather album: Pages filled with old black and white photographs of the same man in different ages, all with the same serious expression, a hand points to the latest photo, the paper is yellowed.",
+   "trecho": "[SFX:campana] No había ninguna foto allí, ni en la pared ni en el álbum.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 16,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "busca_en": "static on old television screen",
+   "trecho": "[SFX:grito]\n\nLa nota, la caja, la campana y ahora el reflejo:",
+   "_conferido": true,
+   "_video": {
+    "id": 2141,
+    "url": "https://cdn.pixabay.com/video/2016/02/13/2141-155244186_large.mp4"
+   }
+  },
+  {
+   "n": 17,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1",
+    "o2"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up, still life: The red wax sealed envelope next to the broken bronze bell fragment on the wooden desk, a faint mist rising from the objects, suggesting a connection, dark and moody lighting.",
+   "trecho": "algo está siguiendo una ruta que sólo la casa conoce.",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121319_17.jpg"
+  },
+  {
+   "n": 18,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano punto de vista",
+   "prompt_en": "First-person view looking into a dark hallway through a cracked mirror, the reflection shows a shadowy figure standing at the far end of the hallway, indistinct and menacing, dust motes in the air.",
+   "trecho": "¿Qué más podría estar observándote desde el otro lado del vidrio?",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 19,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, dark attic: A single oil lamp on a desk surrounded by hundreds of numbered boxes, the light is small and fragile against the vast darkness, a sense of isolation and mystery, cinematic composition.",
+   "trecho": "Suscríbete al canal: cada semana abro un archivo nuevo.",
+   "_reuso": true,
+   "busca_en": "old wooden stairs dark"
+  }
+ ],
+ "tipo": "casa",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
