@@ -2,13 +2,14 @@
  "dia": "2026-12-12",
  "despachos": {},
  "tratados": [
-  48715341604
+  48715341604,
+  48842173448
  ],
  "faltando": {},
  "assinaturas": {
   "falha:producao.yml": {
    "sig": "}",
-   "vezes": 1
+   "vezes": 2
   }
  },
  "alertados": {}
