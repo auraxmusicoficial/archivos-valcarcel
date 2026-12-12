@@ -3,15 +3,16 @@
  "despachos": {},
  "tratados": [
   48715341604,
-  48842173448
+  48842173448,
+  48931642554
  ],
  "faltando": {
   "falta:vídeo longo:2026-12-14T00:00:00+00:00": "2026-12-12T09:24:19.702657+00:00"
  },
  "assinaturas": {
   "falha:producao.yml": {
-   "sig": "}",
-   "vezes": 2
+   "sig": "{\"message\":\"API rate limit exceeded for N.N.N.N. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more",
+   "vezes": 1
   }
  },
  "alertados": {}
