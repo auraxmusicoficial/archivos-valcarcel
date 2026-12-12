@@ -70,7 +70,12 @@
    "prompt_en": "Medium shot, low angle: A figure seen from behind, wearing a dark coat, standing at the top of a narrow spiral staircase in an attic, lit only by the flickering flame of an oil lamp on a desk, shadows casting long patterns on the wooden walls.",
    "trecho": "Subí al ático, [SFX:pasos] donde la luz de la lámpara temblaba,",
    "_reuso": true,
-   "busca_en": "candle flame dark"
+   "busca_en": "candle flame dark",
+   "_conferido": true,
+   "_video": {
+    "id": 107243,
+    "url": "https://cdn.pixabay.com/video/2022/02/09/107243-678130082_large.mp4"
+   }
   },
   {
    "n": 5,
@@ -84,21 +89,28 @@
    "prompt_en": "Close-up on hands, warm lamplight: Male hands opening a large, weathered cardboard box filled with papers, the red wax seal on the lid is broken, revealing a thick envelope inside, texture of old cardboard and dust visible.",
    "trecho": "y encontré una nueva caja sin remitente,",
    "_reuso": true,
-   "busca_en": "rain window night"
+   "busca_en": "rain window night",
+   "_conferido": true,
+   "_video": {
+    "id": 159948,
+    "url": "https://cdn.pixabay.com/video/2023/04/21/159948-820010982_large.mp4"
+   }
   },
   {
    "n": 6,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": null,
    "objetos": [
     "o1"
    ],
    "encuadre": "plano contrapicado",
-   "prompt_en": "Low angle shot, dramatic lighting: A thick manila envelope held up against a dark background, the red wax seal prominent and glossy, the paper looks delicate and aged, light catching the edges of the wax.",
+   "prompt_en": "dust light beam dark, dark eerie cinematic scene matching: sellada con la misma cera roja que siempre acompaña a los archivos.",
    "trecho": "sellada con la misma cera roja que siempre acompaña a los archivos.",
    "_reuso": true,
-   "busca_en": "dust light beam dark"
+   "busca_en": "dust light beam dark",
+   "_conferido": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
   },
   {
    "n": 7,
@@ -110,19 +122,26 @@
    "prompt_en": "Extreme close-up: A piece of old paper with faint, illegible pencil scribbles, the paper is yellowed and brittle, a quill pen rests beside it, soft focus on the texture of the fibers, candlelight flickering.",
    "trecho": "Al abrirla, el primer sobre contenía una hoja de registro recién escrita:",
    "_reuso": true,
-   "busca_en": "fog night forest"
+   "busca_en": "fog night forest",
+   "_conferido": true,
+   "_video": {
+    "id": 61992,
+    "url": "https://cdn.pixabay.com/video/2021/01/14/61992-501275267_large.mp4"
+   }
   },
   {
    "n": 8,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": null,
    "objetos": [],
    "encuadre": "plano inserto",
-   "prompt_en": "Insert shot, dark and mysterious: A hand holding a small slip of paper with a single, cryptic symbol or line of text in pencil, the background is a blur of dark wood and shadows, focus sharp on the paper.",
+   "prompt_en": "rain window night, dark eerie cinematic scene matching: una nota a lápiz que decía \"No mires detrás del espejo\".",
    "trecho": "una nota a lápiz que decía \"No mires detrás del espejo\".",
    "_reuso": true,
-   "busca_en": "rain window night"
+   "busca_en": "rain window night",
+   "_conferido": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
   },
   {
    "n": 9,
@@ -148,7 +167,12 @@
    "prompt_en": "Medium shot, silhouette: A person standing in front of a large, ornate antique mirror in a dimly lit room, back to the camera, the mirror reflecting only darkness and fog, tension in the posture.",
    "trecho": "aquel que siempre refleja la niebla del amanecer, y decidí comprobarlo.",
    "_reuso": true,
-   "busca_en": "storm clouds night"
+   "busca_en": "storm clouds night",
+   "_conferido": true,
+   "_video": {
+    "id": 213423,
+    "url": "https://cdn.pixabay.com/video/2024/05/23/213423_large.mp4"
+   }
   },
   {
    "n": 11,
@@ -160,7 +184,12 @@
    "prompt_en": "Close-up on the mirror surface, eerie lighting: The glass is clear but the reflection is distorted, showing a faint, ghostly outline of a room that is not the current one, dust particles floating in the reflection.",
    "trecho": "Cuando el espejo se volvió a encender con la luz tenue,",
    "_reuso": true,
-   "busca_en": "moon clouds night"
+   "busca_en": "moon clouds night",
+   "_conferido": true,
+   "_video": {
+    "id": 225775,
+    "url": "https://cdn.pixabay.com/video/2024/08/10/225775_large.mp4"
+   }
   },
   {
    "n": 12,
@@ -188,21 +217,26 @@
    "prompt_en": "Close-up of the reflection in the mirror: The elderly man's face, serious and unsmiling, eyes fixed on the viewer, subtle details of wrinkles and age, the background in the reflection is a window with heavy curtains, no modern elements.",
    "trecho": "sino la del tío Elías, sentado en la ventana del ático,",
    "_reuso": true,
-   "busca_en": "fog night forest"
+   "busca_en": "fog night forest",
+   "_conferido": true,
+   "_video": {
+    "id": 40034,
+    "url": "https://cdn.pixabay.com/video/2020/05/24/40034-424911925_large.mp4"
+   }
   },
   {
    "n": 14,
-   "tipo": "vid",
-   "personajes": [
-    "elias"
-   ],
+   "tipo": "img",
+   "personajes": [],
    "escenario": null,
    "objetos": [],
    "encuadre": "plano medio reflejado",
-   "prompt_en": "Medium shot in the mirror: The reflection of Elías sitting by the window, his face is completely expressionless, a faint, uncanny smile that does not match the stillness of his body, the light in the reflection is static and unnaturally bright.",
+   "prompt_en": "rain window night, dark eerie cinematic scene matching: con la mirada fija y una sonrisa que nunca mostró en vida.",
    "trecho": "con la mirada fija y una sonrisa que nunca mostró en vida.",
    "_reuso": true,
-   "busca_en": "rain window night"
+   "busca_en": "rain window night",
+   "_conferido": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
   },
   {
    "n": 15,
@@ -260,19 +294,26 @@
    "prompt_en": "First-person view looking into a dark hallway through a cracked mirror, the reflection shows a shadowy figure standing at the far end of the hallway, indistinct and menacing, dust motes in the air.",
    "trecho": "¿Qué más podría estar observándote desde el otro lado del vidrio?",
    "_reuso": true,
-   "busca_en": "candle flame dark"
+   "busca_en": "candle flame dark",
+   "_conferido": true,
+   "_video": {
+    "id": 183558,
+    "url": "https://cdn.pixabay.com/video/2023/10/05/183558-871642742_large.mp4"
+   }
   },
   {
    "n": 19,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": null,
    "objetos": [],
    "encuadre": "plano general",
-   "prompt_en": "Wide shot, dark attic: A single oil lamp on a desk surrounded by hundreds of numbered boxes, the light is small and fragile against the vast darkness, a sense of isolation and mystery, cinematic composition.",
+   "prompt_en": "old wooden stairs dark, dark eerie cinematic scene matching: Suscríbete al canal: cada semana abro un archivo nuevo.",
    "trecho": "Suscríbete al canal: cada semana abro un archivo nuevo.",
    "_reuso": true,
-   "busca_en": "old wooden stairs dark"
+   "busca_en": "old wooden stairs dark",
+   "_conferido": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
   }
  ],
  "tipo": "casa",
