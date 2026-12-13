@@ -9,27 +9,26 @@
   48987794132,
   49004353277,
   49068771568,
-  49099135300
+  49099135300,
+  49123905493
  ],
  "faltando": {
   "falta:vídeo longo:2026-12-14T00:00:00+00:00": "2026-12-12T09:24:19.702657+00:00",
-  "falta:vídeo longo:2026-12-15T00:00:00+00:00": "2026-12-13T09:46:38.115421+00:00",
-  "falta:Short:2026-12-13T22:00:00+00:00": "2026-12-13T17:09:01.588918+00:00"
+  "falta:vídeo longo:2026-12-15T00:00:00+00:00": "2026-12-13T09:46:38.115421+00:00"
  },
  "assinaturas": {
   "falha:producao.yml": {
    "sig": "}",
-   "vezes": 4,
+   "vezes": 5,
    "aviso": [
     "🟠 Falha passageira que não passa",
-    "A etapa **?** de `producao.yml` falhou 4 vezes seguidas com o mesmo erro.\n\n**1) O que aconteceu**  \nA etapa “?” do seu workflow falhou porque o GitHub Actions tentou fazer uma ação que só quem tem permissão de *admin* no repositório pode executar. O servidor devolveu o erro **403 – Must have admin rights to Repository**.\n\n**2) Causa mais provável**  \nO token que o workflow está usando (geralmente `GITHUB_TOKEN` ou um *personal access token* que você definiu) não tem nível de permissão de admin. Isso costuma acontecer quando:  \n- O workflow tenta criar/excluir branches, tags ou releases;  \n- Ou tenta usar a API de Actions que requer permissão de escrita avançada.  \n\n**3) Como resolver**  \n\n- **Se Felipe puder agir pelo celular:**  \n  1. Abra o app do GitHub e vá ao repositório **archivos‑valcarcel**.  \n  2. Toque em **Settings** (Configurações) → **Actions** → **General**.  \n  3. Na seção **Workflow permissions**, marque **Read and write permissions** (ou “Read and write permissions for actions”).  \n  4. Salve a mudança.  \n  5. No app, vá em **Actions**, encontre a última execução falhada e clique em **Re‑run jobs** (Reexecutar jobs).  \n\n  Isso dá ao `GITHUB_TOKEN` usado pelo workflow a permissão necessária e costuma resolver o problema.\n\n- **Se a mudança acima não existir (por exemplo, o repositório é de outra organização) ou se o workflow usa um token pessoal:**  \n  - É preciso gerar um *personal access token* com a opção **repo (Full control of private repositories)** e **workflow** marcadas, substituir o segredo `TOKEN` no repositório por esse novo token.  \n  - Essa ação requer acesso ao computador ou ao site do GitHub, não só ao app.  \n\n**Resumo:** Na maioria dos casos o ajuste nas *Workflow permissions* (passo 1‑4) resolve tudo e pode ser feito pelo celular. Se precisar de token novo, leve esse aviso ao Claude para que ele faça o ajuste no código/segredos.\n\n— Rodada: https://github.com/auraxmusicoficial/archivos-valcarcel/actions/runs/49099135300"
+    "A etapa **?** de `producao.yml` falhou 4 vezes seguidas com o mesmo erro.\n\n**1) O que aconteceu**  \nA etapa do GitHub Actions tentou fazer uma ação que requer permissão de administrador no repositório, mas a conta que está rodando o workflow não tem essa permissão. Por isso o job falhou com o erro **403 – Must have admin rights to Repository**.\n\n**2) Causa mais provável**  \nO token usado pelo workflow (geralmente `GITHUB_TOKEN` ou um token de acesso pessoal) não tem nível de acesso de *admin* ao repositório. Isso pode acontecer quando:\n- O repositório foi movido ou as permissões foram alteradas;\n- O token foi criado com escopo limitado (apenas `repo` ou `workflow`);\n- O workflow foi configurado para rodar em um *fork* que não tem permissões de admin.\n\n**3) Como resolver**  \n\n- **Se Felipe puder fazer tudo pelo celular (sem mexer no código):**  \n  1. Abra o app do GitHub.  \n  2. Vá em **Settings** (Configurações) → **Developer settings** → **Personal access tokens**.  \n  3. Crie um novo token (ou edite o existente) e marque a opção **repo** + **workflow** + **admin:repo_hook**.  \n  4. Copie o token.  \n  5. No repositório, entre em **Settings** → **Secrets and variables** → **Actions** → **Secrets**.  \n  6. Crie/atualize o secret chamado `ADMIN_TOKEN` (ou o nome que o workflow usa) com o token copiado.  \n  7. Salve e aguarde o próximo run do workflow.\n\n- **Se precisar mudar o código (por exemplo, usar outro secret ou remover a necessidade de admin):**  \n  Precisa de ajuste no código: leve este aviso ao Claude.\n\n— Rodada: https://github.com/auraxmusicoficial/archivos-valcarcel/actions/runs/49123905493"
    ]
   }
  },
  "alertados": {
   "falta:vídeo longo:2026-12-14T00:00:00+00:00": "2026-12-13T15:07:10.068015+00:00",
   "falta:vídeo longo:2026-12-15T00:00:00+00:00": "2026-12-13T15:07:10.068012+00:00",
-  "falha:producao.yml": "2026-12-13T17:09:04.017715+00:00",
-  "falta:Short:2026-12-13T22:00:00+00:00": "2026-12-13T19:09:25.810476+00:00"
+  "falha:producao.yml": "2026-12-13T17:09:04.017715+00:00"
  }
 }
