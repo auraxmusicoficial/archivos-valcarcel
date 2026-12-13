@@ -1,0 +1,269 @@
+{
+ "titulo": "¿Qué hizo la foto del tío aparecer en la ventana de mi habitación?",
+ "texto": "¿Alguna vez una foto ha decidido mudarse sola? [SFX:puerta_cruje] Esta madrugada, [SFX:puerta_golpe] mientras el viento golpeaba la casona, escuché las campanas [SFX:campana] repitiendo su eco a las tres y media. Bajé al pasillo y, al pasar frente al espejo del corredor, [SFX:pasos] vi una imagen que no debería estar allí: el rostro del tío Elías, mirando directamente a la cámara, pero el espejo estaba vacío cuando me giré.\n\nAl volver al ático, una caja nueva reposaba sobre la mesa de registro, sellada con la misma cera roja que siempre. No había remitente, solo un sobre negro y, dentro, una hoja de papel con una nota a lápiz: \"La luz de la luna revela lo que el día oculta\". La firma estaba borrada, pero el trazo era familiar, como si el propio Elías la hubiera escrito.\n\n[SFX:reloj] El reloj de la sala marcó las once, y una gota de agua resonó en el piso de madera, como si el techo susurrara [SFX:susurros] una respuesta. No sé qué significa, pero mientras reviso la nota, escucho la campana volver a sonar, esta vez desde el interior de la casa. ¿Qué está intentando decirme la sombra que se mueve en la luz? Suscríbete al canal: cada semana abro un archivo nuevo.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close up, dark attic interior: A dusty, aged wooden table. A single sepia-toned photograph rests on the surface, slightly blurred, as if vibrating or shifting. The light is dim, coming from a unseen source, creating deep shadows. The focus is on the texture of the photo and the dust motes in the air. No faces visible.",
+   "busca_en": "",
+   "trecho": "¿Alguna vez una foto ha decidido mudarse sola?",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121412_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "wind hitting old stone house night, dark eerie cinematic scene matching:  Esta madrugada,  mientras el viento golpeaba la casona, escuché las campanas  repitiendo su eco a las tres y media.",
+   "busca_en": "wind hitting old stone house night",
+   "trecho": "[SFX:puerta_cruje] Esta madrugada, [SFX:puerta_golpe] mientras el viento golpeaba la casona, escuché las campanas [SFX:campana] repitiendo su eco a las tres y media.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "punto de vista",
+   "prompt_en": "Point of view shot, low angle: Looking down a long, dark hallway in an old colonial mansion. The floor is polished stone, reflecting faint candlelight or moonlight. An antique oval mirror hangs on the right wall, its frame ornate and dark. The atmosphere is cold and silent. No people visible.",
+   "busca_en": "rain window night",
+   "trecho": "Bajé al pasillo y, al pasar frente al espejo del corredor,",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close up on the mirror surface from the previous shot. Inside the reflection, the face of an old man (Elías Valcárcel) appears, looking directly out with a serious, unblinking stare. He is wearing a dark, old-fashioned suit. The rest of the mirror shows the empty, dark hallway. The image is slightly distorted, like a memory.",
+   "busca_en": "",
+   "trecho": "[SFX:pasos] vi una imagen que no debería estar allí: el rostro del tío Elías,",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121412_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "medio",
+   "prompt_en": "Medium shot, rear view: A man (Julián, back to camera, dark casual clothing) stands in the hallway, turning his head away from the mirror. The mirror in the background is now empty, reflecting only the dark corridor and the faint light source. The tension is palpable.",
+   "busca_en": "storm clouds night",
+   "trecho": "mirando directamente a la cámara, pero el espejo estaba vacío cuando me giré.",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close up, high angle: A large, numbered wooden box sitting on a cluttered wooden desk in an attic. The box is sealed with dark red wax. Around it are scattered papers, a magnifying glass, and an old ledger. The lighting is harsh and focused on the box.",
+   "busca_en": "",
+   "trecho": "Al volver al ático, una caja nueva reposaba sobre la mesa de registro,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_17.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1",
+    "o5"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close up: Hands (Julián's) carefully peeling open the wax seal on the envelope inside the box. The seal is red and intricate. Inside, a black envelope is visible. The hands are steady but the lighting is shaky and dim.",
+   "busca_en": "",
+   "trecho": "sellada con la misma cera roja que siempre.",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121412_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1",
+    "o5"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close up, top down: A sheet of paper with handwritten text in pencil lying on the desk. Next to it, the empty black envelope. The paper is slightly crumpled. The lighting casts long shadows across the text, making it hard to read at first glance.",
+   "busca_en": "",
+   "trecho": "No había remitente, solo un sobre negro y, dentro,",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121412_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close up, focused on the paper: The handwritten note is now clearer under a magnifying glass held by a hand. The pencil strokes are shaky. The background is the dark wood of the desk. The focus is sharp on the ink, blurry elsewhere.",
+   "busca_en": "",
+   "trecho": "una hoja de papel con una nota a lápiz:",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano macro",
+   "prompt_en": "Macro shot: The bottom of the note where the signature should be. The ink is smudged or erased, leaving a faint, familiar-looking mark that resembles a loop or a specific handwriting style. The texture of the paper is visible.",
+   "busca_en": "",
+   "trecho": "\"La luz de la luna revela lo que el día oculta\".",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "medio",
+   "prompt_en": "Medium shot, side profile: Julián (back to camera) looking at a large album open on the desk. The album page shows an old black-and-white photo of Elías Valcárcel standing in front of a house. Julián's hand hovers over the photo. The room is dark, lit only by a desk lamp.",
+   "busca_en": "",
+   "trecho": "La firma estaba borrada, pero el trazo era familiar, como si el propio Elías la hubiera escrito.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "old clock ticking night, dark eerie cinematic scene matching:  El reloj de la sala marcó las once,",
+   "busca_en": "old clock ticking night",
+   "trecho": "[SFX:reloj] El reloj de la sala marcó las once,",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "water drop falling on wooden floor, dark eerie cinematic scene matching: y una gota de agua resonó en el piso de madera,",
+   "busca_en": "water drop falling on wooden floor",
+   "trecho": "y una gota de agua resonó en el piso de madera,",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "fog entering window dark room, dark eerie cinematic scene matching: como si el techo susurrara  una respuesta.",
+   "busca_en": "fog entering window dark room",
+   "trecho": "como si el techo susurrara [SFX:susurros] una respuesta.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "medio",
+   "prompt_en": "Medium shot, low angle: Julián sitting at the desk, hunched over the note, rubbing his temples. The desk lamp flickers slightly, casting erratic shadows on the walls filled with boxes. His face is hidden in shadow or turned away.",
+   "busca_en": "dust light beam dark",
+   "trecho": "No sé qué significa, pero mientras reviso la nota,",
+   "_reuso": true
+  },
+  {
+   "n": 15,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "punto de vista",
+   "prompt_en": "Point of view shot: Looking towards a corner of the attic where an old, broken bronze bell hangs from a beam. A shaft of moonlight cuts through the fog, illuminating the dust around the bell. The bell is still, but the light makes it look like it's vibrating.",
+   "busca_en": "",
+   "trecho": "escucho la campana volver a sonar, esta vez desde el interior de la casa.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_17.jpg"
+  },
+  {
+   "n": 16,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, high angle: The entire attic space. Most of it is in deep shadow. In the far corner, a faint, indistinct shadow moves behind a stack of boxes. The fog swirls in from the window. The scene is eerie and still.",
+   "busca_en": "candle flame dark",
+   "trecho": "¿Qué está intentando decirme la sombra que se mueve en la luz?",
+   "_reuso": true
+  },
+  {
+   "n": 17,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "dark foggy street night, dark eerie cinematic scene matching: Suscríbete al canal: cada semana abro un archivo nuevo.",
+   "busca_en": "dark foggy street night",
+   "trecho": "Suscríbete al canal: cada semana abro un archivo nuevo.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  }
+ ],
+ "tipo": "casa",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
