@@ -812,7 +812,6 @@ def conferir_shorts():
             out = RAIZ / "saida" / "conferir"; out.mkdir(parents=True, exist_ok=True)
             mp4 = out / f"{m.group(1)}.mp4"; mp4.write_bytes(z.read(nome))
             wav = out / f"{m.group(1)}.wav"
-            import subprocess
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp4), "-ac", "1", "-ar", "16000", str(wav)], check=True)
             ok, motivo = qa.fala(wav, sj["texto"], voz.VAZOU)
             ouvido = qa.transcrever(wav) or ""
