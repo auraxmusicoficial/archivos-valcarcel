@@ -363,5 +363,10 @@
   "quando": "2026-12-14T15:52",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja o registro: onde travou)"
+ },
+ {
+  "quando": "2026-12-14T20:21",
+  "tipo": "tempo",
+  "msg": "longo passou de 268 min e foi abandonado (veja o registro: onde travou)"
  }
 ]
