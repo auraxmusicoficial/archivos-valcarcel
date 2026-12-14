@@ -98,16 +98,15 @@ def traduzir_meta(titulo, descricao):
 
 
 def localizar(vid):
+    """Título e descrição SÓ em espanhol (sem traduções): título traduzido atraía quem não entende o áudio em espanhol
+    (ex.: brasileiro via o título em português, clicava, ouvia espanhol e saía sem se inscrever). As legendas continuam."""
     v = json.loads(_get(f"https://www.googleapis.com/youtube/v3/videos?part=snippet,localizations&id={vid}"))["items"][0]
     sn = v["snippet"]
-    loc = v.get("localizations") or {}
-    if all(c in loc for c in LINGUAS):
+    if not v.get("localizations") and sn.get("defaultLanguage") == "es":
         return False
-    novo = traduzir_meta(sn["title"], sn.get("description", ""))
-    loc.update(novo)
     corpo = {"id": vid, "snippet": {"title": sn["title"], "description": sn.get("description", ""), "categoryId": sn.get("categoryId", "24"),
                                     "tags": sn.get("tags", []), "defaultLanguage": "es", "defaultAudioLanguage": "es"},
-             "localizations": loc}
+             "localizations": {}}
     _api("https://www.googleapis.com/youtube/v3/videos?part=snippet,localizations", corpo, "PUT")
     return True
 
@@ -126,7 +125,7 @@ def fazer(vid, com_legenda=True):
                 trad = traduzir_srt(srt, cod)
                 _chamar(legenda, vid, trad, cod, nome); print(f"legenda {cod} enviada ({vid})")
     if _chamar(localizar, vid):
-        print("título e descrição traduzidos:", vid)
+        print("título e descrição deixados só em espanhol:", vid)
     return feito
 
 
@@ -137,6 +136,7 @@ def rodar(forcar=False):
     if not forcar and not (3 <= h < 8):
         return
     feitos = _ler("idiomas.json", {})
+    so_es = _ler("idiomas_so_es.json", {})
     videos = []
     pil = _ler("piloto/caso.json", {}).get("status", {}).get("1", {})
     if pil.get("video_id"):
@@ -145,6 +145,15 @@ def rodar(forcar=False):
         if x.get("video_id"):
             videos.append((x["video_id"], x.get("tipo") in ("longo", "piloto")))
     vistos = set(); videos = [v for v in videos if not (v[0] in vistos or vistos.add(v[0]))]
+    for vid, _ in videos:   # tira títulos/descrições traduzidos de tudo que já foi publicado (uma vez por vídeo, barato)
+        if not so_es.get(vid):
+            try:
+                _chamar(localizar, vid); so_es[vid] = True
+            except CotaAcabou:
+                break
+            except Exception as e:
+                print("AVISO tirar traduções", vid, str(e)[:150])
+    _salvar("idiomas_so_es.json", so_es)
     n = 0
     for vid, longo in videos:
         if feitos.get(vid) or n >= 2:

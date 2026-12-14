@@ -891,15 +891,37 @@ def main():
     if teste:
         return fazer_short(teste=True)
     so = sys.argv[1] if len(sys.argv) > 1 else ""
+    import faulthandler, signal, time as _t
+    faulthandler.dump_traceback_later(900, repeat=True)   # se travar, mostra no registro onde está parado (a cada 15 min)
+    inicio = _t.monotonic()
+
+    class Estourou(Exception):
+        pass
+
+    def _alarme(*_):
+        raise Estourou()
+    signal.signal(signal.SIGALRM, _alarme)
+    # cronômetro: um Short não pode passar de 50 min; o vídeo longo usa o tempo que sobrar (a rodada tem 355 min no total)
     for nome, f in (("short", fazer_short), ("short", fazer_short), ("longo", fazer_longo)):
         if so and so != nome:
             continue
+        resta = 330 * 60 - (_t.monotonic() - inicio)
+        limite = int(min(50 * 60, resta) if nome == "short" else resta)
+        if limite < 120:
+            print("sem tempo para", nome, "nesta rodada"); continue
+        signal.alarm(limite)
         try:
             f()
+        except Estourou:
+            print(f"AVISO: {nome} passou de {limite // 60} min e foi abandonado para não travar a rodada")
+            import qa; qa._log("tempo", f"{nome} passou de {limite // 60} min e foi abandonado (veja o registro: onde travou)")
+            faulthandler.dump_traceback()
         except IMG.CotaEsgotada:
             print("cota de imagens do dia acabou (", nome, ")")
         except Exception:
             traceback.print_exc(); print("ERRO em", nome)
+        finally:
+            signal.alarm(0)
 
 
 if __name__ == "__main__":

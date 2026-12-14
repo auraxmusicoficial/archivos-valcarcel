@@ -115,13 +115,15 @@ def texto(t, modo="historia", nomes=()):
              "listas de palabras sueltas, un párrafo repetido, o etiquetas de la ficha técnica que un narrador nunca diría "
              "(ej.: 'visible como antagonista', 'el protagonista', 'personaje secundario', 'sospechoso principal', 'función en la trama')."
              + (" En esta parte de la historia el narrador NO saluda ni se presenta: un saludo también es un fragmento a cortar." if modo == "historia" else "")
-             + " NO marques diálogos de los personajes, descripciones, ni marcas [SFX:...]. Copia cada fragmento EXACTAMENTE como está. "
+             + " NO marques diálogos de los personajes, descripciones, marcas [SFX:...], ni la invitación final del narrador al público "
+             "(suscribirse, ver la parte dos, comentar): esa invitación es parte del guion. Copia cada fragmento EXACTAMENTE como está. "
              'Responde SOLO JSON: {"cortar": ["fragmento exacto", ...]} (lista vacía si todo está bien).\n\nGUION:\n' + t)
         r = json.loads(gerar(p, sistema="Eres un revisor de guiones meticuloso.", max_tokens=1500, json_saida=True))
         total = len(t)
         for frag in r.get("cortar", [])[:10]:
             frag = str(frag).strip()
-            if 3 <= len(frag) <= total * 0.15 and frag in t and not re.fullmatch(r"\[SFX:[^\]]*\]", frag):
+            if (3 <= len(frag) <= total * 0.15 and frag in t and not re.fullmatch(r"\[SFX:[^\]]*\]", frag)
+                    and not re.search(r"suscr[ií]b|parte dos|segunda parte|coment|descubr|misterio", frag, re.I)):
                 t = t.replace(frag, " ", 1); feitas.append(f"IA cortou: {frag[:60]}")
         t = re.sub(r"[ \t]+", " ", t).strip()
     except Exception as e:
