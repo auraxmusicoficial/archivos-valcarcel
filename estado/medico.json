@@ -10,7 +10,8 @@
   49004353277,
   49068771568,
   49099135300,
-  49123905493
+  49123905493,
+  49141101961
  ],
  "faltando": {
   "falta:vídeo longo:2026-12-15T00:00:00+00:00": "2026-12-13T09:46:38.115421+00:00"
@@ -18,10 +19,10 @@
  "assinaturas": {
   "falha:producao.yml": {
    "sig": "}",
-   "vezes": 5,
+   "vezes": 6,
    "aviso": [
     "🟠 Falha passageira que não passa",
-    "A etapa **?** de `producao.yml` falhou 4 vezes seguidas com o mesmo erro.\n\n**1) O que aconteceu**  \nA etapa do GitHub Actions tentou fazer uma ação que requer permissão de administrador no repositório, mas a conta que está rodando o workflow não tem essa permissão. Por isso o job falhou com o erro **403 – Must have admin rights to Repository**.\n\n**2) Causa mais provável**  \nO token usado pelo workflow (geralmente `GITHUB_TOKEN` ou um token de acesso pessoal) não tem nível de acesso de *admin* ao repositório. Isso pode acontecer quando:\n- O repositório foi movido ou as permissões foram alteradas;\n- O token foi criado com escopo limitado (apenas `repo` ou `workflow`);\n- O workflow foi configurado para rodar em um *fork* que não tem permissões de admin.\n\n**3) Como resolver**  \n\n- **Se Felipe puder fazer tudo pelo celular (sem mexer no código):**  \n  1. Abra o app do GitHub.  \n  2. Vá em **Settings** (Configurações) → **Developer settings** → **Personal access tokens**.  \n  3. Crie um novo token (ou edite o existente) e marque a opção **repo** + **workflow** + **admin:repo_hook**.  \n  4. Copie o token.  \n  5. No repositório, entre em **Settings** → **Secrets and variables** → **Actions** → **Secrets**.  \n  6. Crie/atualize o secret chamado `ADMIN_TOKEN` (ou o nome que o workflow usa) com o token copiado.  \n  7. Salve e aguarde o próximo run do workflow.\n\n- **Se precisar mudar o código (por exemplo, usar outro secret ou remover a necessidade de admin):**  \n  Precisa de ajuste no código: leve este aviso ao Claude.\n\n— Rodada: https://github.com/auraxmusicoficial/archivos-valcarcel/actions/runs/49123905493"
+    "A etapa **?** de `producao.yml` falhou 4 vezes seguidas com o mesmo erro.\n\n**1) O que aconteceu**  \nA etapa do GitHub Actions tentou executar um comando que precisa de permissão de administrador no repositório, mas a conta que está rodando o workflow não tem esse nível de acesso. Por isso o job falhou com o erro **403 – Must have admin rights to Repository**.\n\n**2) Causa mais provável**  \n- O token que o workflow usa (geralmente `GITHUB_TOKEN` ou um *personal access token*) foi criado com permissões apenas de leitura/escrita padrão, não com privilégios de admin.  \n- Ou então, alguém mudou a sua permissão no repositório, tirando o direito de admin da conta que o workflow usa.\n\n**3) Como resolver**  \n\n- **Se Felipe puder fazer pelo celular:**  \n  1. Abra o app do GitHub.  \n  2. Entre no repositório **archivos‑valcarcel**.  \n  3. Toque em **Settings** (Configurações) → **Collaborators & teams** (Colaboradores e equipes).  \n  4. Verifique se a conta que está rodando o workflow (geralmente o dono ou um bot) está listada como **Admin**. Se não estiver, peça a quem tem permissão de admin para mudar o papel dela para **Admin**.  \n  5. Caso o workflow use um *personal access token* (PAT):  \n     - Vá em **Settings** → **Developer settings** → **Personal access tokens**.  \n     - Crie (ou edite) um token com a opção **repo (Full control of private repositories)** habilitada.  \n     - Copie o token e, no repositório, vá em **Settings** → **Secrets and variables** → **Actions** → **Secrets**.  \n     - Substitua o secret usado (`TOKEN`, `GH_TOKEN`, etc.) pelo novo token.  \n\n- **Se precisar mexer no código:**  \n  O workflow pode estar usando uma ação que exige permissão de admin (por exemplo, `actions/delete-branch`, `gh-pages` com `force`). Nesse caso, o script precisa ser ajustado ou a ação trocada.  \n  **Precisa de ajuste no código: leve este aviso ao Claude**.\n\n— Rodada: https://github.com/auraxmusicoficial/archivos-valcarcel/actions/runs/49141101961"
    ]
   }
  },
