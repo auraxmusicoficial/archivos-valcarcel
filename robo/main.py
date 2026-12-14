@@ -914,8 +914,15 @@ def main():
             f()
         except Estourou:
             print(f"AVISO: {nome} passou de {limite // 60} min e foi abandonado para não travar a rodada")
-            import qa; qa._log("tempo", f"{nome} passou de {limite // 60} min e foi abandonado (veja o registro: onde travou)")
+            import qa; qa._log("tempo", f"{nome} passou de {limite // 60} min e foi abandonado (veja estado/travou.txt: onde travou)")
             faulthandler.dump_traceback()
+            try:   # guarda na hora onde travou (para o médico e para o diagnóstico)
+                with open(EST / "travou.txt", "w") as fh:
+                    fh.write(f"{agora().isoformat()} — {nome} passou de {limite // 60} min. Pilha de execução:\n")
+                    faulthandler.dump_traceback(file=fh)
+                git_salvar(f"valcarcel: {nome} abandonado por tempo (diagnóstico em estado/travou.txt)")
+            except Exception as e:
+                print("não consegui salvar o diagnóstico:", e)
         except IMG.CotaEsgotada:
             print("cota de imagens do dia acabou (", nome, ")")
         except Exception:
