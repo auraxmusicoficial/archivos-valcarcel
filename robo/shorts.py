@@ -76,7 +76,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
           f"[1:a]aresample=44100,volume=0.85,pan=stereo|c0=c0|c1=c0[tr];")
     k = 3
     if drone:
-        ent += ["-stream_loop", "-1", "-i", str(drone)]
+        ent += ["-stream_loop", "-1", "-t", f"{total:.2f}", "-i", str(drone)]   # loop com fim: a versão nova do ffmpeg não fecha sozinha
         fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.55,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"
         k += 1
     else:

@@ -336,7 +336,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
     fc += f"{''.join(vozes)}amix=inputs={len(vozes)}:normalize=0,asplit=2[vz][key];"
     drone = SFX.um("amb_drone", rnd)
     if drone:
-        ent += ["-stream_loop", "-1", "-i", str(drone)]
+        ent += ["-stream_loop", "-1", "-t", f"{total:.2f}", "-i", str(drone)]   # loop com fim: a versão nova do ffmpeg não fecha sozinha
         fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.45,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"; k += 1
     else:
         fc += "[tr]anull[mu0];"
@@ -348,7 +348,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
         if not f:
             continue
         ini, dd = secs_t[i]
-        ent += ["-stream_loop", "-1", "-i", str(f)]; ms = int(ini * 1000)
+        ent += ["-stream_loop", "-1", "-t", f"{dd + GAP:.2f}", "-i", str(f)]; ms = int(ini * 1000)
         fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{dd + GAP:.2f},afade=t=in:d=2,afade=t=out:st={max(0, dd - 1.5):.2f}:d=2.5,"
                f"volume=0.35,adelay={ms}|{ms}[a{k}];"); mix.append(f"[a{k}]"); k += 1
     for when, tag in sfx_ev:
@@ -366,7 +366,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
            f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
     (tmp / "fc.txt").write_text(fc)
     video = Path(tmp).parent / f"parte{parte}.mp4"
-    run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex_script", tmp / "fc.txt", "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+    run(["ffmpeg", "-y", "-nostdin", "-v", "error", *ent, "-filter_complex_script", tmp / "fc.txt", "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-g", "48", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", video])
     # revisor automático: troca trechos fora da história/época antes de publicar (áudio intacto)

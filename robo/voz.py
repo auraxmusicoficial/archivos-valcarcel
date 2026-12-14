@@ -59,7 +59,7 @@ def _gemini(texto, modo, saida_wav):
             try:
                 req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}",
                                              json.dumps(corpo).encode(), {"Content-Type": "application/json"})
-                r = json.load(urllib.request.urlopen(req, timeout=300))
+                r = json.load(urllib.request.urlopen(req, timeout=150))   # servidor mudo não segura a rodada
                 parts = (r.get("candidates") or [{}])[0].get("content", {}).get("parts") or []
                 dados = next((p["inlineData"]["data"] for p in parts if "inlineData" in p), None)
                 if dados:

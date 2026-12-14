@@ -10,7 +10,12 @@ BRT = timezone(timedelta(hours=-3))
 
 
 def run(cmd, **kw):
-    return subprocess.run([str(c) for c in cmd], check=True, **kw)
+    cmd = [str(c) for c in cmd]
+    if cmd and cmd[0] == "ffmpeg":   # nenhum comando de vídeo pode ficar parado para sempre
+        if "-nostdin" not in cmd:
+            cmd.insert(1, "-nostdin")
+        kw.setdefault("timeout", 90 * 60)
+    return subprocess.run(cmd, check=True, **kw)
 
 
 def dur(p):
