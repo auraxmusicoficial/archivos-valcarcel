@@ -41,7 +41,12 @@
    "prompt_en": "Point of view shot, low angle: Looking down a long, dark hallway in an old colonial mansion. The floor is polished stone, reflecting faint candlelight or moonlight. An antique oval mirror hangs on the right wall, its frame ornate and dark. The atmosphere is cold and silent. No people visible.",
    "busca_en": "rain window night",
    "trecho": "Bajé al pasillo y, al pasar frente al espejo del corredor,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 74388,
+    "url": "https://cdn.pixabay.com/video/2021/05/18/74388-552236080_large.mp4"
+   }
   },
   {
    "n": 3,
@@ -70,7 +75,12 @@
    "prompt_en": "Medium shot, rear view: A man (Julián, back to camera, dark casual clothing) stands in the hallway, turning his head away from the mirror. The mirror in the background is now empty, reflecting only the dark corridor and the faint light source. The tension is palpable.",
    "busca_en": "storm clouds night",
    "trecho": "mirando directamente a la cámara, pero el espejo estaba vacío cuando me giré.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 168447,
+    "url": "https://cdn.pixabay.com/video/2023/06/23/168447-839220680_large.mp4"
+   }
   },
   {
    "n": 5,
@@ -210,17 +220,19 @@
   },
   {
    "n": 14,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": null,
    "objetos": [
     "o5"
    ],
    "encuadre": "medio",
-   "prompt_en": "Medium shot, low angle: Julián sitting at the desk, hunched over the note, rubbing his temples. The desk lamp flickers slightly, casting erratic shadows on the walls filled with boxes. His face is hidden in shadow or turned away.",
+   "prompt_en": "dust light beam dark, dark eerie cinematic scene matching: No sé qué significa, pero mientras reviso la nota,",
    "busca_en": "dust light beam dark",
    "trecho": "No sé qué significa, pero mientras reviso la nota,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
   },
   {
    "n": 15,
@@ -247,7 +259,12 @@
    "prompt_en": "Wide shot, high angle: The entire attic space. Most of it is in deep shadow. In the far corner, a faint, indistinct shadow moves behind a stack of boxes. The fog swirls in from the window. The scene is eerie and still.",
    "busca_en": "candle flame dark",
    "trecho": "¿Qué está intentando decirme la sombra que se mueve en la luz?",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 107243,
+    "url": "https://cdn.pixabay.com/video/2022/02/09/107243-678130082_large.mp4"
+   }
   },
   {
    "n": 17,
