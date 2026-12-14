@@ -1,0 +1,251 @@
+{
+ "titulo": "Una caja sin remitente y la foto que apareció en la escalera",
+ "texto": "[SFX:puerta_golpe] ¿Qué haces cuando la puerta del ático se abre sola a la madrugada? [SFX:pasos] Esta semana, mientras la niebla cubría la loma, escuché el eco de la campana de la iglesia a las tres y quince minutos, como si alguien la hubiera tirado desde dentro de la casona. [SFX:campana] Al bajar, encontré una caja nueva, sellada con la misma cera roja de siempre, pero sin remitente ni número. Dentro, un sobre grueso y una foto del tío Elías, pero no la que siempre está colgada en el salón; estaba tomada en la escalera, con la luz de una vela que nunca había visto allí. [SFX:madera_cruje] En la esquina del registro, una nota a lápiz recién escrita: \"El espejo refleja lo que el ojo no quiere ver\". [SFX:susurros] No hay firma, solo la letra temblorosa de alguien que parece haber escrito en la penumbra. [SFX:reloj] El espejo del pasillo de la casona, ese mismo que uso para revisar mi ropa cada mañana, ahora muestra una sombra que no corresponde a nadie. [SFX:latido] ¿Qué está intentando decirnos esa sombra? Suscríbete al canal: cada semana abro un archivo nuevo.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, low angle, dark interior: A heavy wooden attic door is slightly ajar in a dimly lit room filled with shadows. A single shaft of moonlight cuts through the gap, illuminating dust motes. The atmosphere is eerie and suspenseful, no humans visible, just the threatening opening of the door.",
+   "busca_en": null,
+   "trecho": "[SFX:puerta_golpe] ¿Qué haces cuando la puerta del ático se abre sola a la madrugada?",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121419_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": null,
+   "busca_en": "thick fog rolling over hillside night",
+   "trecho": "[SFX:pasos] Esta semana, mientras la niebla cubría la loma,",
+   "_conferido": true,
+   "_video": {
+    "id": 16011,
+    "url": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "old bronze bell swinging dark, dark eerie cinematic scene matching: escuché el eco de la campana de la iglesia a las tres y quince minutos,",
+   "busca_en": "old bronze bell swinging dark",
+   "trecho": "escuché el eco de la campana de la iglesia a las tres y quince minutos,",
+   "_conferido": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121419_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "candle flame flickering darkness, dark eerie cinematic scene matching: como si alguien la hubiera tirado desde dentro de la casona.",
+   "busca_en": "candle flame flickering darkness",
+   "trecho": "como si alguien la hubiera tirado desde dentro de la casona.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of hands: Older male hands, wearing period-appropriate tweed sleeves, holding a new cardboard box sealed with dark red wax. No face visible, just the hands presenting the box in a dim, attic-like space with shelves of similar boxes in the blurred background.",
+   "busca_en": "candle flame dark",
+   "trecho": "[SFX:campana] Al bajar, encontré una caja nueva, sellada con la misma cera roja de siempre, pero sin remitente ni número.",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, top-down view: A thick, manila envelope with a red wax seal rests on a wooden desk next to a faded sepia photograph of an old man (Uncle Elias). The photo shows him in a different setting than usual. The scene is lit by a warm, singular light source, creating deep shadows around the objects.",
+   "busca_en": null,
+   "trecho": "Dentro, un sobre grueso y una foto del tío Elías,",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121419_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up: Focus on the sepia photographic plate held by a finger. The image within the photo shows an old man standing on a narrow staircase, looking down. The texture of the old paper and the grain of the 1920s photograph are visible. The surrounding area is out of focus and dark.",
+   "busca_en": null,
+   "trecho": "pero no la que siempre está colgada en el salón;",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121419_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, low angle: Inside the old photograph, the man (Elias) stands on a steep, narrow stone staircase. The perspective looks up at him. The lighting in the photo appears to come from a single candle source, casting long, distorted shadows on the wall behind him. The image evokes a sense of isolation.",
+   "busca_en": null,
+   "trecho": "estaba tomada en la escalera,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": null,
+   "busca_en": "single candle flame darkness",
+   "trecho": "con la luz de una vela que nunca había visto allí.",
+   "_conferido": true,
+   "_video": {
+    "id": 216833,
+    "url": "https://cdn.pixabay.com/video/2024/06/15/216833_large.mp4"
+   }
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up: A corner of a large, leather-bound ledger book. A small, folded piece of paper with pencil writing is tucked into the page. The handwriting is shaky and uneven. The lighting is dim, highlighting the texture of the old paper and the graphite marks. No faces, just the object and the corner of the desk.",
+   "busca_en": "rain window night",
+   "trecho": "[SFX:madera_cruje] En la esquina del registro, una nota a lápiz recién escrita:",
+   "_reuso": true
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano macro",
+   "prompt_en": "Extreme close-up, macro shot: Focused on the shaky pencil writing on the small piece of paper. The text is illegible due to the angle and blur, but the strokes are visible and trembling. The background is a soft, dark blur, emphasizing the fragility of the note.",
+   "busca_en": "storm clouds night",
+   "trecho": "\"El espejo refleja lo que el ojo no quiere ver\".",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": null,
+   "busca_en": "handwriting in dim light",
+   "trecho": "[SFX:susurros] No hay firma, solo la letra temblorosa de alguien que parece haber escrito en la penumbra.",
+   "_conferido": true,
+   "_video": {
+    "id": 130878,
+    "url": "https://cdn.pixabay.com/video/2022/09/11/130878-748595919_large.mp4"
+   }
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot: A tall, antique oval mirror hangs on a hallway wall in a dimly lit old house. The frame is ornate and worn. The reflection in the glass is dark and murky, showing only a vague, distorted shape that does not match the empty hallway in front of it. The lighting is cold and blueish, suggesting moonlight or streetlamp glow through a window.",
+   "busca_en": "candle flame dark",
+   "trecho": "[SFX:reloj] El espejo del pasillo de la casona,",
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up on the mirror surface: The reflection shows a dark, undefined shadow moving slightly, or just the static presence of a void where a person should be. The glass is slightly dusty. The focus is sharp on the reflection, blurring the mirror frame. The atmosphere is unsettling and quiet.",
+   "busca_en": null,
+   "trecho": "ese mismo que uso para revisar mi ropa cada mañana,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_3.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "shadow moving on wall, dark eerie cinematic scene matching: ahora muestra una sombra que no corresponde a nadie.",
+   "busca_en": "shadow moving on wall",
+   "trecho": "ahora muestra una sombra que no corresponde a nadie.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 15,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, high angle: The long, empty hallway of the casona leading to the mirror at the end. The floor is stone, worn by time. The shadows from the doorways create a rhythm of light and dark. The mirror at the end is small in the distance, but its darkness is palpable. No humans, just the oppressive architecture and the lingering sense of a watcher.",
+   "busca_en": "old stone wall shadows",
+   "trecho": "[SFX:latido] ¿Qué está intentando decirnos esa sombra?",
+   "_reuso": true
+  },
+  {
+   "n": 16,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": null,
+   "busca_en": "foggy cobblestone street night",
+   "trecho": "Suscríbete al canal: cada semana abro un archivo nuevo.",
+   "_conferido": true,
+   "_video": {
+    "id": 217981,
+    "url": "https://cdn.pixabay.com/video/2024/06/24/217981_large.mp4"
+   }
+  }
+ ],
+ "tipo": "casa",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
