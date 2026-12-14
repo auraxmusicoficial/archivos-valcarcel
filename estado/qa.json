@@ -358,5 +358,10 @@
   "quando": "2026-12-14T15:02",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-14T15:52",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja o registro: onde travou)"
  }
 ]
