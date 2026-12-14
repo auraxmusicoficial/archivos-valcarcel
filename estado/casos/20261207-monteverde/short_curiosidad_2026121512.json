@@ -54,7 +54,12 @@
    "prompt_en": "Close-up of a leather-bound diary with charred, blackened edges lying on a wooden desk. Stains of dried red wine spread across the aged pages. The leather is cracked and worn. Dim candlelight illuminates the texture of the paper and the scorch marks.",
    "busca_en": "old stone wall shadows",
    "trecho": "Dentro, un diario de bordes quemados, sus páginas manchadas de vino,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 201242,
+    "url": "https://cdn.pixabay.com/video/2024/02/20/201242-914943518_large.mp4"
+   }
   },
   {
    "n": 4,
@@ -126,7 +131,12 @@
    "prompt_en": "Top-down view of a stack of old letters and documents spread on a wooden table. The handwriting on the visible notes is identical, elegant but slightly shaky. The paper is yellowed and brittle. A magnifying glass or hand enters the frame to point at the signature area. Warm, dim lamp light.",
    "busca_en": "rain window night",
    "trecho": "[SFX:cuervo] Entre las cartas de deudas, firmadas con una caligrafía idéntica,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 159948,
+    "url": "https://cdn.pixabay.com/video/2023/04/21/159948-820010982_large.mp4"
+   }
   },
   {
    "n": 9,
@@ -159,15 +169,17 @@
   },
   {
    "n": 11,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": null,
    "objetos": [],
    "encuadre": "plano medio ambiente",
-   "prompt_en": "Medium shot of a corner in a dim attic. An oil lamp sits on a wooden crate, its flame flickering erratically. The light casts long, distorted shadows on the wall behind it, which seem to pulse or move slightly. Dust floats in the air. No people visible, just the lamp and the moving shadows.",
+   "prompt_en": "old wooden stairs dark, dark eerie cinematic scene matching:  En la esquina,",
    "busca_en": "old wooden stairs dark",
    "trecho": "[SFX:susurros] En la esquina,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
   },
   {
    "n": 12,
