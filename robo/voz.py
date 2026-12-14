@@ -46,7 +46,16 @@ def vazou(wav):
         print("conferência da voz falhou (segue):", str(e)[:80]); return False
 
 
+class GeminiFora(RuntimeError):
+    """O servidor de voz não responde: melhor desistir desta rodada e tentar na próxima (sem trocar a voz do narrador)."""
+
+
+_MUDO = {"n": 0}   # respostas que nunca chegaram, nesta rodada
+
+
 def _gemini(texto, modo, saida_wav):
+    if _MUDO["n"] >= 2:
+        raise GeminiFora("o servidor de voz do Gemini não está respondendo nesta rodada")
     k = os.environ.get("GEMINI_KEY")
     if not k:
         raise RuntimeError("sem GEMINI_KEY")
@@ -87,7 +96,14 @@ def _gemini(texto, modo, saida_wav):
                     time.sleep(45); continue
                 break
             except Exception as e:
-                ultimo = f"{m}: {e}"; time.sleep(8)
+                ultimo = f"{m}: {e}"
+                if "timed out" in str(e).lower() or isinstance(e, TimeoutError):
+                    _MUDO["n"] += 1
+                    print(f"voz: o Gemini não respondeu ({_MUDO['n']}x nesta rodada)")
+                    if _MUDO["n"] >= 2:
+                        raise GeminiFora("o servidor de voz do Gemini não está respondendo nesta rodada")
+                    break   # não insiste no mesmo modelo mudo
+                time.sleep(8)
     raise RuntimeError("Gemini TTS falhou: " + ultimo)
 
 
@@ -113,11 +129,15 @@ def falar(texto, modo, saida):
     saida = Path(saida); bruto = saida.with_suffix(".raw.wav"); t = limpar(texto)
     try:
         _gemini(t, modo, bruto); motor = "gemini"
+    except GeminiFora:
+        raise   # serviço fora do ar: a tarefa para agora e o robô tenta de novo na próxima rodada (mesma voz)
     except Exception as e:
         print("voz Gemini falhou, espero 2 min e tento mais uma vez antes da reserva:", e)
         time.sleep(120)
         try:
             _gemini(t, modo, bruto); motor = "gemini"
+        except GeminiFora:
+            raise
         except Exception as e2:
             print("AVISO voz Gemini falhou, uso a reserva (Kokoro):", e2)
             _kokoro(t, bruto); motor = "kokoro"
