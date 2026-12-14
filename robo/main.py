@@ -891,7 +891,8 @@ def main():
     if teste:
         return fazer_short(teste=True)
     so = sys.argv[1] if len(sys.argv) > 1 else ""
-    import faulthandler, signal, time as _t
+    import faulthandler, signal, socket, time as _t
+    socket.setdefaulttimeout(180)   # nenhuma conexão de internet pode ficar esperando para sempre
     faulthandler.dump_traceback_later(900, repeat=True)   # se travar, mostra no registro onde está parado (a cada 15 min)
     inicio = _t.monotonic()
 
