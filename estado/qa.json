@@ -348,5 +348,15 @@
   "quando": "2026-12-14T11:00",
   "tipo": "texto",
   "msg": "corrigido (short): IA cortou: Suscríbete al canal: cada semana abro un archivo nuevo."
+ },
+ {
+  "quando": "2026-12-14T15:02",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-14T15:02",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
