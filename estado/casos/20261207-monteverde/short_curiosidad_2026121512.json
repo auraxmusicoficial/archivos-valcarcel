@@ -1,0 +1,237 @@
+{
+ "titulo": "¿Qué susurra la campana rota del caso Monteverde?",
+ "texto": "[SFX:puerta_cruje] La madera del ático cruje bajo mis manos mientras saco el sobre manila, [SFX:llave_cerradura] atado con cordel y sellado con lacre rojo. [SFX:grito] ¿Alguna vez has sentido el peso de una carta que huele a azufre antes de abrirla? Dentro, un diario de bordes quemados, sus páginas manchadas de vino, y una foto sepia del Padre Alejandro Monteverde, su rostro borrado como si el tiempo lo hubiera intentado borrar. [SFX:campana] La pequeña campana de bronce, partida por la mitad, vibra al sacudirla; su sonido es un susurro ahogado, como si una capa de algodón la atrapara. [SFX:cuervo] Entre las cartas de deudas, firmadas con una caligrafía idéntica, descubro un trozo de tela de yute que aún conserva el olor a azufre, un perfume que me recuerda al humo de una vela en una cripta. [SFX:susurros] En la esquina, la lámpara de aceite parpadea y proyecta sombras que parecen moverse al ritmo de un latido distante. [SFX:trueno] Cada objeto parece contar una historia que se niega a revelarse por completo. ¿Qué secretos guardará la cripta bajo la niebla de San Miguel de la Cuesta? [SFX:pasos] Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle de manos",
+   "prompt_en": "Extreme close-up of a man's hands, wearing a dark wool sweater, carefully lifting a manila envelope from the top of a tall, dusty wooden shelf filled with hundreds of numbered boxes. The wood creaks visually, dust motes dance in the beam of a single oil lamp. Dark, moody attic atmosphere, sepia tones.",
+   "busca_en": null,
+   "trecho": "[SFX:puerta_cruje] La madera del ático cruje bajo mis manos mientras saco el sobre manila,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "primer plano macro",
+   "prompt_en": "Macro shot of a thick manila envelope tied with rough twine, sealed with a prominent, glossy red wax seal. The texture of the paper is rough and aged. The red wax contrasts sharply with the brown paper. Soft, focused light from below, background out of focus, dark shadows.",
+   "busca_en": null,
+   "trecho": "[SFX:llave_cerradura] atado con cordel y sellado con lacre rojo.",
+   "_reuso": false,
+   "_arquivo": "sh/short_curiosidad_2026121512_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio atmósfera",
+   "prompt_en": "thick fog rolling into window, dark eerie cinematic scene matching:  ¿Alguna vez has sentido el peso de una carta que huele a azufre antes de abrirla?",
+   "busca_en": "thick fog rolling into window",
+   "trecho": "[SFX:grito] ¿Alguna vez has sentido el peso de una carta que huele a azufre antes de abrirla?",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle de objeto",
+   "prompt_en": "Close-up of a leather-bound diary with charred, blackened edges lying on a wooden desk. Stains of dried red wine spread across the aged pages. The leather is cracked and worn. Dim candlelight illuminates the texture of the paper and the scorch marks.",
+   "busca_en": "old stone wall shadows",
+   "trecho": "Dentro, un diario de bordes quemados, sus páginas manchadas de vino,",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primer plano de documento",
+   "prompt_en": "Hand holding a faded sepia photograph of a priest in early 20th-century clerical attire. The priest's face is partially obscured by dark smudges and time-worn damage, making his features unreadable. The photo has a vintage, grainy texture. Soft, eerie lighting.",
+   "busca_en": null,
+   "trecho": "y una foto sepia del Padre Alejandro Monteverde,",
+   "_reuso": false,
+   "_arquivo": "sh/short_curiosidad_2026121512_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general abstracto",
+   "prompt_en": "dark mist swirling in air, dark eerie cinematic scene matching: su rostro borrado como si el tiempo lo hubiera intentado borrar.",
+   "busca_en": "dark mist swirling in air",
+   "trecho": "su rostro borrado como si el tiempo lo hubiera intentado borrar.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "plano detalle de objeto",
+   "prompt_en": "Close-up of a small bronze bell, visibly cracked and broken in half, resting on a piece of old velvet. The metal is tarnished green and brown. The crack is jagged and prominent. No sound is visible, but the stillness suggests silence. Cold, bluish light.",
+   "busca_en": null,
+   "trecho": "[SFX:campana] La pequeña campana de bronce, partida por la mitad, vibra al sacudirla;",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio atmósfera",
+   "prompt_en": "cotton fabric covering face, dark eerie cinematic scene matching: su sonido es un susurro ahogado, como si una capa de algodón la atrapara.",
+   "busca_en": "cotton fabric covering face",
+   "trecho": "su sonido es un susurro ahogado, como si una capa de algodón la atrapara.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano cenital de documentos",
+   "prompt_en": "Top-down view of a stack of old letters and documents spread on a wooden table. The handwriting on the visible notes is identical, elegant but slightly shaky. The paper is yellowed and brittle. A magnifying glass or hand enters the frame to point at the signature area. Warm, dim lamp light.",
+   "busca_en": "rain window night",
+   "trecho": "[SFX:cuervo] Entre las cartas de deudas, firmadas con una caligrafía idéntica,",
+   "_reuso": true
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "plano detalle de manos",
+   "prompt_en": "Close-up of a hand holding a rough, coarse piece of jute fabric. The fabric is stained and looks heavy. The hand is carefully inspecting the weave. The background is dark and indistinct, focusing all attention on the texture of the sack cloth. Cold, harsh light from the side.",
+   "busca_en": null,
+   "trecho": "descubro un trozo de tela de yute que aún conserva el olor a azufre,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio atmósfera",
+   "prompt_en": "smoke rising from candle, dark eerie cinematic scene matching: un perfume que me recuerda al humo de una vela en una cripta.",
+   "busca_en": "smoke rising from candle",
+   "trecho": "un perfume que me recuerda al humo de una vela en una cripta.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio ambiente",
+   "prompt_en": "Medium shot of a corner in a dim attic. An oil lamp sits on a wooden crate, its flame flickering erratically. The light casts long, distorted shadows on the wall behind it, which seem to pulse or move slightly. Dust floats in the air. No people visible, just the lamp and the moving shadows.",
+   "busca_en": "old wooden stairs dark",
+   "trecho": "[SFX:susurros] En la esquina,",
+   "_reuso": true
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general atmósfera",
+   "prompt_en": null,
+   "busca_en": "dark forest tree shadows",
+   "trecho": "la lámpara de aceite parpadea y proyecta sombras que parecen moverse al ritmo de un latido distante.",
+   "_conferido": true,
+   "_video": {
+    "id": 349527,
+    "url": "https://cdn.pixabay.com/video/2026/04/29/349527_large.mp4"
+   }
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1",
+    "o2",
+    "o3"
+   ],
+   "encuadre": "plano conjunto de objetos",
+   "prompt_en": "Still life arrangement on a dark wooden desk: the red wax sealed envelope, the broken bronze bell, and the piece of jute fabric are laid out together. They look like pieces of a puzzle. The lighting is dramatic, highlighting the textures of each object. No people, just the objects telling a story.",
+   "busca_en": null,
+   "trecho": "[SFX:trueno] Cada objeto parece contar una historia que se niega a revelarse por completo.",
+   "_reuso": false,
+   "_arquivo": "sh/short_curiosidad_2026121512_13.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": null,
+   "encuadre": "plano general de época",
+   "prompt_en": "Wide shot of a 1920s Peruvian church facade made of adobe and stone, leaning slightly over a town. Fog rolls in from the mountains, obscuring the lower streets. The church bells are silent. A figure in a clerical robe stands in the distant doorway, looking out into the fog. Eerie, desolate atmosphere.",
+   "busca_en": null,
+   "trecho": "¿Qué secretos guardará la cripta bajo la niebla de San Miguel de la Cuesta?",
+   "_reuso": false,
+   "_arquivo": "sh/short_curiosidad_2026121512_14.jpg"
+  },
+  {
+   "n": 15,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general nocturno",
+   "prompt_en": "foggy cobblestone street night, dark eerie cinematic scene matching:  Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+   "busca_en": "foggy cobblestone street night",
+   "trecho": "[SFX:pasos] Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  }
+ ],
+ "tipo": "curiosidad",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
