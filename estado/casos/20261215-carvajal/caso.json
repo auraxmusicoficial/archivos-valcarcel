@@ -4974,7 +4974,218 @@
       "Menciona que en las anotaciones de Elías, cerca del mapa de las galerías, había una frase tachada: 'La masa no se va, se queda'. Julián sugiere que el público piense qué pesa más: la culpa o lo invisible.",
       "Transición suave hacia la historia: Julián se sienta frente a la lámpara de la casa, el papel amarillento del informe de Lagos está sobre la mesa, y la niebla ('camanchaca') fuera golpea las ventanas con un sonido sordo, casi líquido."
      ],
-     "texto": "Hola, amigos. He estado revisando las notas del Tío Elías sobre la Caja Siete, y me encontré con esa teoría que surgió en los comentarios: que el Inspector Lagos se había bebido la pluma. [SFX:madera_cruje] La idea tiene su gracia, pero al leer el informe, la lógica de Lagos empieza a resquebrajarse como la piedra de una galería recién excavada. \n\nRecapitulando rápido: la casona está bajo llave, los objetos siguen desapareciendo y, como si el propio desierto quisiera entrar, el zumbido sordo que antes solo vibraba bajo la camanchaca ahora se cuela hasta dentro de los muros, haciendo temblar el suelo bajo nuestros pies. \n\nEn las anotaciones de Elías, junto al mapa de las galerías, encontré una frase tachada: “La masa no se va, se queda”. ¿Qué pesa más, la culpa o lo invisible? Dejadme saber su respuesta mientras seguimos. \n\n Me siento frente a la lámpara de aceite, la luz temblorosa dibuja sombras que se estiran como dedos de la noche. El papel amarillento del informe de Lagos yace sobre la mesa, crujiente bajo mis dedos. Afuera, la camanchaca golpea las ventanas con un sonido sordo, casi líquido, como el susurro de un río bajo la arena. \n\n—Señor Lagos— dice el inspector, con su voz metódica, mientras revisa la lista de desaparecidos—, he visto cómo un caballo se desvaneció ante mis ojos. \n\n Un crujido de madera retumba cuando él se levanta, la silla se arrastra contra el suelo polvoriento. Su mirada se queda fija en la ventana, donde la neblina parece tragar la luz. \n\nEl aire se vuelve más denso, el zumbido se intensifica, y una sombra parece deslizarse bajo la puerta. \n\n¿Será que la masa que “no se va” está acumulándose bajo nuestros pies, esperando romper el silencio? No se vayan, que lo que sigue nos lleva al corazón de la mina."
+     "texto": "Hola, amigos. He estado revisando las notas del Tío Elías sobre la Caja Siete, y me encontré con esa teoría que surgió en los comentarios: que el Inspector Lagos se había bebido la pluma. [SFX:madera_cruje] La idea tiene su gracia, pero al leer el informe, la lógica de Lagos empieza a resquebrajarse como la piedra de una galería recién excavada. \n\nRecapitulando rápido: la casona está bajo llave, los objetos siguen desapareciendo y, como si el propio desierto quisiera entrar, el zumbido sordo que antes solo vibraba bajo la camanchaca ahora se cuela hasta dentro de los muros, haciendo temblar el suelo bajo nuestros pies. \n\nEn las anotaciones de Elías, junto al mapa de las galerías, encontré una frase tachada: “La masa no se va, se queda”. ¿Qué pesa más, la culpa o lo invisible? Dejadme saber su respuesta mientras seguimos. \n\n Me siento frente a la lámpara de aceite, la luz temblorosa dibuja sombras que se estiran como dedos de la noche. El papel amarillento del informe de Lagos yace sobre la mesa, crujiente bajo mis dedos. Afuera, la camanchaca golpea las ventanas con un sonido sordo, casi líquido, como el susurro de un río bajo la arena. \n\n—Señor Lagos— dice el inspector, con su voz metódica, mientras revisa la lista de desaparecidos—, he visto cómo un caballo se desvaneció ante mis ojos. \n\n Un crujido de madera retumba cuando él se levanta, la silla se arrastra contra el suelo polvoriento. Su mirada se queda fija en la ventana, donde la neblina parece tragar la luz. \n\nEl aire se vuelve más denso, el zumbido se intensifica, y una sombra parece deslizarse bajo la puerta. \n\n¿Será que la masa que “no se va” está acumulándose bajo nuestros pies, esperando romper el silencio? No se vayan, que lo que sigue nos lleva al corazón de la mina.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, back view of a man in a dark sweater leaning over a wooden desk, hands holding a notebook",
+       "prompt_en": "Attic interior, wooden desk, man in dark sweater seen from behind, hands opening a notebook, candlelight flickering, dusty air, low-key lighting",
+       "trecho": "Hola, amigos.",
+       "_alvo": "img/p2_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": false
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail, red wax seal on an old parchment",
+       "prompt_en": "Close up of a wax seal, deep red, on a yellowed parchment, candlelight creating soft shadows, attic background blurred",
+       "trecho": "He estado revisando las notas del Tío Elías sobre la Caja Siete, y me encontré con esa teoría que surgió en los comentarios: que el Inspector Lagos se había bebido la pluma.",
+       "_alvo": "img/p2_0_1.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "flickering candle flame",
+       "trecho": "[SFX:madera_cruje] La idea tiene su gracia, pero al leer el informe, la lógica de Lagos empieza a resquebrajarse como la piedra de una galería recién excavada.",
+       "_conferido": true,
+       "_video": {
+        "id": 93480,
+        "url": "https://cdn.pixabay.com/video/2021/10/27/93480-640562082_large.mp4"
+       },
+       "_alvo": "img/p2_0_2.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, old iron key hanging on a nail beside a locked wooden chest",
+       "prompt_en": "Attic with a sturdy wooden chest, iron key on a nail, dust motes in lamplight, low-key contrast, dusty ochre palette",
+       "trecho": "Recapitulando rápido: la casona está bajo llave, los objetos siguen desapareciendo y, como si el propio desierto quisiera entrar,",
+       "_alvo": "img/p2_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up",
+       "busca_en": "candle flame closeup",
+       "trecho": "el zumbido sordo que antes solo vibraba bajo la camanchaca ahora se cuela hasta dentro de los muros, haciendo temblar el suelo bajo nuestros pies.",
+       "_conferido": true,
+       "prompt_en": "candle flame closeup, dark eerie cinematic scene matching: el zumbido sordo que antes solo vibraba bajo la camanchaca ahora se cuela hasta dentro de los muros, haciendo temblar el suelo bajo nuestros pies.",
+       "_alvo": "img/p2_0_4.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail, hand crossing out text on a faded map with a quill",
+       "prompt_en": "Faded hand‑drawn map on parchment, inked phrase crossed out with a quill, hand visible, attic light casting deep shadows",
+       "trecho": "En las anotaciones de Elías, junto al mapa de las galerías, encontré una frase tachada: “La masa no se va, se queda”. ¿Qué pesa más, la culpa o lo invisible?",
+       "_alvo": "img/p2_0_5.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, back of a man at a oil lamp, his silhouette elongated by the flame",
+       "prompt_en": "Man in dark sweater seen from behind, sitting at a wooden table, oil lamp casting trembling yellow light, dust swirling",
+       "trecho": "Dejadme saber su respuesta mientras seguimos. Me siento frente a la lámpara de aceite, la luz temblorosa dibuja sombras que se estiran como dedos de la noche.",
+       "_alvo": "img/p2_0_6.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Extreme close‑up, fingertips pressing on brittle yellowed paper",
+       "prompt_en": "Detail of aged paper cracking under fingertips, candlelight highlighting texture, attic atmosphere",
+       "trecho": "El papel amarillento del informe de Lagos yace sobre la mesa, crujiente bajo mis dedos.",
+       "_alvo": "img/p2_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "foggy window night",
+       "trecho": "Afuera, la camanchaca golpea las ventanas con un sonido sordo, casi líquido, como el susurro de un río bajo la arena.",
+       "_conferido": true,
+       "_video": {
+        "id": 159948,
+        "url": "https://cdn.pixabay.com/video/2023/04/21/159948-820010982_large.mp4"
+       },
+       "_alvo": "img/p2_0_8.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, old portrait in a gilded frame leaning against a wall, dimly lit",
+       "prompt_en": "Antique portrait of a stern man in 19th‑century attire, gilt frame, illuminated by a single candle, attic shadows",
+       "trecho": "—Señor Lagos— dice el inspector, con su voz metódica, mientras revisa la lista de desaparecidos—, he visto cómo un caballo se desvaneció ante mis ojos.",
+       "_alvo": "img/p2_0_9.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle shot, wooden chair being pulled, floorboards creaking",
+       "prompt_en": "Old wooden chair dragging across dusty floorboards, low angle, candlelight catching the grain, attic walls",
+       "trecho": "Un crujido de madera retumba cuando él se levanta, la silla se arrastra contra el suelo polvoriento.",
+       "_alvo": "img/p2_0_10.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point‑of‑view through a fogged window, hand silhouette pressed against glass",
+       "prompt_en": "View from inside attic looking out a fogged window, hand outline on glass, muted desert fog outside, candlelight interior",
+       "trecho": "Su mirada se queda fija en la ventana, donde la neblina parece tragar la luz.",
+       "_alvo": "img/p2_0_11.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Detail shot, dark shadow slipping beneath a half‑open attic door",
+       "prompt_en": "Shadow elongated, slipping under a wooden door cracked open, low-key lighting, dust motes, attic ambience",
+       "trecho": "El aire se vuelve más denso, el zumbido se intensifica, y una sombra parece deslizarse bajo la puerta.",
+       "_alvo": "img/p2_0_12.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "dust swirling floor",
+       "trecho": "¿Será que la masa que “no se va” está acumulándose bajo nuestros pies, esperando romper el silencio?",
+       "_conferido": true,
+       "prompt_en": "dust swirling floor, dark eerie cinematic scene matching: ¿Será que la masa que “no se va” está acumulándose bajo nuestros pies, esperando romper el silencio?",
+       "_alvo": "img/p2_0_13.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close‑up, hand placing the Lens of Absence on a wooden table beside an old mining lantern",
+       "prompt_en": "Hand holding a dark, glass lens with faint iridescence, set on a table next to a rusted mining lantern, candlelight highlighting the lens, attic background",
+       "trecho": "No se vayan, que lo que sigue nos lleva al corazón de la mina.",
+       "_alvo": "img/p2_0_14.jpg",
+       "_modo": "conversa",
+       "_reuso": false
+      }
+     ]
     },
     {
      "titulo": "La mano que no existe",
@@ -4988,7 +5199,443 @@
       "En ese momento, un crujido inmenso viene del techo. Las vigas de madera, antiguas y gruesas, se hunden un centímetro hacia abajo. El piso de piedra pulida vibra. Carmela siente un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. El zumbido sordo del desierto sube de intensidad, un sonido grave que se siente en los huesos.",
       "Beltrán ordena a Carmela: 'Prepara la habitación del fondo. Mi padre está despierto'. Carmela obedece, pero antes de irse, lanza una mirada a Lagos. El inspector ya no tiene los dedos de la mano izquierda; ahora son solo muñones pálidos que se desintegran en el aire al tacto de la corbata."
      ],
-     "texto": "El aire se volvió más denso, el zumbido sordo del desierto subía de intensidad, y una sombra pareció deslizarse bajo la puerta. \n\n[SFX:madera_cruje] \n\nCarmela sentía un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. La sala se temblaba con el eco de un crujido inmenso que venía del techo. Las vigas de madera, antiguas y gruesas, se hundieron un centímetro, y el piso de piedra pulida vibró. \n\n—¿Qué está pasando? —preguntó, con la voz temblorosa, pero manteniendo la mirada fija en el vacío de la mano izquierda de Lagos. \n\nEl inspector, con la cara pálida, sudando frío, respondió con una metódica desesperación. \n\n—No duele. Eso es lo que me aterra. No siento nada. Como si la materia simplemente… perdiera interés en mí. — Su voz se desvanecía, como si un hilo invisible lo tirara de vuelta a la nada. \n\nDon Beltrán, de espaldas, se giró lentamente. Sus manos temblorosas estaban escondidas en los bolsillos de su levita negra. \n\n—El ojo requiere precio, Inspector. Usted miró demasiado tiempo lo que no debía. — La voz de Beltrán resonó con una áspera gravedad que hacía eco en la sala. \n\nEl inspector, ahora con la mano izquierda reducida a un muñón pálido que se desintegraba al tocar la corbata, soltó un suspiro que se mezcló con el zumbido. \n\n[SFX:susurros] \n\n—¿Qué… qué es este... “ojo”? — preguntó, intentando mantener la compostura. \n\nBeltrán soltó una risa que no era más que un suspiro ahogado. \n\n—No es un ojo, es una ventana. Una ventana al vacío que devora. Y tú, Lagos, has visto demasiado. \n\nEn ese momento, un crujido inmenso surgió del techo. La madera se estremecía, y una sombra se deslizó bajo la puerta. \n\n[SFX:puerta_cruje] \n\nCarmela, antes de irse a preparar la habitación del fondo, lanzó una mirada a Lagos. El inspector ya no tenía los dedos de la mano izquierda; solo muñones pálidos que se desintegraban al contacto con la corbata. \n\n—¿Estás bien? —preguntó Carmela, con una voz que apenas contenía la preocupación. \n\n—No, no lo estoy —respondió Lagos, con la voz quebrada, mientras la mano izquierda se desvanecía en un parpadeo de aire. \n\nLa sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra. \n\n[SFX:latido] \n\nCarmela sintió el peso de la sombra, la presión de la realidad que se desmoronaba a su alrededor. Cuando se dirigió a la habitación del fondo, la puerta se cerró con un golpe seco. \n\n[SFX:golpe_seco] \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo. \n\nEl inspector, con la mirada perdida, se aferró al cuaderno, su mano izquierda un espectro que se desintegraba en el aire. \n\n[SFX:silencio] \n\n—¿Quién… quién controla eso? —preguntó, y su voz se perdió en la nada. \n\nEl viento del desierto parecía susurrar respuestas que nadie podía escuchar. \n\n[SFX:viento_susurro] \n\nY entonces, justo cuando la sala parecía estar a punto de desmoronarse, una figura se deslizó por la ventana. La sombra de Don Beltrán se alzaba, imponente, como un guardián de la oscuridad. \n\n—¿Quién es ese? —dijo Carmela, con la voz temblorosa. \n\n—Ese es el que devora— respondió Beltrán, con una sonrisa que no alcanzaba a ocultar su terror. \n\nEl silencio se hizo más denso, más pesado. \n\n[SFX:silencio] \n\nEl zumbido del vacío aumentó, y la sombra se acercó, como una ola que se prepara para romper la superficie de un lago de polvo. \n\n—¿Hasta dónde llega el precio? —preguntó Carmela, mientras la sombra se acercaba, y la habitación se llenaba de un olor a mineral y a la nada. \n\nEl silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto."
+     "texto": "El aire se volvió más denso, el zumbido sordo del desierto subía de intensidad, y una sombra pareció deslizarse bajo la puerta. \n\n[SFX:madera_cruje] \n\nCarmela sentía un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. La sala se temblaba con el eco de un crujido inmenso que venía del techo. Las vigas de madera, antiguas y gruesas, se hundieron un centímetro, y el piso de piedra pulida vibró. \n\n—¿Qué está pasando? —preguntó, con la voz temblorosa, pero manteniendo la mirada fija en el vacío de la mano izquierda de Lagos. \n\nEl inspector, con la cara pálida, sudando frío, respondió con una metódica desesperación. \n\n—No duele. Eso es lo que me aterra. No siento nada. Como si la materia simplemente… perdiera interés en mí. — Su voz se desvanecía, como si un hilo invisible lo tirara de vuelta a la nada. \n\nDon Beltrán, de espaldas, se giró lentamente. Sus manos temblorosas estaban escondidas en los bolsillos de su levita negra. \n\n—El ojo requiere precio, Inspector. Usted miró demasiado tiempo lo que no debía. — La voz de Beltrán resonó con una áspera gravedad que hacía eco en la sala. \n\nEl inspector, ahora con la mano izquierda reducida a un muñón pálido que se desintegraba al tocar la corbata, soltó un suspiro que se mezcló con el zumbido. \n\n[SFX:susurros] \n\n—¿Qué… qué es este... “ojo”? — preguntó, intentando mantener la compostura. \n\nBeltrán soltó una risa que no era más que un suspiro ahogado. \n\n—No es un ojo, es una ventana. Una ventana al vacío que devora. Y tú, Lagos, has visto demasiado. \n\nEn ese momento, un crujido inmenso surgió del techo. La madera se estremecía, y una sombra se deslizó bajo la puerta. \n\n[SFX:puerta_cruje] \n\nCarmela, antes de irse a preparar la habitación del fondo, lanzó una mirada a Lagos. El inspector ya no tenía los dedos de la mano izquierda; solo muñones pálidos que se desintegraban al contacto con la corbata. \n\n—¿Estás bien? —preguntó Carmela, con una voz que apenas contenía la preocupación. \n\n—No, no lo estoy —respondió Lagos, con la voz quebrada, mientras la mano izquierda se desvanecía en un parpadeo de aire. \n\nLa sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra. \n\n[SFX:latido] \n\nCarmela sintió el peso de la sombra, la presión de la realidad que se desmoronaba a su alrededor. Cuando se dirigió a la habitación del fondo, la puerta se cerró con un golpe seco. \n\n[SFX:golpe_seco] \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo. \n\nEl inspector, con la mirada perdida, se aferró al cuaderno, su mano izquierda un espectro que se desintegraba en el aire. \n\n[SFX:silencio] \n\n—¿Quién… quién controla eso? —preguntó, y su voz se perdió en la nada. \n\nEl viento del desierto parecía susurrar respuestas que nadie podía escuchar. \n\n[SFX:viento_susurro] \n\nY entonces, justo cuando la sala parecía estar a punto de desmoronarse, una figura se deslizó por la ventana. La sombra de Don Beltrán se alzaba, imponente, como un guardián de la oscuridad. \n\n—¿Quién es ese? —dijo Carmela, con la voz temblorosa. \n\n—Ese es el que devora— respondió Beltrán, con una sonrisa que no alcanzaba a ocultar su terror. \n\nEl silencio se hizo más denso, más pesado. \n\n[SFX:silencio] \n\nEl zumbido del vacío aumentó, y la sombra se acercó, como una ola que se prepara para romper la superficie de un lago de polvo. \n\n—¿Hasta dónde llega el precio? —preguntó Carmela, mientras la sombra se acercaba, y la habitación se llenaba de un olor a mineral y a la nada. \n\nEl silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "dark door shadow movement",
+       "trecho": "El aire se volvió más denso, el zumbido sordo del desierto subía de intensidad, y una sombra pareció deslizarse bajo la puerta.",
+       "_conferido": true,
+       "_video": {
+        "id": 49375,
+        "url": "https://cdn.pixabay.com/video/2020/09/08/49375-459436752_large.mp4"
+       },
+       "_alvo": "img/p2_1_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle: Carmela Varas stands in a dim stone room, shoulders hunched under invisible weight, sweat on her brow, looking up at the ceiling with terrified eyes. Dusty ochre walls, flickering candlelight casting long shadows. 1870s period clothing.",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje] \n\nCarmela sentía un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. La sala se temblaba con el eco de un crujido inmenso que venía del techo.",
+       "_alvo": "img/p2_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot: Ancient, thick wooden beams in the ceiling of a stone house creaking and dipping slightly, dust particles floating in the air. Polished stone floor vibrating subtly. Harsh contrast lighting from a single window high up.",
+       "busca_en": "",
+       "trecho": "Las vigas de madera, antiguas y gruesas, se hundieron un centímetro, y el piso de piedra pulida vibró. —¿Qué está pasando?",
+       "_alvo": "img/p2_1_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, over shoulder: Carmela's trembling profile in foreground, looking past to Inspector Lagos in background. Lagos's left hand is held out, empty and pale, fingers slightly distorted. Dark room, candlelit.",
+       "busca_en": "",
+       "trecho": "—preguntó, con la voz temblorosa, pero manteniendo la mirada fija en el vacío de la mano izquierda de Lagos.",
+       "_alvo": "img/p2_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up: Inspector Lagos's pale, sweating face, eyes wide with methodical despair. His mouth is moving silently. The light on his face is flickering violently. 1870s detective attire.",
+       "busca_en": "",
+       "trecho": "El inspector, con la cara pálida, sudando frío, respondió con una metódica desesperación. —No duele. Eso es lo que me aterra. No siento nada. Como si la materia simplemente…",
+       "_alvo": "img/p2_1_4.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up: Inspector Lagos's left hand, fingers appearing to fade or dissolve into mist, losing solidity. Background is a blur of dark stone. Eerie atmosphere.",
+       "busca_en": "",
+       "trecho": "perdiera interés en mí. — Su voz se desvanecía, como si un hilo invisible lo tirara de vuelta a la nada. Don Beltrán, de espaldas, se giró lentamente.",
+       "_alvo": "img/p2_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle: Don Beltrán Carvajal turning slowly from a dark corner, back to the camera initially then turning. His hands are hidden in the pockets of his black frock coat. Shadows obscure his face.",
+       "busca_en": "",
+       "trecho": "Sus manos temblorosas estaban escondidas en los bolsillos de su levita negra. —El ojo requiere precio, Inspector. Usted miró demasiado tiempo lo que no debía.",
+       "_alvo": "img/p2_1_6.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up: Beltrán's face emerging from shadow, only one side illuminated by candlelight. An expression of grave, harsh intensity. Deep wrinkles, eyes staring fixedly forward. 1870s period look.",
+       "busca_en": "",
+       "trecho": "— La voz de Beltrán resonó con una áspera gravedad que hacía eco en la sala.",
+       "_alvo": "img/p2_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up detail: Inspector Lagos's left hand reduced to pale, disintegrating stumps, touching his collar tie, shards of flesh-like material falling away into the air. No blood, just dissolving skin.",
+       "busca_en": "",
+       "trecho": "El inspector, ahora con la mano izquierda reducida a un muñón pálido que se desintegraba al tocar la corbata, soltó un suspiro que se mezcló con el zumbido. [SFX:susurros] \n\n—¿Qué…",
+       "_alvo": "img/p2_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p4",
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Two shot medium: Lagos looking up with cracked lips, asking a question. In the background, blurred, Beltrán is laughing softly, head tilted back. The air between them seems to ripple.",
+       "busca_en": "",
+       "trecho": "qué es este... “ojo”? — preguntó, intentando mantener la compostura. Beltrán soltó una risa que no era más que un suspiro ahogado. —No es un ojo, es una ventana.",
+       "_alvo": "img/p2_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "contrapicado",
+       "prompt_en": "Low angle shot: Beltrán standing tall, looking down, his silhouette against a dark window. The background shows the shape of a mountain that looks like an open eye. Harsh backlight.",
+       "busca_en": "",
+       "trecho": "Una ventana al vacío que devora. Y tú, Lagos, has visto demasiado. En ese momento, un crujido inmenso surgió del techo.",
+       "_alvo": "img/p2_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "wooden beam creaking dust",
+       "trecho": "La madera se estremecía, y una sombra se deslizó bajo la puerta. [SFX:puerta_cruje] \n\nCarmela, antes de irse a preparar la habitación del fondo, lanzó una mirada a Lagos.",
+       "_conferido": true,
+       "_video": {
+        "id": 150784,
+        "url": "https://cdn.pixabay.com/video/2023/02/15/150784-799174132_large.mp4"
+       },
+       "_alvo": "img/p2_1_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: Carmela leaning towards Lagos, her expression filled with suppressed worry. Lagos is looking at his dissolving hand. The room is dim, lit by a dying candle.",
+       "busca_en": "",
+       "trecho": "El inspector ya no tenía los dedos de la mano izquierda; solo muñones pálidos que se desintegraban al contacto con la corbata. —¿Estás bien?",
+       "_alvo": "img/p2_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up: Carmela's face, eyes wide, lips parted in a whisper. Her hand reaches out slightly, hesitant. Shadows dance on her face. 1870s style hair and dress.",
+       "busca_en": "",
+       "trecho": "—preguntó Carmela, con una voz que apenas contenía la preocupación.",
+       "_alvo": "img/p2_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: Lagos shaking his head, voice broken. His left hand is now barely visible, a ghostly wisp of air where the fingers were. He looks defeated.",
+       "busca_en": "",
+       "trecho": "—No, no lo estoy —respondió Lagos, con la voz quebrada, mientras la mano izquierda se desvanecía en un parpadeo de aire.",
+       "_alvo": "img/p2_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "cold fog room silence, dark eerie cinematic scene matching: La sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra.",
+       "busca_en": "cold fog room silence",
+       "trecho": "La sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up: Carmela's hand gripping the back of a wooden chair, knuckles white. Her other hand is pressed against her chest, feeling the weight of the shadow. Tension in her posture.",
+       "busca_en": "",
+       "trecho": "[SFX:latido] \n\nCarmela sintió el peso de la sombra, la presión de la realidad que se desmoronaba a su alrededor.",
+       "_alvo": "img/p2_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot: Carmela walking away towards a dark doorway at the end of the room. The door behind her slams shut, creating a cloud of dust. Her figure is small against the vast empty room.",
+       "busca_en": "",
+       "trecho": "Cuando se dirigió a la habitación del fondo, la puerta se cerró con un golpe seco.",
+       "_alvo": "img/p2_1_17.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "empty stone floor dust, dark eerie cinematic scene matching:  \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo.",
+       "busca_en": "empty stone floor dust",
+       "trecho": "[SFX:golpe_seco] \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: Lagos sitting on the floor, hugging his notebook tightly to his chest with his right hand. His left arm is a spectral blur. He looks lost, staring at nothing.",
+       "busca_en": "",
+       "trecho": "El inspector, con la mirada perdida, se aferró al cuaderno, su mano izquierda un espectro que se desintegraba en el aire. [SFX:silencio] \n\n—¿Quién… quién controla eso?",
+       "_alvo": "img/p2_1_19.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close up: Lagos's mouth moving, voice fading. The background is a swirl of dark dust and shadow. His eyes are unfocused.",
+       "busca_en": "",
+       "trecho": "—preguntó, y su voz se perdió en la nada. El viento del desierto parecía susurrar respuestas que nadie podía escuchar.",
+       "_alvo": "img/p2_1_20.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 21,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "shadow sliding window night",
+       "trecho": "[SFX:viento_susurro] \n\nY entonces, justo cuando la sala parecía estar a punto de desmoronarse, una figura se deslizó por la ventana.",
+       "_conferido": true,
+       "_video": {
+        "id": 90447,
+        "url": "https://cdn.pixabay.com/video/2021/10/01/90447-626004877_large.mp4"
+       },
+       "_alvo": "img/p2_1_21.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "contrapicado",
+       "prompt_en": "Low angle: A tall, imposing silhouette of a man standing in a window frame, backlit by desert moonlight. The shape of his head and shoulders resembles a mountain peak. Carmela is visible in the bottom corner, looking up in fear.",
+       "busca_en": "",
+       "trecho": "La sombra de Don Beltrán se alzaba, imponente, como un guardián de la oscuridad. —¿Quién es ese? —dijo Carmela, con la voz temblorosa.",
+       "_alvo": "img/p2_1_22.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: Beltrán facing the camera, but his face is distorted by a shadow that moves across it. A twisted, terrified smile on his lips. The light is very low, almost black and white.",
+       "busca_en": "",
+       "trecho": "—Ese es el que devora— respondió Beltrán, con una sonrisa que no alcanzaba a ocultar su terror. El silencio se hizo más denso, más pesado.",
+       "_alvo": "img/p2_1_23.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 24,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close up: The air in the room rippling like a heat haze, but cold. Dust particles are suspended in the air, vibrating. A sense of immense pressure building. No people visible.",
+       "busca_en": "",
+       "trecho": "[SFX:silencio] \n\nEl zumbido del vacío aumentó, y la sombra se acercó, como una ola que se prepara para romper la superficie de un lago de polvo. —¿Hasta dónde llega el precio?",
+       "_alvo": "img/p2_1_24.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 25,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: Carmela looking at the approaching shadow (off-screen), her face pale, eyes wide with existential dread. The light on her face is flickering out. She asks a final question.",
+       "busca_en": "",
+       "trecho": "—preguntó Carmela, mientras la sombra se acercaba, y la habitación se llenaba de un olor a mineral y a la nada.",
+       "_alvo": "img/p2_1_25.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 26,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "dense fog swallowing landscape, dark eerie cinematic scene matching: El silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto.",
+       "busca_en": "dense fog swallowing landscape",
+       "trecho": "El silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_26.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "La deuda de la sangre",
@@ -5002,7 +5649,367 @@
       "El zumbido aumenta. La vela se apaga sola. En la oscuridad total, se oye el sonido de pasos que no son de Carmela, ni de Segundo. Pasos pesados, arrastrados, que rodean la cama. Don Segundo sonríe, una sonrisa triste y liberadora, y susurra: 'Por fin se va. La casa va a soltar el peso'. De repente, la vela vuelve a encenderse sola. Don Segundo está en paz, dormido o muerto, ya no importa. Pero en la esquina de la habitación, la sombra de la cama tiene la forma de un hombre de pie, mirando a Carmela.",
       "Carmela corre hacia la puerta, pero el pasillo se siente más largo. Las paredes de adobe parecen respirar, expandiéndose y contrayéndose. Siente que cada paso le cuesta más esfuerzo, como si el aire fuera más denso, más pesado."
      ],
-     "texto": "Carmela puso el pie en el primer escalón de la escalera principal. La madera de la casona Carvajal no crujió como madera seca; sonó como un quejido, como si los peldaños estuvieran soportando un peso que no debería existir en este mundo. [SFX:madera_cruje] El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo. Carmela subió apretando el borde de su delantal, sintiendo que cada paso la alejaba de la luz del día y la internaba en esa neblina de polvo y silencios minerales.\n\nAl final del pasillo superior, la puerta de la habitación de Don Segundo estaba apenas entornada. Adentro no había ventanas. El aire olía a encierro, a alcanfor y a cera vieja. [SFX:puerta_cruje] Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes. Sentado en la cama, envuelto en su bata de seda color vino, estaba el anciano. Sus ojos estaban blancos, nublados por la ceguera, pero su boca se movía con una urgencia febril.\n\n—Eugenio... Matías... los de la galería doce... —susurraba el viejo, contando ausencias. [SFX:susurros]\n\nCarmela se acercó con el corazón martilleando contra sus costillas. Don Segundo giró la cabeza con una precisión antinatural, como si pudiera ver el alma de la muchacha.\n\n—Tienes la marca, hija —dijo con una voz que sonaba a piedra rozando piedra—. La marca de la nuca. No te trajeron para servir el té. Te trajeron para cerrar el ojo de la montaña.\n\nCarmela se llevó la mano a la parte posterior del cuello. Sintió una quemadura fría bajo el cabello, un rastro invisible que palpitaba al ritmo de un tambor lejano. [SFX:latido] Recordó a su padre, el minero que nunca volvió de \"La Inmaculada\" hacía tres años.\n\n—¿Dónde está él? —preguntó ella en un hilo de voz.\n\n—No murió —soltó Segundo con una sonrisa que helaba la sangre—. Lo guardaron. Como a mi esposa. El vacío no mata, Carmela, el vacío se alimenta de la masa. Y tú... tú eres la última pieza. Beltrán necesita tu presencia para poder ver su propia sombra y borrarse de este mundo antes de que los ingleses lo alcancen.\n\nDe pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total. [SFX:respiracion] Pasos pesados y arrastrados comenzaron a rodear la cama. No eran los pasos de Beltrán. [SFX:pasos]\n\n—Por fin se va —murmuró Segundo en la negrura—. La casa va a soltar el peso.\n\nLa vela volvió a encenderse sola. El viejo estaba inmóvil, con los ojos cerrados en una paz definitiva. Pero en la esquina de la habitación, la sombra proyectada por la cama tenía la forma de un hombre de pie, una silueta densa que parecía absorber la poca luz que quedaba. [SFX:respiracion]\n\nCarmela salió disparada hacia el pasillo, pero la casona ya no era la misma. Las paredes de adobe parecían hincharse y contraerse, como si el edificio entero estuviera respirando. [SFX:madera_cruje] El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo. Cada paso era una lucha contra una gravedad invisible que intentaba pegarla al suelo, mientras escuchaba, a sus espaldas, que algo pesado comenzaba a arrastrarse por el techo.\n\n¿Qué pasará cuando la casa termine de exhalar?"
+     "texto": "Carmela puso el pie en el primer escalón de la escalera principal. La madera de la casona Carvajal no crujió como madera seca; sonó como un quejido, como si los peldaños estuvieran soportando un peso que no debería existir en este mundo. [SFX:madera_cruje] El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo. Carmela subió apretando el borde de su delantal, sintiendo que cada paso la alejaba de la luz del día y la internaba en esa neblina de polvo y silencios minerales.\n\nAl final del pasillo superior, la puerta de la habitación de Don Segundo estaba apenas entornada. Adentro no había ventanas. El aire olía a encierro, a alcanfor y a cera vieja. [SFX:puerta_cruje] Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes. Sentado en la cama, envuelto en su bata de seda color vino, estaba el anciano. Sus ojos estaban blancos, nublados por la ceguera, pero su boca se movía con una urgencia febril.\n\n—Eugenio... Matías... los de la galería doce... —susurraba el viejo, contando ausencias. [SFX:susurros]\n\nCarmela se acercó con el corazón martilleando contra sus costillas. Don Segundo giró la cabeza con una precisión antinatural, como si pudiera ver el alma de la muchacha.\n\n—Tienes la marca, hija —dijo con una voz que sonaba a piedra rozando piedra—. La marca de la nuca. No te trajeron para servir el té. Te trajeron para cerrar el ojo de la montaña.\n\nCarmela se llevó la mano a la parte posterior del cuello. Sintió una quemadura fría bajo el cabello, un rastro invisible que palpitaba al ritmo de un tambor lejano. [SFX:latido] Recordó a su padre, el minero que nunca volvió de \"La Inmaculada\" hacía tres años.\n\n—¿Dónde está él? —preguntó ella en un hilo de voz.\n\n—No murió —soltó Segundo con una sonrisa que helaba la sangre—. Lo guardaron. Como a mi esposa. El vacío no mata, Carmela, el vacío se alimenta de la masa. Y tú... tú eres la última pieza. Beltrán necesita tu presencia para poder ver su propia sombra y borrarse de este mundo antes de que los ingleses lo alcancen.\n\nDe pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total. [SFX:respiracion] Pasos pesados y arrastrados comenzaron a rodear la cama. No eran los pasos de Beltrán. [SFX:pasos]\n\n—Por fin se va —murmuró Segundo en la negrura—. La casa va a soltar el peso.\n\nLa vela volvió a encenderse sola. El viejo estaba inmóvil, con los ojos cerrados en una paz definitiva. Pero en la esquina de la habitación, la sombra proyectada por la cama tenía la forma de un hombre de pie, una silueta densa que parecía absorber la poca luz que quedaba. [SFX:respiracion]\n\nCarmela salió disparada hacia el pasillo, pero la casona ya no era la misma. Las paredes de adobe parecían hincharse y contraerse, como si el edificio entero estuviera respirando. [SFX:madera_cruje] El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo. Cada paso era una lucha contra una gravedad invisible que intentaba pegarla al suelo, mientras escuchaba, a sus espaldas, que algo pesado comenzaba a arrastrarse por el techo.\n\n¿Qué pasará cuando la casa termine de exhalar?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle full shot",
+       "prompt_en": "Low angle full shot of a young woman stepping onto the first wooden stair of an old stone-and-adobe mansion, dust swirling in the dim morning light, candle shadows on the walls",
+       "trecho": "Carmela puso el pie en el primer escalón de la escalera principal.",
+       "_alvo": "img/p2_2_0.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of the wooden stair creaking like a sigh, the grain of the plank bending under unseen weight, candlelight highlighting the grain",
+       "trecho": "La madera de la casona Carvajal no crujió como madera seca; sonó como un quejido, como si los peldaños estuvieran soportando un peso que no debería existir en este mundo.",
+       "_alvo": "img/p2_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide atmospheric shot",
+       "busca_en": "desert wind whistling through cracks",
+       "trecho": "[SFX:madera_cruje] El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo.",
+       "_conferido": true,
+       "prompt_en": "desert wind whistling through cracks, dark eerie cinematic scene matching:  El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo.",
+       "_alvo": "img/p2_2_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Over‑shoulder shot",
+       "prompt_en": "Over‑shoulder shot of a woman tightening the edge of her dark apron as she climbs a narrow hallway, dust motes illuminated by a flickering candle",
+       "trecho": "Carmela subió apretando el borde de su delantal, sintiendo que cada paso la alejaba de la luz del día y la internaba en esa neblina de polvo y silencios minerales.",
+       "_alvo": "img/p2_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point‑of‑view",
+       "prompt_en": "Point‑of‑view looking at a slightly ajar wooden door leading to a windowless room, the darkness beyond thick and oppressive",
+       "trecho": "Al final del pasillo superior, la puerta de la habitación de Don Segundo estaba apenas entornada. Adentro no había ventanas.",
+       "_alvo": "img/p2_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail",
+       "prompt_en": "Close‑up of a table surface scented with camphor and old wax, a faint veil of incense curling in the stale air",
+       "trecho": "El aire olía a encierro, a alcanfor y a cera vieja.",
+       "_alvo": "img/p2_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium atmospheric shot",
+       "busca_en": "single candle flame",
+       "trecho": "[SFX:puerta_cruje] Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes.",
+       "_conferido": true,
+       "prompt_en": "single candle flame, dark eerie cinematic scene matching:  Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes.",
+       "_alvo": "img/p2_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of an elderly man seated on a wooden bed, draped in a deep wine‑colored silk robe, candlelight casting long shadows across his gaunt face",
+       "trecho": "Sentado en la cama, envuelto en su bata de seda color vino, estaba el anciano.",
+       "_alvo": "img/p2_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Extreme close‑up",
+       "prompt_en": "Extreme close‑up of a blind, milky eye and trembling lips whispering names, the candle flame reflected in the watery mouth",
+       "trecho": "Sus ojos estaban blancos, nublados por la ceguera, pero su boca se movía con una urgencia febril. —Eugenio... Matías... los de la galería doce... —susurraba el viejo, contando ausencias.",
+       "_alvo": "img/p2_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two‑shot from low angle",
+       "prompt_en": "Low angle two‑shot of a woman approaching a bedridden old man, his head turning unnaturally as if seeing her soul, candlelight flickering on the walls",
+       "trecho": "[SFX:susurros]\n\nCarmela se acercó con el corazón martilleando contra sus costillas. Don Segundo giró la cabeza con una precisión antinatural, como si pudiera ver el alma de la muchacha.",
+       "_alvo": "img/p2_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close‑up",
+       "prompt_en": "Medium close‑up of a gaunt mouth speaking, stone‑like rasp, the words 'the mark of the nape' barely audible, candle shadows dancing across his cheek",
+       "trecho": "—Tienes la marca, hija —dijo con una voz que sonaba a piedra rozando piedra—. La marca de la nuca. No te trajeron para servir el té.",
+       "_alvo": "img/p2_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up on neck",
+       "prompt_en": "Close‑up of a woman's hand touching the back of her neck, a faint cold burn visible as a subtle mist rising from the skin",
+       "trecho": "Te trajeron para cerrar el ojo de la montaña. Carmela se llevó la mano a la parte posterior del cuello.",
+       "_alvo": "img/p2_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Abstract atmospheric shot",
+       "busca_en": "ethereal cold breath",
+       "trecho": "Sintió una quemadura fría bajo el cabello, un rastro invisible que palpitaba al ritmo de un tambor lejano.",
+       "_conferido": true,
+       "_video": {
+        "id": 142579,
+        "url": "https://cdn.pixabay.com/video/2022/12/11/142579-780232342_large.mp4"
+       },
+       "_alvo": "img/p2_2_12.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a woman whispering to herself, eyes distant, remembering a missing miner, candlelight reflecting on her tear‑streaked face",
+       "trecho": "[SFX:latido] Recordó a su padre, el minero que nunca volvió de \"La Inmaculada\" hacía tres años. —¿Dónde está él? —preguntó ella en un hilo de voz.",
+       "_alvo": "img/p2_2_13.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up",
+       "prompt_en": "Close‑up of an old man's twisted smile, lips forming a chilling promise, the candle flame trembling as if breathing with him",
+       "trecho": "—No murió —soltó Segundo con una sonrisa que helaba la sangre—. Lo guardaron. Como a mi esposa. El vacío no mata, Carmela, el vacío se alimenta de la masa.",
+       "_alvo": "img/p2_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two‑shot side view",
+       "prompt_en": "Two‑shot side view of a stern man (Beltrán) looming in the doorway, gesturing towards the woman, his silhouette merging with the looming mountain motif painted on the wall",
+       "trecho": "Y tú... tú eres la última pieza. Beltrán necesita tu presencia para poder ver su propia sombra y borrarse de este mundo antes de que los ingleses lo alcancen.",
+       "_alvo": "img/p2_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close atmospheric shot",
+       "busca_en": "cracking glass sound",
+       "trecho": "De pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total.",
+       "_conferido": true,
+       "prompt_en": "cracking glass sound, dark eerie cinematic scene matching: De pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total.",
+       "_alvo": "img/p2_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "Wide shot of heavy, dragging footsteps surrounding a bed, the shapes indistinct, candle flame sputtering out as darkness swallows the room",
+       "trecho": "[SFX:respiracion] Pasos pesados y arrastrados comenzaron a rodear la cama. No eran los pasos de Beltrán. [SFX:pasos]\n\n—Por fin se va —murmuró Segundo en la negrura—.",
+       "_alvo": "img/p2_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of the old man sitting perfectly still, eyes closed, a single candle relighting itself, the room bathed in a soft, eerie glow",
+       "trecho": "La casa va a soltar el peso. La vela volvió a encenderse sola. El viejo estaba inmóvil, con los ojos cerrados en una paz definitiva.",
+       "_alvo": "img/p2_2_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Silhouette shot",
+       "prompt_en": "Silhouette shot of a dense, dark figure projected from the bed, its outline absorbing the candlelight, standing like a mountain eye",
+       "trecho": "Pero en la esquina de la habitación, la sombra proyectada por la cama tenía la forma de un hombre de pie, una silueta densa que parecía absorber la poca luz que quedaba.",
+       "_alvo": "img/p2_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Tracking shot",
+       "prompt_en": "Tracking shot following a woman sprinting down a hallway that seems to breathe, adobe walls expanding and contracting around her",
+       "trecho": "[SFX:respiracion]\n\nCarmela salió disparada hacia el pasillo, pero la casona ya no era la misma. Las paredes de adobe parecían hincharse y contraerse, como si el edificio entero estuviera respirando.",
+       "_alvo": "img/p2_2_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Abstract hallway shot",
+       "busca_en": "hallway stretching endless",
+       "trecho": "[SFX:madera_cruje] El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo.",
+       "_conferido": true,
+       "prompt_en": "hallway stretching endless, dark eerie cinematic scene matching:  El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo.",
+       "_alvo": "img/p2_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle close‑up",
+       "prompt_en": "Low angle close‑up of a woman's feet struggling against an invisible gravity, dust swirling, a heavy shape dragging along the ceiling behind her",
+       "trecho": "Cada paso era una lucha contra una gravedad invisible que intentaba pegarla al suelo, mientras escuchaba, a sus espaldas, que algo pesado comenzaba a arrastrarse por el techo.",
+       "_alvo": "img/p2_2_22.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 23,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Atmospheric close‑up",
+       "busca_en": "breathing house walls",
+       "trecho": "¿Qué pasará cuando la casa termine de exhalar?",
+       "_conferido": true,
+       "_video": {
+        "id": 150784,
+        "url": "https://cdn.pixabay.com/video/2023/02/15/150784-799174132_large.mp4"
+       },
+       "_alvo": "img/p2_2_23.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "El diario del abismo",
@@ -5017,7 +6024,359 @@
       "Beltrán avanza hacia Carmela. El fragmento de obsidiana en su mano está caliente, no frío como antes. La niebla de afuera ha entrado por las grietas de la casa, formando un niebla espesa que borra los muebles, los cuadros, y a Carmela parcialmente. Beltrán le ofrece el lente: 'Míralo. Mira lo que queda de nosotros. Mira lo que queda de tu padre'.",
       "Carmela no retrocede. Mira el lente. Vio que las sombras en la habitación no son oscuridades, sino figuras grises, humanoides, apretadas unas contra otras, llenas de ansiedad. Y en el centro de la habitación, donde debería estar ella, hay un hueco en la realidad, una mancha de color grisáceo que late."
      ],
-     "texto": "El pasillo se extendía como un corredor de espirales, y el polvo, esa fina capa de polvo mineral que se había asentado en la madera, parecía levantarse y formarse en nubes que flotaban sin gravedad. [SFX:pasos] Cada paso que daba Carmela era un susurro en la madera, un crujido que se convertía en un latido que resonaba en el pecho, como si la propia casa estuviera respirando. [SFX:latido] Y justo cuando pensó que la habitación había terminado de exhalar, un sonido metálico, casi imperceptible, se coló entre las grietas: el leve chirrido de una cadena que se desliza. [SFX:cadenas]\n\nEl aire se volvió denso, casi viscoso, como lodo que se arrastra entre los ladrillos de adobe. Los ventanales, que antes mostraban el desierto desolado, ahora mostraban sombras que se movían con una lentitud propia, sin la luz del sol. Un susurro, casi inaudible, se escuchó a los lados del pasillo, como un murmullo que venía de dentro de la pared misma. [SFX:susurros] “No es la bruma del desierto,” susurró Beltrán con la voz de un hombre que había visto demasiadas cosas desaparecer. “Es el eco de lo que queda.” Sus palabras se mezclaron con el crujido de la madera que, de repente, comenzó a vibrar como si algo enorme estuviera moviéndose debajo de ella. [SFX:madera_cruje]\n\nCarmela, con el corazón golpeando en el pecho, se volvió hacia la chimenea, donde el Lente de la Ausencia brillaba con una luz interna opaca. El cristal, que antes parecía frío, ahora ardía como si un fuego invisible lo consumiera. [SFX:grito] “Míralo, Carmela,” dijo Beltrán, y su voz era tan fría que parecía venir de una distancia lejana. “Mira lo que queda de nosotros.” El polvo se levantó, formando una niebla espesa que comenzó a envolver los muebles, las paredes y, lentamente, a Carmela. [SFX:grito_lejano] La niebla, como una capa de seda, se deslizó por el suelo y se convirtió en una especie de manto que cubría a la mujer, casi como si la casa estuviera tratando de engullirla.\n\nEl silencio se hizo más profundo. Un sonido, casi imperceptible, resonó en la distancia, como un cuervo que se alza sobre la loma. [SFX:cuervo] Los ojos de Carmela se abrieron, y en la habitación, donde antes había una mujer, solo había un hueco, una mancha gris que latía con un ritmo que parecía el pulso de una criatura dormida. El polvo, ese polvo que había estado ahí, ahora se movía como si tuviera vida propia. [SFX:grito] \n\nBeltrán avanzó, y el Lente de la Ausencia en su mano parecía latir con cada paso. La niebla se espesó aún más, borrando los muebles, los cuadros, la propia figura de Carmela. En el centro de la habitación, donde ella había estado, el hueco se expandía como un ojo que se abre. [SFX:campana] La casa, la casa que había sido un refugio, estaba ahora como un organismo que se estaba desmoronando, y los objetos que había visto se desvanecían en un silencio que era más profundo que la nada.\n\nY entonces, mientras la niebla se espesaba y el Lente brillaba como una estrella moribunda, Carmela se dio cuenta de que el peso del mundo se había vuelto tan denso que cada paso era una lucha contra una gravedad invisible. El polvo, como una lluvia de ceniza, caía sobre su cabeza, y el silencio que la rodeaba era tan pesado que podía sentirse en el pecho. [SFX:grito] \n\n¿Y si la casa sigue exhalando, si la sombra se vuelve más densa y la niebla se extiende, qué será de esa mancha gris que late en el centro? ¿Se convertirá en algo más que una sombra, o simplemente… será el último latido de la casa?"
+     "texto": "El pasillo se extendía como un corredor de espirales, y el polvo, esa fina capa de polvo mineral que se había asentado en la madera, parecía levantarse y formarse en nubes que flotaban sin gravedad. [SFX:pasos] Cada paso que daba Carmela era un susurro en la madera, un crujido que se convertía en un latido que resonaba en el pecho, como si la propia casa estuviera respirando. [SFX:latido] Y justo cuando pensó que la habitación había terminado de exhalar, un sonido metálico, casi imperceptible, se coló entre las grietas: el leve chirrido de una cadena que se desliza. [SFX:cadenas]\n\nEl aire se volvió denso, casi viscoso, como lodo que se arrastra entre los ladrillos de adobe. Los ventanales, que antes mostraban el desierto desolado, ahora mostraban sombras que se movían con una lentitud propia, sin la luz del sol. Un susurro, casi inaudible, se escuchó a los lados del pasillo, como un murmullo que venía de dentro de la pared misma. [SFX:susurros] “No es la bruma del desierto,” susurró Beltrán con la voz de un hombre que había visto demasiadas cosas desaparecer. “Es el eco de lo que queda.” Sus palabras se mezclaron con el crujido de la madera que, de repente, comenzó a vibrar como si algo enorme estuviera moviéndose debajo de ella. [SFX:madera_cruje]\n\nCarmela, con el corazón golpeando en el pecho, se volvió hacia la chimenea, donde el Lente de la Ausencia brillaba con una luz interna opaca. El cristal, que antes parecía frío, ahora ardía como si un fuego invisible lo consumiera. [SFX:grito] “Míralo, Carmela,” dijo Beltrán, y su voz era tan fría que parecía venir de una distancia lejana. “Mira lo que queda de nosotros.” El polvo se levantó, formando una niebla espesa que comenzó a envolver los muebles, las paredes y, lentamente, a Carmela. [SFX:grito_lejano] La niebla, como una capa de seda, se deslizó por el suelo y se convirtió en una especie de manto que cubría a la mujer, casi como si la casa estuviera tratando de engullirla.\n\nEl silencio se hizo más profundo. Un sonido, casi imperceptible, resonó en la distancia, como un cuervo que se alza sobre la loma. [SFX:cuervo] Los ojos de Carmela se abrieron, y en la habitación, donde antes había una mujer, solo había un hueco, una mancha gris que latía con un ritmo que parecía el pulso de una criatura dormida. El polvo, ese polvo que había estado ahí, ahora se movía como si tuviera vida propia. [SFX:grito] \n\nBeltrán avanzó, y el Lente de la Ausencia en su mano parecía latir con cada paso. La niebla se espesó aún más, borrando los muebles, los cuadros, la propia figura de Carmela. En el centro de la habitación, donde ella había estado, el hueco se expandía como un ojo que se abre. [SFX:campana] La casa, la casa que había sido un refugio, estaba ahora como un organismo que se estaba desmoronando, y los objetos que había visto se desvanecían en un silencio que era más profundo que la nada.\n\nY entonces, mientras la niebla se espesaba y el Lente brillaba como una estrella moribunda, Carmela se dio cuenta de que el peso del mundo se había vuelto tan denso que cada paso era una lucha contra una gravedad invisible. El polvo, como una lluvia de ceniza, caía sobre su cabeza, y el silencio que la rodeaba era tan pesado que podía sentirse en el pecho. [SFX:grito] \n\n¿Y si la casa sigue exhalando, si la sombra se vuelve más densa y la niebla se extiende, qué será de esa mancha gris que late en el centro? ¿Se convertirá en algo más que una sombra, o simplemente… será el último latido de la casa?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot, low key: dust swirling in a spiral corridor of the Carvajal house, shafts of dim candlelight cutting through the haze",
+       "prompt_en": "Wide establishing shot of a dimly lit stone and adobe corridor, dust particles suspended in the air like floating clouds, candlelight flickering from wall sconces, low contrast, dusty ochre palette",
+       "trecho": "El pasillo se extendía como un corredor de espirales, y el polvo, esa fina capa de polvo mineral que se había asentado en la madera, parecía levantarse y formarse en nubes que flotaban sin gravedad.",
+       "_alvo": "img/p2_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium tracking shot, over the shoulder: Carmela walking, wooden floor creaking under her steps",
+       "prompt_en": "Medium over‑shoulder view of a woman in late‑1800s attire walking on creaking wooden floor of an adobe house, each step causing a subtle vibration, candlelight casting long shadows, deep obsidian blacks",
+       "trecho": "[SFX:pasos] Cada paso que daba Carmela era un susurro en la madera, un crujido que se convertía en un latido que resonaba en el pecho, como si la propia casa estuviera respirando.",
+       "_alvo": "img/p2_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "metal chain creaking",
+       "trecho": "[SFX:latido] Y justo cuando pensó que la habitación había terminado de exhalar, un sonido metálico, casi imperceptible, se coló entre las grietas: el leve chirrido de una cadena que se desliza.",
+       "_conferido": true,
+       "_video": {
+        "id": 99385,
+        "url": "https://cdn.pixabay.com/video/2021/11/30/99385-653120176_large.mp4"
+       },
+       "_alvo": "img/p2_3_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "thick dust swirling",
+       "trecho": "[SFX:cadenas]\n\nEl aire se volvió denso, casi viscoso, como lodo que se arrastra entre los ladrillos de adobe.",
+       "_conferido": true,
+       "prompt_en": "thick dust swirling, dark eerie cinematic scene matching: \n\nEl aire se volvió denso, casi viscoso, como lodo que se arrastra entre los ladrillos de adobe.",
+       "_alvo": "img/p2_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, high angle: windows showing a barren desert, shadows moving slowly across the glass",
+       "prompt_en": "High angle wide shot of adobe windows overlooking an endless desert, shadows crawling across the panes, pale candle flame yellow light spilling inside, dusty ochre tones",
+       "trecho": "Los ventanales, que antes mostraban el desierto desolado, ahora mostraban sombras que se movían con una lentitud propia, sin la luz del sol.",
+       "_alvo": "img/p2_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Audio focused",
+       "busca_en": "wall whisper",
+       "trecho": "Un susurro, casi inaudible, se escuchó a los lados del pasillo, como un murmullo que venía de dentro de la pared misma.",
+       "_conferido": true,
+       "prompt_en": "wall whisper, dark eerie cinematic scene matching: Un susurro, casi inaudible, se escuchó a los lados del pasillo, como un murmullo que venía de dentro de la pared misma.",
+       "_alvo": "img/p2_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium three‑quarter shot, low key: Beltrán speaking, his face half‑lit, eyes distant",
+       "prompt_en": "Medium three‑quarter view of a man in 1870s patrician clothing, candlelight illuminating only half his face, expression weary, deep shadows, dusty ochre background",
+       "trecho": "[SFX:susurros] “No es la bruma del desierto,” susurró Beltrán con la voz de un hombre que había visto demasiadas cosas desaparecer.",
+       "_alvo": "img/p2_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail, low angle: wooden beams trembling, subtle vibration lines",
+       "prompt_en": "Close‑up of old wooden beams in an adobe house, subtle vibration effect, candlelight glinting on grain, deep obsidian contrast",
+       "trecho": "“Es el eco de lo que queda.” Sus palabras se mezclaron con el crujido de la madera que, de repente, comenzó a vibrar como si algo enorme estuviera moviéndose debajo de ella.",
+       "_alvo": "img/p2_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, over the shoulder: Carmela turning toward a fireplace where the Lens of Absence glows",
+       "prompt_en": "Medium over‑shoulder view of a woman turning toward a stone fireplace, an eerie crystal lens on a brass stand emitting a dull inner glow, candlelight flickering, dusty ochre palette",
+       "trecho": "[SFX:madera_cruje]\n\nCarmela, con el corazón golpeando en el pecho, se volvió hacia la chimenea, donde el Lente de la Ausencia brillaba con una luz interna opaca.",
+       "_alvo": "img/p2_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close‑up detail: Lens surface heating, inner fire visible",
+       "prompt_en": "Close‑up of an antique crystal lens, surface appearing to heat, faint orange fire inside, pale candle flame yellow reflection, deep obsidian background",
+       "trecho": "El cristal, que antes parecía frío, ahora ardía como si un fuego invisible lo consumiera.",
+       "_alvo": "img/p2_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side profile: Beltrán pointing at the Lens, voice cold",
+       "prompt_en": "Medium side profile of a stern man gesturing toward a glowing crystal lens on a wooden table, candlelight casting long shadows, dusty ochre tones",
+       "trecho": "[SFX:grito] “Míralo, Carmela,” dijo Beltrán, y su voz era tan fría que parecía venir de una distancia lejana.",
+       "_alvo": "img/p2_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Wide shot, low angle: dust rising, forming thick fog that engulfs furniture",
+       "prompt_en": "Wide low‑angle view of an adobe room where dust lifts into a dense fog, swirling around antique furniture, candlelight struggling to penetrate, deep obsidian contrast",
+       "trecho": "“Mira lo que queda de nosotros.” El polvo se levantó, formando una niebla espesa que comenzó a envolver los muebles, las paredes y, lentamente, a Carmela.",
+       "_alvo": "img/p2_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, slow dolly: fog spreading like a silk veil over the floor, approaching a standing figure",
+       "prompt_en": "Medium dolly shot of a silvery fog sliding across a wooden floor, enveloping a lone standing silhouette, candlelight glimmering through, dusty ochre palette",
+       "trecho": "[SFX:grito_lejano] La niebla, como una capa de seda, se deslizó por el suelo y se convirtió en una especie de manto que cubría a la mujer, casi como si la casa estuviera tratando de engullirla.",
+       "_alvo": "img/p2_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Audio‑visual",
+       "busca_en": "distant raven call",
+       "trecho": "El silencio se hizo más profundo. Un sonido, casi imperceptible, resonó en la distancia, como un cuervo que se alza sobre la loma.",
+       "_conferido": true,
+       "prompt_en": "distant raven call, dark eerie cinematic scene matching: El silencio se hizo más profundo. Un sonido, casi imperceptible, resonó en la distancia, como un cuervo que se alza sobre la loma.",
+       "_alvo": "img/p2_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail: empty space where Carmela stood, gray pulsating stain on the floor",
+       "prompt_en": "Close‑up of a gray, pulsating stain on an adobe floor where a woman once stood, subtle rhythmic throbbing, candlelight reflecting off the edge, deep obsidian shadows",
+       "trecho": "[SFX:cuervo] Los ojos de Carmela se abrieron, y en la habitación, donde antes había una mujer, solo había un hueco, una mancha gris que latía con un ritmo que parecía el pulso de una criatura dormida.",
+       "_alvo": "img/p2_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, tracking: dust particles moving with a will of their own, swirling in the air",
+       "prompt_en": "Wide tracking shot of dust motes moving autonomously through a dimly lit adobe room, candlelight catching each particle, dusty ochre tones",
+       "trecho": "El polvo, ese polvo que había estado ahí, ahora se movía como si tuviera vida propia.",
+       "_alvo": "img/p2_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium low angle: Beltrán advancing, Lens in hand throbbing",
+       "prompt_en": "Medium low‑angle view of a man walking forward, holding a glowing crystal lens that pulses with each step, candlelight casting dramatic shadows, deep obsidian contrast",
+       "trecho": "[SFX:grito] \n\nBeltrán avanzó, y el Lente de la Ausencia en su mano parecía latir con cada paso.",
+       "_alvo": "img/p2_3_16.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail: fog thickening, obscuring furniture and portraits",
+       "prompt_en": "Close‑up of thickening fog swallowing antique furniture and a faded portrait on the wall, candlelight barely visible, dusty ochre palette",
+       "trecho": "La niebla se espesó aún más, borrando los muebles, los cuadros, la propia figura de Carmela.",
+       "_alvo": "img/p2_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, high angle: central void expanding like an opening eye",
+       "prompt_en": "High‑angle wide shot of a circular void in the center of a room expanding like an eye, surrounding walls receding into darkness, deep obsidian shadows",
+       "trecho": "En el centro de la habitación, donde ella había estado, el hueco se expandía como un ojo que se abre.",
+       "_alvo": "img/p2_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, slow pan: objects dissolving into silence, empty space growing",
+       "prompt_en": "Medium slow‑pan across a room where antique objects fade into nothingness, the air heavy with silence, candlelight flickering, dusty ochre tones",
+       "trecho": "[SFX:campana] La casa, la casa que había sido un refugio, estaba ahora como un organismo que se estaba desmoronando, y los objetos que había visto se desvanecían en un silencio que era más profundo que la nada.",
+       "_alvo": "img/p2_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close‑up detail: Lens glowing like a dying star, weight of world pressing on unseen figure",
+       "prompt_en": "Close‑up of the crystal lens shining faintly like a dying star, surrounding darkness suggesting immense weight, deep obsidian background",
+       "trecho": "Y entonces, mientras la niebla se espesaba y el Lente brillaba como una estrella moribunda, Carmela se dio cuenta de que el peso del mundo se había vuelto tan denso que cada paso era una lucha contra una gravedad invisible.",
+       "_alvo": "img/p2_3_20.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Atmospheric",
+       "busca_en": "ash falling indoor",
+       "trecho": "El polvo, como una lluvia de ceniza, caía sobre su cabeza, y el silencio que la rodeaba era tan pesado que podía sentirse en el pecho.",
+       "_conferido": true,
+       "prompt_en": "ash falling indoor, dark eerie cinematic scene matching: El polvo, como una lluvia de ceniza, caía sobre su cabeza, y el silencio que la rodeaba era tan pesado que podía sentirse en el pecho.",
+       "_alvo": "img/p2_3_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Atmospheric",
+       "busca_en": "slow dust settling",
+       "trecho": "[SFX:grito] \n\n¿Y si la casa sigue exhalando, si la sombra se vuelve más densa y la niebla se extiende, qué será de esa mancha gris que late en el centro?",
+       "_conferido": true,
+       "prompt_en": "slow dust settling, dark eerie cinematic scene matching:  \n\n¿Y si la casa sigue exhalando, si la sombra se vuelve más densa y la niebla se extiende, qué será de esa mancha gris que late en el centro?",
+       "_alvo": "img/p2_3_22.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, contemplative: empty hallway, lingering fog, question lingering in the air",
+       "prompt_en": "Medium shot of an empty adobe hallway shrouded in lingering fog, candlelight barely illuminating the stone floor, atmosphere heavy with unanswered questions, dusty ochre palette",
+       "trecho": "¿Se convertirá en algo más que una sombra, o simplemente… será el último latido de la casa?",
+       "_alvo": "img/p2_3_23.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "El colapso de la realidad",
@@ -5032,7 +6391,320 @@
       "La casona deja de temblar. El peso invisible que presionaba las paredes desaparece. Las vigas caen con un estruendo sordo, rompiendo el suelo. El polvo cubre todo. La camanchaca de afuera se disipa, revelando el sol del mediodía, blanco y cegador, entrando por los huecos donde antes estaban las ventanas. La casa se ha quedado vacía, pero más grande, como si el espacio se hubiera expandido al perder su peso.",
       "Carmela tose, cubriéndose la boca con el pañuelo. Está sola. La placa de Lagos brilla en la basura. El fragmento de obsidiana está en el suelo, partido en dos. Uno de los fragmentos sigue intacto, brillando con una luz fría. Carmela lo mira. Y lo recoge."
      ],
-     "texto": "El silencio que sigue es tan denso que parece una sábana de plomo; se siente en los pulmones, como si el aire mismo se hubiera vuelto pesado y viscoso. [SFX:madera_cruje] La casa, ahora desprovista de su carga invisible, se estira como una respiración larga y contenida. Cada crujido de las vigas que ceden suena a un suspiro de la propia estructura, y el polvo que cae, como una lluvia de ceniza, se posa sobre los hombros de Carmela, cubriéndola con una capa grisácea. \n\n—¿Qué…? —murmura ella, la voz apagada por el polvo y el calor del mediodía que se cuela por los huecos de las ventanas rotas. —¿Dónde…? \n\nEl fragmento de obsidiana, partido en dos, yace en el suelo. Uno de los pedazos conserva un fulgor frío, una luz que no pertenece a la lámpara de aceite, sino a algo más profundo, más antiguo. Carmela lo levanta con manos temblorosas; el cristal emite un leve zumbido, como el latido de una bestia que yace bajo la tierra. [SFX:latido] \n\nEn ese instante, una sombra gris se desliza entre los restos de la casona, una figura que no es ni fantasma ni carne, sino la materia misma del olvido. No ataca, simplemente la rodea, la envuelve, como si quisiera absorberla de nuevo. Pero la mirada de Carmela se clava en la sombra de Beltrán, ahora plana, sin contorno, una silueta que se desvanece en la nada. \n\n—¡Basta! —grita Beltrán, su voz rasgada por el terror, aunque el cuerpo ya no está allí. —¡Yo… yo…! \n\nEl grito se corta en un susurro que se pierde entre los ecos de la casa derrumbada. Un golpe seco resuena cuando una viga, todavía tensa, se rompe y cae al suelo, golpeando la piedra con un ruido que parece el latido final de la estructura. [SFX:golpe_seco] \n\nCarmela, arrastrándose bajo el peso de la gravedad que parece haber multiplicado su fuerza, siente cómo la tierra bajo sus pies vibra, como si la propia mina de La Inmaculada estuviera respirando bajo sus pies. Cada paso es una lucha, cada movimiento un esfuerzo contra una fuerza invisible que la empuja hacia el centro del vacío. \n\n—Esto… esto no puede ser… —dice, y su voz se ahoga en el polvo. \n\nUn cuervo, de los pocos que aún sobreviven al desierto, atraviesa el umbral de la casa, su graznido corta el aire y se pierde en la camanchaca que se disipa. [SFX:cuervo] La luz del mediodía, blanca y cegadora, inunda la estancia, revelando los contornos de los objetos que antes flotaban, ahora aplastados bajo el peso de la realidad que se ha reestablecido. \n\nCarmela se detiene, el fragmento de obsidiana aún brillante en su mano. La placa de Lagos reposa entre los escombros, su metal reluciendo como una promesa incumplida. Ella lo mira, siente el calor del cristal contra su palma, y una pregunta se cuela en su mente, tan fría como la piedra que la rodea: \n\n¿Será este fragmento la llave que abre la puerta al vacío, o el último trozo de un espejo que sólo refleja lo que ya no existe?"
+     "texto": "El silencio que sigue es tan denso que parece una sábana de plomo; se siente en los pulmones, como si el aire mismo se hubiera vuelto pesado y viscoso. [SFX:madera_cruje] La casa, ahora desprovista de su carga invisible, se estira como una respiración larga y contenida. Cada crujido de las vigas que ceden suena a un suspiro de la propia estructura, y el polvo que cae, como una lluvia de ceniza, se posa sobre los hombros de Carmela, cubriéndola con una capa grisácea. \n\n—¿Qué…? —murmura ella, la voz apagada por el polvo y el calor del mediodía que se cuela por los huecos de las ventanas rotas. —¿Dónde…? \n\nEl fragmento de obsidiana, partido en dos, yace en el suelo. Uno de los pedazos conserva un fulgor frío, una luz que no pertenece a la lámpara de aceite, sino a algo más profundo, más antiguo. Carmela lo levanta con manos temblorosas; el cristal emite un leve zumbido, como el latido de una bestia que yace bajo la tierra. [SFX:latido] \n\nEn ese instante, una sombra gris se desliza entre los restos de la casona, una figura que no es ni fantasma ni carne, sino la materia misma del olvido. No ataca, simplemente la rodea, la envuelve, como si quisiera absorberla de nuevo. Pero la mirada de Carmela se clava en la sombra de Beltrán, ahora plana, sin contorno, una silueta que se desvanece en la nada. \n\n—¡Basta! —grita Beltrán, su voz rasgada por el terror, aunque el cuerpo ya no está allí. —¡Yo… yo…! \n\nEl grito se corta en un susurro que se pierde entre los ecos de la casa derrumbada. Un golpe seco resuena cuando una viga, todavía tensa, se rompe y cae al suelo, golpeando la piedra con un ruido que parece el latido final de la estructura. [SFX:golpe_seco] \n\nCarmela, arrastrándose bajo el peso de la gravedad que parece haber multiplicado su fuerza, siente cómo la tierra bajo sus pies vibra, como si la propia mina de La Inmaculada estuviera respirando bajo sus pies. Cada paso es una lucha, cada movimiento un esfuerzo contra una fuerza invisible que la empuja hacia el centro del vacío. \n\n—Esto… esto no puede ser… —dice, y su voz se ahoga en el polvo. \n\nUn cuervo, de los pocos que aún sobreviven al desierto, atraviesa el umbral de la casa, su graznido corta el aire y se pierde en la camanchaca que se disipa. [SFX:cuervo] La luz del mediodía, blanca y cegadora, inunda la estancia, revelando los contornos de los objetos que antes flotaban, ahora aplastados bajo el peso de la realidad que se ha reestablecido. \n\nCarmela se detiene, el fragmento de obsidiana aún brillante en su mano. La placa de Lagos reposa entre los escombros, su metal reluciendo como una promesa incumplida. Ella lo mira, siente el calor del cristal contra su palma, y una pregunta se cuela en su mente, tan fría como la piedra que la rodea: \n\n¿Será este fragmento la llave que abre la puerta al vacío, o el último trozo de un espejo que sólo refleja lo que ya no existe?",
+     "planos": [
+      {
+       "n": 0,
+       "type": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general atmosférico",
+       "prompt_en": "",
+       "busca_en": "thick fog rolling over desert rocks",
+       "trecho": "El silencio que sigue es tan denso que parece una sábana de plomo; se siente en los pulmones, como si el aire mismo se hubiera vuelto pesado y viscoso.",
+       "_alvo": "img/p2_4_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general interior",
+       "prompt_en": "Wide interior shot, low-key lighting: The vast, empty main hall of an 1876 adobe and stone mansion in San Lorenzo de Chañar. High contrast shadows, dusty air particles visible in harsh light shafts from broken windows. No people. The space feels held in a long breath.",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje] La casa, ahora desprovista de su carga invisible, se estira como una respiración larga y contenida.",
+       "_alvo": "img/p2_4_1.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 2,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio, ángulo bajo",
+       "prompt_en": "Low angle medium shot, dust-lit: Carmela Varas standing in the ruined mansion, covered in a fine layer of grey dust. Wooden beams are cracking above her. Dust falls like ash onto her shoulders. She looks up, overwhelmed. 1876 attire, messy hair, exhausted expression. Palette: dusty ochre and obsidian black.",
+       "busca_en": "",
+       "trecho": "Cada crujido de las vigas que ceden suena a un suspiro de la propia estructura, y el polvo que cae, como una lluvia de ceniza, se posa sobre los hombros de Carmela, cubriéndola con una capa grisácea.",
+       "_alvo": "img/p2_4_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano, perfil",
+       "prompt_en": "Close up profile shot, harsh sunlight through cracks: Carmela Varas turning her head slightly, mouth barely moving in a whisper. Her face is smudged with dust. Harsh, flat white desert light cuts across her cheek, creating deep shadows. 1876 Chilean folk dress. Expression of confusion and fear.",
+       "busca_en": "",
+       "trecho": "—¿Qué…? —murmura ella, la voz apagada por el polvo y el calor del mediodía que se cuela por los huecos de las ventanas rotas. —¿Dónde…?",
+       "_alvo": "img/p2_4_3.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 4,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle cenital",
+       "prompt_en": "Top down close up detail: The Lens of Absence (El Lente de la Ausencia), a shard of black obsidian split in two, lying on cracked stone floor. One piece glows with a cold, unnatural blue-white light. Surrounded by debris and dust. No hands. 1876 setting.",
+       "busca_en": "",
+       "trecho": "El fragmento de obsidiana, partido en dos, yace en el suelo.",
+       "_alvo": "img/p2_4_4.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 5,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano macro",
+       "prompt_en": "Macro close up: The glowing fragment of black obsidian. The light is deep and cold, not warm like oil lamps. It pulses subtly. The stone floor around it is dark, contrasting with the pale internal glow. High contrast, cinematic lighting.",
+       "busca_en": "",
+       "trecho": "Uno de los pedazos conserva un fulgor frío, una luz que no pertenece a la lámpara de aceite, sino a algo más profundo, más antiguo.",
+       "_alvo": "img/p2_4_5.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 6,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle de manos",
+       "prompt_en": "Close up of hands: Carmela Varas's trembling hands picking up the glowing black obsidian shard. Her fingers are dust-covered. The object emits a faint, humming aura. The light from the shard illuminates her palms from below. 1876 rustic clothing cuffs visible.",
+       "busca_en": "",
+       "trecho": "Carmela lo levanta con manos temblorosas; el cristal emite un leve zumbido, como el latido de una bestia que yace bajo la tierra.",
+       "_alvo": "img/p2_4_6.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 7,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio, profundidad de campo",
+       "prompt_en": "Medium shot with shallow depth of field: Carmela Varas in the foreground, looking shocked. In the blurred background, a grey, amorphous shadow figure slips between the ruined pillars of the mansion. The shadow is not a clear human shape, but a distortion of the air. Tension and horror.",
+       "busca_en": "",
+       "trecho": "[SFX:latido] \n\nEn ese instante, una sombra gris se desliza entre los restos de la casona, una figura que no es ni fantasma ni carne, sino la materia misma del olvido.",
+       "_alvo": "img/p2_4_7.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 8,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general, ángulo alto",
+       "prompt_en": "High angle wide shot: Carmela Varas small in the center of the room, surrounded by swirling grey shadows that seem to envelop her. The shadows are dense and formless, pressing in from the edges of the frame. The light is dim and oppressive. 1876 interior ruins.",
+       "busca_en": "",
+       "trecho": "No ataca, simplemente la rodea, la envuelve, como si quisiera absorberla de nuevo.",
+       "_alvo": "img/p2_4_8.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 9,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "contrapicado, foco en sombra",
+       "prompt_en": "Low angle shot: Focus on the floor where a flat, two-dimensional silhouette of a man (Beltrán) dissolves into the dust and shadows. It is not a 3D person, but a shadow collapsing. Carmela's face is visible in the extreme foreground, out of focus, shouting.",
+       "busca_en": "",
+       "trecho": "Pero la mirada de Carmela se clava en la sombra de Beltrán, ahora plana, sin contorno, una silueta que se desvanece en la nada. —¡Basta!",
+       "_alvo": "img/p2_4_9.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 10,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano, distorsión",
+       "prompt_en": "Distorted close up: The face of Beltrán Carvajal, but fading into transparency like smoke or a bad photograph. His mouth is open in a silent scream, eyes wide with terror. The image is dissolving into the grey dust of the room. 1876 attire, dark suit. Horror expression.",
+       "busca_en": "",
+       "trecho": "—grita Beltrán, su voz rasgada por el terror, aunque el cuerpo ya no está allí. —¡Yo… yo…!",
+       "_alvo": "img/p2_4_10.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 11,
+       "type": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano de sonido/ambientación",
+       "prompt_en": "",
+       "busca_en": "echoing whisper fading in dark cave",
+       "trecho": "El grito se corta en un susurro que se pierde entre los ecos de la casa derrumbada.",
+       "_alvo": "img/p2_4_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle, acción rápida",
+       "prompt_en": "Close up action shot: A thick wooden beam snapping and falling onto the stone floor. Dust explodes upwards in a cloud. The motion is frozen in the frame, showing the impact. Harsh light highlights the dust cloud. 1876 building materials.",
+       "busca_en": "",
+       "trecho": "Un golpe seco resuena cuando una viga, todavía tensa, se rompe y cae al suelo, golpeando la piedra con un ruido que parece el latido final de la estructura.",
+       "_alvo": "img/p2_4_12.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 13,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio, ángulo bajo",
+       "prompt_en": "Low angle medium shot: Carmela Varas crawling on the floor, struggling against an invisible weight. Her body is tense, muscles straining. The floor vibrates, visible in the ripples of dust. She looks trapped and exhausted. 1876 clothing torn slightly.",
+       "busca_en": "",
+       "trecho": "[SFX:golpe_seco] \n\nCarmela, arrastrándose bajo el peso de la gravedad que parece haber multiplicado su fuerza, siente cómo la tierra bajo sus pies vibra, como si la propia mina de La Inmaculada estuviera respirando bajo sus pies.",
+       "_alvo": "img/p2_4_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano, expresión",
+       "prompt_en": "Close up: Carmela Varas's face, eyes wide, mouth open as if trying to speak but choked by dust. Sweat and dust mixed on her skin. The light is flickering, casting unstable shadows on her face. Fear and disbelief. 1876 period details.",
+       "busca_en": "",
+       "trecho": "Cada paso es una lucha, cada movimiento un esfuerzo contra una fuerza invisible que la empuja hacia el centro del vacío. —Esto… esto no puede ser…",
+       "_alvo": "img/p2_4_14.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 15,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle, manos y boca",
+       "prompt_en": "Split focus shot: Bottom half shows Carmela's hands gripping the dusty floor. Top half shows her mouth barely moving, a faint whisper emerging. Dust particles float in the air between her face and hands. The light is dim and grey.",
+       "busca_en": "",
+       "trecho": "—dice, y su voz se ahoga en el polvo.",
+       "_alvo": "img/p2_4_15.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 16,
+       "type": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general exterior",
+       "prompt_en": "",
+       "busca_en": "crows flying through thick mist",
+       "trecho": "Un cuervo, de los pocos que aún sobreviven al desierto, atraviesa el umbral de la casa, su graznido corta el aire y se pierde en la camanchaca que se disipa.",
+       "_alvo": "img/p2_4_16.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 17,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general, luz dura",
+       "prompt_en": "Wide shot: Harsh, blinding white noon light floods the ruined mansion, cutting through the remaining dust. The shadows recede. Objects that seemed to float are now clearly crushed under debris. The atmosphere shifts from supernatural to stark reality. High contrast.",
+       "busca_en": "",
+       "trecho": "[SFX:cuervo] La luz del mediodía, blanca y cegadora, inunda la estancia, revelando los contornos de los objetos que antes flotaban, ahora aplastados bajo el peso de la realidad que se ha reestablecido.",
+       "_alvo": "img/p2_4_17.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 18,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio, profundidad",
+       "prompt_en": "Medium shot: Carmela Varas standing still, holding the glowing obsidian shard in one hand. In the foreground, out of focus, a police badge (Inspector Lagos) lies in the rubble, gleaming dully. She looks at the badge, then at the stone. 1876 setting.",
+       "busca_en": "",
+       "trecho": "Carmela se detiene, el fragmento de obsidiana aún brillante en su mano. La placa de Lagos reposa entre los escombros, su metal reluciendo como una promesa incumplida.",
+       "_alvo": "img/p2_4_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano, ojos y objeto",
+       "prompt_en": "Extreme close up: Carmela Varas's eyes reflecting the cold glow of the obsidian shard in her hand. The reflection is clear in her pupils. Her expression is stoic, cold, and questioning. The light source is only the shard. 1876 period context.",
+       "busca_en": "",
+       "trecho": "Ella lo mira, siente el calor del cristal contra su palma, y una pregunta se cuela en su mente, tan fría como la piedra que la rodea:",
+       "_alvo": "img/p2_4_19.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 20,
+       "type": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle, símbolo",
+       "prompt_en": "Close up detail: The obsidian shard in Carmela's hand. The stone reflects a distorted, empty version of the room, showing only shadows and dust, no people. It acts as a mirror to what no longer exists. The camera focuses on the reflection inside the stone. 1876 atmosphere.",
+       "busca_en": "",
+       "trecho": "¿Será este fragmento la llave que abre la puerta al vacío, o el último trozo de un espejo que sólo refleja lo que ya no existe?",
+       "_alvo": "img/p2_4_20.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "La última descendiente",
@@ -5047,7 +6719,355 @@
       "Se dirige a la salida. Al cruzar el umbral, se detiene. Mira hacia el pueblo de San Lorenzo de Chañar, lejano y pequeño. No ve sombras caminando todavía. Pero siente la marca en su nuca arder. Sabe que el vacío no está lleno. Solo está esperando. Y ella ha tomado el fragmento. Ha tomado el rol de guardiana, o quizás, la presa final. No sabe cuál de las dos es.",
       "El viento levanta el polvo a su espalda. Ella camina hacia el pueblo, sola, con la pesada sensación de que cada paso que da deja una huella que no existe en el suelo, sino en el aire."
      ],
-     "texto": "Carmela se deja caer sobre una viga rota, respirando con dificultad entre la nube de caliche y polvo mineral [SFX:respiracion]. Su vestido azul está cubierto de ceniza gris. En la palma derecha sostiene el fragmento de obsidiana, frío como el granizo de la sierra. No le teme al vidrio, sino al recuerdo de lo que presenció antes de que los muros cedieran. En su cabeza retumba la voz marchita de Don Segundo [SFX:susurros]: «La marca de la nuca... búscate la marca».\n\nLevanta la mano izquierda y desliza los dedos bajo la trenza apretada. Ahí, en el nacimiento del cuello, la piel arde con un pulso propio [SFX:latido]. No es una simple mancha de nacimiento. Es un relieve oscuro, una pequeña hendidura con la forma precisa de un párpado sellado. \n\nLa verdad cae sobre ella con la fuerza de un derrumbe subterráneo. Su padre jamás fue un peón cualquiera tragado por un socavón fortuito; era un guardián de la sangre primitiva. Don Beltrán nunca la contrató por caridad ni por casualidad. La llevó a la casona porque requería a la última heredera legítima del pacto para consumar la ofrenda final antes de que la deuda lo devorara a él. \n\nEl patrón no quería matarla. Quería forzarla a mirar a través del lente. Si Carmela hubiera puesto su ojo tras el cristal, su linaje habría activado la digestión absoluta de la entidad, borrando la hacienda entera mientras Beltrán escapaba al extranjero con los bolsillos llenos de plata limpia. Pero ella resistió. El vidrio estalló antes de culminar el tránsito, dejando a los hombres desaparecidos, los muebles, los acreedores y al propio Beltrán suspendidos en una nada hambrienta que no termina de tragar.\n\nUn madero astillado se quiebra a sus espaldas con un chasquido seco [SFX:madera_cruje]. Carmela envuelve el filo de piedra negra en el retazo de seda y lo guarda en el fondo de su delantal. Se pone de pie despacio. Sus botas levantan una arenilla pesada al avanzar entre los cascotes [SFX:pasos]. La casona ha quedado reducida a un esqueleto de adobe expuesto al cielo; el zumbido asfixiante que vibraba en las vigas se ha disuelto por completo, reemplazado por el silbido seco del viento norte.\n\nLlega al umbral donde solía colgar la pesada puerta de roble, que ahora apenas pende de una bisagra torcida [SFX:puerta_cruje]. A lo lejos, las casas de adobe de San Lorenzo de Chañar reposan bajo el sol implacable, y el aullido solitario de un animal rompe la quietud del páramo [SFX:perro_lejos]. Carmela se detiene. En la nuca, el párpado de carne late como una brasa encendida. La entidad no ha muerto; solo duerme a medias, esperando al portador. Al dar el primer paso hacia el camino, siente que su pie no toca la tierra firme, sino una densidad invisible que flota sobre el suelo. ¿Ha escapado de la trampa, o acaba de aceptar el encargo que la atará para siempre a esa tierra maldita?"
+     "texto": "Carmela se deja caer sobre una viga rota, respirando con dificultad entre la nube de caliche y polvo mineral [SFX:respiracion]. Su vestido azul está cubierto de ceniza gris. En la palma derecha sostiene el fragmento de obsidiana, frío como el granizo de la sierra. No le teme al vidrio, sino al recuerdo de lo que presenció antes de que los muros cedieran. En su cabeza retumba la voz marchita de Don Segundo [SFX:susurros]: «La marca de la nuca... búscate la marca».\n\nLevanta la mano izquierda y desliza los dedos bajo la trenza apretada. Ahí, en el nacimiento del cuello, la piel arde con un pulso propio [SFX:latido]. No es una simple mancha de nacimiento. Es un relieve oscuro, una pequeña hendidura con la forma precisa de un párpado sellado. \n\nLa verdad cae sobre ella con la fuerza de un derrumbe subterráneo. Su padre jamás fue un peón cualquiera tragado por un socavón fortuito; era un guardián de la sangre primitiva. Don Beltrán nunca la contrató por caridad ni por casualidad. La llevó a la casona porque requería a la última heredera legítima del pacto para consumar la ofrenda final antes de que la deuda lo devorara a él. \n\nEl patrón no quería matarla. Quería forzarla a mirar a través del lente. Si Carmela hubiera puesto su ojo tras el cristal, su linaje habría activado la digestión absoluta de la entidad, borrando la hacienda entera mientras Beltrán escapaba al extranjero con los bolsillos llenos de plata limpia. Pero ella resistió. El vidrio estalló antes de culminar el tránsito, dejando a los hombres desaparecidos, los muebles, los acreedores y al propio Beltrán suspendidos en una nada hambrienta que no termina de tragar.\n\nUn madero astillado se quiebra a sus espaldas con un chasquido seco [SFX:madera_cruje]. Carmela envuelve el filo de piedra negra en el retazo de seda y lo guarda en el fondo de su delantal. Se pone de pie despacio. Sus botas levantan una arenilla pesada al avanzar entre los cascotes [SFX:pasos]. La casona ha quedado reducida a un esqueleto de adobe expuesto al cielo; el zumbido asfixiante que vibraba en las vigas se ha disuelto por completo, reemplazado por el silbido seco del viento norte.\n\nLlega al umbral donde solía colgar la pesada puerta de roble, que ahora apenas pende de una bisagra torcida [SFX:puerta_cruje]. A lo lejos, las casas de adobe de San Lorenzo de Chañar reposan bajo el sol implacable, y el aullido solitario de un animal rompe la quietud del páramo [SFX:perro_lejos]. Carmela se detiene. En la nuca, el párpado de carne late como una brasa encendida. La entidad no ha muerto; solo duerme a medias, esperando al portador. Al dar el primer paso hacia el camino, siente que su pie no toca la tierra firme, sino una densidad invisible que flota sobre el suelo. ¿Ha escapado de la trampa, o acaba de aceptar el encargo que la atará para siempre a esa tierra maldita?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low-angle medium shot, candlelit:",
+       "prompt_en": "A woman in a tattered blue dress is falling onto a broken wooden beam in a dusty courtyard, breathing hard as the air smells of mineral dust and burnt whale oil. The scene is dimly lit by a single flickering oil lamp. The woman's silhouette is visible against the cracked stone floor.",
+       "trecho": "Carmela se deja caer sobre una viga rota, respirando con dificultad entre la nube de caliche y polvo mineral [SFX:respiracion]. Su vestido azul está cubierto de ceniza gris.",
+       "_alvo": "img/p2_5_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up of hands, low key:",
+       "prompt_en": "The woman's right hand holds a fragment of obsidian, its surface cold and glistening under the weak candlelight. The hand is slightly trembling, but she does not show fear of the glass.",
+       "trecho": "En la palma derecha sostiene el fragmento de obsidiana, frío como el granizo de la sierra.",
+       "_alvo": "img/p2_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, high contrast:",
+       "prompt_en": "The woman stands amid the dust, her expression focused, as she remembers what she witnessed before the walls crumbled. The background shows broken plaster and a faint echo of distant thunder.",
+       "trecho": "No le teme al vidrio, sino al recuerdo de lo que presenció antes de que los muros cedieran.",
+       "_alvo": "img/p2_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low light:",
+       "prompt_en": "The voice of an older man, Don Segundo, echoes from a shadowed corner, saying, \"The mark on the neck… find it.\" The scene is illuminated by a single candle, casting long shadows.",
+       "trecho": "En su cabeza retumba la voz marchita de Don Segundo [SFX:susurros]: «La marca de la nuca... búscate la marca».",
+       "_alvo": "img/p2_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, close to the neck:",
+       "prompt_en": "The woman lifts her left hand and slides her fingers under her tight braid, revealing a faint burn at the base of her neck. The skin around the birthmark is warm to the touch.",
+       "trecho": "Levanta la mano izquierda y desliza los dedos bajo la trenza apretada. Ahí, en el nacimiento del cuello, la piel arde con un pulso propio [SFX:latido].",
+       "_alvo": "img/p2_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of skin, low key:",
+       "prompt_en": "A dark groove, shaped like a closed eyelid, is etched into the woman's skin. The detail is sharp against the dusty background, illuminated by a single candle.",
+       "trecho": "No es una simple mancha de nacimiento. Es un relieve oscuro, una pequeña hendidura con la forma precisa de un párpado sellado.",
+       "_alvo": "img/p2_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, high contrast:",
+       "prompt_en": "The woman's eyes widen as the truth crashes upon her like an underground collapse. The surrounding walls are cracked, dust floating in the thin light.",
+       "trecho": "La verdad cae sobre ella con la fuerza de un derrumbe subterráneo.",
+       "_alvo": "img/p2_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low light:",
+       "prompt_en": "The man, Don Beltrán, stands near the woman, his presence looming. He is not a simple laborer but a guardian of ancient blood, holding a heavy sense of destiny.",
+       "trecho": "Su padre jamás fue un peón cualquiera tragado por un socavón fortuito; era un guardián de la sangre primitiva. Don Beltrán nunca la contrató por caridad ni por casualidad.",
+       "_alvo": "img/p2_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelit:",
+       "prompt_en": "Beltrán leads the woman to the house, explaining that she is the last legitimate heir needed for a final offering before the debt consumes him.",
+       "trecho": "La llevó a la casona porque requería a la última heredera legítima del pacto para consumar la ofrenda final antes de que la deuda lo devorara a él.",
+       "_alvo": "img/p2_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, low key:",
+       "prompt_en": "Beltrán does not want to kill her; he wants her to look through the lens. The woman holds the lens, but she refuses to look.",
+       "trecho": "El patrón no quería matarla. Quería forzarla a mirar a través del lente.",
+       "_alvo": "img/p2_5_9.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up of lens, candlelit:",
+       "prompt_en": "If she had looked, her lineage would have triggered the complete digestion of the entity, erasing the estate while Beltrán fled with clean silver in his pockets.",
+       "trecho": "Si Carmela hubiera puesto su ojo tras el cristal, su linaje habría activado la digestión absoluta de la entidad, borrando la hacienda entera mientras Beltrán escapaba al extranjero con los bolsillos llenos de plata limpia.",
+       "_alvo": "img/p2_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low light:",
+       "prompt_en": "She resists, her fingers tightening around the lens, refusing to let the dark power pass through.",
+       "trecho": "Pero ella resistió.",
+       "_alvo": "img/p2_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, candlelit:",
+       "prompt_en": "The glass shatters before the transition completes, leaving men vanished, furniture gone, creditors ghosted, and Beltrán suspended in a hungry void that never ceases to devour.",
+       "trecho": "El vidrio estalló antes de culminar el tránsito, dejando a los hombres desaparecidos, los muebles, los acreedores y al propio Beltrán suspendidos en una nada hambrienta que no termina de tragar.",
+       "_alvo": "img/p2_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low key:",
+       "busca_en": "wooden beam breaking noise",
+       "trecho": "Un madero astillado se quiebra a sus espaldas con un chasquido seco [SFX:madera_cruje].",
+       "_conferido": true,
+       "_video": {
+        "id": 150784,
+        "url": "https://cdn.pixabay.com/video/2023/02/15/150784-799174132_large.mp4"
+       },
+       "_alvo": "img/p2_5_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, low light:",
+       "prompt_en": "The woman wraps the black stone edge in a silk scrap and hides it in the bottom of her apron, then rises slowly, the candle flame flickering.",
+       "trecho": "Carmela envuelve el filo de piedra negra en el retazo de seda y lo guarda en el fondo de su delantal. Se pone de pie despacio.",
+       "_alvo": "img/p2_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low key:",
+       "prompt_en": "Her boots stir heavy sand as she walks between the ruins, each step echoing in the stillness.",
+       "trecho": "Sus botas levantan una arenilla pesada al avanzar entre los cascotes [SFX:pasos].",
+       "_alvo": "img/p2_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, high contrast:",
+       "prompt_en": "The house has become an exposed adobe skeleton under the sky, the oppressive buzz that once vibrated in the beams has vanished, replaced by the dry whistling of the north wind.",
+       "trecho": "La casona ha quedado reducida a un esqueleto de adobe expuesto al cielo; el zumbido asfixiante que vibraba en las vigas se ha disuelto por completo, reemplazado por el silbido seco del viento norte.",
+       "_alvo": "img/p2_5_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low light:",
+       "prompt_en": "She reaches the threshold where a heavy oak door once hung, now barely hanging on a twisted hinge, the dust settling on its warped frame.",
+       "trecho": "Llega al umbral donde solía colgar la pesada puerta de roble, que ahora apenas pende de una bisagra torcida [SFX:puerta_cruje].",
+       "_alvo": "img/p2_5_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, low key:",
+       "busca_en": "desert adobe houses sun",
+       "trecho": "A lo lejos, las casas de adobe de San Lorenzo de Chañar reposan bajo el sol implacable, y el aullido solitario de un animal rompe la quietud del páramo [SFX:perro_lejos].",
+       "_conferido": true,
+       "prompt_en": "desert adobe houses sun, dark eerie cinematic scene matching: A lo lejos, las casas de adobe de San Lorenzo de Chañar reposan bajo el sol implacable, y el aullido solitario de un animal rompe la quietud del páramo .",
+       "_alvo": "img/p2_5_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low light:",
+       "prompt_en": "The woman stops. At her neck, the eyelid of flesh pulses like a glowing ember. The entity is not dead; it merely sleeps half, awaiting its bearer.",
+       "trecho": "Carmela se detiene. En la nuca, el párpado de carne late como una brasa encendida. La entidad no ha muerto; solo duerme a medias, esperando al portador.",
+       "_alvo": "img/p2_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, candlelit:",
+       "prompt_en": "As she takes the first step onto the path, her foot feels not on solid ground but on an invisible density hovering over the earth, the dust swirling around her ankles.",
+       "trecho": "Al dar el primer paso hacia el camino, siente que su pie no toca la tierra firme, sino una densidad invisible que flota sobre el suelo.",
+       "_alvo": "img/p2_5_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low key:",
+       "busca_en": "woman walking desert path night",
+       "trecho": "¿Ha escapado de la trampa, o acaba de aceptar el encargo que la atará para siempre a esa tierra maldita?",
+       "_conferido": true,
+       "prompt_en": "woman walking desert path night, dark eerie cinematic scene matching: ¿Ha escapado de la trampa, o acaba de aceptar el encargo que la atará para siempre a esa tierra maldita?",
+       "_alvo": "img/p2_5_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "El ojo en la montaña",
@@ -5061,7 +7081,275 @@
       "Menciona que en el correo de la casona, esta mañana, llegó un nuevo paquete. No tiene remitente. Solo un sello de cera rojo oscuro, con una letra gastada que parece una V... o tal vez una U al revés. La Caja Ocho. Y esta vez, no es un sobre amarillo. Es un sobre negro, y cuando Julián lo toca, está frío. Muy frío. Como el cristal.",
       "Julián cierra con intriga: '¿Qué habrá en la Caja Ocho? ¿Es la continuación de lo que Carmela vio? ¿O es la prueba de que el vacío ya llegó a la casona? Déjenme sus teorías en los comentarios. Porque esta noche, cuando enciendas la lámpara... fíjate bien en las sombras de tu habitación. Y si ves que una no se mueve con el balanceo de la luz... no la mires a los ojos. Solo respira. Y espera a que pase. O espera a que te guste. Nos vemos cuando abra la Caja Ocho. Cuidado con lo que pides al desierto. Y cuidado con lo que te pide a ti'."
      ],
-     "texto": "Se quedó mirándome, la imagen final de Carmela caminando hacia el pueblo. Y yo pensé… ¿y si las sombras no quieren volver a la casa? ¿Y si quieren volver a la nuestra? \n\n La lámpara de aceite parpadea sobre la mesa del ático, y el sobre negro que acabo de recibir está tan frío que parece haber bebido el aliento de la mina. Lo dejo sobre el tablón; la cera del sello rojo se despega con un crujido que suena como un susurro de piedra. \n\nLa foto del expediente muestra a Carmela, delgada como una caña, con la mirada clavada en el fragmento roto del lente. A través del vidrio ennegrecido se abre el desierto y aparecen cientos de figuras grises, como siluetas que caminan sin prisa, lideradas por la sombra alargada de Don Beltrán. No corren. No gritan. Solo avanzan, como si el tiempo fuera un hilo que les permite deslizarse eternamente. \n\n El crujido de sus pies sobre la arena parece resonar dentro de la propia casa, y yo escucho el latido de una campana lejana que nunca suena. \n\nEn el sobre de la Caja Siete, bajo el mapa, había una nota a lápiz, apenas legible: “Ellos no guardan lo que toman. Lo digieren. Y lo que digieren, sueña.” La dejo sobre la mesa, como una hoja de papel que se niega a volar. No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño. \n\nEsta mañana, el correo de la casona trajo un paquete sin remitente. Un sello de cera rojo oscuro, la misma V… o tal vez una U al revés, que siempre he visto en los sobres de la casa. Esta vez el sobre es negro y, al tocarlo, el frío me recorre la mano como si el propio vacío hubiera dejado una huella. \n\n El reloj de la pared marca la hora sin sonido, y el silencio se vuelve denso, como la niebla que cubre la camanchaca. \n\n¿Qué habrá en la Caja Ocho? ¿Será la continuación de lo que Carmela vio, o la prueba de que el vacío ya llegó a la casona? Dejen sus teorías en los comentarios. Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz… no la mires a los ojos. Solo respira, y espera a que pase. \n\n La pregunta queda flotando, como esa sombra que se aleja sin prisa hacia el pueblo."
+     "texto": "Se quedó mirándome, la imagen final de Carmela caminando hacia el pueblo. Y yo pensé… ¿y si las sombras no quieren volver a la casa? ¿Y si quieren volver a la nuestra? \n\n La lámpara de aceite parpadea sobre la mesa del ático, y el sobre negro que acabo de recibir está tan frío que parece haber bebido el aliento de la mina. Lo dejo sobre el tablón; la cera del sello rojo se despega con un crujido que suena como un susurro de piedra. \n\nLa foto del expediente muestra a Carmela, delgada como una caña, con la mirada clavada en el fragmento roto del lente. A través del vidrio ennegrecido se abre el desierto y aparecen cientos de figuras grises, como siluetas que caminan sin prisa, lideradas por la sombra alargada de Don Beltrán. No corren. No gritan. Solo avanzan, como si el tiempo fuera un hilo que les permite deslizarse eternamente. \n\n El crujido de sus pies sobre la arena parece resonar dentro de la propia casa, y yo escucho el latido de una campana lejana que nunca suena. \n\nEn el sobre de la Caja Siete, bajo el mapa, había una nota a lápiz, apenas legible: “Ellos no guardan lo que toman. Lo digieren. Y lo que digieren, sueña.” La dejo sobre la mesa, como una hoja de papel que se niega a volar. No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño. \n\nEsta mañana, el correo de la casona trajo un paquete sin remitente. Un sello de cera rojo oscuro, la misma V… o tal vez una U al revés, que siempre he visto en los sobres de la casa. Esta vez el sobre es negro y, al tocarlo, el frío me recorre la mano como si el propio vacío hubiera dejado una huella. \n\n El reloj de la pared marca la hora sin sonido, y el silencio se vuelve denso, como la niebla que cubre la camanchaca. \n\n¿Qué habrá en la Caja Ocho? ¿Será la continuación de lo que Carmela vio, o la prueba de que el vacío ya llegó a la casona? Dejen sus teorías en los comentarios. Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz… no la mires a los ojos. Solo respira, y espera a que pase. \n\n La pregunta queda flotando, como esa sombra que se aleja sin prisa hacia el pueblo.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Long shot, dusty street twilight",
+       "prompt_en": "Long shot of a desolate adobe street in San Lorenzo de Chañar, 1876, silhouette of a thin woman walking away, camanchaca fog rolling in, muted dusty ochre palette, low-key lighting with candlelight glows from distant windows",
+       "trecho": "Se quedó mirándome, la imagen final de Carmela caminando hacia el pueblo. Y yo pensé… ¿y si las sombras no quieren volver a la casa?",
+       "_alvo": "img/p2_6_0.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "foggy desert street",
+       "trecho": "¿Y si quieren volver a la nuestra?",
+       "_conferido": true,
+       "prompt_en": "foggy desert street, dark eerie cinematic scene matching: ¿Y si quieren volver a la nuestra?",
+       "_alvo": "img/p2_6_1.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up on hands, top-down",
+       "prompt_en": "Close-up of rough wooden table in an attic, oil lamp flickering, a black envelope lying cold, wax seal cracking, hand of a man placing it, deep obsidian shadows, candle flame yellow highlights",
+       "trecho": "La lámpara de aceite parpadea sobre la mesa del ático, y el sobre negro que acabo de recibir está tan frío que parece haber bebido el aliento de la mina.",
+       "_alvo": "img/p2_6_2.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, side view",
+       "prompt_en": "Detail of a wax seal on a black envelope being peeled off, crack sounding like stone whisper, wooden floorboards, low-key lighting, dusty ochre tones",
+       "trecho": "Lo dejo sobre el tablón; la cera del sello rojo se despega con un crujido que suena como un susurro de piedra.",
+       "_alvo": "img/p2_6_3.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, portrait frame",
+       "prompt_en": "Medium shot of an old photograph on an attic wall, showing a slender woman with a fixed gaze on a cracked lens fragment, sepia tones, candlelight casting deep shadows",
+       "trecho": "La foto del expediente muestra a Carmela, delgada como una caña, con la mirada clavada en el fragmento roto del lente.",
+       "_alvo": "img/p2_6_4.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point of view through cracked glass",
+       "prompt_en": "POV through darkened glass pane, desert stretching beyond, dozens of gray silhouettes marching, elongated shadow of a man leading them, low contrast, eye-shaped mountain silhouette in background",
+       "trecho": "A través del vidrio ennegrecido se abre el desierto y aparecen cientos de figuras grises, como siluetas que caminan sin prisa, lideradas por la sombra alargada de Don Beltrán.",
+       "_alvo": "img/p2_6_5.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "silent marching silhouettes",
+       "trecho": "No corren. No gritan. Solo avanzan, como si el tiempo fuera un hilo que les permite deslizarse eternamente.",
+       "_conferido": true,
+       "_video": {
+        "id": 148702,
+        "url": "https://cdn.pixabay.com/video/2023/01/30/148702-794355853_large.mp4"
+       },
+       "_alvo": "img/p2_6_6.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle, interior",
+       "prompt_en": "Low angle interior of attic, wooden floor creaking under unseen steps, distant bell tone echoing, candlelight flickering, dust motes swirling",
+       "trecho": "El crujido de sus pies sobre la arena parece resonar dentro de la propia casa, y yo escucho el latido de una campana lejana que nunca suena.",
+       "_alvo": "img/p2_6_7.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, document detail",
+       "prompt_en": "Close-up of a handwritten note under a faded map inside a black envelope, pencil scribble barely legible, faint smell of mineral dust, candlelight halo",
+       "trecho": "En el sobre de la Caja Siete, bajo el mapa, había una nota a lápiz, apenas legible: “Ellos no guardan lo que toman. Lo digieren.",
+       "_alvo": "img/p2_6_8.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, tabletop",
+       "prompt_en": "Medium shot of a fragile sheet of paper lying on an old wooden table, refusing to be lifted by a gentle breeze, candle flame trembling",
+       "trecho": "Y lo que digieren, sueña.” La dejo sobre la mesa, como una hoja de papel que se niega a volar.",
+       "_alvo": "img/p2_6_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "old hand writing",
+       "trecho": "No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño.",
+       "_conferido": true,
+       "prompt_en": "old hand writing, dark eerie cinematic scene matching: No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño.",
+       "_alvo": "img/p2_6_10.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, delivery",
+       "prompt_en": "Medium shot of a courier placing a sealed black package on the attic table, red wax seal with ambiguous V/U symbol, dusty ochre shadows, lamp flame flickering",
+       "trecho": "Esta mañana, el correo de la casona trajo un paquete sin remitente. Un sello de cera rojo oscuro, la misma V…",
+       "_alvo": "img/p2_6_11.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, seal detail",
+       "prompt_en": "Close-up of the red wax seal, showing a reversed U shape, texture of old wax, candlelight highlighting the edges",
+       "trecho": "o tal vez una U al revés, que siempre he visto en los sobres de la casa.",
+       "_alvo": "img/p2_6_12.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, hand touching",
+       "prompt_en": "Detail of a hand touching the black envelope, cold radiating through fingertips, vapor-like breath in the air, low-key lighting",
+       "trecho": "Esta vez el sobre es negro y, al tocarlo, el frío me recorre la mano como si el propio vacío hubiera dejado una huella.",
+       "_alvo": "img/p2_6_13.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "silent clock ticking",
+       "trecho": "El reloj de la pared marca la hora sin sonido, y el silencio se vuelve denso, como la niebla que cubre la camanchaca. ¿Qué habrá en la Caja Ocho?",
+       "_conferido": true,
+       "_video": {
+        "id": 34855,
+        "url": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_large.mp4"
+       },
+       "_alvo": "img/p2_6_14.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, church interior",
+       "prompt_en": "Wide shot of the stone and adobe interior of Galería 13 de 'La Inmaculada', dimly lit by candles, camanchaca fog seeping through cracks, the eye-shaped mountain silhouette faintly visible through a high window",
+       "trecho": "¿Será la continuación de lo que Carmela vio, o la prueba de que el vacío ya llegó a la casona? Dejen sus teorías en los comentarios.",
+       "_alvo": "img/p2_6_15.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "candle flame flicker",
+       "trecho": "Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz…",
+       "_conferido": true,
+       "prompt_en": "candle flame flicker, dark eerie cinematic scene matching: Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz…",
+       "_alvo": "img/p2_6_16.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle, shadow play",
+       "prompt_en": "Low angle view of a shadow on the attic wall that does not sway with the candle's flame, elongated and unmoving, the room bathed in pale candle flame yellow, dust motes floating",
+       "trecho": "no la mires a los ojos. Solo respira, y espera a que pase. La pregunta queda flotando, como esa sombra que se aleja sin prisa hacia el pueblo.",
+       "_alvo": "img/p2_6_17.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      }
+     ]
     }
    ],
    "meta": {
