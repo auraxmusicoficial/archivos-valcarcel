@@ -1,0 +1,245 @@
+{
+ "titulo": "El Caso Monteverde · Cap. 2: La lente de Don Isaías",
+ "texto": "El Caso Monteverde. Capítulo 2. Ayer les mostré la campana rota. Hoy, quiero que vean esta placa fotográfica de Don Isaías Fuentes. [SFX:vidrio_roto] Isaías era el fotógrafo de San Miguel, un hombre que decía que la luz miente, pero las sombras siempre dicen la verdad. [SFX:pasos] En el expediente encontré una nota suya escrita con una caligrafía temblorosa: \"La cámara captó algo detrás del Padre, algo que no tenía pies pero proyectaba una sombra larga\". [SFX:susurros] Don Isaías sufría de migrañas que lo dejaban ciego, pero esa noche de octubre, sus ojos vieron lo que la ciudad prefería ignorar. En la foto, el Padre Monteverde tiene la cara borrosa, como si se estuviera borrando de la realidad antes de tiempo. [SFX:reloj] ¿Es posible retratar el momento exacto en que alguien deja de pertenecer a este mundo? La mirada de Isaías en sus autorretratos me da escalofríos. [SFX:latido] Sígueme para el capítulo 3. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 38,
+  "nome": "El Caso Monteverde"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Wide establishing shot, twilight: the stone façade of San Miguel de la Cuesta Church, broken bronze bell hanging crookedly from the ruined belfry, mist curling around the base.",
+   "prompt_en": "Wide establishing shot of a 1920s stone church on a steep hillside, broken bronze bell hanging crooked, twilight fog, dim lantern light from windows, no modern elements.",
+   "trecho": "El Caso Monteverde. Capítulo 2. Ayer les mostré la campana rota.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Medium shot from behind a wooden counter, Don Isaías Fuentes holding a sepia photographic plate, his face partially in shadow.",
+   "prompt_en": "Medium shot inside a 1920s photography studio, man in dark suit holding a sepia photographic plate, wooden counter, soft window light, vintage camera equipment.",
+   "trecho": "Hoy, quiero que vean esta placa fotográfica de Don Isaías Fuentes.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_7.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Close-up of Isaías' hands adjusting the focus on an old wooden camera, his fingers trembling.",
+   "prompt_en": "Close-up of hands on a vintage wooden camera, fingers trembling, dim studio lighting, 1920s photography studio.",
+   "trecho": "[SFX:vidrio_roto] Isaías era el fotógrafo de San Miguel,",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Low angle shot of a candle flame flickering on a table, casting long shadows across the studio walls.",
+   "prompt_en": "Low angle of a single candle flame on a wooden table, long shadows on 1920s studio walls, atmospheric.",
+   "trecho": "un hombre que decía que la luz miente,",
+   "_reuso": true,
+   "busca_en": "old stone wall shadows"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Point‑of‑view shot through the camera viewfinder, showing a darkened altar inside the church with a vague silhouette looming.",
+   "prompt_en": "POV through an old camera viewfinder, dark church interior, vague tall silhouette, 1920s grainy look.",
+   "trecho": "pero las sombras siempre dicen la verdad.",
+   "_reuso": true,
+   "busca_en": "storm clouds night"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot of a red wax sealed envelope lying on the studio desk, the seal glinting in candlelight.",
+   "prompt_en": "Detail of a red wax sealed envelope on a wooden desk, candlelight catching the seal, 1920s atmosphere.",
+   "trecho": "[SFX:pasos] En el expediente encontré una nota suya escrita con una caligrafía temblorosa:",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_17.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Medium shot of the sepia plate being developed in a tray of chemicals, a faint, ghostly outline forming.",
+   "prompt_en": "Medium shot of sepia photographic plate developing in chemicals, faint ghostly outline appearing, vintage darkroom.",
+   "trecho": "\"La cámara captó algo detrás del Padre,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Close‑up of Isaías' face, eyes bloodshot, clutching his head as a migraine seizes him, shadows stretching across his cheeks.",
+   "prompt_en": "Close-up of a man with bloodshot eyes clutching his head in pain, dim studio lighting, 1920s attire.",
+   "trecho": "algo que no tenía pies pero proyectaba una sombra larga\".",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p1",
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot through the cracked church doors, Padre Alejandro Monteverde standing under a dim chandelier, Isaías entering with the envelope in hand.",
+   "prompt_en": "Medium shot inside stone church, priest in dark robe under dim chandelier, photographer entering holding envelope, twilight.",
+   "trecho": "[SFX:susurros] Don Isaías sufría de migrañas que lo dejaban ciego, pero esa noche de octubre,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_2.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close‑up of the broken bronze bell's cracked surface, reflected light catching the priest's blurred face behind it.",
+   "prompt_en": "Close-up of cracked bronze bell, reflected light showing blurred figure behind, 1920s church interior.",
+   "trecho": "sus ojos vieron lo que la ciudad prefería ignorar.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot of Padre Monteverde turning away, his silhouette gradually fading into the darkness as if being erased.",
+   "prompt_en": "Medium shot of priest turning away, silhouette fading into darkness, atmospheric lighting, 1920s church.",
+   "trecho": "En la foto, el Padre Monteverde tiene la cara borrosa,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "Detail shot of an old pocket watch stopped at 3:33 AM lying on a stone slab in the crypt, dust swirling around it.",
+   "prompt_en": "Detail of antique pocket watch stopped at 3:33 AM on stone slab, dust motes in dim crypt light, 1920s.",
+   "trecho": "como si se estuviera borrando de la realidad antes de tiempo.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_3.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e5",
+   "objetos": [],
+   "encuadre": "Establishing aerial pan, mist rolling over the abandoned mine entrance, distant echo of a dripping pipe.",
+   "busca_en": "misty mine entrance",
+   "trecho": "[SFX:reloj] ¿Es posible retratar el momento exacto en que alguien deja de pertenecer a este mundo?",
+   "_conferido": true,
+   "prompt_en": "misty mine entrance, dark eerie cinematic scene matching:  ¿Es posible retratar el momento exacto en que alguien deja de pertenecer a este mundo?",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_8.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Close‑up of Isaías' hands writing a trembling note on parchment, the ink blotting at the edges.",
+   "prompt_en": "Close-up of trembling hand writing on parchment, ink blotting, candlelight, 1920s photography studio.",
+   "trecho": "La mirada de Isaías en sus autorretratos me da escalofríos.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_7.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Slow dolly through the empty nave of the church, candles flickering, shadows stretching toward the altar.",
+   "busca_en": "empty church interior night",
+   "trecho": "[SFX:latido] Sígueme para el capítulo 3.",
+   "_conferido": true,
+   "_video": {
+    "id": 173348,
+    "url": "https://cdn.pixabay.com/video/2023/07/26/173348-849202575_large.mp4"
+   }
+  },
+  {
+   "n": 15,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e4",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot of the red wax sealed envelope lying on the desk, the camera pulling back to reveal the handwritten note partially visible, but the text is unreadable.",
+   "prompt_en": "Medium shot of red wax sealed envelope on wooden desk, handwritten note partially visible, candlelight, 1920s studio.",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_7.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1924"
+}
