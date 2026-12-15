@@ -1112,13 +1112,303 @@
    "texto": "rituales judiciales que obligan a los acusados a confesar bajo tortura y a señalar a otros como brujas",
    "region": "Inglaterra",
    "fuente": "Juicios por brujería en Inglaterra"
+  },
+  {
+   "id": "f0160",
+   "tipo": "creencia",
+   "texto": "Se le invoca para facilitar cruces fronterizos y resolver problemas familiares.",
+   "region": "noroeste de México y suroeste de EE. UU.",
+   "fuente": "Juan Soldado"
+  },
+  {
+   "id": "f0161",
+   "tipo": "costumbre",
+   "texto": "Cubrir los espejos de la casa cuando alguien muere.",
+   "region": "México",
+   "fuente": "Llorona"
+  },
+  {
+   "id": "f0162",
+   "tipo": "sonido",
+   "texto": "El llanto desgarrador de una mujer que se oye cerca de ríos en la noche.",
+   "region": "Hispanoamérica",
+   "fuente": "Llorona"
+  },
+  {
+   "id": "f0163",
+   "tipo": "creencia",
+   "texto": "Se cree que la declinación magnética extrema afecta a las brújulas en el área.",
+   "region": "cerca de la isla Miyake, Japón",
+   "fuente": "Mar del Diablo"
+  },
+  {
+   "id": "f0164",
+   "tipo": "sonido",
+   "texto": "Música de ritmo rápido y marcado que incita al baile frenético en comunidades rurales.",
+   "region": "Mazovia, Polonia",
+   "fuente": "Mazurca"
+  },
+  {
+   "id": "f0165",
+   "tipo": "presencia",
+   "texto": "Una figura femenina que aparece en los caminos al anochecer y desaparece al ser observada.",
+   "region": "Maya, Yucatán",
+   "fuente": "Xtabay"
+  },
+  {
+   "id": "f0166",
+   "tipo": "creencia",
+   "texto": "Se dice que su canto atrae a los viajeros a perderse en la selva.",
+   "region": "Maya, Yucatán",
+   "fuente": "Xtabay"
+  },
+  {
+   "id": "f0167",
+   "tipo": "lugar",
+   "texto": "una hacienda dividida entre zona de recreo burguesa y zona de campesinos, con edificaciones abandonadas que conservan ecos del siglo XIX",
+   "region": "Andalucía, España",
+   "fuente": "Cortijo Jurado"
+  },
+  {
+   "id": "f0168",
+   "tipo": "acontecimiento",
+   "texto": "un remolino que transforma la forma de una laguna en una luna menguante tras una tragedia",
+   "region": "Concepción, Chile",
+   "fuente": "Las tres pascualas"
+  },
+  {
+   "id": "f0169",
+   "tipo": "presencia",
+   "texto": "una criatura monstruosa que habita una laguna y ataca a quien se baña en ella",
+   "region": "Guanacaste, Costa Rica",
+   "fuente": "Eskameca y Tenorí"
+  },
+  {
+   "id": "f0170",
+   "tipo": "presencia",
+   "texto": "una garza rosada que sobrevuela los bosques al atardecer alrededor de un volcán",
+   "region": "Guanacaste, Costa Rica",
+   "fuente": "Eskameca y Tenorí"
+  },
+  {
+   "id": "f0171",
+   "tipo": "objeto",
+   "texto": "un cuerno óseo en forma de cono que crece en cráneos de chacales y se asocia a poderes mágicos",
+   "region": "Sur de Asia",
+   "fuente": "Cuerno del chacal"
+  },
+  {
+   "id": "f0172",
+   "tipo": "creencia",
+   "texto": "la costumbre de cubrir los espejos en la casa cuando alguien muere",
+   "region": "Italia",
+   "fuente": "Madonna Oriente"
+  },
+  {
+   "id": "f0173",
+   "tipo": "presencia",
+   "texto": "una figura religiosa que se aparece solo a personas acusadas de brujería",
+   "region": "Italia",
+   "fuente": "Madonna Oriente"
+  },
+  {
+   "id": "f0174",
+   "tipo": "costumbre",
+   "texto": "bailar en parejas sueltas con pañuelo y escobillada durante fiestas traídas por el ejército",
+   "region": "Chile",
+   "fuente": "Sajuriana"
+  },
+  {
+   "id": "f0175",
+   "tipo": "sonido",
+   "texto": "el crujido de los pañuelos al girar en la pista de baile",
+   "region": "Chile",
+   "fuente": "Sajuriana"
+  },
+  {
+   "id": "f0176",
+   "tipo": "objeto",
+   "texto": "una calavera dibujada en el dorso del tórax de una mariposa nocturna",
+   "region": "África",
+   "fuente": "Acherontia atropos"
+  },
+  {
+   "id": "f0177",
+   "tipo": "sonido",
+   "texto": "un zumbido sordo que se oye al volar cerca del anochecer",
+   "region": "África",
+   "fuente": "Acherontia atropos"
+  },
+  {
+   "id": "f0178",
+   "tipo": "presencia",
+   "texto": "una sombra alada que acecha en la oscuridad sin emitir ruido",
+   "region": "Mundial",
+   "fuente": "Strigiformes"
+  },
+  {
+   "id": "f0179",
+   "tipo": "sonido",
+   "texto": "un ulular prolongado que se repite en noches sin luna",
+   "region": "Mundial",
+   "fuente": "Strigiformes"
+  },
+  {
+   "id": "f0180",
+   "tipo": "lugar",
+   "texto": "un hoyo profundo en la tierra, cavado para un juego infantil, que se dice atrae susurros de espíritus cuando la noche está silenciosa",
+   "region": "México",
+   "fuente": "Changarais"
+  },
+  {
+   "id": "f0181",
+   "tipo": "sonido",
+   "texto": "el crujido metálico del palo corto al golpear el suelo, que resuena como un latido irregular y se percibe en la distancia después de que el juego termina",
+   "region": "México",
+   "fuente": "Changarais"
+  },
+  {
+   "id": "f0182",
+   "tipo": "objeto",
+   "texto": "pegatinas que aparecen solas en paredes y ventanas al amanecer, mostrando figuras que parecen observar al que las descubre",
+   "region": "España",
+   "fuente": "Calcomanía"
+  },
+  {
+   "id": "f0183",
+   "tipo": "sonido",
+   "texto": "el grito de \"¡bomba!\" que se lanza al final de una copla y que, según la tradición, provoca un temblor momentáneo en el suelo del lugar",
+   "region": "América Latina",
+   "fuente": "Relaciones, aros, bombas"
+  },
+  {
+   "id": "f0184",
+   "tipo": "presencia",
+   "texto": "una sombra que se materializa brevemente cuando una copla improvisada interrumpe una danza, como si la canción convocara a un espectador invisible",
+   "region": "América Latina",
+   "fuente": "Relaciones, aros, bombas"
+  },
+  {
+   "id": "f0185",
+   "tipo": "presencia",
+   "texto": "cuerpos momificados que, al ser observados en la penumbra del museo, parecen mover ligeramente sus dedos como señal de alerta",
+   "region": "México",
+   "fuente": "Momias de Guanajuato"
+  },
+  {
+   "id": "f0186",
+   "tipo": "sonido",
+   "texto": "un susurro que recorre los pasillos del museo de momias, repitiendo nombres de los fallecidos en un tono que parece provenir de las propias momias",
+   "region": "México",
+   "fuente": "Momias de Guanajuato"
+  },
+  {
+   "id": "f0187",
+   "tipo": "creencia",
+   "texto": "cobertura de los espejos de la casa cuando alguien muere",
+   "region": "Colombia",
+   "fuente": "Patasola"
+  },
+  {
+   "id": "f0188",
+   "tipo": "presencia",
+   "texto": "una mul\n\na blanca que aparece en la noche en una cascada y muestra rutas secretas",
+   "region": "Chile",
+   "fuente": "Cueva de los Pincheira"
+  },
+  {
+   "id": "f0189",
+   "tipo": "sonido",
+   "texto": "se escuchan gritos de mujeres cautivas acompañados de un carro antes del amanecer",
+   "region": "Chile",
+   "fuente": "Cueva de los Pincheira"
+  },
+  {
+   "id": "f0190",
+   "tipo": "costumbre",
+   "texto": "ofrecer agua mágica a cambio de una prueba de fuerza singular",
+   "region": "Rusia",
+   "fuente": "Aguas de la Vida y de la Muerte"
+  },
+  {
+   "id": "f0191",
+   "tipo": "presencia",
+   "texto": "una guardiana temida que entrega aguas de resurrección",
+   "region": "Rusia",
+   "fuente": "Aguas de la Vida y de la Muerte"
+  },
+  {
+   "id": "f0192",
+   "tipo": "sonido",
+   "texto": "un canto de sirena que solo se oye cuando la marea está baja y anuncia una pesca escasa",
+   "region": "Chile",
+   "fuente": "Pincoya"
+  },
+  {
+   "id": "f0193",
+   "tipo": "objeto",
+   "texto": "un pequeño amuleto de madera tallada que se coloca bajo la almohada para evitar que los dioses de la noche aparezcan",
+   "region": "México",
+   "fuente": "Yoalteuctin"
+  },
+  {
+   "id": "f0194",
+   "tipo": "costumbre",
+   "texto": "el ritual de encender una vela negra al anochecer para invocar a los espíritus del pantano",
+   "region": "Estados Unidos",
+   "fuente": "Cocranismo"
+  },
+  {
+   "id": "f0195",
+   "tipo": "costumbre",
+   "texto": "acudir semanalmente al cementerio para suplicar favores a una patrona de los pobres",
+   "region": "Chile",
+   "fuente": "Botita negra"
+  },
+  {
+   "id": "f0196",
+   "tipo": "creencia",
+   "texto": "el polvo aplicado al arma que causó una herida puede transferir la curación al portador del arma",
+   "region": "Europa",
+   "fuente": "Polvo simpático"
+  },
+  {
+   "id": "f0197",
+   "tipo": "objeto",
+   "texto": "un polvo grisáceo que se conserva en frascos de cristal y se cree que contiene la esencia de la empatía mágica",
+   "region": "Europa",
+   "fuente": "Polvo simpático"
+  },
+  {
+   "id": "f0198",
+   "tipo": "miedo",
+   "texto": "el temor a que el cuerpo se encienda sin causa aparente, dejando solo cenizas y un aura de fuego persistente",
+   "region": "Reino Unido",
+   "fuente": "Jeannie Saffin"
+  },
+  {
+   "id": "f0199",
+   "tipo": "presencia",
+   "texto": "una figura femenina vestida de marrón que aparece en pasillos de una mansión victoriana y se desvanece al parpadear",
+   "region": "Inglaterra",
+   "fuente": "Dama marrón de Raynham Hall"
+  },
+  {
+   "id": "f0200",
+   "tipo": "sonido",
+   "texto": "un susurro apenas audible que acompaña la aparición de la figura, como el roce de una tela contra el aire",
+   "region": "Inglaterra",
+   "fuente": "Dama marrón de Raynham Hall"
   }
  ],
  "usadas": [
   "f0008",
   "f0022",
   "f0029",
-  "f0157"
+  "f0157",
+  "f0078",
+  "f0107",
+  "f0109"
  ],
  "combos": [
   [
@@ -1126,6 +1416,11 @@
    "f0022",
    "f0029",
    "f0157"
+  ],
+  [
+   "f0078",
+   "f0107",
+   "f0109"
   ]
  ],
  "ciclo": 1,
@@ -1238,6 +1533,40 @@
   "Hoy fue un día soleado",
   "Quichca Machos",
   "Tokjuaj",
-  "Juicios por brujería en Inglaterra"
+  "Juicios por brujería en Inglaterra",
+  "Juan Soldado",
+  "Mazurca",
+  "Mar del Diablo",
+  "Llorona",
+  "Xtabay",
+  "Samuel Armas",
+  "Cortijo Jurado",
+  "Las tres pascualas (leyenda)",
+  "Eskameca y Tenorí",
+  "Cuerno del chacal",
+  "Madonna Oriente",
+  "Sajuriana",
+  "Los Negritos de Yauyos",
+  "Acherontia atropos",
+  "Strigiformes",
+  "Changarais",
+  "Calcomanía",
+  "Relaciones, aros, bombas",
+  "Momias de Guanajuato",
+  "Ramón Yáñez Delgado",
+  "Patasola",
+  "Cueva de los Pincheira",
+  "Gormshuil Mhòr na Maighe",
+  "Jarjacha",
+  "Aguas de la Vida y de la Muerte",
+  "Cocranismo",
+  "Anahí (leyenda)",
+  "Hombre Caimán",
+  "Pincoya",
+  "Yoalteuctin",
+  "Botita negra",
+  "Polvo simpático",
+  "Jeannie Saffin",
+  "Dama marrón de Raynham Hall"
  ]
 }

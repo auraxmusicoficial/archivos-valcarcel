@@ -1,0 +1,550 @@
+{
+ "dossie": {
+  "titulo": "El Caso Carvajal: El Lente de la Ausencia",
+  "apellido_caso": "Carvajal",
+  "tipo": "sobrenatural",
+  "epoca": "1876",
+  "lugar": "San Lorenzo de Chañar, Chile",
+  "premisa": "Un acaudalado minero de Atacama descubre un extraño cristal negro en las profundidades de su mina que parece hacer desaparecer los objetos a su alrededor. Su empleada doméstica comienza a notar que las cosas no se van, sino que algo invisible y hambriento las reclama desde el vacío.",
+  "caja": "Un sobre de papel estraza grueso, amarillento por el tiempo, cerrado con tres sellos de lacre rojo oscuro con el emblema de una montaña partida. Adentro contiene: un informe manuscrito del Inspector Lagos, una fotografía borrosa de un salón donde los muebles parecen estar “derretidos” en el aire, un mapa de las galerías inferiores de la mina ‘La Inmaculada’ con anotaciones en rojo, y un pequeño fragmento de vidrio volcánico negro envuelto en seda que se siente inusualmente frío al tacto.",
+  "ambientacion": "San Lorenzo de Chañar es un pueblo de piedra y adobe clavado en el desierto más árido del mundo. El aire huele a polvo mineral, salitre y al humo amargo de las lámparas de aceite de ballena. Las tardes son invadidas por la ‘camanchaca’, una neblina espesa que baja de los cerros y borra las calles, dejando solo el sonido de las espuelas y el viento silbando entre las vigas de madera de las minas. Es un lugar donde el silencio pesa y la inmensidad del desierto hace que cualquier sombra parezca un acechador.",
+  "subtramas": [
+   "La deuda impagable de la familia Carvajal con una logia de inversores británicos que amenaza con quitarles la mina.",
+   "El romance prohibido entre Carmela y el capataz de la mina, quien sospecha que Don Beltrán oculta algo en el sótano.",
+   "La demencia progresiva de Don Segundo, quien asegura que su abuelo trajo ‘el vacío’ de las montañas y que ahora el vacío quiere volver a casa."
+  ],
+  "pistas_falsas": [
+   "Se sospecha que Carmela y el capataz están robando la platería de la casa, pero se descubre que los objetos desaparecen incluso cuando la habitación está bajo llave y ellos están trabajando.",
+   "El Inspector Lagos cree que Don Beltrán usa pasadizos secretos para mover los muebles y asustar a sus acreedores, pero los planos originales de la casona demuestran que no hay espacios ocultos detrás de las paredes."
+  ],
+  "revelacion_media": "Carmela encuentra el diario de Don Beltrán y descubre que el ‘lente’ no vuelve invisibles los objetos, sino que los desplaza a una ‘dimensión de sombra’ donde el tiempo no corre, y que Don Beltrán ha estado ‘escondiendo’ allí a los mineros que murieron en accidentes para no pagar indemnizaciones.",
+  "personajes": [
+   {
+    "id": "p1",
+    "nombre": "Beltrán Carvajal",
+    "edad": 48,
+    "rol": "patrón y antagonista",
+    "funcion_en_trama": "Poseedor del lente y responsable de despertar el vínculo familiar con el ente.",
+    "historia_personal": "Hombre ambicioso que heredó una mina agotada y recurrió a antiguos rituales familiares para encontrar plata. Habla con una voz áspera y autoritaria, siempre ocultando sus manos temblorosas en los bolsillos de su levita. Teme perder su estatus por encima de cualquier cosa.",
+    "secreto": "Ha estado usando el lente para ‘borrar’ sus deudas, enviando a los cobradores a la nada.",
+    "destino": "Es arrastrado al vacío por las sombras de sus propios ancestros al romperse el lente.",
+    "aspecto_en": "Male, 48 years old, Hispanic, sharp angular face, deep-set dark eyes with heavy bags, thin mustache, slicked-back black hair with silver temples, lean and tall build.",
+    "ropa_en": "Black wool frock coat (1870s style), white linen shirt with a high stiff collar, dark silk cravat, grey patterned waistcoat, black trousers, and polished leather boots."
+   },
+   {
+    "id": "p2",
+    "nombre": "Carmela Varas",
+    "edad": 22,
+    "rol": "testigo principal y víctima",
+    "funcion_en_trama": "Descubre la naturaleza sobrenatural del lente y la verdad tras las desapariciones.",
+    "historia_personal": "Hija de mineros desaparecidos, entró a servir en la casona para investigar qué le pasó a su padre. Es observadora, silenciosa y posee una intuición aguda que la mantiene alerta ante lo invisible. Habla poco, pero sus ojos lo registran todo.",
+    "secreto": "Ella también tiene la marca de nacimiento en la nuca que la vincula con la entidad del desierto.",
+    "destino": "Logra escapar de la casona antes de que colapse, pero queda marcada por la visión del vacío.",
+    "aspecto_en": "Female, 22 years old, Mestizo, oval face, large expressive brown eyes, long black hair braided tightly, small stature but strong build.",
+    "ropa_en": "Simple cotton dress in dull blue, long sleeves, white apron with lace trim, a small wool shawl over her shoulders, and sturdy leather work shoes."
+   },
+   {
+    "id": "p3",
+    "nombre": "Don Segundo Carvajal",
+    "edad": 72,
+    "rol": "fuente de información",
+    "funcion_en_trama": "Explica el origen del pacto familiar y la maldición del lente.",
+    "historia_personal": "Padre de Beltrán, vive recluido en una habitación sin ventanas porque ‘la luz le duele’. Pasa el día balbuceando nombres de personas que ya no existen. Su voz es un susurro sibilante que parece venir de ultratumba.",
+    "secreto": "Él fue quien encontró el primer fragmento del cristal y sacrificó a su propia esposa para salvar la mina.",
+    "destino": "Muere pacíficamente cuando el lente se rompe, como si su alma finalmente hubiera sido liberada.",
+    "aspecto_en": "Male, 72 years old, Hispanic, very pale and wrinkled skin, clouded blind eyes, wispy white hair, gaunt and skeletal build.",
+    "ropa_en": "Old-fashioned silk nightgown, a heavy velvet dressing gown in faded burgundy, and wool socks."
+   },
+   {
+    "id": "p4",
+    "nombre": "Inspector Octavio Lagos",
+    "edad": 50,
+    "rol": "investigador",
+    "funcion_en_trama": "Aporta la visión racional que acaba siendo desbordada por lo inexplicable.",
+    "historia_personal": "Veterano de la policía de Caldera, enviado a San Lorenzo por la desaparición sistemática de trabajadores. Es un hombre de leyes y lógica que se niega a creer en fantasmas hasta que ve un caballo desaparecer frente a sus ojos. Habla de forma metódica y pausada.",
+    "secreto": "Está perdiendo la vista y teme que sus alucinaciones sobre sombras sean por su enfermedad.",
+    "destino": "Desaparece sin dejar rastro durante la noche final, dejando solo su placa en el suelo.",
+    "aspecto_en": "Male, 50 years old, Hispanic, square jaw, thick grey mustache, short cropped peppered hair, sturdy and broad-shouldered build.",
+    "ropa_en": "Grey police uniform jacket with brass buttons, dark trousers, a wide leather belt with a holster, and a flat uniform cap."
+   }
+  ],
+  "guia_epoca_en": {
+   "permitido": "Oil lamps, silver cutlery, horse-drawn carriages, steam engines in mines, adobe walls, lace aprons, pocket watches, obsidian tools, telegrams.",
+   "prohibido": "Electric lights, plastic, zippers, telephones, flashlights, cars, wristwatches, synthetic fabrics."
+  },
+  "escenarios": [
+   {
+    "id": "e1",
+    "nombre": "La Casona Carvajal",
+    "descripcion_en": "A imposing two-story adobe and stone mansion with high ceilings, dark carved wood furniture, thick velvet curtains that block the desert sun, and floors made of polished local stone. The air is perpetually cold and dusty."
+   },
+   {
+    "id": "e2",
+    "nombre": "Galería 13 de 'La Inmaculada'",
+    "descripcion_en": "A deep underground mine shaft with walls of glittering silver ore and dark rock. Lit only by flickering candles in iron holders. The atmosphere is damp, claustrophobic, and smells of sulfur and old earth."
+   }
+  ],
+  "objetos": [
+   {
+    "id": "o1",
+    "nombre": "El Lente de la Ausencia",
+    "descripcion_en": "A palm-sized, irregular shard of translucent black obsidian. When looked through, the world appears grey and drained of color, revealing ‘weights’ or shadows where objects should be."
+   }
+  ],
+  "linea_tiempo": [
+   "1876: Don Beltrán encuentra el cristal en la Galería 13.",
+   "Tres semanas después: Comienzan a desaparecer objetos pequeños y animales de la hacienda.",
+   "Un mes después: El Inspector Lagos llega para investigar la desaparición de cinco mineros.",
+   "Noche del incidente: Carmela observa a Don Beltrán usando el lente para ‘alimentar’ a una sombra en el sótano.",
+   "Final: El colapso de la realidad en la casona."
+  ],
+  "pistas": [
+   {
+    "pista": "Las sombras en el jardín no se mueven con el sol, sino que se quedan fijas mirando hacia la casa.",
+    "parte": 1,
+    "se_paga_en": "Se revela que son los ‘borrados’ intentando regresar a la realidad física."
+   },
+   {
+    "pista": "El peso de la casa aumenta; las vigas crujen como si sostuvieran toneladas invisibles.",
+    "parte": 1,
+    "se_paga_en": "Se explica que los objetos ‘invisibles’ siguen ahí, acumulando masa y presión sobre la estructura."
+   }
+  ],
+  "verdad": "El cristal no es una herramienta, sino un órgano sensorial de una entidad antigua que habita bajo el desierto. Los Carvajal no son dueños de la mina, son sus alimentadores. El lente permite ‘ver’ la dimensión donde la entidad almacena lo que consume. El pacto familiar exige que cada generación entregue ‘masa’ (objetos y personas) para que la mina siga dando plata. La ‘invisibilidad’ es simplemente el proceso de digestión de la realidad.",
+  "giro": "Carmela descubre que ella no es una empleada por azar; Don Beltrán la contrató porque ella es la última descendiente de la rama legítima de la familia que inició el pacto, y planeaba usarla como el ‘sacrificio final’ para cerrar la deuda y volverse invisible él mismo para escapar del mundo.",
+  "direccion_arte": {
+   "paleta_en": "Dusty ochre, deep obsidian black, and pale candle flame yellow.",
+   "luz_en": "Low-key lighting with high contrast, dominated by flickering candles and the harsh, flat white light of the desert sun through cracks.",
+   "motivo_visual": "La silueta de una montaña que parece un ojo abierto.",
+   "motivo_sonoro": "Un zumbido sordo y constante que aumenta cuando el lente está cerca."
+  },
+  "final": "resuelto",
+  "imagen_final": "Carmela mira a través del fragmento roto del lente hacia el desierto: donde antes no había nada, ahora ve a cientos de figuras grises y silenciosas caminando hacia el pueblo, lideradas por la sombra de Don Beltrán.",
+  "gancho_parte1": "El Inspector Lagos entra al comedor y, frente a Carmela, su mano derecha simplemente deja de existir, aunque él no siente dolor y sigue intentando sostener su pluma.",
+  "municion": [
+   "f0109",
+   "f0107",
+   "f0078"
+  ],
+  "_permitir_lore": false,
+  "pista_lore": "El sello de cera rojo de todas las cajas tiene una letra gastada que parece una V... o tal vez una U al revés.",
+  "numero": 47,
+  "caja_numero": 7,
+  "sobres_en_caja": 5
+ },
+ "partes": {
+  "1": {
+   "secoes": [
+    {
+     "titulo": "Bienvenida al Archivo 47",
+     "modo": "conversa",
+     "intensidad": 1,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Ático de la casona, luz tenue de una lámpara de aceite",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“Amigos, hoy les traigo un sobre que llegó a mis manos justo antes de que la niebla se espesara sobre San Lorenzo. Vamos a abrirlo juntos, como siempre”.",
+       "pista": "Menciona el sello de cera roja con la montaña partida, insinuando que el remitente guarda un símbolo recurrente.",
+       "sonido": "[SFX: chisporroteo de la lámpara]"
+      },
+      {
+       "lugar": "Mismo escenario",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“El sobre está sellado con tres lacres, cada uno con el mismo emblema. ¿Qué querrá decirnos? ¿Una advertencia o una invitación?”.",
+       "pista": "Señala la fecha del sello: 1876, conectando con la época del caso.",
+       "sonido": "[SFX: crujido del papel al abrirlo]"
+      }
+     ],
+     "texto": "Qué tal, amigos. Qué bueno que se pasaron por aquí. El frío está pegando fuerte hoy en la loma y la neblina ya borró el camino a la iglesia; es una de esas tardes donde uno prefiere el calor de una lámpara de aceite. Acabo de subir al ático para revisar la Caja número siete. Es pesada, de madera de cedro, y contiene cinco sobres gruesos. Hoy vamos a abrir el primero: el Archivo número cuarenta y siete.\n\nEl sobre es de papel estraza, amarillento por los años, y viene cerrado con tres sellos de lacre rojo oscuro. El emblema es extraño: una montaña partida a la mitad. [SFX:madera_cruje] Antes de abrirlo, me fijé en un detalle que me dio un poco de intriga. El sello de cera de todas las cajas del tío tiene una letra muy gastada que parece una V... o tal vez una U al revés. Quizá el remitente anónimo quería decirnos algo desde el principio, pero el tío Elías nunca lo mencionó en sus notas.\n\nLa etiqueta, escrita con una caligrafía impecable, dice: mil ochocientos setenta y seis. El Caso Carvajal: El Lente de la Ausencia. San Lorenzo de Chañar, en el desierto de Chile. Al romper el lacre [SFX:golpe_seco] y sacar las pruebas, me encuentro con un informe del Inspector Lagos y un mapa de una mina llamada La Inmaculada con anotaciones en rojo. También hay una fotografía borrosa de un salón donde los muebles parecen... deshacerse en el aire. Y al final, envuelto en seda, un fragmento de vidrio volcánico negro que se siente inusualmente frío al tacto. El aire aquí arriba acaba de cambiar; ahora huele a salitre y a polvo mineral. ¿Qué fue lo que Don Beltrán Carvajal desenterró realmente en lo profundo de Atacama?"
+    },
+    {
+     "titulo": "El cristal negro bajo la tierra",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      {
+       "lugar": "Galería 13, mina La Inmaculada",
+       "personajes": [
+        "Beltrán Carvajal",
+        "Capataz"
+       ],
+       "dialogo": "Beltrán sostiene el fragmento negro, murmurando: “Con esto la mina volverá a respirar”.",
+       "pista": "El fragmento está envuelto en seda fría, un detalle que más tarde será crucial.",
+       "sonido": "[SFX: eco de picos golpeando la roca]"
+      },
+      {
+       "lugar": "Galería 13",
+       "personajes": [
+        "Beltrán"
+       ],
+       "dialogo": "“¡Mira! El peso del mineral se vuelve ligero”, dice mientras una pequeña herramienta desaparece del suelo.",
+       "pista": "Primer indicio de que el cristal no “hace invisible” sino que “desplaza”.",
+       "sonido": "[SFX: susurro de viento que parece venir del interior de la mina]"
+      }
+     ],
+     "texto": "El descenso a la Galería trece de \"La Inmaculada\" no era para hombres de corazón débil. A cientos de metros bajo la costra reseca del desierto de Atacama, el aire se vuelve una masa espesa que pica en la garganta, cargada de un olor a azufre y a tierra vieja que parece no haber sido perturbada en siglos. [SFX:golpe_seco] [SFX:golpe_seco] El sonido rítmico de los picos contra la veta de plata resonaba en la oscuridad, un eco metálico que se perdía en túneles que nadie se atrevía a cartografiar. Allí, entre las sombras proyectadas por las lámparas de aceite de ballena, Don Beltrán Carvajal esperaba. Su levita de lana negra estaba cubierta de un polvo grisáceo, y sus ojos, hundidos por el peso de las deudas y el insomnio, brillaban con una fijeza febril.\n\nEl capataz, un hombre de piel curtida como el cuero viejo, se detuvo frente a una sección de la pared que no devolvía el brillo del metal. Era una oquedad extraña, una herida en la piedra de donde emanaba un frío antinatural que entumecía los dedos. [SFX:pasos] Beltrán se acercó, ignorando el sudor que le corría por la frente. En el centro de esa grieta, incrustado como un ojo muerto, se encontraba un fragmento de obsidiana negra, irregular y traslúcida, que parecía absorber la escasa luz de la galería. \n\nAl arrancarlo de la roca, un crujido profundo sacudió las vigas de madera que sostenían el techo del túnel. [SFX:madera_cruje] Beltrán no retrocedió. Envolvió el cristal en un pañuelo de seda que, al contacto con la piedra negra, se volvió gélido al instante, como si el objeto estuviera drenando el calor de sus propias manos.\n\n—Con esto —susurró Beltrán, y su voz áspera pareció arrastrarse por las paredes húmedas—, la mina volverá a respirar.\n\nEl capataz lo miró con una mezcla de miedo y desconcierto. No entendía cómo ese pedazo de vidrio volcánico podría salvarlos de la ruina inminente. Pero entonces, el ambiente cambió. [SFX:susurros] Un zumbido sordo empezó a vibrar en el aire, un tono tan bajo que se sentía directamente en los huesos, haciendo que los dientes castañearan. Beltrán dejó caer una pequeña piqueta de hierro al suelo para acomodarse el pañuelo en la mano. [SFX:golpe_seco]\n\n—¡Mire, patrón! —gritó el capataz, retrocediendo un paso con el rostro pálido.\n\nLa herramienta de hierro, sólida y pesada, comenzó a desdibujarse en el suelo. No se hundió en la tierra ni fue robada por una mano invisible; simplemente, sus bordes se volvieron líquidos, transparentes, hasta que desapareció por completo de la vista. Sin embargo, el suelo de piedra bajo el lugar donde había estado la piqueta crujió de nuevo, cediendo bajo un peso que seguía allí, aunque los ojos no pudieran encontrarlo.\n\n—El peso del mineral se vuelve ligero —murmuró Beltrán con una sonrisa que no llegó a sus ojos.\n\n[SFX:respiracion] Un viento helado, cargado de un susurro que no pertenecía a ningún hombre vivo, emergió de lo más profundo de la mina. [SFX:susurros] El capataz se persignó y huyó hacia la superficie, pero Beltrán se quedó allí, solo, mirando a través del cristal negro hacia la oscuridad absoluta. ¿Qué fue lo que vio Don Beltrán en ese vacío que lo convenció de que el precio de la plata ya no se pagaría con sudor, sino con algo mucho más valioso?"
+    },
+    {
+     "titulo": "Sombras en la casa",
+     "modo": "historia",
+     "intensidad": 1,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Salón de la casona",
+       "personajes": [
+        "Carmela",
+        "Beltrán"
+       ],
+       "dialogo": "Carmela observa una sombra que se queda inmóvil bajo la lámpara, sin seguir el movimiento del fuego.",
+       "pista": "Se menciona que “las sombras no se mueven con el sol”, pista del expediente.",
+       "sonido": "[SFX: crujido de la madera del suelo]"
+      },
+      {
+       "lugar": "Salón",
+       "personajes": [
+        "Beltrán"
+       ],
+       "dialogo": "“No te preocupes, niña, son solo reflejos de la mina”.",
+       "pista": "Beltrán oculta su temor, insinuando que ya conoce la naturaleza del fenómeno.",
+       "sonido": "[SFX: chisporroteo de la lámpara]"
+      }
+     ],
+     "texto": "La lámpara de aceite gotea en la mesa de roble, su luz parpadea como si temiera al propio fuego. La sombra que proyecta la lámpara se queda inmóvil, como un cuadro de un viejo autorrealismo que no responde al movimiento del viento ni al crujido de la madera. Carmela se queda mirando esa figura, con la mirada fija en la pared donde la sombra parece haber decidido quedarse.\n\n—¿Qué es eso, Carmela? —pregunta Beltrán, con la voz que suena más como un susurro que como un tono de autoridad—. \n—No lo sé, señor. —responde la joven, con la voz temblorosa, pero su mirada no se desvía de la sombra—. \n—No te preocupes, niña, son solo reflejos de la mina. —se ríe con una sonrisa que no llega a sus ojos, mientras el aire se vuelve más denso—. \n[SFX:chisporroteo de la lámpara]\n\nEl silencio se vuelve casi tangible, como si la propia pared se hubiera vuelto un espejo de la noche. Beltrán, con la mano derecha que parece haber desaparecido, se queda mirando la sombra, con la sensación de que algo invisible está allí, en la penumbra.\n\nCarmela se siente atrapada, como si el aire estuviera hecho de polvo de plata y de los ecos de los mineros que se habían perdido en la oscuridad de la mina. La sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe.\n\n—No es una sombra, es una entidad que ha venido a reclamar lo que se le debe, y lo que se le debe es la plata, —dice Beltrán, con una voz que suena más como un susurro que como un tono de autoridad.\n\nEl sonido del crujido de la madera del suelo hace que la sombra parezca más real, como si fuera una criatura que está esperando el momento adecuado para atacar. El silencio se hace más profundo, como si el aire estuviera hecho de polvo de plata y de los ecos de los mineros que se habían perdido en la oscuridad de la mina.\n\nEl viento sopla con fuerza, como si fuera un viento que lleva la sombra de los mineros que se habían perdido en la oscuridad de la mina. La sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe.\n\nCarmela se siente atrapada, como si el aire estuviera hecho de polvo de plata y de los ecos de los mineros que se habían perdido en la oscuridad de la mina. La sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe.\n\nEl sonido del crujido de la madera del suelo hace que la sombra parezca más real, como si fuera una criatura que está esperando el momento adecuado para atacar.\n\n—¿Qué es eso? —pregunta Carmela, con la voz temblorosa. \n\n—No lo sé, señor —responde Beltrán, con la voz que suena más como un susurro que como un tono de autoridad—. \n[SFX:respiracion] \n\nLa sombra se mueve, como si fuera una mano invisible que intenta tocar algo que no existe. La sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe. El silencio se hace más profundo, como si el aire estuviera hecho de polvo de plata y de los ecos de los mineros que se habían perdido en la oscuridad de la mina. El sonido del crujido de la madera del suelo hace que la sombra parezca más real, como si fuera una criatura que está esperando el momento adecuado para atacar. \n\nEl viento sopla con fuerza, como si fuera un viento que lleva la sombra de los mineros que se habían perdido en la oscuridad de la mina. La sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe. El silencio se hace más profundo, como si el aire estuviera hecho de polvo de plata y de los ecos de los mineros que se habían perdido en la oscuridad de la mina. \n\nLa sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe. La sombra se mueve lentamente, como si fuera una mano invisible que intenta tocar algo que no existe. El silencio se hace más profundo, como si el aire estuviera hecho de polvo de plata y de los ecos de los mineros que se habían perdido en la oscuridad de la mina. El sonido del crujido de la madera del suelo hace que la sombra parezca más real, como si fuera una criatura que está esperando el momento adecuado para atacar. \n\n¿Y si la sombra no es una sombra? ¿Es algo que está allí, esperando para reclamar lo que se le debe? ¿O simplemente es una ilusión? ¿Y si la sombra es la propia esencia de la plata que se ha perdido en las profundidades? ¿Quién está realmente detrás de todo esto?"
+    },
+    {
+     "titulo": "Llegada del inspector",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "viento",
+     "que_pasa": [
+      {
+       "lugar": "Entrada de la casona",
+       "personajes": [
+        "Inspector Lagos",
+        "Carmela"
+       ],
+       "dialogo": "Inspector Lagos muestra su placa: “Octavio Lagos, Caldera. He venido por los desaparecidos”.",
+       "pista": "Menciona su creciente ceguera, lo que más adelante influirá en su percepción del vacío.",
+       "sonido": "[SFX: viento azotando la puerta de madera]"
+      },
+      {
+       "lugar": "Comedor",
+       "personajes": [
+        "Inspector Lagos",
+        "Beltrán"
+       ],
+       "dialogo": "Lagos coloca su pluma sobre la mesa; su mano derecha se vuelve translúcida y desaparece en el aire.",
+       "pista": "Primer “evento de desaparición” bajo observación directa, confirma la imposibilidad de explicación lógica.",
+       "sonido": "[SFX: susurro bajo, como un aliento distante]"
+      },
+      {
+       "lugar": "Comedor",
+       "personajes": [
+        "Inspector Lagos"
+       ],
+       "dialogo": "“¿Qué…?” murmura, sin sentir dolor.",
+       "pista": "Se sugiere que la visión de Lagos está fallando, pero la mano desaparece sin que él la vea.",
+       "sonido": "[SFX: silencio absoluto, luego un leve zumbido]"
+      }
+     ],
+     "texto": "El polvo del desierto se cuela por las rendijas de la puerta mientras el viento golpea la madera con un [SFX:puerta_golpe] que parece anunciar la llegada de alguien que no está allí para pedir agua. El inspector Octavio Lagos cruza el umbral de la casona, su paso firme resonando en el suelo de piedra con un [SFX:pasos] que se vuelve cada vez más apagado al adentrarse en la penumbra. \n\n—Octavio Lagos, Caldera. He venido por los desaparecidos — muestra la placa con la mano derecha, pero la mano… la mano parece desvanecerse en el aire, como si la luz de la lámpara hubiera decidido no reconocerla. Un susurro bajo, casi un aliento distante, se cuela entre las paredes: [SFX:susurros]. \n\nCarmela, de pie junto al marco de la puerta, aprieta el delantal contra el cuerpo y observa la escena con esos ojos que todo lo registran. No dice nada, pero su mirada dice “¿qué demonios está pasando?”. El inspector, con la voz áspera de quien ha visto más polvo que nieve, responde sin percibir la ausencia de su propia piel: \n\n—¿Qué…? — murmura, como si el sonido de su propia voz fuera la primera pista de que algo no cuadra. \n\nEl crujido de la madera bajo la mesa del comedor se vuelve un [SFX:madera_cruje] que acompaña al silencio absoluto que se instala cuando la mano del inspector se vuelve translúcida y se desvanece. La pluma que había colocado sobre la mesa queda suspendida en el aire, como una gota de tinta que nunca llegó a tocar el papel. Un leve zumbido, constante y sordo, se eleva desde el rincón oscuro de la estancia: [SFX:estatíca]. \n\nBeltrán Carvajal, de pie junto a la chimenea, observa la escena con una sonrisa que no llega a sus ojos. Sus dedos, enguantados en cuero gastado, se aferran al borde del mostrador. No dice nada, pero su postura revela que ha visto este truco antes, quizá en los manuscritos de su abuelo o en alguna noche sin luna bajo la montaña. El sonido del reloj de péndulo que marca la hora se vuelve un [SFX:reloj] que parece latir al ritmo de un corazón que se acelera sin razón. \n\nEl inspector, ahora sin una mano que sostenga la pluma, intenta seguir el hilo de la conversación. Su visión, ya empañada por la ceguera que él mismo confiesa, le obliga a depender de los demás sentidos. Un leve temblor recorre la estancia cuando el aire se vuelve más denso, como si una masa invisible se estuviera acumulando sobre los vigas. El crujido de los tablones bajo el peso de lo que no se ve se vuelve otro [SFX:madera_cruje], más insistente, como si la casa estuviera tragando su propio aliento. \n\n—No hay explicación lógica para esto — dice Lagos, aunque su voz tiembla más por la incredulidad que por el frío. \n\nBeltrán inclina la cabeza, como quien escucha una canción que sólo él puede oír. La lámpara de aceite chisporrotea, proyectando sombras que se estiran y se retuercen, y por un instante, la sombra de la casa parece una entidad que observa, esperando el momento preciso para reclamar lo que se le debe. \n\nY mientras el silencio vuelve a envolver la habitación, una pregunta se cuela entre los ecos de la madera y el zumbido: ¿qué es lo que realmente está alimentando esa sombra que ahora se atreve a borrar lo tangible?"
+    },
+    {
+     "titulo": "El diario del patriarca",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Habitación de Don Segundo",
+       "personajes": [
+        "Carmela",
+        "Don Segundo"
+       ],
+       "dialogo": "Carmela abre un viejo cuaderno: “El vacío nació con la primera veta”.",
+       "pista": "Revela la existencia del pacto familiar y la palabra ‘vacío’ como entidad.",
+       "sonido": "[SFX: crujido de una silla de madera]"
+      },
+      {
+       "lugar": "Habitación de Don Segundo",
+       "personajes": [
+        "Don Segundo"
+       ],
+       "dialogo": "Balbucea nombres que ya no existen, mientras la vela parpadea.",
+       "pista": "Menciona que el primer fragmento fue hallado por su abuelo y que la familia lo ha “alimentado”.",
+       "sonido": "[SFX: llama temblorosa]"
+      }
+     ],
+     "texto": "Carmela se desliza por el pasillo de la casona, evitando las tablas que sabe que van a delatarla. [SFX:madera_cruje]. La puerta de la habitación de Don Segundo está entreabierta, dejando escapar un olor a encierro, a alcanfor y a esa extraña humedad mineral que parece brotar de las paredes de piedra. El anciano está ahí, una silueta encorvada en su sillón de terciopelo gastado, mirando hacia una esquina donde no hay nada más que sombras. [SFX:silla_arrastre].\n\nEl zumbido sordo, ese motivo constante que vibra en los dientes de quien habita esta casa, se vuelve más nítido en este cuarto. Carmela se acerca a la mesa de noche, donde un cuaderno de cuero descansa bajo la luz agónica de una vela que parece luchar por no apagarse. [SFX:respiracion]. Sus dedos tiemblan al abrirlo. El papel cruje, seco como el desierto de Atacama. En la primera página, una frase escrita con tinta negra y pulso firme la detiene en seco: “El vacío nació con la primera veta”.\n\nNo hay registros de producción de mineral ni de salarios en esas páginas. Solo una crónica del horror familiar. \"Mi abuelo no encontró plata\", susurra de pronto Don Segundo sin apartar la vista de la esquina oscura. [SFX:susurros]. Su voz es un silbido que parece venir de un pozo profundo, carente de toda humedad. \"Encontró el hambre. Un fragmento de lo que no existe\". Carmela lee sobre el primer pacto, sobre cómo la prosperidad de los Carvajal fue comprada con algo más que sudor.\n\n\"Eulogio... Bautista... Nieves...\", el viejo empieza a recitar nombres, uno tras otro, como una letanía fúnebre que no termina. [SFX:agua_gotea]. Cada nombre es un hombre que bajó a la galería número trece de 'La Inmaculada' y nunca volvió a ver el sol. Carmela siente que el aire se vuelve pesado, como si la habitación se estuviera llenando de un agua invisible y densa que dificulta el movimiento. El diario describe al 'lente' no como un objeto, sino como un órgano; una ventana por la cual esa entidad que habita bajo la montaña observa nuestra realidad.\n\n\"Lo hemos alimentado, Carmela\", dice el viejo, y por primera vez la mira directamente con sus ojos nublados. [SFX:fosforo]. La llama de la vela baila frenéticamente, estirando la sombra de Don Segundo hasta que parece tocar el techo y envolverlo todo. \"Primero fueron cosas pequeñas. Cubiertos de plata, relojes de bolsillo, perros de caza... pero el vacío siempre quiere más masa. Quiere peso para anclarse a este mundo\".\n\nCarmela retrocede, cerrando el cuaderno con un golpe seco. [SFX:madera_cruje]. Entiende ahora que las desapariciones en San Lorenzo no son accidentes de mina, sino pagos contractuales. La tierra no entrega plata; la cambia por existencia. Y mientras el peso de la casa hace que las vigas se quejen bajo una presión invisible, una idea aterradora cruza la mente de la muchacha: si Don Beltrán ya no tiene más objetos que entregar... ¿quién es el siguiente en la lista de cobro?"
+    },
+    {
+     "titulo": "El peso del silencio",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "tormenta",
+     "que_pasa": [
+      {
+       "lugar": "Pasillo de la casona",
+       "personajes": [
+        "Carmela",
+        "Beltrán"
+       ],
+       "dialogo": "Carmela siente que el aire se vuelve denso: “La casa pesa más”.",
+       "pista": "Se paga la pista de que “las vigas crujen como si sostuvieran toneladas invisibles”.",
+       "sonido": "[SFX: crujido profundo de vigas]"
+      },
+      {
+       "lugar": "Sótano",
+       "personajes": [
+        "Beltrán",
+        "Carmela"
+       ],
+       "dialogo": "Beltrán sostiene el lente y susurra al vacío: “Alimenta, y la plata fluirá”.",
+       "pista": "Se muestra que el lente abre una “dimensión de sombra” donde se depositan los objetos.",
+       "sonido": "[SFX: zumbido sordo creciente]"
+      },
+      {
+       "lugar": "Sótano",
+       "personajes": [
+        "Carmela"
+       ],
+       "dialogo": "Una figura gris se desliza entre las paredes; ella la reconoce como su padre desaparecido.",
+       "pista": "Confirma que los “borrados” intentan regresar a la realidad física.",
+       "sonido": "[SFX: eco lejano de pasos que se desvanecen]"
+      }
+     ],
+     "texto": "Cierro la caja con un golpe seco, y el crujido de la madera del ático parece susurrar que algo se ha roto para siempre. [SFX:madera_cruje] No sé ustedes, pero a mí me da la sensación de que el propio silencio de la casa está exhalando, como si la casa misma intentara respirar después de haber tragado tantos recuerdos.\n\n—¿Se imaginan estar en medio de una madrugada desértica, con la camanchaca apretando las ventanas, y sentir que el techo se vuelve una losa de plomo? —les pregunto, intentando aligerar la tensión con una sonrisa que apenas se asoma. —Yo siempre pensé que el peso de una casa era una metáfora, pero aquí parece literal.\n\nEl pasillo de la casona se extiende bajo una luz mortecina, apenas filtrada por los ventanales de cristal ennegrecido. Cada paso de Carmela retumba en el suelo de piedra, y el eco se mezcla con el crujido profundo de las vigas que sostienen el techo. [SFX:crujido profundo de vigas] Ella avanza, la falda de algodón rozando el polvo, y su mirada se vuelve más dura con cada tramo.\n\n—La casa pesa más —murmura, como si el propio aire le estuviera empujando la espalda. —Siento que… que el suelo se hunde bajo mis pies.\n\nBeltrán la sigue, la levita de su abrigo rozando el polvo como una sombra que se arrastra. En sus manos, el Lente de la Ausencia brilla con una luz interna, un zumbido sordo que crece en intensidad. [SFX:zumbido sordo creciente] Lo lleva al sótano, donde la penumbra parece tragar la luz de las lámparas de aceite.\n\n—Alimenta, y la plata fluirá —susurra, la voz rasgada por años de secretos. —El vacío necesita sustancia, y la materia que entregamos nos devuelve riqueza.\n\nCarmela observa el lente, la superficie negra como la noche sin estrellas. Cuando Beltrán lo coloca sobre el suelo de piedra, el aire se vuelve denso, como si una mano invisible apretara el espacio entre sus costillas. Un destello gris atraviesa la pared y se desliza entre los ladrillos. [SFX:eco lejano de pasos que se desvanecen] La figura que emerge lleva el rostro del padre de Carmela, la mirada vacía pero cargada de una súplica muda.\n\n—¡Papá! —exclama, la voz quebrada por la sorpresa y el terror. —¿Qué… qué nos está pasando?\n\nEl silencio responde con un susurro que parece venir de la propia piedra. El padre de Carmela se desvanece, pero su mano queda atrapada en el aire, como un eco de lo que fue. La sombra se retuerce, intentando regresar a la realidad física, y el crujido de las vigas se intensifica, como si la casa estuviera cargando un peso imposible de sostener. [SFX:madera_cruje] El polvo se levanta en una nube ligera, y el zumbido del lente se vuelve un latido bajo, una promesa de que la tierra sigue cobrando su deuda.\n\nCarmela retrocede, su corazón golpeando contra su pecho como un tambor. La idea se instala en su mente como una losa de hierro: si Beltrán ya ha entregado todo lo que podía, la lista de cobro no está vacía. [SFX:latido] ¿Quién será el siguiente? ¿El propio desierto, con su silencio hambriento, o algún otro habitante que aún no ha sentido el peso de la ausencia?\n\nLa pregunta se cuela entre las grietas de la casa, y el zumbido del lente se funde con el viento que golpea la puerta de la casona, dejando una última nota que vibra en la oscuridad. [SFX:puerta_golpe] \n\n¿Qué nos espera al otro lado de la sombra?"
+    },
+    {
+     "titulo": "El vínculo revelado",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "fuego",
+     "que_pasa": [
+      {
+       "lugar": "Casona, salón principal",
+       "personajes": [
+        "Carmela",
+        "Beltrán",
+        "Inspector Lagos"
+       ],
+       "dialogo": "Carmela descubre el diario de Beltrán y lee en voz alta: “La última sangre de la rama legítima cerrará el pacto”.",
+       "pista": "Giro: Carmela es la descendiente legítima que Beltrán buscaba.",
+       "sonido": "[SFX: llama de la chimenea arde con más fuerza]"
+      },
+      {
+       "lugar": "Salón",
+       "personajes": [
+        "Beltrán"
+       ],
+       "dialogo": "“¡Así que eres tú! Entonces serás mi último sacrificio”.",
+       "pista": "Se confirma que el lente será usado para “esconder” a Carmela y liberar a Beltrán.",
+       "sonido": "[SFX: crujido de una puerta que se cierra de golpe]"
+      },
+      {
+       "lugar": "Salón",
+       "personajes": [
+        "Inspector Lagos"
+       ],
+       "dialogo": "Intenta detener a Beltrán, pero su mano vuelve a desvanecerse.",
+       "pista": "La ceguera de Lagos le impide percibir la sombra que se acerca.",
+       "sonido": "[SFX: zumbido que alcanza su clímax]"
+      }
+     ],
+     "texto": "Losas de hierro crujían bajo el peso de la noche. La luz de la chimenea se tornó más intensa, como si la llama quisiera competir con la oscuridad que se cernía sobre la sala. La voz de Carmela, temblorosa pero firme, rompió el silencio. “La última sangre de la rama legítima cerrará el pacto”, recitó, la tinta de su mano temblando sobre el pergamino. [SFX:llama de la chimenea arde con más fuerza] \n\nBeltrán, con la mirada fija en la pared, levantó la cabeza y, sin levantar el tono, soltó: “¡Así que eres tú! Entonces serás mi último sacrificio”. Su voz, cargada de una calma que solo el miedo puede producir, hizo que el aire pareciera espesarse. [SFX:crujido de una puerta que se cierra de golpe] \n\nEl inspector Lagos, con la pluma todavía en mano, intentó interponerse. “No… no puedo permitir esto”. Sus palabras se desvanecieron cuando su mano derecha se desintegró en un susurro de aire. El resto de su cuerpo, sin embargo, siguió intentando sostener la pluma. [SFX:zumbido que alcanza su clímax] \n\nEl suelo de madera de la sala rugía bajo los pasos de los presentes. Cada golpe parecía un latido que resonaba en la misma estructura. [SFX:paso] [SFX:madera_cruje] La casa, que había sido testigo de mil secretos, ahora parecía un organismo vivo, respirando un susurro que nadie podía entender. \n\nCarmela, con el diario aún en sus manos, se volvió hacia el espejo que colgaba en la pared. El reflejo no mostraba a una mujer, sino a una sombra que se movía lentamente sobre su figura. Sus ojos, que antes brillaban con la curiosidad de una joven, ahora se habían vuelto de un gris profundo, como si el polvo del desierto hubiese infiltrado su mirada. \n\nBeltrán, con la mirada fija en su descendencia, se acercó a la ventana. La luz de la lámpara de aceite apenas iluminaba su rostro, pero la sombra detrás de él se extendía, como un río de oscuridad que se deslizaba entre las paredes. [SFX:campana] \n\nEl inspector Lagos, con la visión cada vez más borrosa, sintió un escalofrío recorrer su espalda. “No… no puedo seguir”, susurró, pero su voz se apagó antes de llegar al suelo. [SFX:respiracion] \n\nEl silencio se volvió casi palpable, como si la casa misma estuviera conteniendo el aliento. En ese momento, la puerta principal, que había estado cerrada durante años, se abrió con un sonido sordo y definitivo. [SFX:puerta_golpe] \n\nEl aire que entró era frío y cargado de polvo, y con él, un olor a tierra quemada que se mezclaba con el humo de la lámpara. El zumbido del lente, que había estado latiendo en la sala, se volvió más fuerte, como si la propia energía de la montaña se estuviera manifestando. \n\nUn susurro, casi imperceptible, se deslizó entre las paredes: “El peso de la ausencia no se siente, solo se siente cuando ya no hay nada más”. [SFX:susurros] \n\nY justo cuando la sombra se acercaba a Carmela, la lámpara se apagó. La oscuridad se volvió más densa, y el zumbido del lente se transformó en un eco que parecía provenir del propio desierto. \n\n¿Será la sombra de Don Beltrán quien finalmente lo atrape? ¿O será el desierto, con su silencio hambriento, que decide quién será el siguiente? El eco de la pregunta se quedó flotando en la sala, como una nota que nunca se resuelve. [SFX:latido]"
+    },
+    {
+     "titulo": "Cliffhanger del vacío",
+     "modo": "cierre",
+     "intensidad": 3,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      {
+       "lugar": "Sótano, bajo la luz temblorosa del lente",
+       "personajes": [
+        "Carmela",
+        "Beltrán"
+       ],
+       "dialogo": "Carmela, con el fragmento roto en la mano, grita: “¡No dejaré que te escapes!”.",
+       "pista": "El fragmento se rompe, dejando un agujero que parece succionar la luz.",
+       "sonido": "[SFX: estallido agudo, seguido de un silencio sepulcral]"
+      },
+      {
+       "lugar": "Sótano",
+       "personajes": [
+        "Beltrán"
+       ],
+       "dialogo": "Una sombra gigantesca emerge y envuelve a Beltrán, arrastrándolo hacia la nada.",
+       "pista": "El “vacío” consume al propio portador del lente, cumpliendo la maldición.",
+       "sonido": "[SFX: rugido sordo, como tierra que se traga]"
+      },
+      {
+       "lugar": "Ático, lámpara parpadeante",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“¿Qué habrá quedado del lente? ¿Qué sombras seguirán vagando? Cuéntenme sus teorías, y nos vemos en la Parte 2”.",
+       "pista": "Invita a la audiencia a especular sobre el destino de la entidad del desierto.",
+       "sonido": "[SFX: susurro del viento fuera de la ventana]"
+      }
+     ],
+     "texto": "Vaya, parece que el frío de Atacama se coló por las rendijas del ático. [SFX:madera_cruje] Casi puedo oler el salitre y el miedo que desprende este sobre de la caja siete. Es una sensación extraña, como si el vacío del que habla el expediente estuviera aquí mismo, esperando a que alguien lo nombre. Sigamos.\n\nEn el sótano de la casona, el aire se volvió sólido, saturado de un olor a tierra vieja y azufre. Carmela sostenía el fragmento de obsidiana con los nudillos blancos, sintiendo cómo ese cristal negro le succionaba el calor de la sangre. Frente a ella, Don Beltrán Carvajal parecía una sombra de sí mismo, con la mirada perdida en un punto que nadie más podía ver. \"Dámelo, Carmela\", siseó el patrón con una voz que raspaba como piedra sobre piedra, \"es mi herencia, es mi plata\". Pero ella ya no veía a un hombre, sino a un deudor acorralado por sus propios fantasmas. \"¡No dejaré que te escapes!\", gritó la joven con una fuerza que no sabía que tenía. [SFX:vidrio_roto] El fragmento estalló en su mano, dejando en su lugar un agujero en la realidad que parecía beberse la luz de las lámparas de aceite. [SFX:susurros]\n\nDe las paredes de adobe brotó una oscuridad que no era falta de luz, sino ausencia total. Una silueta gigantesca y deforme emergió del suelo, envolviendo a Beltrán como si fuera humo negro con voluntad propia. El patrón ni siquiera pudo gritar; solo hubo un rugido sordo, un crujido de madera y tierra que se cierra sobre sí misma. [SFX:golpe_seco] [SFX:respiracion] Beltrán fue arrastrado hacia la nada absoluta, cumpliendo finalmente el pacto que su familia había alimentado con tanto silencio durante generaciones. [SFX:madera_cruje]\n\nMinutos después, el Inspector Lagos entró al comedor buscando respuestas, tambaleándose bajo el peso de una fatiga que no comprendía. [SFX:pasos] [SFX:puerta_cruje] Carmela lo miró desde la esquina, incapaz de articular palabra. El inspector, metódico hasta el final, sacó su pluma para anotar lo ocurrido. Y justo ahí, frente a Carmela, la mano derecha de Lagos simplemente dejó de existir, aunque él no sentía dolor y seguía intentando sostener su pluma en un aire que ya no lo registraba. [SFX:latido]\n\n¿Qué habrá quedado del lente? ¿Qué sombras seguirán vagando por los pasillos de esa casona en San Lorenzo? Cuéntenme sus teorías sobre lo que acaba de pasarle al inspector, y nos vemos pronto para abrir el siguiente archivo en la Parte 2."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Carvajal: El Lente de la Ausencia | Parte 1",
+    "descripcion": "Un acaudalado minero de Atacama encuentra un misterioso cristal negro que parece devorar la materia. Su empleada doméstica percibe que no desaparecen, sino que son arrastradas por una fuerza invisible. Cada pista revela un vacío que se alimenta de lo cotidiano...",
+    "tags": [
+     "CasoCarvajal",
+     "MinaAtacama",
+     "CristalNegro",
+     "Misterio",
+     "ArchivoValcárcel",
+     "Paranormal",
+     "Suspenso",
+     "Investigación",
+     "LenteDeLaAusencia",
+     "MinasChile",
+     "HistoriaDeMisterio",
+     "NarraciónOscura"
+    ],
+    "texto_capa": "VACÍO HAMBRIENTO",
+    "descricao": "Un acaudalado minero de Atacama descubre un extraño cristal negro en las profundidades de su mina que parece hacer desaparecer los objetos a su alrededor. Su empleada doméstica comienza a notar que las cosas no se van, sino que algo invisible y hambriento las reclama desde el vacío."
+   }
+  },
+  "2": {
+   "secoes": [
+    {
+     "titulo": "El peso del silencio",
+     "modo": "conversa",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián saluda con calma, mencionando que ha estado revisando las notas del Tío Elías sobre la Caja Siete. Comenta con humor tranquilo que la teoría más popular en los comentarios era que el Inspector Lagos se había bebido la pluma, pero admite que al leer el informe, la lógica racional de Lagos empieza a resquebrajarse.",
+      "Recapitula brevemente el estado: la casa está bajo llave, los objetos siguen desapareciendo, y el zumbido sordo del desierto ha empezado a sonar hasta dentro de la casona, como si el suelo mismo vibrara con una frecuencia baja.",
+      "Menciona que en las anotaciones de Elías, cerca del mapa de las galerías, había una frase tachada: 'La masa no se va, se queda'. Julián sugiere que el público piense qué pesa más: la culpa o lo invisible.",
+      "Transición suave hacia la historia: Julián se sienta frente a la lámpara de la casa, el papel amarillento del informe de Lagos está sobre la mesa, y la niebla ('camanchaca') fuera golpea las ventanas con un sonido sordo, casi líquido."
+     ],
+     "texto": "Hola, amigos. He estado revisando las notas del Tío Elías sobre la Caja Siete, y me encontré con esa teoría que surgió en los comentarios: que el Inspector Lagos se había bebido la pluma. [SFX:madera_cruje] La idea tiene su gracia, pero al leer el informe, la lógica de Lagos empieza a resquebrajarse como la piedra de una galería recién excavada. \n\nRecapitulando rápido: la casona está bajo llave, los objetos siguen desapareciendo y, como si el propio desierto quisiera entrar, el zumbido sordo que antes solo vibraba bajo la camanchaca ahora se cuela hasta dentro de los muros, haciendo temblar el suelo bajo nuestros pies. \n\nEn las anotaciones de Elías, junto al mapa de las galerías, encontré una frase tachada: “La masa no se va, se queda”. ¿Qué pesa más, la culpa o lo invisible? Dejadme saber su respuesta mientras seguimos. \n\n Me siento frente a la lámpara de aceite, la luz temblorosa dibuja sombras que se estiran como dedos de la noche. El papel amarillento del informe de Lagos yace sobre la mesa, crujiente bajo mis dedos. Afuera, la camanchaca golpea las ventanas con un sonido sordo, casi líquido, como el susurro de un río bajo la arena. \n\n—Señor Lagos— dice el inspector, con su voz metódica, mientras revisa la lista de desaparecidos—, he visto cómo un caballo se desvaneció ante mis ojos. \n\n Un crujido de madera retumba cuando él se levanta, la silla se arrastra contra el suelo polvoriento. Su mirada se queda fija en la ventana, donde la neblina parece tragar la luz. \n\nEl aire se vuelve más denso, el zumbido se intensifica, y una sombra parece deslizarse bajo la puerta. \n\n¿Será que la masa que “no se va” está acumulándose bajo nuestros pies, esperando romper el silencio? No se vayan, que lo que sigue nos lleva al corazón de la mina."
+    },
+    {
+     "titulo": "La mano que no existe",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Cold Open: Plano detalle de la mano derecha del Inspector Lagos escribiendo. La mano de repente se vuelve translúcida, como humo denso, y desaparece en el aire, dejando solo un espacio vacío donde debería estar la muñeca. No hay sangre, no hay dolor. Lagos parpadea, mira el vacío, y su voz tiembla: '¿Dónde está?'.",
+      "Corte a la sala de estar. Lagos está sentado, usando solo la mano izquierda para sostener su cuaderno. Su rostro está pálido, sudando frío. Carmela está de pie, a dos metros de distancia, con la mirada fija en la muñeca amputada del inspector. Don Beltrán está de espaldas, mirando por la ventana donde la niebla borra el horizonte.",
+      "Lagos habla con metódica desesperación: 'No duele. Eso es lo que me aterra. No siento nada. Como si la materia simplemente... perdiera interés en mí'. Beltrán se gira lentamente; sus manos temblorosas están escondidas en los bolsillos de su levita negra. Su voz es áspera: 'El ojo requiere precio, Inspector. Usted miró demasiado tiempo lo que no debía'.",
+      "En ese momento, un crujido inmenso viene del techo. Las vigas de madera, antiguas y gruesas, se hunden un centímetro hacia abajo. El piso de piedra pulida vibra. Carmela siente un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. El zumbido sordo del desierto sube de intensidad, un sonido grave que se siente en los huesos.",
+      "Beltrán ordena a Carmela: 'Prepara la habitación del fondo. Mi padre está despierto'. Carmela obedece, pero antes de irse, lanza una mirada a Lagos. El inspector ya no tiene los dedos de la mano izquierda; ahora son solo muñones pálidos que se desintegran en el aire al tacto de la corbata."
+     ],
+     "texto": "El aire se volvió más denso, el zumbido sordo del desierto subía de intensidad, y una sombra pareció deslizarse bajo la puerta. \n\n[SFX:madera_cruje] \n\nCarmela sentía un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. La sala se temblaba con el eco de un crujido inmenso que venía del techo. Las vigas de madera, antiguas y gruesas, se hundieron un centímetro, y el piso de piedra pulida vibró. \n\n—¿Qué está pasando? —preguntó, con la voz temblorosa, pero manteniendo la mirada fija en el vacío de la mano izquierda de Lagos. \n\nEl inspector, con la cara pálida, sudando frío, respondió con una metódica desesperación. \n\n—No duele. Eso es lo que me aterra. No siento nada. Como si la materia simplemente… perdiera interés en mí. — Su voz se desvanecía, como si un hilo invisible lo tirara de vuelta a la nada. \n\nDon Beltrán, de espaldas, se giró lentamente. Sus manos temblorosas estaban escondidas en los bolsillos de su levita negra. \n\n—El ojo requiere precio, Inspector. Usted miró demasiado tiempo lo que no debía. — La voz de Beltrán resonó con una áspera gravedad que hacía eco en la sala. \n\nEl inspector, ahora con la mano izquierda reducida a un muñón pálido que se desintegraba al tocar la corbata, soltó un suspiro que se mezcló con el zumbido. \n\n[SFX:susurros] \n\n—¿Qué… qué es este... “ojo”? — preguntó, intentando mantener la compostura. \n\nBeltrán soltó una risa que no era más que un suspiro ahogado. \n\n—No es un ojo, es una ventana. Una ventana al vacío que devora. Y tú, Lagos, has visto demasiado. \n\nEn ese momento, un crujido inmenso surgió del techo. La madera se estremecía, y una sombra se deslizó bajo la puerta. \n\n[SFX:puerta_cruje] \n\nCarmela, antes de irse a preparar la habitación del fondo, lanzó una mirada a Lagos. El inspector ya no tenía los dedos de la mano izquierda; solo muñones pálidos que se desintegraban al contacto con la corbata. \n\n—¿Estás bien? —preguntó Carmela, con una voz que apenas contenía la preocupación. \n\n—No, no lo estoy —respondió Lagos, con la voz quebrada, mientras la mano izquierda se desvanecía en un parpadeo de aire. \n\nLa sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra. \n\n[SFX:latido] \n\nCarmela sintió el peso de la sombra, la presión de la realidad que se desmoronaba a su alrededor. Cuando se dirigió a la habitación del fondo, la puerta se cerró con un golpe seco. \n\n[SFX:golpe_seco] \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo. \n\nEl inspector, con la mirada perdida, se aferró al cuaderno, su mano izquierda un espectro que se desintegraba en el aire. \n\n[SFX:silencio] \n\n—¿Quién… quién controla eso? —preguntó, y su voz se perdió en la nada. \n\nEl viento del desierto parecía susurrar respuestas que nadie podía escuchar. \n\n[SFX:viento_susurro] \n\nY entonces, justo cuando la sala parecía estar a punto de desmoronarse, una figura se deslizó por la ventana. La sombra de Don Beltrán se alzaba, imponente, como un guardián de la oscuridad. \n\n—¿Quién es ese? —dijo Carmela, con la voz temblorosa. \n\n—Ese es el que devora— respondió Beltrán, con una sonrisa que no alcanzaba a ocultar su terror. \n\nEl silencio se hizo más denso, más pesado. \n\n[SFX:silencio] \n\nEl zumbido del vacío aumentó, y la sombra se acercó, como una ola que se prepara para romper la superficie de un lago de polvo. \n\n—¿Hasta dónde llega el precio? —preguntó Carmela, mientras la sombra se acercaba, y la habitación se llenaba de un olor a mineral y a la nada. \n\nEl silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto."
+    },
+    {
+     "titulo": "La deuda de la sangre",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Carmela sube las escaleras de madera. El viento silba entre las vigas, un sonido que suena casi como un lamento. En el pasillo superior, encuentra a Don Segundo Carvajal en su habitación sin ventanas. La luz de una única vela parpadea violentamente. Don Segundo, vestida con su camisón de seda arrugado, está sentado en la cama, balbuceando nombres: 'Eugenio... Matías... los de la galería doce...'.",
+      "Carmela se acerca. Don Segundo levanta sus ojos nublados, pero parece ver a Carmela claramente. Susura: 'Tienes la marca, hija. La marca de la Nuca. Ellos te trajeron para cerrar el ojo, no para servir el té'. Carmela toca instintivamente la nuca, donde siente una quemadura fría, invisible. Recuerda que entró a trabajar allí buscando a su padre, un minero que desapareció hacía tres años.",
+      "Don Segundo continúa, con la voz arrastrando las letras: 'Tu padre no murió. Lo guardaron. Como guardaron a mi esposa. El vacío no mata, se alimenta de la masa. Y tú... tú eres la última pieza que faltaba para que Beltrán pueda ver su propia sombra y borrarse del mundo'.",
+      "El zumbido aumenta. La vela se apaga sola. En la oscuridad total, se oye el sonido de pasos que no son de Carmela, ni de Segundo. Pasos pesados, arrastrados, que rodean la cama. Don Segundo sonríe, una sonrisa triste y liberadora, y susurra: 'Por fin se va. La casa va a soltar el peso'. De repente, la vela vuelve a encenderse sola. Don Segundo está en paz, dormido o muerto, ya no importa. Pero en la esquina de la habitación, la sombra de la cama tiene la forma de un hombre de pie, mirando a Carmela.",
+      "Carmela corre hacia la puerta, pero el pasillo se siente más largo. Las paredes de adobe parecen respirar, expandiéndose y contrayéndose. Siente que cada paso le cuesta más esfuerzo, como si el aire fuera más denso, más pesado."
+     ],
+     "texto": "Carmela puso el pie en el primer escalón de la escalera principal. La madera de la casona Carvajal no crujió como madera seca; sonó como un quejido, como si los peldaños estuvieran soportando un peso que no debería existir en este mundo. [SFX:madera_cruje] El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo. Carmela subió apretando el borde de su delantal, sintiendo que cada paso la alejaba de la luz del día y la internaba en esa neblina de polvo y silencios minerales.\n\nAl final del pasillo superior, la puerta de la habitación de Don Segundo estaba apenas entornada. Adentro no había ventanas. El aire olía a encierro, a alcanfor y a cera vieja. [SFX:puerta_cruje] Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes. Sentado en la cama, envuelto en su bata de seda color vino, estaba el anciano. Sus ojos estaban blancos, nublados por la ceguera, pero su boca se movía con una urgencia febril.\n\n—Eugenio... Matías... los de la galería doce... —susurraba el viejo, contando ausencias. [SFX:susurros]\n\nCarmela se acercó con el corazón martilleando contra sus costillas. Don Segundo giró la cabeza con una precisión antinatural, como si pudiera ver el alma de la muchacha.\n\n—Tienes la marca, hija —dijo con una voz que sonaba a piedra rozando piedra—. La marca de la nuca. No te trajeron para servir el té. Te trajeron para cerrar el ojo de la montaña.\n\nCarmela se llevó la mano a la parte posterior del cuello. Sintió una quemadura fría bajo el cabello, un rastro invisible que palpitaba al ritmo de un tambor lejano. [SFX:latido] Recordó a su padre, el minero que nunca volvió de \"La Inmaculada\" hacía tres años.\n\n—¿Dónde está él? —preguntó ella en un hilo de voz.\n\n—No murió —soltó Segundo con una sonrisa que helaba la sangre—. Lo guardaron. Como a mi esposa. El vacío no mata, Carmela, el vacío se alimenta de la masa. Y tú... tú eres la última pieza. Beltrán necesita tu presencia para poder ver su propia sombra y borrarse de este mundo antes de que los ingleses lo alcancen.\n\nDe pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total. [SFX:respiracion] Pasos pesados y arrastrados comenzaron a rodear la cama. No eran los pasos de Beltrán. [SFX:pasos]\n\n—Por fin se va —murmuró Segundo en la negrura—. La casa va a soltar el peso.\n\nLa vela volvió a encenderse sola. El viejo estaba inmóvil, con los ojos cerrados en una paz definitiva. Pero en la esquina de la habitación, la sombra proyectada por la cama tenía la forma de un hombre de pie, una silueta densa que parecía absorber la poca luz que quedaba. [SFX:respiracion]\n\nCarmela salió disparada hacia el pasillo, pero la casona ya no era la misma. Las paredes de adobe parecían hincharse y contraerse, como si el edificio entero estuviera respirando. [SFX:madera_cruje] El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo. Cada paso era una lucha contra una gravedad invisible que intentaba pegarla al suelo, mientras escuchaba, a sus espaldas, que algo pesado comenzaba a arrastrarse por el techo.\n\n¿Qué pasará cuando la casa termine de exhalar?"
+    },
+    {
+     "titulo": "El diario del abismo",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Carmela regresa al salón principal, donde Lagos está casi completamente desintegrado desde el codo para abajo. Él ya no intenta escribir; solo mira con horror cómo su uniforme gris se desvanece. Beltrán está de pie frente a la chimenea, sosteniendo el Lente de la Ausencia, un fragmento de obsidiana negra que brilla con una luz interna opaca.",
+      "Beltrán no ataca. Habla con calma fría: 'El pacto es claro. Mi abuelo trajo el cristal de las montañas. Mi padre lo alimentó con su esposa para salvar la mina. Yo lo mantengo con los mineros y los acreedores. Pero la deuda de los británicos es demasiado grande. Necesito borrar algo más pesado. Necesito borrar a la familia Carvajal para que la mina se quede en silencio. Y tú, Carmela, eres la llave. Tu sangre es la que ancla el lente a este lugar'.",
+      "Carmela, temblando, saca de su delantal un diario pequeño que encontró en el fondo de la cuna de la habitación de invitados, escondido bajo las mantas. Es el diario de Beltrán. Lo lee en voz alta, con voz quebrada: 'El 14 de octubre. La sombra no es una ilusión. Es un órgano. El desierto tiene hambre. Cada objeto que lo atraviesa deja un residuo de masa en el mundo real. La casa se aplasta bajo el peso de lo que no se ve'.",
+      "Mientras lee, el suelo cruje con un sonido ensordecedor. Las paredes de la casona se agrietan. Polvo viejo cae como nieve negra. Lagos grita un último sonido, no de dolor, sino de confusión, y desaparece por completo. Solo queda su placa de metal en el suelo, tiritando.",
+      "Beltrán avanza hacia Carmela. El fragmento de obsidiana en su mano está caliente, no frío como antes. La niebla de afuera ha entrado por las grietas de la casa, formando un niebla espesa que borra los muebles, los cuadros, y a Carmela parcialmente. Beltrán le ofrece el lente: 'Míralo. Mira lo que queda de nosotros. Mira lo que queda de tu padre'.",
+      "Carmela no retrocede. Mira el lente. Vio que las sombras en la habitación no son oscuridades, sino figuras grises, humanoides, apretadas unas contra otras, llenas de ansiedad. Y en el centro de la habitación, donde debería estar ella, hay un hueco en la realidad, una mancha de color grisáceo que late."
+     ],
+     "texto": "El pasillo se extendía como un corredor de espirales, y el polvo, esa fina capa de polvo mineral que se había asentado en la madera, parecía levantarse y formarse en nubes que flotaban sin gravedad. [SFX:pasos] Cada paso que daba Carmela era un susurro en la madera, un crujido que se convertía en un latido que resonaba en el pecho, como si la propia casa estuviera respirando. [SFX:latido] Y justo cuando pensó que la habitación había terminado de exhalar, un sonido metálico, casi imperceptible, se coló entre las grietas: el leve chirrido de una cadena que se desliza. [SFX:cadenas]\n\nEl aire se volvió denso, casi viscoso, como lodo que se arrastra entre los ladrillos de adobe. Los ventanales, que antes mostraban el desierto desolado, ahora mostraban sombras que se movían con una lentitud propia, sin la luz del sol. Un susurro, casi inaudible, se escuchó a los lados del pasillo, como un murmullo que venía de dentro de la pared misma. [SFX:susurros] “No es la bruma del desierto,” susurró Beltrán con la voz de un hombre que había visto demasiadas cosas desaparecer. “Es el eco de lo que queda.” Sus palabras se mezclaron con el crujido de la madera que, de repente, comenzó a vibrar como si algo enorme estuviera moviéndose debajo de ella. [SFX:madera_cruje]\n\nCarmela, con el corazón golpeando en el pecho, se volvió hacia la chimenea, donde el Lente de la Ausencia brillaba con una luz interna opaca. El cristal, que antes parecía frío, ahora ardía como si un fuego invisible lo consumiera. [SFX:grito] “Míralo, Carmela,” dijo Beltrán, y su voz era tan fría que parecía venir de una distancia lejana. “Mira lo que queda de nosotros.” El polvo se levantó, formando una niebla espesa que comenzó a envolver los muebles, las paredes y, lentamente, a Carmela. [SFX:grito_lejano] La niebla, como una capa de seda, se deslizó por el suelo y se convirtió en una especie de manto que cubría a la mujer, casi como si la casa estuviera tratando de engullirla.\n\nEl silencio se hizo más profundo. Un sonido, casi imperceptible, resonó en la distancia, como un cuervo que se alza sobre la loma. [SFX:cuervo] Los ojos de Carmela se abrieron, y en la habitación, donde antes había una mujer, solo había un hueco, una mancha gris que latía con un ritmo que parecía el pulso de una criatura dormida. El polvo, ese polvo que había estado ahí, ahora se movía como si tuviera vida propia. [SFX:grito] \n\nBeltrán avanzó, y el Lente de la Ausencia en su mano parecía latir con cada paso. La niebla se espesó aún más, borrando los muebles, los cuadros, la propia figura de Carmela. En el centro de la habitación, donde ella había estado, el hueco se expandía como un ojo que se abre. [SFX:campana] La casa, la casa que había sido un refugio, estaba ahora como un organismo que se estaba desmoronando, y los objetos que había visto se desvanecían en un silencio que era más profundo que la nada.\n\nY entonces, mientras la niebla se espesaba y el Lente brillaba como una estrella moribunda, Carmela se dio cuenta de que el peso del mundo se había vuelto tan denso que cada paso era una lucha contra una gravedad invisible. El polvo, como una lluvia de ceniza, caía sobre su cabeza, y el silencio que la rodeaba era tan pesado que podía sentirse en el pecho. [SFX:grito] \n\n¿Y si la casa sigue exhalando, si la sombra se vuelve más densa y la niebla se extiende, qué será de esa mancha gris que late en el centro? ¿Se convertirá en algo más que una sombra, o simplemente… será el último latido de la casa?"
+    },
+    {
+     "titulo": "El colapso de la realidad",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "tormenta",
+     "que_pasa": [
+      "El zumbido sordo se convierte en un rugido sordo, como un trueno bajo tierra. La casona entera tiembla. Las cortinas de terciopelo se levantan solas, no por el aire, sino por la presión de algo que intenta salir de abajo. El techo empieza a ceder; las vigas de madera se estiran y crujen hasta romperse, pero no caen. Flotan.",
+      "Beltrán grita, perdiendo su compostura aristocrática. '¡NO! ¡Aún no he pagado todo! ¡Soy yo quien debe gobernar!'. Las sombras grises de los mineros muertos, que antes estaban quietas, ahora se mueven. Se acercan a Beltrán. No son fantasmas etéreos, son densos, sólidos, y sus rostros son deformaciones del miedo final que sintieron al ser 'borrados'.",
+      "Carmela siente que su propio cuerpo se vuelve pesado, como si la gravedad se hubiera multiplicado diez veces. Se arrastra por el suelo de piedra, que está vibrando. Ve a Beltrán rodeado por las sombras. El fragmento de obsidiana en su mano se agrieta. La luz interior del cristal se apaga de golpe.",
+      "El silencio que sigue es absoluto. Luego, un sonido de chasquido, como un hueso rompiendo, pero a gran escala. Las sombras no atacan a Beltrán con violencia. Simplemente... lo toman. Se lo llevan. La sombra de Beltrán, que era la más grande y la más oscura, se desgarra. Él no grita. Solo mira a Carmela con los ojos llenos de un terror puro, y luego se vuelve gris, plano, y desaparece entre las otras figuras.",
+      "La casona deja de temblar. El peso invisible que presionaba las paredes desaparece. Las vigas caen con un estruendo sordo, rompiendo el suelo. El polvo cubre todo. La camanchaca de afuera se disipa, revelando el sol del mediodía, blanco y cegador, entrando por los huecos donde antes estaban las ventanas. La casa se ha quedado vacía, pero más grande, como si el espacio se hubiera expandido al perder su peso.",
+      "Carmela tose, cubriéndose la boca con el pañuelo. Está sola. La placa de Lagos brilla en la basura. El fragmento de obsidiana está en el suelo, partido en dos. Uno de los fragmentos sigue intacto, brillando con una luz fría. Carmela lo mira. Y lo recoge."
+     ],
+     "texto": "El silencio que sigue es tan denso que parece una sábana de plomo; se siente en los pulmones, como si el aire mismo se hubiera vuelto pesado y viscoso. [SFX:madera_cruje] La casa, ahora desprovista de su carga invisible, se estira como una respiración larga y contenida. Cada crujido de las vigas que ceden suena a un suspiro de la propia estructura, y el polvo que cae, como una lluvia de ceniza, se posa sobre los hombros de Carmela, cubriéndola con una capa grisácea. \n\n—¿Qué…? —murmura ella, la voz apagada por el polvo y el calor del mediodía que se cuela por los huecos de las ventanas rotas. —¿Dónde…? \n\nEl fragmento de obsidiana, partido en dos, yace en el suelo. Uno de los pedazos conserva un fulgor frío, una luz que no pertenece a la lámpara de aceite, sino a algo más profundo, más antiguo. Carmela lo levanta con manos temblorosas; el cristal emite un leve zumbido, como el latido de una bestia que yace bajo la tierra. [SFX:latido] \n\nEn ese instante, una sombra gris se desliza entre los restos de la casona, una figura que no es ni fantasma ni carne, sino la materia misma del olvido. No ataca, simplemente la rodea, la envuelve, como si quisiera absorberla de nuevo. Pero la mirada de Carmela se clava en la sombra de Beltrán, ahora plana, sin contorno, una silueta que se desvanece en la nada. \n\n—¡Basta! —grita Beltrán, su voz rasgada por el terror, aunque el cuerpo ya no está allí. —¡Yo… yo…! \n\nEl grito se corta en un susurro que se pierde entre los ecos de la casa derrumbada. Un golpe seco resuena cuando una viga, todavía tensa, se rompe y cae al suelo, golpeando la piedra con un ruido que parece el latido final de la estructura. [SFX:golpe_seco] \n\nCarmela, arrastrándose bajo el peso de la gravedad que parece haber multiplicado su fuerza, siente cómo la tierra bajo sus pies vibra, como si la propia mina de La Inmaculada estuviera respirando bajo sus pies. Cada paso es una lucha, cada movimiento un esfuerzo contra una fuerza invisible que la empuja hacia el centro del vacío. \n\n—Esto… esto no puede ser… —dice, y su voz se ahoga en el polvo. \n\nUn cuervo, de los pocos que aún sobreviven al desierto, atraviesa el umbral de la casa, su graznido corta el aire y se pierde en la camanchaca que se disipa. [SFX:cuervo] La luz del mediodía, blanca y cegadora, inunda la estancia, revelando los contornos de los objetos que antes flotaban, ahora aplastados bajo el peso de la realidad que se ha reestablecido. \n\nCarmela se detiene, el fragmento de obsidiana aún brillante en su mano. La placa de Lagos reposa entre los escombros, su metal reluciendo como una promesa incumplida. Ella lo mira, siente el calor del cristal contra su palma, y una pregunta se cuela en su mente, tan fría como la piedra que la rodea: \n\n¿Será este fragmento la llave que abre la puerta al vacío, o el último trozo de un espejo que sólo refleja lo que ya no existe?"
+    },
+    {
+     "titulo": "La última descendiente",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      "Carmela está sentada en los escombros del salón. Su vestido azul está cubierto de polvo mineral. En su mano tiene el fragmento de obsidiana. No tiene miedo del objeto, sino de lo que vio a través de él antes del colapso. Recuerda la nota de Don Segundo: 'La marca de la Nuca'.",
+      "Se toca la nuca. Ahí, bajo el cabello trenzado, hay una marca de nacimiento. No es una mancha común. Es un símbolo, pequeño, oscuro, que parece un ojo cerrado. Se da cuenta de que su padre no fue un minero cualquiera. Fue un guardián, igual que Don Segundo, igual que Beltrán. Ella no entró a la casa por azar. Beltrán la contrató porque necesitaba a la última de la rama legítima para 'sellar' el vacío antes de que la entidad la devorara por completo.",
+      "El giro final se revela en su memoria: cuando Beltrán le ofreció el lente, no era para matarla. Era para que ella, con su sangre, 'activara' la digestión total. Si ella hubiera mirado, la casa se habría borrado del mapa, y Beltrán habría escapado. Pero ella no miró. Ella resistió. Al romperse el lente sin la activación completa, la entidad no pudo completar la digestión. La 'masa' acumulada (los mineros, los muebles, los acreedores, Beltrán) quedó atrapada entre dos mundos, flotando en el desierto.",
+      "Carmela guarda el fragmento en su bolsillo, envuelto en la seda que encontró en la caja del archivo (una referencia sutil a que el objeto siempre estuvo destinado a ella). Se pone de pie. La casona es un ruina silenciosa. El desierto la rodea, inmenso y árido. El viento vuelve a silbar, pero ahora es un viento limpio, sin zumbido.",
+      "Se dirige a la salida. Al cruzar el umbral, se detiene. Mira hacia el pueblo de San Lorenzo de Chañar, lejano y pequeño. No ve sombras caminando todavía. Pero siente la marca en su nuca arder. Sabe que el vacío no está lleno. Solo está esperando. Y ella ha tomado el fragmento. Ha tomado el rol de guardiana, o quizás, la presa final. No sabe cuál de las dos es.",
+      "El viento levanta el polvo a su espalda. Ella camina hacia el pueblo, sola, con la pesada sensación de que cada paso que da deja una huella que no existe en el suelo, sino en el aire."
+     ],
+     "texto": "Carmela se deja caer sobre una viga rota, respirando con dificultad entre la nube de caliche y polvo mineral [SFX:respiracion]. Su vestido azul está cubierto de ceniza gris. En la palma derecha sostiene el fragmento de obsidiana, frío como el granizo de la sierra. No le teme al vidrio, sino al recuerdo de lo que presenció antes de que los muros cedieran. En su cabeza retumba la voz marchita de Don Segundo [SFX:susurros]: «La marca de la nuca... búscate la marca».\n\nLevanta la mano izquierda y desliza los dedos bajo la trenza apretada. Ahí, en el nacimiento del cuello, la piel arde con un pulso propio [SFX:latido]. No es una simple mancha de nacimiento. Es un relieve oscuro, una pequeña hendidura con la forma precisa de un párpado sellado. \n\nLa verdad cae sobre ella con la fuerza de un derrumbe subterráneo. Su padre jamás fue un peón cualquiera tragado por un socavón fortuito; era un guardián de la sangre primitiva. Don Beltrán nunca la contrató por caridad ni por casualidad. La llevó a la casona porque requería a la última heredera legítima del pacto para consumar la ofrenda final antes de que la deuda lo devorara a él. \n\nEl patrón no quería matarla. Quería forzarla a mirar a través del lente. Si Carmela hubiera puesto su ojo tras el cristal, su linaje habría activado la digestión absoluta de la entidad, borrando la hacienda entera mientras Beltrán escapaba al extranjero con los bolsillos llenos de plata limpia. Pero ella resistió. El vidrio estalló antes de culminar el tránsito, dejando a los hombres desaparecidos, los muebles, los acreedores y al propio Beltrán suspendidos en una nada hambrienta que no termina de tragar.\n\nUn madero astillado se quiebra a sus espaldas con un chasquido seco [SFX:madera_cruje]. Carmela envuelve el filo de piedra negra en el retazo de seda y lo guarda en el fondo de su delantal. Se pone de pie despacio. Sus botas levantan una arenilla pesada al avanzar entre los cascotes [SFX:pasos]. La casona ha quedado reducida a un esqueleto de adobe expuesto al cielo; el zumbido asfixiante que vibraba en las vigas se ha disuelto por completo, reemplazado por el silbido seco del viento norte.\n\nLlega al umbral donde solía colgar la pesada puerta de roble, que ahora apenas pende de una bisagra torcida [SFX:puerta_cruje]. A lo lejos, las casas de adobe de San Lorenzo de Chañar reposan bajo el sol implacable, y el aullido solitario de un animal rompe la quietud del páramo [SFX:perro_lejos]. Carmela se detiene. En la nuca, el párpado de carne late como una brasa encendida. La entidad no ha muerto; solo duerme a medias, esperando al portador. Al dar el primer paso hacia el camino, siente que su pie no toca la tierra firme, sino una densidad invisible que flota sobre el suelo. ¿Ha escapado de la trampa, o acaba de aceptar el encargo que la atará para siempre a esa tierra maldita?"
+    },
+    {
+     "titulo": "El ojo en la montaña",
+     "modo": "cierre",
+     "intensidad": 3,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      "Julián vuelve a la voz en off, con un tono más bajo, más cercano. 'Se quedó mirándome, la imagen final de Carmela caminando hacia el pueblo. Y yo pensé... ¿y si las sombras no quieren volver a la casa? ¿Y si quieren volver a la nuestra?'.",
+      "Describe la imagen final del expediente: Carmela mirando a través del fragmento roto hacia el desierto. Donde antes no había nada, ahora ve a cientos de figuras grises y silenciosas caminando hacia el pueblo, lideradas por la sombra de Don Beltrán. No corren. Caminan. Pacientemente. Como si tuvieran todo el tiempo del mundo para llegar.",
+      "Julián menciona la pista del misterio del tío: en el sobre de la Caja Siete, debajo del mapa, había una nota a lápiz, apenas legible. Decía: 'Ellos no guardan lo que toman. Lo digieren. Y lo que digieren, sueña'. Julián deja la nota sobre la mesa. 'No sé si Elías sabía lo que estaba pasando aquí en 1876. Pero sabía que el hambre no muere. Solo cambia de dueño'.",
+      "Menciona que en el correo de la casona, esta mañana, llegó un nuevo paquete. No tiene remitente. Solo un sello de cera rojo oscuro, con una letra gastada que parece una V... o tal vez una U al revés. La Caja Ocho. Y esta vez, no es un sobre amarillo. Es un sobre negro, y cuando Julián lo toca, está frío. Muy frío. Como el cristal.",
+      "Julián cierra con intriga: '¿Qué habrá en la Caja Ocho? ¿Es la continuación de lo que Carmela vio? ¿O es la prueba de que el vacío ya llegó a la casona? Déjenme sus teorías en los comentarios. Porque esta noche, cuando enciendas la lámpara... fíjate bien en las sombras de tu habitación. Y si ves que una no se mueve con el balanceo de la luz... no la mires a los ojos. Solo respira. Y espera a que pase. O espera a que te guste. Nos vemos cuando abra la Caja Ocho. Cuidado con lo que pides al desierto. Y cuidado con lo que te pide a ti'."
+     ],
+     "texto": "Se quedó mirándome, la imagen final de Carmela caminando hacia el pueblo. Y yo pensé… ¿y si las sombras no quieren volver a la casa? ¿Y si quieren volver a la nuestra? \n\n La lámpara de aceite parpadea sobre la mesa del ático, y el sobre negro que acabo de recibir está tan frío que parece haber bebido el aliento de la mina. Lo dejo sobre el tablón; la cera del sello rojo se despega con un crujido que suena como un susurro de piedra. \n\nLa foto del expediente muestra a Carmela, delgada como una caña, con la mirada clavada en el fragmento roto del lente. A través del vidrio ennegrecido se abre el desierto y aparecen cientos de figuras grises, como siluetas que caminan sin prisa, lideradas por la sombra alargada de Don Beltrán. No corren. No gritan. Solo avanzan, como si el tiempo fuera un hilo que les permite deslizarse eternamente. \n\n El crujido de sus pies sobre la arena parece resonar dentro de la propia casa, y yo escucho el latido de una campana lejana que nunca suena. \n\nEn el sobre de la Caja Siete, bajo el mapa, había una nota a lápiz, apenas legible: “Ellos no guardan lo que toman. Lo digieren. Y lo que digieren, sueña.” La dejo sobre la mesa, como una hoja de papel que se niega a volar. No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño. \n\nEsta mañana, el correo de la casona trajo un paquete sin remitente. Un sello de cera rojo oscuro, la misma V… o tal vez una U al revés, que siempre he visto en los sobres de la casa. Esta vez el sobre es negro y, al tocarlo, el frío me recorre la mano como si el propio vacío hubiera dejado una huella. \n\n El reloj de la pared marca la hora sin sonido, y el silencio se vuelve denso, como la niebla que cubre la camanchaca. \n\n¿Qué habrá en la Caja Ocho? ¿Será la continuación de lo que Carmela vio, o la prueba de que el vacío ya llegó a la casona? Dejen sus teorías en los comentarios. Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz… no la mires a los ojos. Solo respira, y espera a que pase. \n\n La pregunta queda flotando, como esa sombra que se aleja sin prisa hacia el pueblo."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Carvajal: El Lente de la Ausencia | Parte 2",
+    "descripcion": "El cristal negro no solo oculta objetos; se los come. La真相 que la criada vio en el fondo del pozo no era una sombra, era una boca. Julián abre el último sobre y descubre por qué los Carvajal nunca dejaron de mirar hacia abajo. La verdad está ahí, esperando ser reclamada.",
+    "tags": [
+     "El Caso Carvajal",
+     "El Lente de la Ausencia",
+     "Misterio",
+     "Terror",
+     "Historia de miedo",
+     "Atacama",
+     "Mina abandonada",
+     "Cristal negro",
+     "Pov",
+     "Narrativa",
+     "Misterio sin resolver",
+     "Los Archivos Valcárcel"
+    ],
+    "texto_capa": "SE LO COME",
+    "descricao": "Un acaudalado minero de Atacama descubre un extraño cristal negro en las profundidades de su mina que parece hacer desaparecer los objetos a su alrededor. Su empleada doméstica comienza a notar que las cosas no se van, sino que algo invisible y hambriento las reclama desde el vacío."
+   }
+  }
+ },
+ "k": 2,
+ "temporada": 1,
+ "id": "20261215-carvajal"
+}
