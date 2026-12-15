@@ -1,0 +1,139 @@
+{
+ "titulo": "El Caso Monteverde · Cap. 1: Las campanas mudas de 1924",
+ "texto": "El Caso Monteverde. Capítulo 1. San Miguel de la Cuesta, Perú, 1924. Un pueblo minero donde la neblina no solo trae frío, sino un silencio que pesa.[SFX:trueno] [SFX:campana] Esta campana de bronce que encontré en la caja número siete tiene una grieta que parece una boca abierta gritando. El ático del tío Elías guarda cosas que no deberían existir, y este sobre de papel manila contiene el reporte de una desaparición que nadie en el pueblo quiso investigar.[SFX:susurros] [SFX:madera_cruje] El Padre Alejandro Monteverde se desvaneció la noche antes de la fiesta de la Virgen.[SFX:reloj] Lo único que quedó en el campanario fue esta pieza rota y un olor a azufre que todavía se siente al abrir el archivo. [SFX:respiracion] Los vecinos juran que esa noche la campana mayor sonó tres veces, pero el campanero había muerto hacía años. ¿Cómo puede un metal quebrado emitir un sonido que hiela la sangre? [SFX:perro_lejos] Sígueme para el capítulo 2. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 38,
+  "nome": "El Caso Monteverde"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, twilight: foggy hillside town with the stone church looming over narrow cobblestone streets, lantern light flickering in windows",
+   "prompt_en": "Wide establishing shot, twilight, stone church on a steep hill, cobblestone streets, lanterns glowing, mist swirling, historic 1920s Peruvian mining town",
+   "trecho": "El Caso Monteverde. Capítulo 1. San Miguel de la Cuesta, Perú, 1924.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e5",
+   "objetos": [],
+   "encuadre": "Medium shot, atmospheric: mist rolling over the mine entrance, distant clank of metal",
+   "busca_en": "misty mine entrance",
+   "trecho": "Un pueblo minero donde la neblina no solo trae frío,",
+   "_conferido": true,
+   "prompt_en": "misty mine entrance, dark eerie cinematic scene matching: Un pueblo minero donde la neblina no solo trae frío,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_8.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close-up detail, low angle: cracked bronze bell hanging in the belfry, a fissure resembling an open mouth",
+   "prompt_en": "Close-up low angle of a cracked bronze bell in a church belfry, fissure like an open mouth, dim candlelight, 1924 Peru",
+   "trecho": "sino un silencio que pesa.[SFX:trueno] [SFX:campana] Esta campana de bronce que encontré en la caja número siete tiene una grieta que parece una boca abierta gritando.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, dusty attic: wooden beams, stacked cardboard boxes, a red wax sealed envelope lying on a table",
+   "prompt_en": "Medium shot of a dusty attic with wooden beams, stacked boxes, red wax sealed envelope on a table, sepia tones, 1924",
+   "trecho": "El ático del tío Elías guarda cosas que no deberían existir,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_17.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail, side lighting: hands opening a manila envelope, a thin sulfurous mist escaping as the report is revealed",
+   "prompt_en": "Close-up of hands opening a manila envelope, thin sulfur smell wafting, vintage paper report, attic lighting, 1924",
+   "trecho": "y este sobre de papel manila contiene el reporte de una desaparición que nadie en el pueblo quiso investigar.[SFX:susurros] [SFX:madera_cruje] El Padre Alejandro Monteverde se desvaneció la noche antes de la fiesta de la Virgen.[SFX:reloj] Lo único que quedó en el campanario fue esta pieza rota y un olor a azufre que todavía se siente al abrir el archivo.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_6.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Medium shot, interior of the church tower: empty bell chamber, the cracked bell swaying slightly, dust motes in a shaft of light",
+   "prompt_en": "Medium shot inside church tower, empty bell chamber, cracked bronze bell swaying, dust motes in light, 1924 Peru",
+   "trecho": "[SFX:respiracion] Los vecinos juran que esa noche la campana mayor sonó tres veces, pero el campanero había muerto hacía años.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Extreme close-up, macro: the jagged edge of the bell vibrating faintly, a cold breath visible in the air",
+   "prompt_en": "Extreme close-up macro of cracked bronze bell edge vibrating, cold breath visible, dim lantern light, 1924",
+   "trecho": "¿Cómo puede un metal quebrado emitir un sonido que hiela la sangre?",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Point-of-view shot, subtle: hand reaching for a hidden door behind a crypt stone slab",
+   "busca_en": "hand opening crypt door",
+   "trecho": "[SFX:perro_lejos] Sígueme para el capítulo 2.",
+   "_conferido": true,
+   "prompt_en": "hand opening crypt door, dark eerie cinematic scene matching:  Sígueme para el capítulo 2.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Wide shot, low light: crypt lined with shelves of old boxes, a single red wax sealed envelope placed on a stone pedestal, shadows stretching",
+   "prompt_en": "Wide low-light shot of a church crypt with shelves of old boxes, red wax sealed envelope on a stone pedestal, shadows, 1924 Peru",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_10.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1924"
+}
