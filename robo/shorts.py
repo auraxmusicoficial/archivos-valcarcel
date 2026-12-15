@@ -76,7 +76,8 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
           f"[1:a]aresample=44100,volume=0.85,pan=stereo|c0=c0|c1=c0[tr];")
     k = 3
     if drone:
-        ent += ["-stream_loop", "-1", "-t", f"{total:.2f}", "-i", str(drone)]   # loop com fim: a versão nova do ffmpeg não fecha sozinha
+        from comum import laco
+        ent += ["-i", str(laco(drone, total, tmp / "drone.wav"))]   # zumbido já repetido num WAV (sem loop na mixagem)
         fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.55,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"
         k += 1
     else:
@@ -89,7 +90,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
         if not f:
             continue
         ent += ["-i", str(f)]; ms = int(when * 1000)
-        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65) * 1.5:.2f},adelay={ms}|{ms}[s{k}];"
+        fc += f"[{k}:a]asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65) * 1.5:.2f},adelay={ms}|{ms}[s{k}];"
         mix.append(f"[s{k}]"); k += 1
     fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
            f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")

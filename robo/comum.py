@@ -22,6 +22,13 @@ def run(cmd, **kw):
     return subprocess.run(cmd, check=True, **kw)
 
 
+def laco(arquivo, segundos, saida):
+    """Repete um áudio até `segundos` num WAV contínuo (sem loop dentro da mixagem: no ffmpeg 8, MP3 em loop trava a mistura)."""
+    run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", arquivo, "-t", f"{segundos:.2f}",
+         "-af", "aresample=44100,asetpts=N/SR/TB", "-ac", "2", "-ar", "44100", saida])
+    return saida
+
+
 def dur(p):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                          capture_output=True, text=True).stdout.strip()

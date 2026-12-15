@@ -336,7 +336,8 @@ def render(caso, parte, pasta, tmp, rnd=None):
     fc += f"{''.join(vozes)}amix=inputs={len(vozes)}:normalize=0,asplit=2[vz][key];"
     drone = SFX.um("amb_drone", rnd)
     if drone:
-        ent += ["-stream_loop", "-1", "-t", f"{total:.2f}", "-i", str(drone)]   # loop com fim: a versão nova do ffmpeg não fecha sozinha
+        from comum import laco
+        ent += ["-i", str(laco(drone, total, tmp / "drone.wav"))]   # zumbido já repetido num WAV (sem loop na mixagem)
         fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.45,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"; k += 1
     else:
         fc += "[tr]anull[mu0];"
@@ -348,7 +349,8 @@ def render(caso, parte, pasta, tmp, rnd=None):
         if not f:
             continue
         ini, dd = secs_t[i]
-        ent += ["-stream_loop", "-1", "-t", f"{dd + GAP:.2f}", "-i", str(f)]; ms = int(ini * 1000)
+        from comum import laco
+        ent += ["-i", str(laco(f, dd + GAP, tmp / f"amb{i}.wav"))]; ms = int(ini * 1000)
         fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{dd + GAP:.2f},afade=t=in:d=2,afade=t=out:st={max(0, dd - 1.5):.2f}:d=2.5,"
                f"volume=0.35,adelay={ms}|{ms}[a{k}];"); mix.append(f"[a{k}]"); k += 1
     for when, tag in sfx_ev:
@@ -357,7 +359,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
             continue
         ent += ["-i", str(f)]; ms = int(when * 1000); pan = rnd.uniform(-0.6, 0.6)
         l, r = round(min(1, 1 - pan), 2), round(min(1, 1 + pan), 2)
-        fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:6,afade=t=out:st=4.5:d=1.5,"
+        fc += (f"[{k}:a]asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,atrim=0:6,afade=t=out:st=4.5:d=1.5,"
                f"pan=stereo|c0={l}*c0|c1={r}*c1,volume={VOL.get(tag, 0.65) * 1.4:.2f},adelay={ms}|{ms}[s{k}];"); mix.append(f"[s{k}]"); k += 1
     ass = tmp / "tit.ass"
     ini_hist = secs_t[1][0] if len(secs_t) > 1 else 3
