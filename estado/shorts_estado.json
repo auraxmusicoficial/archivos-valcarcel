@@ -5,7 +5,8 @@
   "El incendio de 1858 y la noche en que Tomás Valcárcel desapareció",
   "La campana que sonó sola a las 3:33 AM | Caso Monteverde 1",
   "¿Quién oculta la verdad tras la campana rota? | Caso Monteverde 2",
-  "Una caja sin remitente y la foto que apareció en la escalera"
+  "Una caja sin remitente y la foto que apareció en la escalera",
+  "¿Qué susurra la campana rota del caso Monteverde?"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -24,13 +25,8 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-15T15:00:00Z": {
-   "tipo": "curiosidad",
-   "caso": "20261207-monteverde",
-   "arq": "estado/casos/20261207-monteverde/short_curiosidad_2026121512.json"
   }
  },
- "rodizio": 3,
+ "rodizio": 4,
  "20261207-monteverde:resumo1": true
 }

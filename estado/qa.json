@@ -383,5 +383,15 @@
   "quando": "2026-12-14T22:36",
   "tipo": "voz",
   "msg": "conserto: cortei 12.9s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-15T02:22",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-15T02:22",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
