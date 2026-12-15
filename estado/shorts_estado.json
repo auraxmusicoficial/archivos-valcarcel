@@ -7,7 +7,8 @@
   "¿Quién oculta la verdad tras la campana rota? | Caso Monteverde 2",
   "Una caja sin remitente y la foto que apareció en la escalera",
   "¿Qué susurra la campana rota del caso Monteverde?",
-  "El retrato que susurra: la caja bajo Don Rodrigo"
+  "El retrato que susurra: la caja bajo Don Rodrigo",
+  "¿Qué oculta la campana rota? El misterio de Monteverde continúa"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -26,13 +27,8 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-16T15:00:00Z": {
-   "tipo": "pregunta",
-   "caso": "20261207-monteverde",
-   "arq": "estado/casos/20261207-monteverde/short_pregunta_2026121612.json"
   }
  },
- "rodizio": 5,
+ "rodizio": 6,
  "20261207-monteverde:resumo1": true
 }
