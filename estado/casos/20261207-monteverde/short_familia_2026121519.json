@@ -1,0 +1,279 @@
+{
+ "titulo": "El retrato que susurra: la caja bajo Don Rodrigo",
+ "texto": "¿Alguna vez has sentido que una pintura te observa? [SFX:cuadro_cruje] En la escalera principal de la casona, el óleo de Don Rodrigo de Valcárcel parece seguirte con la mirada; su barba negra y la golilla blanca son tan nítidas que casi olfateas el polvo del siglo XVII. A los pies del retrato, casi oculta en la sombra, reposa una caja de madera con un sello de cera roja, jamás mencionada en los registros de la familia.\n\nUna tarde de niebla, mientras el viento golpeaba la ventana del ático, escuché un leve [SFX:puerta_cruje] que venía de la sala. Al acercarme, el reloj de la pared marcó las tres y veinte, y el sonido de una cadena arrastrándose se mezcló con el crujido de la madera bajo mis pies.\n\nAbriendo la caja, encontré una serie de cartas amarillentas, firmadas por un nombre que nunca aparece en la genealogía: \"El Guardián\". En una de ellas, la tinta temblorosa describía una noche en que los pájaros dejaron de cantar sobre el valle, como si el propio aire se hubiera vuelto testigo mudo.\n\n¿Será que esa caja guarda el secreto que el retrato siempre quiso contar, o es simplemente una sombra más que se cuela entre los cristales de tu espejo?\n[SFX:latido] Suscríbete al canal: cada semana abro un archivo nuevo.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "dark painting close up shadow, dark eerie cinematic scene matching: ¿Alguna vez has sentido que una pintura te observa?",
+   "busca_en": "dark painting close up shadow",
+   "trecho": "¿Alguna vez has sentido que una pintura te observa?",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "julián"
+   ],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, dim candlelight: A grand stone staircase inside an old colonial mansion, stone walls, heavy atmosphere, a man in a dark coat seen from behind standing at the bottom, looking up, dust particles floating in the air.",
+   "busca_en": "",
+   "trecho": "[SFX:cuadro_cruje] En la escalera principal de la casona,",
+   "_reuso": false,
+   "_arquivo": "sh/short_familia_2026121519_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "rodrigo"
+   ],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "primer plano",
+   "prompt_en": "Close-up, low angle: A detailed oil painting of a 17th-century man with a black beard and white ruff collar, hanging on a stone wall, the eyes appear to follow the viewer, dramatic lighting from a single candle source, texture of the canvas visible.",
+   "busca_en": "rain window night",
+   "trecho": "el óleo de Don Rodrigo de Valcárcel parece seguirte con la mirada;",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "rodrigo"
+   ],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up, side profile: The hand of the painted man in the oil portrait, painted with intricate detail, contrasting with the rough stone wall behind, dust motes swirling in the shadow, warm sepia tones.",
+   "busca_en": "",
+   "trecho": "su barba negra y la golilla blanca son tan nítidas que casi olfateas el polvo del siglo XVII.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, high angle: The stone floor at the base of the staircase, shadows lengthening, a faint outline of a wooden box visible in the corner, dim light filtering through a high window, eerie silence implied by stillness.",
+   "busca_en": "storm clouds night",
+   "trecho": "A los pies del retrato, casi oculta en la sombra,",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up, eye level: An old wooden box resting on a stone ledge, partially covered in dust, a red wax seal visible on the lid, the texture of the wood grain prominent, dramatic chiaroscuro lighting.",
+   "busca_en": "",
+   "trecho": "reposa una caja de madera con un sello de cera roja,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_6.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up, macro: The red wax seal on the wooden box, intricate details of the stamp, cracks in the wax, deep red color against the dark wood, shallow depth of field, mystery in the detail.",
+   "busca_en": "dust light beam dark",
+   "trecho": "jamás mencionada en los registros de la familia.",
+   "_reuso": true
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "",
+   "busca_en": "wind blowing fog window",
+   "trecho": "Una tarde de niebla, mientras el viento golpeaba la ventana del ático,",
+   "_conferido": true,
+   "_video": {
+    "id": 130876,
+    "url": "https://cdn.pixabay.com/video/2022/09/11/130876-748595913_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "old clock ticking dust, dark eerie cinematic scene matching: escuché un leve  que venía de la sala.",
+   "busca_en": "old clock ticking dust",
+   "trecho": "escuché un leve [SFX:puerta_cruje] que venía de la sala.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "julián"
+   ],
+   "escenario": "casona_valcarcel_salon",
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot, point of view: A man's hand reaching out to touch a large wall clock in an old salon, the clock hands pointing to 3:20, the face of the clock aged and yellowed, dim lighting from a nearby lamp.",
+   "busca_en": "",
+   "trecho": "Al acercarme, el reloj de la pared marcó las tres y veinte,",
+   "_reuso": false,
+   "_arquivo": "sh/short_familia_2026121519_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "chain dragging metal floor, dark eerie cinematic scene matching: y el sonido de una cadena arrastrándose se mezcló con el crujido de la madera bajo mis pies.",
+   "busca_en": "storm clouds night",
+   "trecho": "y el sonido de una cadena arrastrándose se mezcló con el crujido de la madera bajo mis pies.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "julián"
+   ],
+   "escenario": "casona_valcarcel_salon",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up, top down: A pair of hands opening an old wooden box on a wooden table, revealing yellowed letters inside, the paper looks brittle and ancient, warm candlelight illuminating the scene, dust rising.",
+   "busca_en": "",
+   "trecho": "Abriendo la caja, encontré una serie de cartas amarillentas,",
+   "_reuso": false,
+   "_arquivo": "sh/short_familia_2026121519_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "casona_valcarcel_salon",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up, side angle: A section of an old letter with handwriting, the penmanship is shaky and faded, the words are illegible but the style is old, the paper texture is rough, shadow of a hand moving over it.",
+   "busca_en": "candle flame dark",
+   "trecho": "firmadas por un nombre que nunca aparece en la genealogía: \"El Guardián\".",
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "",
+   "busca_en": "dark valley night silence",
+   "trecho": "En una de ellas,",
+   "_conferido": true,
+   "_video": {
+    "id": 168447,
+    "url": "https://cdn.pixabay.com/video/2023/06/23/168447-839220680_large.mp4"
+   }
+  },
+  {
+   "n": 14,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "birds flying away dusk, dark eerie cinematic scene matching: la tinta temblorosa describía una noche en que los pájaros dejaron de cantar sobre el valle,",
+   "busca_en": "birds flying away dusk",
+   "trecho": "la tinta temblorosa describía una noche en que los pájaros dejaron de cantar sobre el valle,",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 15,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "",
+   "busca_en": "fog rolling over landscape",
+   "trecho": "como si el propio aire se hubiera vuelto testigo mudo.",
+   "_conferido": true,
+   "_video": {
+    "id": 111101,
+    "url": "https://cdn.pixabay.com/video/2022/03/18/111101-689925384_large.mp4"
+   }
+  },
+  {
+   "n": 16,
+   "tipo": "img",
+   "personajes": [
+    "rodrigo"
+   ],
+   "escenario": "casona_valcarcel_escalera",
+   "objetos": [],
+   "encuadre": "contrapicado",
+   "prompt_en": "Low angle, wide shot: Looking up at the oil painting of the man on the wall, the perspective makes the figure look looming and dominant, the room feels small and enclosed, shadows deepening in the corners.",
+   "busca_en": "",
+   "trecho": "¿Será que esa caja guarda el secreto que el retrato siempre quiso contar,",
+   "_reuso": false,
+   "_arquivo": "sh/short_familia_2026121519_16.jpg"
+  },
+  {
+   "n": 17,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "mirror reflection shadow, dark eerie cinematic scene matching: o es simplemente una sombra más que se cuela entre los cristales de tu espejo?",
+   "busca_en": "mirror reflection shadow",
+   "trecho": "o es simplemente una sombra más que se cuela entre los cristales de tu espejo?",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 18,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "",
+   "busca_en": "dusty old archive room",
+   "trecho": "[SFX:latido] Suscríbete al canal: cada semana abro un archivo nuevo.",
+   "_conferido": true,
+   "_video": {
+    "id": 49375,
+    "url": "https://cdn.pixabay.com/video/2020/09/08/49375-459436752_large.mp4"
+   }
+  }
+ ],
+ "tipo": "familia",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
