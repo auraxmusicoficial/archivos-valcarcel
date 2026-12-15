@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 14/12/2026 20:23 (Brasília)
+Atualizado em 14/12/2026 22:36 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - (nenhum encontrado)
@@ -11,4 +11,4 @@ Atualizado em 14/12/2026 20:23 (Brasília)
 - nenhuma
 
 ## Avisos abertos
-- 🟠 Falta o vídeo longo de 14/12 às 21:00
+- nenhum

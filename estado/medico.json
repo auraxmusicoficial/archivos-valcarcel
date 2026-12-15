@@ -14,16 +14,12 @@
   49141101961,
   49215311081
  ],
- "faltando": {
-  "falta:vídeo longo:2026-12-15T00:00:00+00:00": "2026-12-13T09:46:38.115421+00:00"
- },
+ "faltando": {},
  "assinaturas": {
   "falha:producao.yml": {
    "sig": "{\"message\":\"API rate limit exceeded for N.N.N.N. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more",
    "vezes": 1
   }
  },
- "alertados": {
-  "falta:vídeo longo:2026-12-15T00:00:00+00:00": "2026-12-14T15:56:26.974147+00:00"
- }
+ "alertados": {}
 }
