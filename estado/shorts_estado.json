@@ -28,14 +28,8 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-17T15:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261215-carvajal",
-   "arq": "estado/casos/20261215-carvajal/short_capitulo_2026121712.json"
   }
  },
  "rodizio": 7,
- "20261207-monteverde:resumo1": true,
- "20261215-carvajal:cap": 1
+ "20261207-monteverde:resumo1": true
 }

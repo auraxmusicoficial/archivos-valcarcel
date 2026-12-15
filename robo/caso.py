@@ -552,6 +552,9 @@ def capitulos(d, anteriores_textos=(), anteriores_titulos=()):
             c["parte"] = 1 if i < len(caps) / 2 else 2
             if any(parecido(c["texto"], o["texto"]) > 0.15 for o in caps[:i]) or any(parecido(c["texto"], t) > 0.2 for t in anteriores_textos):
                 ruim = True; print("capítulo", i + 1, "repete trecho de outro: refaço")
+        aberturas = [re.split(r"(?<=[.!?…])\s", re.sub(r"\[[^\]]*\]", "", c["texto"]).strip())[0] for c in caps]
+        if sum(a.endswith("?") for a in aberturas) > 2 or len({" ".join(a.lower().split()[:3]) for a in aberturas}) < len(aberturas) - 1:
+            ruim = True; print("aberturas dos capítulos muito parecidas: refaço")
         ganchos = [_titulo_base(c.get("gancho", "")) for c in caps]
         if len(set(ganchos)) < len(ganchos) or any(titulo_repetido(c.get("gancho", ""), anteriores_titulos) for c in caps):
             ruim = True; print("títulos de capítulo repetidos: refaço")
