@@ -1,0 +1,193 @@
+{
+ "titulo": "El Caso Carvajal · Cap. 1: Sombras que no siguen al sol",
+ "texto": "El Caso Carvajal. Capítulo 1. ¿Alguna vez has visto una sombra que se queda inmóvil mientras el sol se mueve? [SFX:cuervo] En la tarde en que la camanchaca empezó a envolver San Lorenzo, Carmela Varas cruzó el patio de la casona y notó que las sombras de los pinos no se deslizaban con la luz. [SFX:paso] Al volver al salón, la lámpara de aceite titiló y un espejo colgado en la pared reflejó una figura que no estaba allí. [SFX:campana] El espejo, con su marco de madera tallada, mostraba una silueta difusa, como si el aire mismo se hubiera espesado. Carmela se acercó, su mano tembló al tocar el cristal, y escuchó un susurro que decía \"el vacío llama\". [SFX:susurros] El aire se volvió más denso, como si algo pesado estuviera oculto bajo el polvo. ¿Qué habría atrapado esa sombra que no pertenece al día? [SFX:latido] Sígueme para el capítulo 2. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano general, contrapicado",
+   "prompt_en": "Wide low angle shot of the facade of La Casona Carvajal in 1876. Dusty ochre stone and adobe walls under a harsh, flat white desert sun. The architecture is stark and imposing. No people. High contrast, deep obsidian shadows, atmosphere of isolation in the Atacama desert.",
+   "trecho": "El Caso Carvajal. Capítulo 1.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano medio, perfil",
+   "prompt_en": "Medium shot from the side of Carmela Varas, a woman in a modest 1876 Chilean dress, standing still in a dusty courtyard. Her body is rigid, eyes fixed on a long shadow cast by a nearby tree. The light is harsh. She is not moving, frozen in time. Dust particles visible in the air.",
+   "trecho": "¿Alguna vez has visto una sombra que se queda inmóvil mientras el sol se mueve?",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Thick fog rolling through a dark alley",
+   "busca_en": "thick fog rolling through dark alley",
+   "trecho": "[SFX:cuervo] En la tarde en que la camanchaca empezó a envolver San Lorenzo,",
+   "_conferido": true,
+   "_video": {
+    "id": 16011,
+    "url": "https://cdn.pixabay.com/video/2018/05/05/16011-268207201_large.mp4"
+   }
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano detalle, cenital",
+   "prompt_en": "High angle close up of the ground in a courtyard. The long, sharp shadows of pine trees stretch across the dusty stone floor, but they appear disconnected from the light source, looking frozen and unnatural. A woman's foot in a period-appropriate shoe steps into the frame, hesitating. Dusty ochre and obsidian palette.",
+   "trecho": "Carmela Varas cruzó el patio de la casona y notó que las sombras de los pinos no se deslizaban con la luz.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano medio, interior",
+   "prompt_en": "Medium shot of Carmela Varas entering a dimly lit period room. She holds a lantern or relies on the light from a nearby oil lamp. Her expression is wary. The room is filled with old furniture, dust motes dancing in the pale candle flame yellow light. Low-key lighting.",
+   "trecho": "[SFX:paso] Al volver al salón,",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano detalle, reflejo",
+   "prompt_en": "Close up of an antique oil lamp with a flickering flame. Next to it, a mirror with a carved wooden frame reflects a dark, indistinct silhouette that is not present in the room. The reflection is blurry and disturbing. Dusty ochre and black tones.",
+   "trecho": "la lámpara de aceite titiló y un espejo colgado en la pared reflejó una figura que no estaba allí.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "primer plano, macro",
+   "prompt_en": "Extreme close up of the mirror surface. The reflection of the silhouette is diffused, like heat haze or thick air. The details are unclear, just a dark shape against the dim room. The glass has slight imperfections. High contrast, eerie atmosphere.",
+   "trecho": "[SFX:campana] El espejo, con su marco de madera tallada, mostraba una silueta difusa,",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "primer plano, manos",
+   "prompt_en": "Close up of a woman's hand trembling as it reaches out to touch the edge of a wooden mirror frame. The fingers are pale, nails clean but manicured in a 19th-century style. The background is blurred darkness. Tension is palpable.",
+   "trecho": "como si el aire mismo se hubiera espesado.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano detalle abstracto",
+   "prompt_en": "Smoke rising from a candle in the dark",
+   "busca_en": "candle smoke rising in dark room",
+   "trecho": "Carmela se acercó, su mano tembló al tocar el cristal, y escuchó un susurro que decía \"el vacío llama\".",
+   "_conferido": true,
+   "_video": {
+    "id": 216833,
+    "url": "https://cdn.pixabay.com/video/2024/06/15/216833_large.mp4"
+   }
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano general, interior",
+   "prompt_en": "Wide shot of the room from a corner. Carmela Varas stands in the center, looking down at the floor. The air appears heavy, with visible dust particles suspended in the single beam of light from the window or lamp. The room feels oppressive and crowded with invisible weight. Dusty ochre tones.",
+   "trecho": "[SFX:susurros] El aire se volvió más denso, como si algo pesado estuviera oculto bajo el polvo.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle, objeto",
+   "prompt_en": "Close up of a dusty, antique camera lens or optical instrument (The Lens of Absence) sitting on a wooden table. The glass is clouded with age. A shadow falls across it. The object looks like an eye. Deep obsidian black and pale yellow light.",
+   "trecho": "¿Qué habría atrapado esa sombra que no pertenece al día?",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general, exterior",
+   "prompt_en": "wind blowing sand over desert rocks, dark eerie cinematic scene matching:  Sígueme para el capítulo 2.",
+   "busca_en": "wind blowing sand over desert rocks",
+   "trecho": "[SFX:latido] Sígueme para el capítulo 2.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "plano general, picado",
+   "prompt_en": "High angle shot looking down at a dark, empty gallery in an old church or building (Galería 13). Rows of empty chairs or pews. A single beam of light cuts through the darkness, illuminating dust. The atmosphere is silent and waiting. Dusty ochre and black palette.",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_3.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
