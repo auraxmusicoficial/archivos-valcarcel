@@ -936,7 +936,30 @@ def reparar():
     git_salvar("valcarcel: reparo do registro das partes agendadas")
 
 
+def tirar_shorts():
+    """Tira do agendamento os Shorts listados em estado/tirar_shorts.json (ficam privados, sem data: não saem) e libera o horário
+    para o robô fazer Shorts novos. Não apaga nada do canal."""
+    import urllib.request
+    from youtube import token
+    ids = ler(EST / "tirar_shorts.json", [])
+    if not ids:
+        return print("nenhum Short para tirar")
+    h = {"Authorization": "Bearer " + token(), "Content-Type": "application/json"}
+    pub = ler(EST / "publicados.json", [])
+    for vid in ids:
+        corpo = {"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+        req = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=status", json.dumps(corpo).encode(), h, method="PUT")
+        r = json.load(urllib.request.urlopen(req, timeout=60))
+        print("Short tirado do agendamento:", vid, r.get("status", {}).get("privacyStatus"), r.get("status", {}).get("publishAt"))
+        pub = [x for x in pub if x.get("video_id") != vid]
+    salvar(EST / "publicados.json", pub); salvar(EST / "tirar_shorts.json", [])
+    git_salvar("valcarcel: Shorts antigos tirados do agendamento")
+
+
 def main():
+    if "tirar" in sys.argv:
+        tirar_shorts()
+        sys.argv = [sys.argv[0], "short"]   # e já faz os Shorts novos nos horários liberados
     if "testeff" in sys.argv:   # monta 1 Short de teste (não publica) mostrando o progresso do ffmpeg
         os.environ["FFDEBUG"] = "1"
         return fazer_short(teste=True)

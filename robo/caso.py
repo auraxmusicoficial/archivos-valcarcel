@@ -498,8 +498,8 @@ def par_shorts(d, k):
 
 
 # ---------- Shorts em CAPÍTULOS (combinado com Felipe em 15/12/2026) ----------
-# Cada caso vira uma minissérie de Shorts em ordem: Capítulo 1, 2, 3... cada um conta um trecho NOVO da história (nunca reconta
-# o anterior), termina em suspense e leva ao vídeo longo. Nada de Shorts soltos que repetem a premissa.
+# Cada caso vira uma minissérie de Shorts "trailer" (Cap. 1, 2, 3...): cada um mostra UM mistério diferente do caso, sem contar a
+# história nem o final, e manda para o vídeo longo. Nada de Shorts soltos que repetem a premissa (combinado com Felipe em 15/12/2026).
 N_CAPITULOS = 8
 
 
@@ -531,19 +531,24 @@ def capitulos(d, anteriores_textos=(), anteriores_titulos=()):
     """Escreve de uma vez a minissérie de Shorts do caso (continuidade garantida). Cada capítulo traz o trecho em que está
     ('parte': 1 ou 2) para o robô dizer qual vídeo longo assistir."""
     p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\n"
-         f"Divide la historia de este caso en {N_CAPITULOS} CAPÍTULOS cortos para Shorts verticales, narrados por Julián, EN ORDEN, como una "
-         "miniserie: el capítulo 1 empieza la historia y cada capítulo siguiente CONTINÚA exactamente donde terminó el anterior, con hechos, "
-         "lugares, diálogos y pistas NUEVOS. Prohibido volver a contar la premisa o lo que ya se contó: como máximo UNA frase corta de "
-         "recuerdo al empezar ('Ayer les conté que...'). Cada capítulo tiene entre 140 y 190 palabras, empieza con un gancho concreto y "
-         "termina en el momento más tenso (cliffhanger), sin cerrar. "
-         f"Los capítulos 1 a {N_CAPITULOS // 2} cubren la PRIMERA mitad de la historia (hasta el gancho de la Parte 1: '{d.get('gancho_parte1', '')}'); "
-         f"los capítulos {N_CAPITULOS // 2 + 1} a {N_CAPITULOS} cubren la segunda mitad, pero NUNCA revelan la verdad, el culpable ni el final "
-         "(eso queda para el video largo). Usa SOLO los personajes del expediente. " + CURIOSIDAD +
+         f"Escribe {N_CAPITULOS} CAPÍTULOS de Shorts verticales narrados por Julián para crear EXPECTATIVA por el video largo de este caso. "
+         "IMPORTANTE: los Shorts NO cuentan la historia. Son como el tráiler de una serie: muestran una puerta entreabierta y la cierran. "
+         "Cada capítulo toma UN solo elemento DISTINTO del caso (un objeto de la caja, una frase escrita en un documento, un personaje y lo "
+         "que esconde, un lugar, un ruido, una fecha, una foto, una contradicción en los testimonios) y lo presenta de forma inquietante, "
+         "SIN explicarlo y SIN decir qué pasó después. Reglas: nunca narres la secuencia de los hechos; nunca reveles qué causa el fenómeno, "
+         "quién es el culpable, qué le pasó a nadie ni cómo termina; nada de 'entonces', 'después', 'al final'; deja como mucho UNA pista "
+         "concreta por capítulo y termina con una pregunta o una frase que obligue a ver el video largo para entender. "
+         "La miniserie tiene continuidad: el capítulo 1 presenta el caso (lugar, año y el primer misterio); cada capítulo siguiente abre "
+         "una puerta NUEVA del mismo caso y puede recordar en una frase corta la anterior ('Ayer les mostré la foto... hoy, la carta'). "
+         f"Los capítulos 1 a {N_CAPITULOS // 2} usan solo elementos de la PRIMERA mitad del expediente; los demás, de la segunda mitad, "
+         "siempre sin spoilers. Cada capítulo tiene entre 110 y 160 palabras, empieza con un gancho concreto y VARIADO (una acción, una frase "
+         "de un personaje, un sonido, un objeto, un dato inquietante; como máximo DOS capítulos pueden empezar con pregunta y nunca con "
+         "'¿Qué harías si...?' ni '¿Alguna vez...?'). Usa SOLO los personajes del expediente. "
          "NO escribas el número de archivo, ni 'capítulo X', ni la llamada a suscribirse ni a ver el video largo: el robot los añade. "
          f"Inserta entre cinco y ocho marcas [SFX:nombre] por capítulo donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
-         "Cada capítulo tiene un 'gancho' para el título: 3 a 6 palabras, distinto de todos los demás, sobre lo que pasa EN ESE capítulo "
-         f"(nunca genérico). No uses estos títulos que ya salieron en el canal: {list(anteriores_titulos)[-20:]}. "
-         'Responde SOLO JSON: {"capitulos": [{"gancho": "...", "texto": "..."}, ...]}')
+         "Cada capítulo tiene un 'gancho' para el título: 3 a 6 palabras, distinto de todos los demás, sobre el misterio de ESE capítulo, "
+         f"sin spoiler (nunca genérico). No uses estos títulos que ya salieron en el canal: {list(anteriores_titulos)[-20:]}. "
+         'Responde SOLO JSON: {"capitulos": [{"gancho": "...", "elemento": "qué elemento del caso usa", "texto": "..."}, ...]}')
     for tentativa in range(3):
         caps = [c for c in _json(p, max_tokens=9000).get("capitulos", []) if c.get("texto")][:N_CAPITULOS]
         ruim = len(caps) < N_CAPITULOS - 2
@@ -555,6 +560,10 @@ def capitulos(d, anteriores_textos=(), anteriores_titulos=()):
         aberturas = [re.split(r"(?<=[.!?…])\s", re.sub(r"\[[^\]]*\]", "", c["texto"]).strip())[0] for c in caps]
         if sum(a.endswith("?") for a in aberturas) > 2 or len({" ".join(a.lower().split()[:3]) for a in aberturas}) < len(aberturas) - 1:
             ruim = True; print("aberturas dos capítulos muito parecidas: refaço")
+        segredos = [str(d.get(k, "")) for k in ("verdad", "final", "giro")]
+        for i, c in enumerate(caps):
+            if any(parecido(c["texto"], x) > 0.12 for x in segredos if len(x) > 40):
+                ruim = True; print("capítulo", i + 1, "entrega o final: refaço")
         ganchos = [_titulo_base(c.get("gancho", "")) for c in caps]
         if len(set(ganchos)) < len(ganchos) or any(titulo_repetido(c.get("gancho", ""), anteriores_titulos) for c in caps):
             ruim = True; print("títulos de capítulo repetidos: refaço")
