@@ -488,5 +488,20 @@
   "quando": "2026-12-15T12:53",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-15T22:37",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Monteverde. Capítulo 1.; IA cortou: San Miguel de la Cuesta, Perú, 1924."
+ },
+ {
+  "quando": "2026-12-15T22:40",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-15T22:40",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
