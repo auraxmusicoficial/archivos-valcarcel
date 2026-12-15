@@ -418,5 +418,30 @@
   "quando": "2026-12-15T04:47",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-15T04:50",
+  "tipo": "voz",
+  "msg": "conserto: cortei 11.1s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-15T04:58",
+  "tipo": "voz",
+  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-15T05:00",
+  "tipo": "voz",
+  "msg": "conserto: cortei 10.9s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-15T06:06",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-15T06:07",
+  "tipo": "vídeo",
+  "msg": "parte2.mp4: APROVADO"
  }
 ]

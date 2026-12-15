@@ -1,0 +1,43 @@
+[
+ {
+  "numero": 38,
+  "titulo": "El Caso Monteverde: El eco del campanario",
+  "epoca": "1924",
+  "lugar": "San Miguel de la Cuesta, Perú",
+  "personajes": [
+   {
+    "nombre": "Padre Alejandro Monteverde",
+    "rol": "Víctima / Desaparecido",
+    "destino": "Desaparece. Su cuerpo nunca se encuentra, solo su reloj de bolsillo se halla en el pozo de la campana, parado a las 3:33 AM."
+   },
+   {
+    "nombre": "Don Isaías Fuentes",
+    "rol": "Sospechoso / Testigo",
+    "destino": "Sobrevive, pero queda ciego en un ojo debido a una explosión accidental en su estudio mientras intentaba revelar la última foto del capellán. Se convierte en el narrador no oficial de los sucesos posteriores."
+   },
+   {
+    "nombre": "Sra. Rosaura Quesada",
+    "rol": "Motivación oculta / Pista viviente",
+    "destino": "Después de la desaparición, pierde la casa por la deuda, pero su hijo se convierte en el nuevo párroco, siguiendo los pasos de su padre biológico. Ellos dos viven en una cabaña al borde de la ciudad, alejados de la política local."
+   },
+   {
+    "nombre": "Señor Rafael Peralta",
+    "rol": "Sospechoso principal / Antagonista visible",
+    "destino": "Descubre la verdad sobre el sacristán. Intenta delatarlo para ganar crédito, pero el sacristán ya ha huido con la evidencia. Peralta queda arruinado por las deudas que no pudieron pagar y muere de un infarto poco después, solo en su despacho."
+   },
+   {
+    "nombre": "Mateo El Sacristán",
+    "rol": "Culpable / El que menos se sospecha",
+    "destino": "Desaparece con los títulos de la mina. Se rumorea que huyó al extranjero, pero la última foto del fotógrafo lo muestra subiendo al campanario, mirando hacia abajo, con una sonrisa que no le conocían. Su paradero exacto nunca se confirmó."
+   }
+  ],
+  "pruebas": "Un sobre grueso de papel manila, atado con cordel y sellado con lacre rojo, con la etiqueta escrita a mano. Adentro: un diario de bordes quemados, una foto sepia del capellán con la cara borrosa, tres cartas de deudas firmadas con una caligrafía idéntica, un trozo de tela de saco de yute con un olor a azufre, y una campana pequeña de bronce, grieta en medio, que al sacudirla suena apagada, como si la llenaran de algodón.",
+  "final": "abierto",
+  "imagen_final": "Una foto antigua sepia, ligeramente borrosa, tomada desde abajo mirando hacia el campanario. En el borde de la esquina, casi invisible, se ve la mano de Mateo sosteniendo un sobre de papel amarillo. Al fondo, la niebla engulle la ciudad. La campana, en primer plano, tiene una grieta que forma la forma de una boca abierta gritando.",
+  "videos": [
+   "5x2U_TRcxIY",
+   "AnCVtFsMT_I"
+  ],
+  "ligado": false
+ }
+]
