@@ -326,22 +326,26 @@ def render(caso, parte, pasta, tmp, rnd=None):
     # ---------- áudio ----------
     lista = tmp / "vozes.txt"
     trilha.gerar(tmp / "trilha.wav", total, curva, golpes, semente=rnd.randint(0, 10 ** 6))
-    ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav")]
-    fc, k = "", 2
-    fc += f"[1:a]aresample=44100,volume=0.75,pan=stereo|c0=c0|c1=c0[tr];"
-    vozes = []
-    for st, a in falas:
-        ent += ["-i", str(a)]; ms = int(st * 1000)
-        fc += f"[{k}:a]adelay={ms}|{ms},pan=stereo|c0=c0|c1=c0[v{k}];"; vozes.append(f"[v{k}]"); k += 1
-    fc += f"{''.join(vozes)}amix=inputs={len(vozes)}:normalize=0,asplit=2[vz][key];"
+    from comum import mixar_audio, juntar
+    # 1) só as vozes, num WAV (sem asplit); 2) mixagem só de áudio; 3) junta com o vídeo — o grafo único travava no ffmpeg 8
+    ev, fv = [], ""
+    for i, (st, a) in enumerate(falas):
+        ev += ["-i", str(a)]; ms = int(st * 1000)
+        fv += f"[{i}:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,pan=stereo|c0=c0|c1=c0,adelay={ms}|{ms}[v{i}];"
+    fv += f"{''.join(f'[v{i}]' for i in range(len(falas)))}amix=inputs={len(falas)}:normalize=0,apad=whole_dur={total:.2f}[a]"
+    mixar_audio(ev, fv, tmp / "vozes.wav", total, tmp)
+    ent = ["-i", str(tmp / "trilha.wav"), "-i", str(tmp / "vozes.wav"), "-i", str(tmp / "vozes.wav")]
+    fc = (f"[0:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,volume=0.75,pan=stereo|c0=c0|c1=c0[tr];"
+          f"[1:a]aformat=sample_fmts=fltp:channel_layouts=stereo[vz];[2:a]aformat=sample_fmts=fltp:channel_layouts=stereo[keyp];")
+    k = 3
     drone = SFX.um("amb_drone", rnd)
     if drone:
         from comum import laco
         ent += ["-i", str(laco(drone, total, tmp / "drone.wav"))]   # zumbido já repetido num WAV (sem loop na mixagem)
-        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.45,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"; k += 1
+        fc += f"[{k}:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=0.45,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"; k += 1
     else:
         fc += "[tr]anull[mu0];"
-    fc += f"[key]apad=whole_dur={total:.2f}[keyp];[mu0][keyp]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=600:makeup=1[mu];"
+    fc += "[mu0][keyp]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=600:makeup=1[mu];"
     mix = ["[mu]", "[vz]"]
     for i, s in enumerate(P["secoes"]):   # ambiente da seção, baixinho, em loop
         amb = s.get("ambiente") or "ninguno"
@@ -351,7 +355,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
         ini, dd = secs_t[i]
         from comum import laco
         ent += ["-i", str(laco(f, dd + GAP, tmp / f"amb{i}.wav"))]; ms = int(ini * 1000)
-        fc += (f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{dd + GAP:.2f},afade=t=in:d=2,afade=t=out:st={max(0, dd - 1.5):.2f}:d=2.5,"
+        fc += (f"[{k}:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=0:{dd + GAP:.2f},afade=t=in:d=2,afade=t=out:st={max(0, dd - 1.5):.2f}:d=2.5,"
                f"volume=0.35,adelay={ms}|{ms}[a{k}];"); mix.append(f"[a{k}]"); k += 1
     for when, tag in sfx_ev:
         f = SFX.um(tag, rnd)
@@ -359,18 +363,17 @@ def render(caso, parte, pasta, tmp, rnd=None):
             continue
         ent += ["-i", str(f)]; ms = int(when * 1000); pan = rnd.uniform(-0.6, 0.6)
         l, r = round(min(1, 1 - pan), 2), round(min(1, 1 + pan), 2)
-        fc += (f"[{k}:a]asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,atrim=0:6,afade=t=out:st=4.5:d=1.5,"
+        fc += (f"[{k}:a]asetpts=PTS-STARTPTS,aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=0:6,asetpts=PTS-STARTPTS,afade=t=out:st=4.5:d=1.5,"
                f"pan=stereo|c0={l}*c0|c1={r}*c1,volume={VOL.get(tag, 0.65) * 1.4:.2f},adelay={ms}|{ms}[s{k}];"); mix.append(f"[s{k}]"); k += 1
     ass = tmp / "tit.ass"
     ini_hist = secs_t[1][0] if len(secs_t) > 1 else 3
     ass_titulo(d, parte, ini_hist, ass, total, P.get("proximo"))
-    fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
-           f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
-    (tmp / "fc.txt").write_text(fc)
+    fc += f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a]"
+    mixar_audio(ent, fc, tmp / "mix.wav", total, tmp)
     video = Path(tmp).parent / f"parte{parte}.mp4"
-    run(["ffmpeg", "-y", "-nostdin", "-v", "error", *ent, "-filter_complex_script", tmp / "fc.txt", "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-g", "48", "-pix_fmt", "yuv420p", "-r", str(FPS),
-         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", video])
+    juntar(tmp / "visual.mp4", tmp / "mix.wav", ass, total, video, FONTES,
+           ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-g", "48", "-pix_fmt", "yuv420p", "-r", str(FPS),
+            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart"])
     # revisor automático: troca trechos fora da história/época antes de publicar (áudio intacto)
     import revisor
     ctx = f"{d.get('titulo', '')}. {d.get('premisa', '') or ''} {d.get('ambientacion', '') or ''} Lugar: {d.get('lugar', '')}"

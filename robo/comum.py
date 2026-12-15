@@ -29,6 +29,23 @@ def laco(arquivo, segundos, saida):
     return saida
 
 
+def mixar_audio(ent, fc, saida, total, tmp):
+    """Mixagem só de áudio, num ffmpeg separado do vídeo (vídeo + áudio no mesmo grafo travava no ffmpeg 8)."""
+    script = Path(tmp) / (Path(saida).stem + "_fc.txt")
+    script.write_text(fc)
+    run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex_script", script, "-map", "[a]", "-t", f"{total:.2f}",
+         "-c:a", "pcm_s16le", "-ar", "44100", "-ac", "2", saida], timeout=15 * 60)
+    return saida
+
+
+def juntar(video, audio, ass, total, saida, fontes, extra):
+    """Vídeo + legendas + áudio já mixado (WAV) → MP4 final."""
+    run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", audio,
+         "-filter_complex", f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={fontes}[v]", "-map", "[v]", "-map", "1:a",
+         "-t", f"{total:.2f}", *extra, saida])
+    return saida
+
+
 def dur(p):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                          capture_output=True, text=True).stdout.strip()

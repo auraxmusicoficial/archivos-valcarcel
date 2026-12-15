@@ -70,33 +70,37 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
                  semente=semente)
     fim_txt = {1: "PARTE 2 ➜", 2: "CASO COMPLETO\\NEN EL CANAL"}.get(parte, "UN ARCHIVO NUEVO\\NCADA SEMANA")
     ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass, short.get("cartela"))
-    ent = ["-i", str(tmp / "visual.mp4"), "-i", str(tmp / "trilha.wav"), "-i", str(a)]
-    drone = SFX.um("amb_drone", rnd)
-    fc = (f"[2:a]adelay={int(ini * 1000)}|{int(ini * 1000)},pan=stereo|c0=c0|c1=c0,asplit=2[vz][key];"
-          f"[1:a]aresample=44100,volume=0.85,pan=stereo|c0=c0|c1=c0[tr];")
+    # áudio mixado à parte (só áudio), depois juntado ao vídeo — no ffmpeg 8 o grafo único vídeo+áudio travava
+    d0 = int(ini * 1000)
+    ent = ["-i", str(tmp / "trilha.wav"), "-i", str(a), "-i", str(a)]   # voz entra 2x: uma p/ a mixagem, outra p/ o "duck" (sem asplit)
+    fc = (f"[1:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,pan=stereo|c0=c0|c1=c0,adelay={d0}|{d0},apad=whole_dur={total:.2f}[vz];"
+          f"[2:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,pan=stereo|c0=c0|c1=c0,adelay={d0}|{d0},apad=whole_dur={total:.2f}[keyp];"
+          f"[0:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,volume=0.85,pan=stereo|c0=c0|c1=c0[tr];")
     k = 3
+    drone = SFX.um("amb_drone", rnd)
     if drone:
         from comum import laco
         ent += ["-i", str(laco(drone, total, tmp / "drone.wav"))]   # zumbido já repetido num WAV (sem loop na mixagem)
-        fc += f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.55,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"
+        fc += f"[{k}:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=0.55,atrim=0:{total:.2f}[dr];[tr][dr]amix=inputs=2:normalize=0[mu0];"
         k += 1
     else:
         fc += "[tr]anull[mu0];"
     # a música abaixa um pouco quando a voz fala e volta nas pausas
-    fc += f"[key]apad=whole_dur={total:.2f}[keyp];[mu0][keyp]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=500:makeup=1[mu];"
+    fc += "[mu0][keyp]sidechaincompress=threshold=0.04:ratio=3:attack=30:release=500:makeup=1[mu];"
     mix = ["[mu]", "[vz]"]
     for when, tag in evs:
         f = SFX.um(tag, rnd)
         if not f:
             continue
         ent += ["-i", str(f)]; ms = int(when * 1000)
-        fc += f"[{k}:a]asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,atrim=0:5,afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65) * 1.5:.2f},adelay={ms}|{ms}[s{k}];"
+        fc += (f"[{k}:a]asetpts=PTS-STARTPTS,aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=0:5,asetpts=PTS-STARTPTS,"
+               f"afade=t=out:st=3.8:d=1.2,volume={VOL.get(tag, 0.65) * 1.5:.2f},adelay={ms}|{ms}[s{k}];")
         mix.append(f"[s{k}]"); k += 1
-    fc += (f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a];"
-           f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={FONTES}[v]")
-    run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k",
-         "-movflags", "+faststart", saida])
+    fc += f"{''.join(mix)}amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:{total:.2f}[a]"
+    from comum import mixar_audio, juntar
+    mixar_audio(ent, fc, tmp / "mix.wav", total, tmp)
+    juntar(tmp / "visual.mp4", tmp / "mix.wav", ass, total, saida, FONTES,
+           ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart"])
     import revisor   # revisor automático antes de publicar
     rev = revisor.revisar(saida, "Short vertical de Los Archivos Valcárcel: " + re.sub(r"\[[^\]]*\]", "", short["texto"])[:300],
                           short.get("epoca", ""), ass=ass, w=W, h=H, fps=FPS, fontes=FONTES)
