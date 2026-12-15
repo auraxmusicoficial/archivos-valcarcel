@@ -1,0 +1,307 @@
+{
+ "titulo": "¿Qué oculta la campana rota? El misterio de Monteverde continúa",
+ "texto": "[SFX:puerta_golpe] ¿Alguna vez has escuchado el sonido de una campana que parece morir al ser sacudida? En San Miguel de la Cuesta, la niebla se cuela por cada ventana y esa noche, la campana del campanario quedó partida, [SFX:puerta_cruje] como si el tiempo la hubiera aplastado. El capellán Alejandro Monteverde desapareció justo antes de la fiesta de la Virgen, dejando tras de sí un diario manchado de vino y una nota que huele a azufre. [SFX:golpe_seco]\n\n[SFX:pasos] Don Isaías Fuentes, el mercader de la plaza, asegura haber visto sombras en la cripta, mientras la señora Rosaura Quesada, siempre tan amable, guarda una llave que nunca ha usado. Rafael Peralta, el hacendado de la hacienda, se muestra impaciente, [SFX:reloj] y Mateo, el joven sacristán, parece nervioso al pasar el rosario.\n\n[SFX:campana] Cada pista en el sobre de papel manila vibra con un secreto: tres cartas con la misma caligrafía, una foto borrosa del capellán, y esa campana que suena como si estuviera llena de algodón.\n\n[SFX:susurros] Si tú estuvieras allí, ¿qué crees que susurran los muertos bajo la cripta? ¿Quién crees que realmente tomó la campana y por qué? Deja tu teoría y mantente atento; la respuesta está más cerca de lo que imaginas, tal vez justo detrás de la puerta que ahora cruje. Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Primer plano extremo",
+   "prompt_en": "Extreme close-up of a large, ancient bronze church bell with a deep, jagged crack running through its body, hanging in a dark stone tower, lit by a single flickering candle, dust motes floating in the air, dark cinematic photography, no text",
+   "busca_en": "",
+   "trecho": "[SFX:puerta_golpe] ¿Alguna vez has escuchado el sonido de una campana que parece morir al ser sacudida?",
+   "_reuso": false,
+   "_arquivo": "sh/short_pregunta_2026121612_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Plano general",
+   "prompt_en": "",
+   "busca_en": "foggy mountain village night",
+   "trecho": "En San Miguel de la Cuesta,",
+   "_conferido": true,
+   "_video": {
+    "id": 187356,
+    "url": "https://cdn.pixabay.com/video/2023/11/01/187356-880352420_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Plano detalle",
+   "prompt_en": "",
+   "busca_en": "thick fog entering open window",
+   "trecho": "la niebla se cuela por cada ventana y esa noche,",
+   "_conferido": true,
+   "_video": {
+    "id": 103450,
+    "url": "https://cdn.pixabay.com/video/2022/01/05/103450-664306229_large.mp4"
+   }
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Plano medio estático",
+   "prompt_en": "Medium shot of the interior of an old stone bell tower, the broken bronze bell hanging centrally, surrounded by deep shadows, moonlight streaming through narrow slits, creating a sense of heavy silence and decay, dark atmosphere",
+   "busca_en": "",
+   "trecho": "la campana del campanario quedó partida, [SFX:puerta_cruje] como si el tiempo la hubiera aplastado.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Primer plano",
+   "prompt_en": "Close-up of a weathered leather-bound journal and a small piece of paper on a stone altar, the paper stained and crumpled, dim candlelight casting long shadows on the religious icons in the background, sepia tone, mysterious mood",
+   "busca_en": "",
+   "trecho": "El capellán Alejandro Monteverde desapareció justo antes de la fiesta de la Virgen,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Plano detalle",
+   "prompt_en": "Extreme close-up of an old, handwritten note with ink blots, lying on a rough stone surface, the texture of the paper emphasized, a faint yellowish stain suggesting wine, dramatic side lighting, no readable text",
+   "busca_en": "",
+   "trecho": "dejando tras de sí un diario manchado de vino y una nota que huele a azufre.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [],
+   "encuadre": "Plano medio",
+   "prompt_en": "Medium shot of a middle-aged man with a dark suit and a serious, scrutinizing expression, standing in a 1920s photography studio, adjusting a large vintage camera on a tripod, his back partially to the viewer, warm tungsten lighting, dust in the air",
+   "busca_en": "",
+   "trecho": "[SFX:golpe_seco]\n\n[SFX:pasos] Don Isaías Fuentes, el mercader de la plaza,",
+   "_reuso": false,
+   "_arquivo": "sh/short_pregunta_2026121612_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Plano medio a través de cortinas",
+   "prompt_en": "Medium shot of an elegant, wealthy woman in a 1920s dress, seen through sheer, dark lace curtains, her face partially obscured by shadows, holding a small ornate key tightly in her hand, looking out a window, ominous atmosphere",
+   "busca_en": "",
+   "trecho": "asegura haber visto sombras en la cripta, mientras la señora Rosaura Quesada,",
+   "_reuso": false,
+   "_arquivo": "sh/short_pregunta_2026121612_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Plano detalle de manos",
+   "prompt_en": "Close-up of a woman's manicured hands clutching a small, tarnished iron key against her silk glove, the knuckles white from tension, background blurred with dark wood paneling, high contrast lighting",
+   "busca_en": "",
+   "trecho": "siempre tan amable, guarda una llave que nunca ha usado.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_6.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Plano medio contrapicado",
+   "prompt_en": "Low angle medium shot of a tall, imposing man in a rich, dark suit, standing with crossed arms, looking down with impatience and arrogance, in a luxurious 1920s living room with dark wood and heavy drapes, dramatic shadow on his face",
+   "busca_en": "",
+   "trecho": "Rafael Peralta, el hacendado de la hacienda, se muestra impaciente, [SFX:reloj] y Mateo,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_7.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Plano medio lateral",
+   "prompt_en": "Medium side profile shot of a young man with a nervous expression, wearing a simple black robe, fidgeting with a wooden rosary in his hands, standing in a dimly lit church hallway, sweat on his brow, heavy atmosphere",
+   "busca_en": "",
+   "trecho": "el joven sacristán, parece nervioso al pasar el rosario.",
+   "_reuso": false,
+   "_arquivo": "sh/short_pregunta_2026121612_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Plano detalle (foto antigua)",
+   "prompt_en": "Close-up of an old, sepia-toned photograph lying on a table, showing a young man in 1920s clerical clothing standing in a church, the photo has a red wax seal envelope tucked under its corner, vintage paper texture, nostalgic and eerie",
+   "busca_en": "",
+   "trecho": "[SFX:campana] Cada pista en el sobre de papel manila vibra con un secreto:",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_7.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Plano detalle",
+   "prompt_en": "Extreme close-up of three old letters with identical handwriting fanned out on a table, next to a blurry, damaged glass photographic plate showing a vague silhouette of a priest, the glass cracked, dark moody lighting",
+   "busca_en": "",
+   "trecho": "tres cartas con la misma caligrafía, una foto borrosa del capellán,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Primer plano extremo",
+   "prompt_en": "Extreme close-up of the rim of the broken bronze bell, showing its internal structure filled with packed cotton or debris, as if muffled, lit by a single cold light source, emphasizing the wrongness of the object",
+   "busca_en": "",
+   "trecho": "y esa campana que suena como si estuviera llena de algodón.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Plano general desde arriba",
+   "prompt_en": "High angle wide shot looking down into a dark, damp stone crypt beneath a church, rows of unmarked graves receding into darkness, a single shaft of light from above illuminating dust, oppressive and silent",
+   "busca_en": "",
+   "trecho": "[SFX:susurros] Si tú estuvieras allí, ¿qué crees que susurran los muertos bajo la cripta?",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 15,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Plano medio de espaldas",
+   "prompt_en": "Medium shot from behind a young sacristan standing at the base of the bell tower stairs, looking up at the massive, shadowy bell, his small figure dwarfed by the stone architecture, sense of fear and uncertainty",
+   "busca_en": "",
+   "trecho": "¿Quién crees que realmente tomó la campana y por qué?",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_8.jpg"
+  },
+  {
+   "n": 16,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Plano detalle",
+   "prompt_en": "dust particles floating in dark room, dark eerie cinematic scene matching: Deja tu teoría y mantente atento;",
+   "busca_en": "dust particles floating in dark room",
+   "trecho": "Deja tu teoría y mantente atento;",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 17,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Plano detalle",
+   "prompt_en": "Close-up of an old, rusted iron key lying on a cold stone floor in a crypt, the key teeth are worn smooth, surrounded by pebbles and moss, the stone floor cold and wet, threatening darkness in the background",
+   "busca_en": "",
+   "trecho": "la respuesta está más cerca de lo que imaginas,",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 18,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Plano detalle",
+   "prompt_en": "Close-up of a heavy wooden church door, slightly ajar, a sliver of dark interior visible, the wood grain rough and old, a hand reaching out from the darkness to touch the door handle, suspenseful",
+   "busca_en": "",
+   "trecho": "tal vez justo detrás de la puerta que ahora cruje.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 19,
+   "tipo": "img",
+   "personajes": [
+    "rodrigo"
+   ],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Plano medio",
+   "prompt_en": "Medium shot of an oil painting hanging on a dark wall, depicting a stern 17th-century man in a black cloak with a white ruff, at his feet a small wooden box sealed with red wax, the painting framed in dark wood, dim candlelight flickering on the canvas",
+   "busca_en": "",
+   "trecho": "Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_4.jpg"
+  }
+ ],
+ "tipo": "pregunta",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}

@@ -26,6 +26,11 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
+  },
+  "2026-12-16T15:00:00Z": {
+   "tipo": "pregunta",
+   "caso": "20261207-monteverde",
+   "arq": "estado/casos/20261207-monteverde/short_pregunta_2026121612.json"
   }
  },
  "rodizio": 5,
