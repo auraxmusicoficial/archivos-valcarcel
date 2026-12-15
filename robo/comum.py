@@ -1,5 +1,5 @@
 """Cosas comunes del robot de Los Archivos Valcárcel."""
-import json, subprocess
+import json, os, subprocess
 from datetime import timedelta, timezone
 from pathlib import Path
 
@@ -15,6 +15,10 @@ def run(cmd, **kw):
         if "-nostdin" not in cmd:
             cmd.insert(1, "-nostdin")
         kw.setdefault("timeout", 90 * 60)
+        if os.environ.get("FFDEBUG") and "-filter_complex" in " ".join(cmd) and "-map" in cmd:   # diagnóstico: mostra o progresso e as entradas
+            cmd = [c for c in cmd if c not in ("-v", "error")] ; cmd.insert(1, "-stats")
+            print("FFDEBUG comando:", " ".join(c if len(c) < 200 else c[:200] + "…" for c in cmd), flush=True)
+            kw["timeout"] = 600
     return subprocess.run(cmd, check=True, **kw)
 
 

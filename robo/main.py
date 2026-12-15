@@ -860,6 +860,9 @@ def reparar():
 
 
 def main():
+    if "testeff" in sys.argv:   # monta 1 Short de teste (não publica) mostrando o progresso do ffmpeg
+        os.environ["FFDEBUG"] = "1"
+        return fazer_short(teste=True)
     if "testemix" in sys.argv:
         import testemix
         return testemix.main()
