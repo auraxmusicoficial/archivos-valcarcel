@@ -347,7 +347,7 @@ def cta_capitulo(c, n, cap, alvo):
     return f"Y el final... solo en el video completo. {fim}"
 
 
-def horarios_short(horas=36):
+def horarios_short(janela=36):
     """Próximos horários de Short ainda sem vídeo (até 36 h à frente)."""
     out, pub = [], {p.get("publica") for p in ler(EST / "publicados.json", []) if p.get("tipo") == "short"}
     for dia in range(0, 3):
@@ -355,7 +355,7 @@ def horarios_short(horas=36):
         horas = HORAS_SHORT_RITMO if base >= INICIO_RITMO else [HORA_SHORT]
         for hh, mm in horas:
             t = base.replace(hour=hh, minute=mm)
-            if agora() + timedelta(hours=1, minutes=30) < t < agora() + timedelta(hours=horas) and iso(t) not in pub:
+            if agora() + timedelta(hours=1, minutes=30) < t < agora() + timedelta(hours=janela) and iso(t) not in pub:
                 out.append(t)
     return sorted(out)
 
