@@ -68,7 +68,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     evs = [(ini + fr * dv, tag) for fr, tag in posicoes_sfx(short["texto"])]
     trilha.gerar(tmp / "trilha.wav", total, [(0, total * 0.6, 3), (total * 0.6, total, 5)], [w for w, tg in evs if tg in ("puerta_golpe", "golpe_seco", "grito")],
                  semente=semente)
-    fim_txt = {1: "PARTE 2 ➜", 2: "CASO COMPLETO\\NEN EL CANAL"}.get(parte, "UN ARCHIVO NUEVO\\NCADA SEMANA")
+    fim_txt = short.get("fim") or {1: "PARTE 2 ➜", 2: "CASO COMPLETO\\NEN EL CANAL"}.get(parte, "UN ARCHIVO NUEVO\\NCADA SEMANA")
     ass = tmp / "leg.ass"; legendas(short["texto"], ini, dv, total, fim_txt, ass, short.get("cartela"))
     # áudio mixado à parte (só áudio), depois juntado ao vídeo — no ffmpeg 8 o grafo único vídeo+áudio travava
     d0 = int(ini * 1000)

@@ -20,7 +20,14 @@ CASOS = EST / "casos"; LORE_RT = EST / "lore" / "retratos"; PILOTO = EST / "pilo
 PILOTO_SLOT = datetime(2026, 12, 9, 21, 0, tzinfo=BRT)
 PRIMEIRO_P1 = datetime(2026, 12, 11, 21, 0, tzinfo=BRT)
 PRIMEIRO_P2 = datetime(2026, 12, 13, 21, 0, tzinfo=BRT)
-ROTACAO = ["familia", "pregunta", "casa", "curiosidad"]
+ROTACAO = ["familia", "pregunta", "casa", "curiosidad"]   # antigo (não usado desde 15/12/2026: repetia a premissa e a "caja sin remitente")
+# Shorts agora são CAPÍTULOS de cada caso (minissérie em ordem que leva ao vídeo longo); só quando não há capítulo sobra um da família
+FAMILIA_TEMAS = ["el valle donde no cantan los pájaros", "los albañiles que construyeron el ático", "la epidemia de 1737",
+                 "el guardián de cada generación de la familia", "los revolucionarios que no se atrevieron a entrar a la casona",
+                 "las fotos donde el tío Elías siempre mira a la cámara", "el retrato de Don Rodrigo con la caja a sus pies",
+                 "el incendio de 1858 y la desaparición de Tomás"]
+NUM_ES = {1: "uno", 2: "dos"}
+DIAS_ES = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 AVISO = ("⚠️ Historia de FICCIÓN. Personajes, lugares y hechos son inventados; cualquier parecido con la realidad es coincidencia. "
          "Imágenes creadas con inteligencia artificial y videos de Pixabay; efectos de sonido de Freesound (CC0).")
 
@@ -289,18 +296,55 @@ def _pub(c, k):
 
 
 def escolher_tipo_short(alvo, sh_estado):
-    """Qual Short sai nesse horário (e de qual caso): resumo da Parte 2 depois que ela saiu; resumo da Parte 1 no dia dela;
-    senão, engajamento em rodízio sobre o caso que está no ar."""
+    """Qual Short sai nesse horário: o próximo CAPÍTULO do caso cujo vídeo longo vem mais cedo (para criar expectativa);
+    se não houver capítulo sobrando, um fato da família Valcárcel ainda não contado."""
     if not sh_estado.get("julian"):
         return "julian", caso_atual()
+    caso_atual()   # garante que o próximo caso já existe
+    futuros, recentes, sem_data = [], [], []
     for c in casos_fila():
-        if _pub(c, "2") and _pub(c, "2") <= alvo and sh_estado.get(f"{c['id']}:resumo1") and not sh_estado.get(f"{c['id']}:resumo2"):
-            return "resumo2", c
-    for c in casos_fila():
-        if _pub(c, "1") and _pub(c, "1") <= alvo + timedelta(hours=10) and not sh_estado.get(f"{c['id']}:resumo1"):
-            return "resumo1", c
-    i = sh_estado.get("rodizio", 0)
-    return ROTACAO[i % len(ROTACAO)], caso_atual()
+        if sh_estado.get(f"{c['id']}:cap", 0) >= CASO.N_CAPITULOS:
+            continue
+        pubs = [x for x in (_pub(c, "1"), _pub(c, "2")) if x]
+        prox = [x for x in pubs if x > alvo]
+        if prox:
+            futuros.append((min(prox), c))
+        elif pubs and max(pubs) > alvo - timedelta(days=6):
+            recentes.append((max(pubs), c))
+        elif not pubs:
+            sem_data.append(c)
+    if futuros:
+        return "capitulo", min(futuros, key=lambda x: x[0])[1]
+    if recentes:
+        return "capitulo", max(recentes, key=lambda x: x[0])[1]
+    if sem_data:
+        return "capitulo", sem_data[0]
+    return "familia", caso_atual()
+
+
+def textos_shorts_anteriores(exceto=None):
+    """Todos os textos de Shorts já escritos (de todos os casos), para nunca repetir locução."""
+    out = []
+    for f in CASOS.glob("*/short_*.json"):
+        if exceto and Path(f) == Path(exceto):
+            continue
+        x = ler(f, None)
+        if isinstance(x, dict) and x.get("texto"):
+            out.append(x["texto"])
+    return out
+
+
+def cta_capitulo(c, n, cap, alvo):
+    p = cap.get("parte", 1); quando = _pub(c, str(p))
+    if quando and quando <= alvo:
+        fim = f"La Parte {NUM_ES[p]} completa ya está en el canal: ahí está todo lo que no te puedo contar aquí."
+    elif quando:
+        fim = f"La Parte {NUM_ES[p]} se estrena este {DIAS_ES[quando.astimezone(BRT).weekday()]} en el canal."
+    else:
+        fim = "El caso completo llega muy pronto al canal."
+    if n < CASO.N_CAPITULOS:
+        return f"Sígueme para el capítulo {n + 1}. {fim}"
+    return f"Y el final... solo en el video completo. {fim}"
 
 
 def horarios_short():
@@ -344,11 +388,38 @@ def fazer_short(teste=False, alvo=None):
     if s and not s.get("planos"):   # texto pronto mas sem storyboard: refaz só o storyboard
         s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
                                        "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
-                                      s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=14, vertical=True,
+                                      s["texto"], "historia" if tipo.startswith("resumo") or tipo == "capitulo" else "conversa_short", alvo=14, vertical=True,
                                       prop="unos siete de cada diez")
         salvar(arq, s)
     if not s:
-        if tipo in ("resumo1", "resumo2"):
+        if tipo == "capitulo":
+            caps = ler(pc / "capitulos.json", None)
+            if not caps:
+                caps = CASO.capitulos(d, textos_shorts_anteriores(), sh_est.get("historico", []))
+                salvar(pc / "capitulos.json", caps)
+            n = sh_est.get(f"{c['id']}:cap", 0)
+            ant = textos_shorts_anteriores()
+            while n < len(caps) and (CASO.titulo_repetido(caps[n].get("gancho", ""), sh_est.get("historico", []))
+                                     or any(CASO.parecido(caps[n]["texto"], t) > 0.2 for t in ant)):
+                print("capítulo", n + 1, "parece um Short que já saiu: pulo"); n += 1
+            if n >= len(caps):
+                sh_est[f"{c['id']}:cap"] = CASO.N_CAPITULOS; salvar(EST / "shorts_estado.json", sh_est)
+                return fazer_short(teste, alvo)
+            cap = caps[n]; num = n + 1
+            nome = d.get("titulo", "").split(":")[0].strip()
+            s = {"titulo": f"{nome} · Cap. {num}: {cap.get('gancho', '').strip().rstrip('.')}",
+                 "texto": f"{nome}. Capítulo {num}. " + cap["texto"] + " " + cta_capitulo(c, num, cap, alvo),
+                 "capitulo": num, "parte_longo": cap.get("parte", 1),
+                 "fim": (f"CAPÍTULO {num + 1} ➜" if num < CASO.N_CAPITULOS else "EL FINAL\\NEN EL CANAL"),
+                 "cartela": {"numero": d.get("numero"), "nome": nome}}
+            sh_est[f"{c['id']}:cap"] = num   # reservado (se falhar depois, o arquivo pendente guarda o texto)
+        elif tipo == "familia":
+            usados = sh_est.get("familia_usados", [])
+            livres = [t for t in FAMILIA_TEMAS if t not in usados] or FAMILIA_TEMAS
+            tema = livres[0]; sh_est["familia_usados"] = usados + [tema]
+            s = CASO.short_unico("familia", None, False, sh_est.get("historico", []),
+                                 extra=f"Tema OBLIGATORIO de este Short (no otro): {tema}.")
+        elif tipo in ("resumo1", "resumo2"):
             par = ler(pc / "shorts_resumo.json", None)
             if not par:
                 par = CASO.par_shorts(d, 0); salvar(pc / "shorts_resumo.json", par)
@@ -362,12 +433,12 @@ def fazer_short(teste=False, alvo=None):
             s = CASO.short_unico(tipo, ctx, ja_saiu, sh_est.get("historico", [])[-8:], extra=dica)
         s["planos"] = CASO.storyboard({**d, "personajes": d["personajes"] + lore.FIXOS,
                                        "guia_visual": "El tío Elías está muerto: aparece SOLO en fotografías antiguas. Julián nunca muestra el rostro."},
-                                      s["texto"], "historia" if tipo.startswith("resumo") else "conversa_short", alvo=14, vertical=True,
+                                      s["texto"], "historia" if tipo.startswith("resumo") or tipo == "capitulo" else "conversa_short", alvo=14, vertical=True,
                                       prop="unos siete de cada diez")
         s["tipo"] = tipo; salvar(arq, s)
         sh_est.setdefault("pendentes", {})[iso(alvo)] = {"tipo": tipo, "caso": c["id"], "arq": str(arq.relative_to(RAIZ))}
         salvar(EST / "shorts_estado.json", sh_est)
-    s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") else "hoy, dentro de una casona colonial antigua de 1631")
+    s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") or tipo == "capitulo" else "hoy, dentro de una casona colonial antigua de 1631")
     confirmar_videos(s["planos"], {"epoca": s.get("epoca", "")}, 1); salvar(arq, s)
     pers, rts = retratos_todos(c)
     novas = orcamento(s["planos"], LIMITE_IMG_SHORT, lambda pl: bool(pl.get("_arquivo")) and not pl.get("_reuso"))
@@ -401,7 +472,13 @@ def fazer_short(teste=False, alvo=None):
     if parte:   # resumo do caso: mesmo padrão do episódio
         tit = f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '').split(':')[0]} · Parte {parte}"
     tit = f"{tit} #shorts"[:100]
-    desc = (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro nuevos archivos.\n"
+    if tipo == "capitulo":
+        pl_p = s.get("parte_longo", 1); vid_l = (c.get("status", {}).get(str(pl_p)) or {}).get("video_id")
+        desc_topo = (f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '')} — Capítulo {s.get('capitulo')} de {CASO.N_CAPITULOS}\n"
+                     f"▶️ El caso completo: Parte {pl_p} en el canal" + (f" (youtu.be/{vid_l})" if vid_l else "") + "\n")
+    else:
+        desc_topo = ""
+    desc = desc_topo + (f"{d.get('titulo', '') if parte else 'Los Archivos Valcárcel'}\n🗝️ Mi tío Elías dejó cientos de cajas llenas de archivos en el ático. Cada semana abro nuevos archivos.\n"
             f"🔔 Suscríbete a {lore.ARROBA} para no perderte ningún archivo.{playlists_links()}\n\n{AVISO}\n\n#terror #misterio #historiasdeterror #shorts")
     aprovar(video, True, tit, False, 15, 185)
     from youtube import enviar

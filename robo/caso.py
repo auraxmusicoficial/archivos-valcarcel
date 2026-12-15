@@ -497,6 +497,71 @@ def par_shorts(d, k):
     return sh
 
 
+# ---------- Shorts em CAPÍTULOS (combinado com Felipe em 15/12/2026) ----------
+# Cada caso vira uma minissérie de Shorts em ordem: Capítulo 1, 2, 3... cada um conta um trecho NOVO da história (nunca reconta
+# o anterior), termina em suspense e leva ao vídeo longo. Nada de Shorts soltos que repetem a premissa.
+N_CAPITULOS = 8
+
+
+def _shingles(t, n=4):
+    p = re.findall(r"\w+", re.sub(r"\[[^\]]*\]", " ", t or "").lower())
+    return {" ".join(p[i:i + n]) for i in range(max(0, len(p) - n + 1))}
+
+
+def parecido(a, b):
+    """0 a 1: quanto do texto menor aparece no outro (trechos de 4 palavras)."""
+    x, y = _shingles(a), _shingles(b)
+    return len(x & y) / max(1, min(len(x), len(y)))
+
+
+def _titulo_base(t):
+    return re.sub(r"\W+", " ", re.sub(r"#\w+|cap[ií]tulo \d+|cap\. ?\d+|parte \d+|caso \w+", " ", (t or "").lower())).strip()
+
+
+def titulo_repetido(t, anteriores):
+    b = set(_titulo_base(t).split())
+    for a in anteriores:
+        o = set(_titulo_base(a).split())
+        if b and o and len(b & o) / min(len(b), len(o)) >= 0.6:
+            return a
+    return None
+
+
+def capitulos(d, anteriores_textos=(), anteriores_titulos=()):
+    """Escreve de uma vez a minissérie de Shorts do caso (continuidade garantida). Cada capítulo traz o trecho em que está
+    ('parte': 1 ou 2) para o robô dizer qual vídeo longo assistir."""
+    p = (f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\n"
+         f"Divide la historia de este caso en {N_CAPITULOS} CAPÍTULOS cortos para Shorts verticales, narrados por Julián, EN ORDEN, como una "
+         "miniserie: el capítulo 1 empieza la historia y cada capítulo siguiente CONTINÚA exactamente donde terminó el anterior, con hechos, "
+         "lugares, diálogos y pistas NUEVOS. Prohibido volver a contar la premisa o lo que ya se contó: como máximo UNA frase corta de "
+         "recuerdo al empezar ('Ayer les conté que...'). Cada capítulo tiene entre 140 y 190 palabras, empieza con un gancho concreto y "
+         "termina en el momento más tenso (cliffhanger), sin cerrar. "
+         f"Los capítulos 1 a {N_CAPITULOS // 2} cubren la PRIMERA mitad de la historia (hasta el gancho de la Parte 1: '{d.get('gancho_parte1', '')}'); "
+         f"los capítulos {N_CAPITULOS // 2 + 1} a {N_CAPITULOS} cubren la segunda mitad, pero NUNCA revelan la verdad, el culpable ni el final "
+         "(eso queda para el video largo). Usa SOLO los personajes del expediente. " + CURIOSIDAD +
+         "NO escribas el número de archivo, ni 'capítulo X', ni la llamada a suscribirse ni a ver el video largo: el robot los añade. "
+         f"Inserta entre cinco y ocho marcas [SFX:nombre] por capítulo donde el sonido ocurre (solo de: {', '.join(SFX_LISTA)}). "
+         "Cada capítulo tiene un 'gancho' para el título: 3 a 6 palabras, distinto de todos los demás, sobre lo que pasa EN ESE capítulo "
+         f"(nunca genérico). No uses estos títulos que ya salieron en el canal: {list(anteriores_titulos)[-20:]}. "
+         'Responde SOLO JSON: {"capitulos": [{"gancho": "...", "texto": "..."}, ...]}')
+    for tentativa in range(3):
+        caps = [c for c in _json(p, max_tokens=9000).get("capitulos", []) if c.get("texto")][:N_CAPITULOS]
+        ruim = len(caps) < N_CAPITULOS - 2
+        for i, c in enumerate(caps):
+            c["texto"] = limpar_texto(re.sub(r"\s*(suscr[ií]bete)[^.]*[.!]?\s*$", "", c["texto"], flags=re.I))
+            c["parte"] = 1 if i < len(caps) / 2 else 2
+            if any(parecido(c["texto"], o["texto"]) > 0.15 for o in caps[:i]) or any(parecido(c["texto"], t) > 0.2 for t in anteriores_textos):
+                ruim = True; print("capítulo", i + 1, "repete trecho de outro: refaço")
+        ganchos = [_titulo_base(c.get("gancho", "")) for c in caps]
+        if len(set(ganchos)) < len(ganchos) or any(titulo_repetido(c.get("gancho", ""), anteriores_titulos) for c in caps):
+            ruim = True; print("títulos de capítulo repetidos: refaço")
+        if not ruim:
+            break
+    for c in caps:
+        c["texto"] = garantir_sfx(c["texto"], 5)
+    return caps
+
+
 # ---------- Shorts de engajamento (um só vídeo, entre os resumos do caso) ----------
 TIPOS_SHORT = {
     "julian": ("Julián se presenta por primera vez: su tío Elías murió a los noventa y siete años y le dejó la casona de la familia en Real de "
