@@ -453,5 +453,40 @@
   "quando": "2026-12-15T11:01",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-15T11:36",
+  "tipo": "voz",
+  "msg": "conserto: cortei 9.3s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-15T11:38",
+  "tipo": "texto",
+  "msg": "corrigido (historia): marca SFX sem fechar; frase repetida; IA cortou: [SFX:chisporroteo] de la lámpara]"
+ },
+ {
+  "quando": "2026-12-15T11:39",
+  "tipo": "voz",
+  "msg": "a voz pulou partes (80% do texto) — gerando de novo (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "quando": "2026-12-15T11:46",
+  "tipo": "texto",
+  "msg": "corrigido (historia): marca SFX sem fechar"
+ },
+ {
+  "quando": "2026-12-15T11:48",
+  "tipo": "texto",
+  "msg": "corrigido (historia): marca SFX sem fechar; IA cortou: [SFX:llama] de la chimenea arde con más fuerza]; IA cortou: [SFX:crujido] de una puerta que se cierra de golpe]; IA cortou: [SFX:zumbido] que alcanza su clímax]"
+ },
+ {
+  "quando": "2026-12-15T12:52",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-15T12:53",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
