@@ -1,0 +1,1243 @@
+{
+ "fichas": [
+  {
+   "id": "f0001",
+   "tipo": "creencia",
+   "texto": "se considera al ave nocturna como mensajero del inframundo y presagio de mal agüero",
+   "region": "México, El Salvador, Guatemala, Honduras, Nicaragua",
+   "fuente": "Tecolote"
+  },
+  {
+   "id": "f0002",
+   "tipo": "presencia",
+   "texto": "un sonido de aleteo que se oye en la oscuridad sin que se vea la criatura",
+   "region": "Mesoamérica",
+   "fuente": "Tecolote"
+  },
+  {
+   "id": "f0003",
+   "tipo": "acontecimiento",
+   "texto": "expediciones que desaparecen misteriosamente al buscar una ciudad de oro legendaria",
+   "region": "Andes sudamericanos",
+   "fuente": "El Dorado"
+  },
+  {
+   "id": "f0004",
+   "tipo": "sonido",
+   "texto": "un ritmo de percusión que se repite en noches de fiesta y parece invocar espíritus ancestrales",
+   "region": "Valle de Cañete, Perú",
+   "fuente": "Toro mata"
+  },
+  {
+   "id": "f0005",
+   "tipo": "costumbre",
+   "texto": "cantar una canción de origen africano antes de iniciar un trabajo agrícola para apaciguar a los muertos",
+   "region": "Perú",
+   "fuente": "Toro mata"
+  },
+  {
+   "id": "f0006",
+   "tipo": "objeto",
+   "texto": "una caja de metal con tapas sueltas que al golpearla produce un tintineo que se interpreta como voces del más allá",
+   "region": "Chile",
+   "fuente": "Tormento (instrumento musical)"
+  },
+  {
+   "id": "f0007",
+   "tipo": "creencia",
+   "texto": "el líquido sagrado se considera sangre enriquecida que otorga vida eterna a quien lo bebe",
+   "region": "México (cultura azteca)",
+   "fuente": "Chalchihuatl"
+  },
+  {
+   "id": "f0008",
+   "tipo": "objeto",
+   "texto": "una bebida de color azul brillante que se sirve en rituales para atraer la protección de los dioses",
+   "region": "México (cultura azteca)",
+   "fuente": "Chalchihuatl"
+  },
+  {
+   "id": "f0009",
+   "tipo": "creencia",
+   "texto": "la idea de que los pensamientos emiten vibraciones que atraen eventos similares",
+   "region": "global",
+   "fuente": "Ley de la atracción"
+  },
+  {
+   "id": "f0010",
+   "tipo": "costumbre",
+   "texto": "cubrir los espejos de la casa cuando alguien muere",
+   "region": "global",
+   "fuente": "Ley de la atracción"
+  },
+  {
+   "id": "f0011",
+   "tipo": "presencia",
+   "texto": "una figura espectral que navega en una canoa con un farol rodeado de moscas durante la medianoche",
+   "region": "Ecuador",
+   "fuente": "La canoíta fantasmática"
+  },
+  {
+   "id": "f0012",
+   "tipo": "sonido",
+   "texto": "una voz femenina que repite una frase en bucle mientras la canoa avanza",
+   "region": "Ecuador",
+   "fuente": "La canoíta fantasmática"
+  },
+  {
+   "id": "f0013",
+   "tipo": "creencia",
+   "texto": "un bosque considerado maldito y asociado a la pérdida de la voluntad de vivir",
+   "region": "Japón",
+   "fuente": "Aokigahara"
+  },
+  {
+   "id": "f0014",
+   "tipo": "objeto",
+   "texto": "señales de advertencia multilingües que aparecen entre los árboles para disuadir a los visitantes",
+   "region": "Japón",
+   "fuente": "Aokigahara"
+  },
+  {
+   "id": "f0015",
+   "tipo": "costumbre",
+   "texto": "cerrar todas las ventanas al caer la noche para evitar que aparezca la sombra de la noble",
+   "region": "España",
+   "fuente": "Florinda la Cava"
+  },
+  {
+   "id": "f0016",
+   "tipo": "sonido",
+   "texto": "un fuerte viento que barre los campos antes de la lluvia, como si limpiara el mundo",
+   "region": "México",
+   "fuente": "Ochpaniztli"
+  },
+  {
+   "id": "f0017",
+   "tipo": "presencia",
+   "texto": "figuras vestidas de época que aparecen de repente en los jardines de un palacio histórico",
+   "region": "Francia",
+   "fuente": "Incidente Moberly-Jourdain"
+  },
+  {
+   "id": "f0018",
+   "tipo": "costumbre",
+   "texto": "no mirar al espejo después del anochecer por miedo a la mujer descompuesta que se refleja",
+   "region": "Latinoamérica",
+   "fuente": "Descarnada"
+  },
+  {
+   "id": "f0019",
+   "tipo": "presencia",
+   "texto": "una figura femenina que al ser observada se vuelve un esqueleto viviente",
+   "region": "Latinoamérica",
+   "fuente": "Descarnada"
+  },
+  {
+   "id": "f0020",
+   "tipo": "objeto",
+   "texto": "una concha que emite una luz tenue cuando alguien la toca",
+   "region": "Ecuador",
+   "fuente": "La leyenda del niño caracol"
+  },
+  {
+   "id": "f0021",
+   "tipo": "creencia",
+   "texto": "los niños que desaparecen regresan en forma de caracol que lleva una imagen sagrada",
+   "region": "Ecuador",
+   "fuente": "La leyenda del niño caracol"
+  },
+  {
+   "id": "f0022",
+   "tipo": "creencia",
+   "texto": "llevar botellas con agua a santuarios rurales como ofrenda de protección",
+   "region": "Argentina",
+   "fuente": "Difunta Correa"
+  },
+  {
+   "id": "f0023",
+   "tipo": "costumbre",
+   "texto": "cubrir los espejos de la casa cuando ocurre una muerte",
+   "region": "Argentina",
+   "fuente": "Difunta Correa"
+  },
+  {
+   "id": "f0024",
+   "tipo": "presencia",
+   "texto": "una sombra que se desplaza sobre el teclado del órgano sin tocarlo",
+   "region": "España",
+   "fuente": "Maese Pérez el organista"
+  },
+  {
+   "id": "f0025",
+   "tipo": "creencia",
+   "texto": "creer que un animal cojo que chupa sangre protege los límites del pueblo",
+   "region": "Cataluña",
+   "fuente": "Dip (mitología)"
+  },
+  {
+   "id": "f0026",
+   "tipo": "objeto",
+   "texto": "una figura heraldica que muestra a un perro peludo como señal de advertencia",
+   "region": "Cataluña",
+   "fuente": "Dip (mitología)"
+  },
+  {
+   "id": "f0027",
+   "tipo": "creencia",
+   "texto": "atribuir embarazos inesperados a la seducción de un delfín rosado que se transforma en humano",
+   "region": "Amazonas (Brasil/Perú)",
+   "fuente": "Bufeo colorado"
+  },
+  {
+   "id": "f0028",
+   "tipo": "costumbre",
+   "texto": "contar historias de delfines rosados en fiestas ribereñas para explicar misterios familiares",
+   "region": "Amazonas (Brasil/Perú)",
+   "fuente": "Bufeo colorado"
+  },
+  {
+   "id": "f0029",
+   "tipo": "sonido",
+   "texto": "el leve susurro de una flauta que se oye en los valles antes de que comience la danza del aire",
+   "region": "Chile (Tarapacá)",
+   "fuente": "Cachimbo (danza)"
+  },
+  {
+   "id": "f0030",
+   "tipo": "presencia",
+   "texto": "una figura alta que baila con arrogancia y parece flotar sobre la tierra",
+   "region": "Chile (Tarapacá)",
+   "fuente": "Cachimbo (danza)"
+  },
+  {
+   "id": "f0031",
+   "tipo": "presencia",
+   "texto": "un fantasma que deambula sin descanso por los bosques cercanos a un viejo cementerio",
+   "region": "Carolina del Sur, EE.UU.",
+   "fuente": "Agnes de Glasgow"
+  },
+  {
+   "id": "f0032",
+   "tipo": "creencia",
+   "texto": "la idea de que los espíritus de los amantes perdidos siguen buscando a su ser querido más allá de la muerte",
+   "region": "Carolina del Sur, EE.UU.",
+   "fuente": "Agnes de Glasgow"
+  },
+  {
+   "id": "f0033",
+   "tipo": "sonido",
+   "texto": "una voz nasal y aguda que se escucha al pronunciar el nombre sagrado de la deidad",
+   "region": "Paraguay",
+   "fuente": "Tupã"
+  },
+  {
+   "id": "f0034",
+   "tipo": "creencia",
+   "texto": "el uso de nombres de dioses ancestrales para designar objetos celestes recién nombrados",
+   "region": "Paraguay",
+   "fuente": "Tupã"
+  },
+  {
+   "id": "f0035",
+   "tipo": "costumbre",
+   "texto": "rituales funerarios que incluyen cantos nocturnos y ofrendas en la madrugada",
+   "region": "Colombia",
+   "fuente": "Guando"
+  },
+  {
+   "id": "f0036",
+   "tipo": "presencia",
+   "texto": "objetos que se desplazan ligeramente solos durante la ceremonia de despedida",
+   "region": "Colombia",
+   "fuente": "Guando"
+  },
+  {
+   "id": "f0037",
+   "tipo": "creencia",
+   "texto": "la idea de que los objetos conservan recuerdos que pueden leerse mediante el tacto",
+   "region": "global",
+   "fuente": "Psicometría (adivinación)"
+  },
+  {
+   "id": "f0038",
+   "tipo": "objeto",
+   "texto": "un objeto que vibra sutilmente cuando lo sostiene una persona sensible",
+   "region": "global",
+   "fuente": "Psicometría (adivinación)"
+  },
+  {
+   "id": "f0039",
+   "tipo": "costumbre",
+   "texto": "cubrir la imagen religiosa con un velo durante ciertas procesiones",
+   "region": "Valencia, España",
+   "fuente": "Nuestra Señora de la Salud (Algemesí)"
+  },
+  {
+   "id": "f0040",
+   "tipo": "presencia",
+   "texto": "una luz inexplicable que rodea la estatua en momentos de silencio",
+   "region": "Valencia, España",
+   "fuente": "Nuestra Señora de la Salud (Algemesí)"
+  },
+  {
+   "id": "f0041",
+   "tipo": "objeto",
+   "texto": "un manto negro adornado con piedras preciosas y una capucha de piel de gato blanco",
+   "region": "Groenlandia (colonias nórdicas)",
+   "fuente": "Þórbjörg lítilvölva"
+  },
+  {
+   "id": "f0042",
+   "tipo": "costumbre",
+   "texto": "una bolsa atada a un cinturón de encantamientos donde se guardan hechizos para predicciones",
+   "region": "Groenlandia (colonias nórdicas)",
+   "fuente": "Þórbjörg lítilvölva"
+  },
+  {
+   "id": "f0043",
+   "tipo": "presencia",
+   "texto": "una figura monstruosa cubierta de pelo con los pies invertidos y un solo seno en el pecho",
+   "region": "Colombia",
+   "fuente": "La Mancarita"
+  },
+  {
+   "id": "f0044",
+   "tipo": "creencia",
+   "texto": "el temor de que al ser hechizada por la criatura, la víctima desaparezca sin dejar rastro",
+   "region": "Colombia",
+   "fuente": "La Mancarita"
+  },
+  {
+   "id": "f0045",
+   "tipo": "presencia",
+   "texto": "un hombre disfrazado de conejo que acecha bajo un puente y ataca con un hacha",
+   "region": "Virginia, EE. UU.",
+   "fuente": "Bunny Man"
+  },
+  {
+   "id": "f0046",
+   "tipo": "sonido",
+   "texto": "el silbido lejano de un tren que pasa sobre el puente mientras se escucha el crujido de ramas rotas",
+   "region": "Virginia, EE. UU.",
+   "fuente": "Bunny Man"
+  },
+  {
+   "id": "f0047",
+   "tipo": "creencia",
+   "texto": "la idea de que las brujas vuelan en escobas para reunirse en aquelarres nocturnos",
+   "region": "Valle de Aosta, Italia",
+   "fuente": "Errores Gazariorum"
+  },
+  {
+   "id": "f0048",
+   "tipo": "objeto",
+   "texto": "un tratado anónimo que enumera supuestos métodos de vuelo de brujas como evidencia de su poder",
+   "region": "Valle de Aosta, Italia",
+   "fuente": "Errores Gazariorum"
+  },
+  {
+   "id": "f0049",
+   "tipo": "creencia",
+   "texto": "la tendencia humana a encontrar patrones y significados en descripciones vagas de personalidad",
+   "region": "global",
+   "fuente": "Horóscopo"
+  },
+  {
+   "id": "f0050",
+   "tipo": "presencia",
+   "texto": "una carta natal que se interpreta como guía definitiva del destino pese a su falta de base científica",
+   "region": "global",
+   "fuente": "Horóscopo"
+  },
+  {
+   "id": "f0051",
+   "tipo": "creencia",
+   "texto": "la creencia de que la mente puede recibir información de eventos futuros o remotos sin uso de los sentidos físicos",
+   "region": "global",
+   "fuente": "Percepción extrasensoral"
+  },
+  {
+   "id": "f0052",
+   "tipo": "presencia",
+   "texto": "una figura elegante y misteriosa que aparece en los pueblos de la cordillera, asociada a historias de apariciones y presagios",
+   "region": "Cuyo, Argentina y Chile",
+   "fuente": "El Futre"
+  },
+  {
+   "id": "f0053",
+   "tipo": "costumbre",
+   "texto": "la práctica de asustar a los niños con una figura temible para obligarlos a ir a dormir",
+   "region": "Región de Murcia, España",
+   "fuente": "Tío Saín"
+  },
+  {
+   "id": "f0054",
+   "tipo": "sonido",
+   "texto": "un sonido de arpa o guitarra que, durante las improvisaciones de un canto tradicional, parece resonar con un eco lúgubre que hiela la sangre",
+   "region": "costas de Piura, Tumbes y Lambayeque, Perú",
+   "fuente": "Cumanana"
+  },
+  {
+   "id": "f0055",
+   "tipo": "costumbre",
+   "texto": "pruebas de resistencia física y mental para demostrar el estatus de guerrero durante festividades",
+   "region": "Andes (Perú, Bolivia, Ecuador)",
+   "fuente": "Rumi Maki"
+  },
+  {
+   "id": "f0056",
+   "tipo": "creencia",
+   "texto": "el combate se vuelve un elemento cultural exclusivo de celebraciones tradicionales",
+   "region": "Andes (Perú, Bolivia, Ecuador)",
+   "fuente": "Rumi Maki"
+  },
+  {
+   "id": "f0057",
+   "tipo": "objeto",
+   "texto": "flautas sagradas usadas en rituales que marcan la transición al mundo espiritual",
+   "region": "Amazonía (Brasil, Colombia)",
+   "fuente": "Leyenda de Yuruparí"
+  },
+  {
+   "id": "f0058",
+   "tipo": "costumbre",
+   "texto": "uso de máscaras ceremoniales que ocultan la identidad durante el ritual del sol",
+   "region": "Amazonía (Brasil, Colombia)",
+   "fuente": "Leyenda de Yuruparí"
+  },
+  {
+   "id": "f0059",
+   "tipo": "presencia",
+   "texto": "una figura espectral de un santo que aparece en la basílica cuando se rompe el silencio nocturno",
+   "region": "Toledo, España",
+   "fuente": "Leyenda del Cristo de la Vega"
+  },
+  {
+   "id": "f0060",
+   "tipo": "creencia",
+   "texto": "se dice que la estatua juzga los actos de los transeúntes antes de revelar su rostro",
+   "region": "Toledo, España",
+   "fuente": "Leyenda del Cristo de la Vega"
+  },
+  {
+   "id": "f0061",
+   "tipo": "objeto",
+   "texto": "una criatura artificial creada mediante brujería que concede bienes a cambio de pactos",
+   "region": "República Dominicana, México",
+   "fuente": "Bacá"
+  },
+  {
+   "id": "f0062",
+   "tipo": "creencia",
+   "texto": "el temor a que la entidad exija un sacrificio inesperado tras cumplir su promesa",
+   "region": "República Dominicana, México",
+   "fuente": "Bacá"
+  },
+  {
+   "id": "f0063",
+   "tipo": "lugar",
+   "texto": "un monumento aislado en la costa ártica que recuerda una masacre de brujas del siglo XVII",
+   "region": "Vardø, Noruega",
+   "fuente": "Monumento conmemorativo de Steilneset"
+  },
+  {
+   "id": "f0064",
+   "tipo": "sonido",
+   "texto": "un eco constante de campanas que se oye entre los muros del memorial al atardecer",
+   "region": "Vardø, Noruega",
+   "fuente": "Monumento conmemorativo de Steilneset"
+  },
+  {
+   "id": "f0065",
+   "tipo": "creencia",
+   "texto": "creencia de seres diminutos de tez clara que habitan los montes y desaparecen sin dejar rastro",
+   "region": "Appalachia, EE. UU.",
+   "fuente": "Personas con ojos de luna"
+  },
+  {
+   "id": "f0066",
+   "tipo": "costumbre",
+   "texto": "costumbre de expulsar a los habitantes misteriosos de los bosques tras la llegada de colonos",
+   "region": "Appalachia, EE. UU.",
+   "fuente": "Personas con ojos de luna"
+  },
+  {
+   "id": "f0067",
+   "tipo": "creencia",
+   "texto": "miedo colectivo a que los niños sean acusados de brujería y condenados sin pruebas",
+   "region": "varios países",
+   "fuente": "Acusaciones de brujería contra niños"
+  },
+  {
+   "id": "f0068",
+   "tipo": "acontecimiento",
+   "texto": "juicios y torturas de menores bajo la sospecha de practicar magia negra",
+   "region": "varios países",
+   "fuente": "Acusaciones de brujería contra niños"
+  },
+  {
+   "id": "f0069",
+   "tipo": "objeto",
+   "texto": "libro tratado que se cita como autoridad para perseguir y condenar supuestas brujas",
+   "region": "Europa",
+   "fuente": "Malleus maleficarum"
+  },
+  {
+   "id": "f0070",
+   "tipo": "costumbre",
+   "texto": "uso ritual del tratado como guía en los procesos judiciales contra la brujería",
+   "region": "Europa",
+   "fuente": "Malleus maleficarum"
+  },
+  {
+   "id": "f0071",
+   "tipo": "creencia",
+   "texto": "creencia de que ciertos individuos pueden ver eventos futuros antes de que ocurran",
+   "region": "global",
+   "fuente": "Precognición"
+  },
+  {
+   "id": "f0072",
+   "tipo": "miedo",
+   "texto": "temor a los sueños o visiones que predicen desastres y no pueden ser evitados",
+   "region": "global",
+   "fuente": "Precognición"
+  },
+  {
+   "id": "f0073",
+   "tipo": "creencia",
+   "texto": "creencia en una persona que practica una forma mística de mal y magia negra",
+   "region": "Chile / Patagonia mapuche",
+   "fuente": "Calcu"
+  },
+  {
+   "id": "f0074",
+   "tipo": "presencia",
+   "texto": "presencia percibida de una entidad maligna vinculada al ritual de la kalkutun",
+   "region": "Chile / Patagonia mapuche",
+   "fuente": "Calcu"
+  },
+  {
+   "id": "f0075",
+   "tipo": "sonido",
+   "texto": "un silbido de alas rasgadas que se oye al anochecer en los bosques patagónicos",
+   "region": "Chile/Argentina",
+   "fuente": "Chonchón"
+  },
+  {
+   "id": "f0076",
+   "tipo": "creencia",
+   "texto": "la costumbre de tapar los cristales de la casa cuando se menciona al ave agorera para evitar su mal augurio",
+   "region": "Chile/Argentina",
+   "fuente": "Chonchón"
+  },
+  {
+   "id": "f0077",
+   "tipo": "costumbre",
+   "texto": "la tradición de recorrer el monte en la noche de los difuntos, escuchando susurros que advierten del peligro",
+   "region": "España",
+   "fuente": "El monte de las ánimas"
+  },
+  {
+   "id": "f0078",
+   "tipo": "presencia",
+   "texto": "una sensación de ser observado por sombras sin forma mientras se avanza por el bosque de las ánimas",
+   "region": "España",
+   "fuente": "El monte de las ánimas"
+  },
+  {
+   "id": "f0079",
+   "tipo": "creencia",
+   "texto": "la palabra pronunciada con intención puede dar forma a la realidad, por lo que ciertos nombres están prohibidos",
+   "region": "Paraguay",
+   "fuente": "Ayvu rapyta"
+  },
+  {
+   "id": "f0080",
+   "tipo": "costumbre",
+   "texto": "ritual de permanecer en completo silencio al iniciar una conversación sagrada para no romper el velo de la palabra",
+   "region": "Paraguay",
+   "fuente": "Ayvu rapyta"
+  },
+  {
+   "id": "f0081",
+   "tipo": "objeto",
+   "texto": "un cuchillo de obsidiana con una mitad roja que simboliza sangre y otra blanca que representa el sílex",
+   "region": "México",
+   "fuente": "Técpatl"
+  },
+  {
+   "id": "f0082",
+   "tipo": "creencia",
+   "texto": "temor colectivo a la pérdida territorial que alimenta historias de venganza de los espíritus de los indígenas",
+   "region": "Sonora, México",
+   "fuente": "Dolores Casanova"
+  },
+  {
+   "id": "f0083",
+   "tipo": "objeto",
+   "texto": "un animal legendario cuya frente lleva una gema rojiza que otorga fortuna, pero cuya captura desencadena maldiciones",
+   "region": "Paraguay y norte de Chile",
+   "fuente": "Carbunclo (mitología)"
+  },
+  {
+   "id": "f0084",
+   "tipo": "costumbre",
+   "texto": "desear buena suerte diciendo una frase que invoca la muerte del lobo, considerada de mala suerte si se omite la respuesta fatal",
+   "region": "Italia",
+   "fuente": "In bocca al lupo"
+  },
+  {
+   "id": "f0085",
+   "tipo": "lugar",
+   "texto": "una casa en una zona urbana que se rumorea fue escenario de un incendio hospitalario y la muerte inexplicable de una familia, visitada en recorridos de fantasmas",
+   "region": "Ciudad de México, México",
+   "fuente": "Casa Negra (Ciudad de México)"
+  },
+  {
+   "id": "f0086",
+   "tipo": "creencia",
+   "texto": "la costumbre de cubrir los espejos de la casa cuando alguien muere",
+   "region": "global",
+   "fuente": "Fantasma"
+  },
+  {
+   "id": "f0087",
+   "tipo": "presencia",
+   "texto": "una sensación de frío repentino acompañada de un susurro incomprensible en habitaciones vacías",
+   "region": "global",
+   "fuente": "Fantasma"
+  },
+  {
+   "id": "f0088",
+   "tipo": "sonido",
+   "texto": "un leve tintineo de campana que se oye siempre a la misma hora en un pueblo sin campanas",
+   "region": "Inglaterra",
+   "fuente": "El fantasma de Canterville"
+  },
+  {
+   "id": "f0089",
+   "tipo": "costumbre",
+   "texto": "ofrecer té y ropa limpia al espectro como forma de apaciguarlo",
+   "region": "Inglaterra",
+   "fuente": "El fantasma de Canterville"
+  },
+  {
+   "id": "f0090",
+   "tipo": "sonido",
+   "texto": "una serenata nocturna de guitarra que hipnotiza a las mujeres y las obliga a seguir al enano",
+   "region": "Guatemala",
+   "fuente": "Sombrerón"
+  },
+  {
+   "id": "f0091",
+   "tipo": "objeto",
+   "texto": "un enorme sombrero que el enano nunca se quita y que parece absorber la luz alrededor",
+   "region": "Guatemala",
+   "fuente": "Sombrerón"
+  },
+  {
+   "id": "f0092",
+   "tipo": "lugar",
+   "texto": "una fogata de ocote encendida en el borde de la acera frente a la puerta de la vivienda durante nueve noches seguidas",
+   "region": "México (Guanajuato)",
+   "fuente": "Candiles Uriangato"
+  },
+  {
+   "id": "f0093",
+   "tipo": "miedo",
+   "texto": "la acumulación de humo denso que provoca sensación de ahogo y visión borrosa en los residentes",
+   "region": "México (Guanajuato)",
+   "fuente": "Candiles Uriangato"
+  },
+  {
+   "id": "f0094",
+   "tipo": "creencia",
+   "texto": "la idea de una entidad suprema invisible, eterna y omnipresente que habita una morada supracósmica",
+   "region": "Paraguay",
+   "fuente": "Ñamandú"
+  },
+  {
+   "id": "f0095",
+   "tipo": "presencia",
+   "texto": "una sombra que se percibe como un vacío abrumador, señal de la contrapartida del mal emergiendo",
+   "region": "Paraguay",
+   "fuente": "Ñamandú"
+  },
+  {
+   "id": "f0096",
+   "tipo": "sonido",
+   "texto": "un susurro de pasos que se oye en la casa del traidor cada noche",
+   "region": "Castilla, España",
+   "fuente": "La venganza de Nalvillos"
+  },
+  {
+   "id": "f0097",
+   "tipo": "creencia",
+   "texto": "se dice que quien rompe un voto de amor atrae la mirada de un espíritu vengativo",
+   "region": "Castilla, España",
+   "fuente": "La venganza de Nalvillos"
+  },
+  {
+   "id": "f0098",
+   "tipo": "sonido",
+   "texto": "una melodía melancólica que suena al anochecer en la sierra y hace llorar a quien la escucha",
+   "region": "Ancash, Perú",
+   "fuente": "Chimayche"
+  },
+  {
+   "id": "f0099",
+   "tipo": "costumbre",
+   "texto": "dejar una ofrenda de granos en la entrada del pueblo al iniciar la fiesta musical para calmar a los ancestros",
+   "region": "Ancash, Perú",
+   "fuente": "Chimayche"
+  },
+  {
+   "id": "f0100",
+   "tipo": "costumbre",
+   "texto": "colocar un bocadillo típico en la puerta de cada casa para apaciguar a los espíritus del campo",
+   "region": "Santander, Colombia",
+   "fuente": "Folclore veleño"
+  },
+  {
+   "id": "f0101",
+   "tipo": "presencia",
+   "texto": "una sombra femenina que recorre las calles durante las fiestas y desaparece al sonar la campana mayor",
+   "region": "Alicante, España",
+   "fuente": "Armengola"
+  },
+  {
+   "id": "f0102",
+   "tipo": "sonido",
+   "texto": "el llanto de una mujer embarazada que se escucha entre la selva antes de una muerte inesperada",
+   "region": "Malasia e Indonesia",
+   "fuente": "Pontianak (folclore)"
+  },
+  {
+   "id": "f0103",
+   "tipo": "creencia",
+   "texto": "se cree que el espíritu de una mujer que murió en el parto acecha los ríos y atrae a los viajeros desprevenidos",
+   "region": "Malasia e Indonesia",
+   "fuente": "Pontianak (folclore)"
+  },
+  {
+   "id": "f0104",
+   "tipo": "sonido",
+   "texto": "gritos desgarradores que se superponen a los truenos en zonas pantanosas durante tormentas",
+   "region": "Colombia",
+   "fuente": "Madremonte"
+  },
+  {
+   "id": "f0105",
+   "tipo": "creencia",
+   "texto": "se cree que el agua contaminada por una entidad forestal transmite enfermedades a quien la bebe",
+   "region": "Colombia",
+   "fuente": "Madremonte"
+  },
+  {
+   "id": "f0106",
+   "tipo": "acontecimiento",
+   "texto": "un barco desaparece y reaparece miles de kilómetros después, sin rastro de la tripulación",
+   "region": "Estados Unidos",
+   "fuente": "Experimento Filadelfia"
+  },
+  {
+   "id": "f0107",
+   "tipo": "objeto",
+   "texto": "un dispositivo que supuestamente vuelve invisible a cualquier objeto que lo rodea",
+   "region": "Estados Unidos",
+   "fuente": "Experimento Filadelfia"
+  },
+  {
+   "id": "f0108",
+   "tipo": "presencia",
+   "texto": "una criatura que adopta la forma de una mascota doméstica y sigue al mago a todas partes",
+   "region": "Europa",
+   "fuente": "Espíritu familiar"
+  },
+  {
+   "id": "f0109",
+   "tipo": "creencia",
+   "texto": "se piensa que el vínculo con el ente se transmite de generación en generación dentro de la familia",
+   "region": "Europa",
+   "fuente": "Espíritu familiar"
+  },
+  {
+   "id": "f0110",
+   "tipo": "presencia",
+   "texto": "una silueta femenina que emerge brevemente del agua bajo la luz de la luna",
+   "region": "México (Estado de México)",
+   "fuente": "Tlanchana"
+  },
+  {
+   "id": "f0111",
+   "tipo": "creencia",
+   "texto": "los pescadores evitan lanzar redes en la zona del islote por miedo a ser observados por la mujer del lago",
+   "region": "México (Estado de México)",
+   "fuente": "Tlanchana"
+  },
+  {
+   "id": "f0112",
+   "tipo": "objeto",
+   "texto": "un peine de oro que desaparece misteriosamente después de la ceremonia nocturna",
+   "region": "España (varias regiones)",
+   "fuente": "Leyenda de la Encantada"
+  },
+  {
+   "id": "f0113",
+   "tipo": "creencia",
+   "texto": "se dice que el agua del área forma un vórtice que atrapa los recuerdos de los navegantes perdidos",
+   "region": "Canadá (Lago Ontario)",
+   "fuente": "Vórtice de Marysburgh"
+  },
+  {
+   "id": "f0114",
+   "tipo": "creencia",
+   "texto": "un lazo rojo atado al cuello protege contra una sombra que causa enfermedad respiratoria instantánea",
+   "region": "Norteamérica (Chippewa)",
+   "fuente": "Acheri"
+  },
+  {
+   "id": "f0115",
+   "tipo": "presencia",
+   "texto": "una sombra que se posa sobre la víctima y la enferma rápidamente, volviéndose más fuerte con cada tos",
+   "region": "Norteamérica (Chippewa)",
+   "fuente": "Acheri"
+  },
+  {
+   "id": "f0116",
+   "tipo": "objeto",
+   "texto": "un libro antiguo que contiene fórmulas para invocar y controlar espíritus, usado como referencia en ceremonias secretas",
+   "region": "Escocia/Inglaterra",
+   "fuente": "Daemonologie"
+  },
+  {
+   "id": "f0117",
+   "tipo": "sonido",
+   "texto": "un crujido de ramas que se repite a la misma hora en un bosque y anuncia la presencia de una criatura mitad hombre mitad cabra",
+   "region": "Maryland, EE. UU.",
+   "fuente": "Goatman (leyenda urbana)"
+  },
+  {
+   "id": "f0118",
+   "tipo": "presencia",
+   "texto": "una figura encapuchada con cuernos que acecha entre los árboles y deja huellas de pezuñas gigantes junto a los perros muertos",
+   "region": "Maryland, EE. UU.",
+   "fuente": "Goatman (leyenda urbana)"
+  },
+  {
+   "id": "f0119",
+   "tipo": "costumbre",
+   "texto": "el uso de remedios basados en rituales y símbolos para curar dolencias atribuidas a la brujería",
+   "region": "América Latina",
+   "fuente": "Médico brujo"
+  },
+  {
+   "id": "f0120",
+   "tipo": "creencia",
+   "texto": "la idea de que los curanderos son sospechosos de pactar con fuerzas oscuras y pueden ser acusados de brujería",
+   "region": "América Latina",
+   "fuente": "Médico brujo"
+  },
+  {
+   "id": "f0121",
+   "tipo": "creencia",
+   "texto": "la percepción de que las mujeres mayores son portadoras de maleficios y deben ser eliminadas para proteger a la comunidad",
+   "region": "Europa y América británica",
+   "fuente": "Juicios por brujería en la Edad Moderna"
+  },
+  {
+   "id": "f0122",
+   "tipo": "sonido",
+   "texto": "gruñidos y lamentos que se oyen en la mina cuando se acerca el guardián de los minerales",
+   "region": "sur de Bolivia y noroeste de Argentina",
+   "fuente": "Chancho verde"
+  },
+  {
+   "id": "f0123",
+   "tipo": "creencia",
+   "texto": "los mineros creen que el guardián de la mina causa enfermedades pulmonares al respirar su aliento",
+   "region": "sur de Bolivia y noroeste de Argentina",
+   "fuente": "Chancho verde"
+  },
+  {
+   "id": "f0124",
+   "tipo": "costumbre",
+   "texto": "cubrir los espejos de la casa cuando alguien muere para evitar que el mal de ojo se refleje",
+   "region": "Mediterráneo y Latinoamérica",
+   "fuente": "Mal de ojo"
+  },
+  {
+   "id": "f0125",
+   "tipo": "objeto",
+   "texto": "amuletos de protección hechos con nudos y piedras para desviar la mirada dañina",
+   "region": "Mediterráneo y Latinoamérica",
+   "fuente": "Mal de ojo"
+  },
+  {
+   "id": "f0126",
+   "tipo": "creencia",
+   "texto": "se teme que una tormenta anunciada traiga desgracias a los viajeros que la atraviesan",
+   "region": "sudeste de América del Sur",
+   "fuente": "Tormenta de Santa Rosa"
+  },
+  {
+   "id": "f0127",
+   "tipo": "presencia",
+   "texto": "una figura caprina o felina sentada en una silla alta, observando a los participantes de un aquelarre",
+   "region": "Europa medieval",
+   "fuente": "Osculum infame"
+  },
+  {
+   "id": "f0128",
+   "tipo": "creencia",
+   "texto": "presencia de una energía dañina que causa tragedias y mala suerte",
+   "region": "Chile (Mapuche)",
+   "fuente": "Wekufe"
+  },
+  {
+   "id": "f0129",
+   "tipo": "costumbre",
+   "texto": "evitar realizar rituales nocturnos al borde de ríos para no atraer fuerzas malignas",
+   "region": "Chile (Mapuche)",
+   "fuente": "Wekufe"
+  },
+  {
+   "id": "f0130",
+   "tipo": "creencia",
+   "texto": "un dios del agua vinculado a la caza con flechas que controla corrientes y tormentas",
+   "region": "México (mexica)",
+   "fuente": "Atlahua"
+  },
+  {
+   "id": "f0131",
+   "tipo": "presencia",
+   "texto": "una sombra acuática que aparece cuando se dispara una flecha al agua",
+   "region": "México (mexica)",
+   "fuente": "Atlahua"
+  },
+  {
+   "id": "f0132",
+   "tipo": "objeto",
+   "texto": "una imagen espectral que se cree copia exacta del fallecido y aparece en lugares cerrados",
+   "region": "Grecia (mitología clásica)",
+   "fuente": "Eidolon"
+  },
+  {
+   "id": "f0133",
+   "tipo": "presencia",
+   "texto": "un doble fantasmal que repite los gestos del difunto sin emitir sonido",
+   "region": "Grecia (mitología clásica)",
+   "fuente": "Eidolon"
+  },
+  {
+   "id": "f0134",
+   "tipo": "lugar",
+   "texto": "una iglesia medieval donde una figura religiosa supuestamente proviene de un monasterio templario",
+   "region": "España (Soria)",
+   "fuente": "Cristo Cillerero o del Olivo"
+  },
+  {
+   "id": "f0135",
+   "tipo": "creencia",
+   "texto": "la idea de que una imagen sagrada protege a los viajeros que cruzan el río cercano",
+   "region": "España (Soria)",
+   "fuente": "Cristo Cillerero o del Olivo"
+  },
+  {
+   "id": "f0136",
+   "tipo": "acontecimiento",
+   "texto": "una muerte súbita provocada por un objeto lanzado desde lo alto durante una ceremonia religiosa",
+   "region": "España (Navarra)",
+   "fuente": "El Chantre de Calahorra"
+  },
+  {
+   "id": "f0137",
+   "tipo": "costumbre",
+   "texto": "la tradición de fundar una cofradía para cuidar a los pobres tras la muerte de un benefactor",
+   "region": "España (Navarra)",
+   "fuente": "El Chantre de Calahorra"
+  },
+  {
+   "id": "f0138",
+   "tipo": "creencia",
+   "texto": "una diosa que aparece para enseñar artes ocultas a los campesinos y así poder resistir a la autoridad feudal y eclesiástica",
+   "region": "Toscana, Italia",
+   "fuente": "Aradia o el evangelio de las brujas"
+  },
+  {
+   "id": "f0139",
+   "tipo": "objeto",
+   "texto": "un traje de toro cargado de fuegos artificiales que arde incesantemente hasta que se apaga, portado por una persona durante una procesión nocturna",
+   "region": "Guatemala y México",
+   "fuente": "Quema de toritos"
+  },
+  {
+   "id": "f0140",
+   "tipo": "costumbre",
+   "texto": "duelos rituales entre vecinos para resolver viejas rencillas durante una festividad, acompañados de música y danza tradicional",
+   "region": "Chumbivilcas, Cusco, Perú",
+   "fuente": "Takanakuy"
+  },
+  {
+   "id": "f0141",
+   "tipo": "costumbre",
+   "texto": "transportar una enorme viga de madera con la participación de toda la comunidad al ritmo de cantos y pincullos",
+   "region": "Perú",
+   "fuente": "Vigawantuy"
+  },
+  {
+   "id": "f0142",
+   "tipo": "presencia",
+   "texto": "cantoras que animan a los cargadores con humo de cigarros, hojas de coca y chicha, creando una atmósfera de trance colectivo",
+   "region": "Perú",
+   "fuente": "Vigawantuy"
+  },
+  {
+   "id": "f0143",
+   "tipo": "objeto",
+   "texto": "una figura esquelética femenina que sostiene una guadaña y un globo, venerada en altares domésticos",
+   "region": "México",
+   "fuente": "Santa Muerte"
+  },
+  {
+   "id": "f0144",
+   "tipo": "creencia",
+   "texto": "el pedido de protección y entrega segura al más allá mediante ofrendas secretas en la noche",
+   "region": "México",
+   "fuente": "Santa Muerte"
+  },
+  {
+   "id": "f0145",
+   "tipo": "objeto",
+   "texto": "una galleta crujiente que contiene una tira de papel con una predicción que debe ser ingerida completa",
+   "region": "China",
+   "fuente": "Galleta de la suerte"
+  },
+  {
+   "id": "f0146",
+   "tipo": "creencia",
+   "texto": "creer que al consumir la tira de papel se absorbe la fortuna escrita, vinculando el acto de comer con el destino",
+   "region": "China",
+   "fuente": "Galleta de la suerte"
+  },
+  {
+   "id": "f0147",
+   "tipo": "presencia",
+   "texto": "la memoria de un niño que se convirtió en héroe después de morir joven, recordado en relatos que susurran su nombre en la noche",
+   "region": "Uruguay",
+   "fuente": "Dionisio Díaz"
+  },
+  {
+   "id": "f0148",
+   "tipo": "costumbre",
+   "texto": "recitar canciones de valor y sacrificio en honor a un niño fallecido, creando una atmósfera de melancolía y misterio",
+   "region": "Uruguay",
+   "fuente": "Dionisio Díaz"
+  },
+  {
+   "id": "f0149",
+   "tipo": "creencia",
+   "texto": "la idea de que los combates de esgrima colonial pueden abrir puertas a espíritus de guerreros del pasado",
+   "region": "México",
+   "fuente": "Esgrima colonial"
+  },
+  {
+   "id": "f0150",
+   "tipo": "presencia",
+   "texto": "una luz tenue que emerge de los montículos al anochecer",
+   "region": "Irlanda",
+   "fuente": "Aes Side"
+  },
+  {
+   "id": "f0151",
+   "tipo": "sonido",
+   "texto": "un susurro metálico que se oye al romper el equilibrio del oponente durante el combate",
+   "region": "Perú",
+   "fuente": "Bakom"
+  },
+  {
+   "id": "f0152",
+   "tipo": "sonido",
+   "texto": "una frase repetida que se menciona como símbolo de censura y que se dice que nunca se escuchó en la transmisión original",
+   "region": "México",
+   "fuente": "Hoy fue un día soleado"
+  },
+  {
+   "id": "f0153",
+   "tipo": "creencia",
+   "texto": "la idea de que una expresión cotidiana puede ocultar un hecho violento y servir de excusa para el silencio oficial",
+   "region": "México",
+   "fuente": "Hoy fue un día soleado"
+  },
+  {
+   "id": "f0154",
+   "tipo": "costumbre",
+   "texto": "actores enmascarados que recorren la ciudad durante una fiesta de enero, provocando risa y temor en los espectadores",
+   "region": "Perú",
+   "fuente": "Quichca Machos"
+  },
+  {
+   "id": "f0155",
+   "tipo": "presencia",
+   "texto": "mascaradas misteriosas que aparecen sólo en los días festivos y desaparecen al alba",
+   "region": "Perú",
+   "fuente": "Quichca Machos"
+  },
+  {
+   "id": "f0156",
+   "tipo": "creencia",
+   "texto": "una entidad intermedia entre dioses y humanos que puede enseñar habilidades útiles o provocar desgracias repentinas",
+   "region": "Chile (pueblo Weenhayek)",
+   "fuente": "Tokjuaj"
+  },
+  {
+   "id": "f0157",
+   "tipo": "presencia",
+   "texto": "un ser ambivalente que se muestra como benefactor en un momento y como destructor al siguiente",
+   "region": "Chile (pueblo Weenhayek)",
+   "fuente": "Tokjuaj"
+  },
+  {
+   "id": "f0158",
+   "tipo": "miedo",
+   "texto": "el temor colectivo de que cualquier vecina pueda ser acusada de brujería y condenada a muerte",
+   "region": "Inglaterra",
+   "fuente": "Juicios por brujería en Inglaterra"
+  },
+  {
+   "id": "f0159",
+   "tipo": "costumbre",
+   "texto": "rituales judiciales que obligan a los acusados a confesar bajo tortura y a señalar a otros como brujas",
+   "region": "Inglaterra",
+   "fuente": "Juicios por brujería en Inglaterra"
+  }
+ ],
+ "usadas": [
+  "f0008",
+  "f0022",
+  "f0029",
+  "f0157"
+ ],
+ "combos": [
+  [
+   "f0008",
+   "f0022",
+   "f0029",
+   "f0157"
+  ]
+ ],
+ "ciclo": 1,
+ "fontes_lidas": [
+  "Tecolote",
+  "El Dorado",
+  "Toro mata",
+  "Tormento (instrumento musical)",
+  "Chalchihuatl",
+  "Ley de la atracción",
+  "Los sueños en la casa de la bruja",
+  "Madre de aguas",
+  "La canoíta fantasmática",
+  "Aokigahara",
+  "Florinda la Cava",
+  "Ochpaniztli",
+  "Incidente Moberly-Jourdain",
+  "Descarnada",
+  "La leyenda del niño caracol",
+  "Difunta Correa",
+  "Cachimbo (danza)",
+  "Maese Pérez el organista",
+  "Dip (mitología)",
+  "Bufeo colorado",
+  "Agnes de Glasgow",
+  "Tupã",
+  "Guando",
+  "Psicometría (adivinación)",
+  "Nuestra Señora de la Salud (Algemesí)",
+  "Þórbjörg lítilvölva",
+  "La Mancarita",
+  "Bunny Man",
+  "Errores Gazariorum",
+  "Horóscopo",
+  "Percepción extrasensorial",
+  "El Futre",
+  "Mitología chilena",
+  "Tío Saín",
+  "Cumanana",
+  "Rumi Maki",
+  "Leyenda de Yuruparí",
+  "Leyenda del Cristo de la Vega",
+  "Bacá",
+  "Monumento conmemorativo de Steilneset",
+  "Personas con ojos de luna",
+  "Acusaciones de brujería contra niños",
+  "Malleus maleficarum",
+  "Precognición",
+  "Calcu",
+  "Chonchón",
+  "Aura (parapsicología)",
+  "El monte de las ánimas",
+  "Ayvu rapyta",
+  "Técpatl",
+  "Dolores Casanova",
+  "Carbunclo (mitología)",
+  "Compendium Maleficarum",
+  "In bocca al lupo",
+  "Casa Negra (Ciudad de México)",
+  "Fantasma",
+  "El fantasma de Canterville",
+  "Sombrerón",
+  "Candiles Uriangato",
+  "Ñamandú",
+  "La venganza de Nalvillos",
+  "Chimayche",
+  "Folclore veleño",
+  "Armengola",
+  "Pontianak (folclore)",
+  "Mitos y leyendas cundiboyacenses",
+  "Madremonte",
+  "El Gaucho Martín Fierro",
+  "Experimento Filadelfia",
+  "Espíritu familiar",
+  "Tlanchana",
+  "Leyenda de la Encantada",
+  "Vórtice de Marysburgh",
+  "Rosario Hueicha",
+  "Museo de Trajes Regionales Sergio Castro",
+  "Acheri",
+  "Daemonologie",
+  "Goatman (leyenda urbana)",
+  "Médico brujo",
+  "Juicios por brujería en la Edad Moderna",
+  "Chancho verde",
+  "Juicios por brujería de Copenhague",
+  "Mal de ojo",
+  "Tormenta de Santa Rosa",
+  "Osculum infame",
+  "Wekufe",
+  "Atlahua",
+  "Eidolon",
+  "Cristo Cillerero o del Olivo",
+  "El Chantre de Calahorra",
+  "Aradia o el evangelio de las brujas",
+  "Martín Alhaja (Cuenca)",
+  "Bolefuego",
+  "Quema de toritos",
+  "Takanakuy",
+  "Vigawantuy",
+  "Santa Muerte",
+  "Galleta de la suerte",
+  "Dionisio Díaz",
+  "Esgrima colonial",
+  "Esgrima criolla",
+  "Aes Side",
+  "Bakom",
+  "Por los Viejos Barrios de la Ciudad de Guatemala",
+  "Semana Santa en Popayán",
+  "Hoy fue un día soleado",
+  "Quichca Machos",
+  "Tokjuaj",
+  "Juicios por brujería en Inglaterra"
+ ]
+}
