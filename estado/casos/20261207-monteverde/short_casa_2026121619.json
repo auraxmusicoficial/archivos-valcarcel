@@ -1,0 +1,273 @@
+{
+ "titulo": "Una caja sin remitente y la foto que apareció en la ventana",
+ "texto": "¿Alguna vez una foto te ha encontrado a ti? [SFX:puerta_golpe] Esta madrugada, mientras el silencio abrazaba la casona, escuché el repiqueteo de la campana [SFX:campana] a las dos y veintiocho, como si la sombra de la torre quisiera anunciar algo. Subí al último piso [SFX:pasos] y encontré una caja nueva, sellada con la misma cera roja que siempre, pero sin remitente. La dejé sobre la mesa del ático, junto al viejo registro donde anotaba cada llegada. [SFX:madera_cruje] Al abrirla, entre papeles amarillentos descubrí una foto del tío Elías, pero no estaba en la pared de la escalera como siempre; estaba colgada en la ventana del salón, bajo la lluvia que caía sin razón, como si el espejo de la lluvia reflejara su rostro serio mirando al vacío [SFX:trueno]. \n\nUna hoja de papel recién escrita apareció en el libro de registro: \"La luz del farol no miente\". No recuerdo haber tomado la pluma. [SFX:reloj] El farol de la entrada titiló justo cuando la campana volvió a sonar, una vez, y el eco se quedó suspendido en el aire. ¿Qué quiere decir esa luz? Quizá la respuesta está justo detrás de la puerta que aún cruje en la penumbra [SFX:golpes_puerta]. Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primer plano detalle",
+   "prompt_en": "Extreme close-up of an old sepia photographic plate resting on a dusty wooden table, the image on the plate is blurred and indistinct, soft focus, vintage photography studio atmosphere, dim candlelight, shallow depth of field, high contrast, 1924 aesthetic.",
+   "busca_en": null,
+   "trecho": "¿Alguna vez una foto te ha encontrado a ti?",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121619_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": null,
+   "busca_en": "dark misty mountain night",
+   "trecho": "[SFX:puerta_golpe] Esta madrugada, mientras el silencio abrazaba la casona,",
+   "_conferido": true,
+   "_video": {
+    "id": 83095,
+    "url": "https://cdn.pixabay.com/video/2021/07/29/83095-581045340_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "picado",
+   "prompt_en": "Low angle shot looking up at the silhouette of a church tower against a stormy night sky, a broken bronze bell hanging limply from the belfry, no motion, dark clouds swirling, dramatic lighting, cinematic atmosphere, 1924 architecture.",
+   "busca_en": null,
+   "trecho": "escuché el repiqueteo de la campana [SFX:campana] a las dos y veintiocho,",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121619_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "contrapicado",
+   "prompt_en": "Counter-angle medium shot from the ground looking up at the church facade, the bell tower looming over the scene, rain starting to fall, wet stone textures, dark and moody, cinematic lighting, 1924 setting.",
+   "busca_en": null,
+   "trecho": "como si la sombra de la torre quisiera anunciar algo.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of a man's hands holding a new cardboard box sealed with red wax, the box is dark and heavy, dust particles floating in the air, dim attic lighting, focus on the seal, 1924 period props, no faces visible.",
+   "busca_en": null,
+   "trecho": "Subí al último piso [SFX:pasos] y encontré una caja nueva,",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121619_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "First-person perspective looking down at a red wax sealed envelope on top of a stack of old papers, the seal is crisp and dark red, soft candlelight illuminating the texture of the wax, shallow depth of field, mysterious atmosphere.",
+   "busca_en": null,
+   "trecho": "sellada con la misma cera roja que siempre, pero sin remitente.",
+   "_reuso": false,
+   "_arquivo": "sh/short_casa_2026121619_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot of a cluttered attic desk with a large leather-bound ledger book, a quill pen ready to write, boxes stacked in the background, warm light from a single oil lamp, dust in the air, 1924 interior design.",
+   "busca_en": "dust light beam dark",
+   "trecho": "La dejé sobre la mesa del ático, junto al viejo registro donde anotaba cada llegada.",
+   "_reuso": true
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of a hand turning the page of a large album to reveal an old sepia photograph of a stern man in formal 1940s attire, the photo is slightly yellowed, hands are visible but face is not, warm indoor lighting.",
+   "busca_en": null,
+   "trecho": "[SFX:madera_cruje] Al abrirla, entre papeles amarillentos descubrí una foto del tío Elías,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_3.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Detail shot of the old photograph of the stern man placed on a wooden surface, the focus is on the subject's intense eyes in the photo, the surrounding area is dark and out of focus, cinematic lighting.",
+   "busca_en": null,
+   "trecho": "pero no estaba en la pared de la escalera como siempre;",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_11.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "plano medio a través de ventana",
+   "prompt_en": "Medium shot through a rain-streaked window pane, the reflection of the stern man's face from the photograph is superimposed on the glass, raindrops distorting the image, dark interior background, eerie atmosphere.",
+   "busca_en": null,
+   "trecho": "estaba colgada en la ventana del salón, bajo la lluvia que caía sin razón,",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_3.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": null,
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "primer plano reflejo",
+   "prompt_en": "Close-up of a wet window pane with rain running down, the faint, serious reflection of the man from the sepia photo is visible in the glass, looking into the void, cold blue and grey tones, high contrast.",
+   "busca_en": null,
+   "trecho": "como si el espejo de la lluvia reflejara su rostro serio mirando al vacío [SFX:trueno].",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up of a fresh sheet of paper with handwritten cursive text in Spanish, lying on an open ledger book, the ink is still slightly wet, bright white paper contrasting with the dark wood, sharp focus on the words.",
+   "busca_en": null,
+   "trecho": "Una hoja de papel recién escrita apareció en el libro de registro: \"La luz del farol no miente\".",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_7.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of a hand holding a quill pen, hovering over a page, a drop of ink falling, the hand is tense, the background is the dark study, dramatic lighting highlighting the ink and paper texture.",
+   "busca_en": null,
+   "trecho": "No recuerdo haber tomado la pluma.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121319_0.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot of an old oil lamp on a table, the flame flickering violently as if blown by a sudden gust, the light casting long moving shadows on the wall, dark and moody, 1924 interior.",
+   "busca_en": "fog night forest",
+   "trecho": "[SFX:reloj] El farol de la entrada titiló justo cuando la campana volvió a sonar,",
+   "_reuso": true
+  },
+  {
+   "n": 14,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of the broken bronze bell inside the belfry, a single ring echoing visually through ripples in the air (stylized), the metal is old and green with patina, night sky visible behind, dramatic and silent.",
+   "busca_en": null,
+   "trecho": "una vez, y el eco se quedó suspendido en el aire.",
+   "_reuso": true,
+   "_arquivo": "sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 15,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": null,
+   "busca_en": "dark foggy street night",
+   "trecho": "¿Qué quiere decir esa luz?",
+   "_conferido": true,
+   "_video": {
+    "id": 217981,
+    "url": "https://cdn.pixabay.com/video/2024/06/24/217981_large.mp4"
+   }
+  },
+  {
+   "n": 16,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio desde la penumbra",
+   "prompt_en": "Medium shot from a dark corner looking towards a wooden door slightly ajar, light spilling from the room beyond, the hinge is visible and looks old, atmosphere of suspense, 1924 rustic interior.",
+   "busca_en": "storm clouds night",
+   "trecho": "Quizá la respuesta está justo detrás de la puerta que aún cruje en la penumbra [SFX:golpes_puerta].",
+   "_reuso": true
+  },
+  {
+   "n": 17,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle simétrico",
+   "prompt_en": "Symmetrical close-up of a row of identical boxes on a shelf, one box in the center has a red wax seal, the others are plain, the lighting is dim and focused on the center box, creating a sense of order and mystery.",
+   "busca_en": null,
+   "trecho": "Suscríbete al canal y abramos juntos la próxima caja... si te atreves.",
+   "_reuso": true,
+   "_arquivo": "sh/short_casa_2026121412_6.jpg"
+  }
+ ],
+ "tipo": "casa",
+ "epoca": "hoy, dentro de una casona colonial antigua de 1631"
+}
