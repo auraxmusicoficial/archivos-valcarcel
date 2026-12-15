@@ -503,5 +503,20 @@
   "quando": "2026-12-15T22:40",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-15T22:41",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Monteverde. Capítulo 2."
+ },
+ {
+  "quando": "2026-12-15T22:45",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-15T22:45",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
