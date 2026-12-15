@@ -378,5 +378,10 @@
   "quando": "2026-12-14T22:28",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2026-12-14T22:36",
+  "tipo": "voz",
+  "msg": "conserto: cortei 12.9s do início (instrução lida em voz alta)"
  }
 ]
