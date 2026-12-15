@@ -403,5 +403,10 @@
   "quando": "2026-12-15T02:33",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-15T02:39",
+  "tipo": "voz",
+  "msg": "conserto: cortei 14.5s do início (instrução lida em voz alta)"
  }
 ]
