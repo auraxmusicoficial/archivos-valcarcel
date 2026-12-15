@@ -347,7 +347,7 @@ def cta_capitulo(c, n, cap, alvo):
     return f"Y el final... solo en el video completo. {fim}"
 
 
-def horarios_short():
+def horarios_short(horas=36):
     """Próximos horários de Short ainda sem vídeo (até 36 h à frente)."""
     out, pub = [], {p.get("publica") for p in ler(EST / "publicados.json", []) if p.get("tipo") == "short"}
     for dia in range(0, 3):
@@ -355,14 +355,14 @@ def horarios_short():
         horas = HORAS_SHORT_RITMO if base >= INICIO_RITMO else [HORA_SHORT]
         for hh, mm in horas:
             t = base.replace(hour=hh, minute=mm)
-            if agora() + timedelta(hours=1, minutes=30) < t < agora() + timedelta(hours=36) and iso(t) not in pub:
+            if agora() + timedelta(hours=1, minutes=30) < t < agora() + timedelta(hours=horas) and iso(t) not in pub:
                 out.append(t)
     return sorted(out)
 
 
 def fazer_short(teste=False, alvo=None):
     if alvo is None:
-        hs = horarios_short()
+        hs = horarios_short(72 if teste else 36)   # no teste, pega o próximo horário livre mesmo se estiver mais longe
         if not hs:
             return print("Shorts dos próximos horários já agendados")
         alvo = hs[0]
