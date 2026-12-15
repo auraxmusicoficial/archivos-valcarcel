@@ -4987,7 +4987,8 @@
        "trecho": "Hola, amigos.",
        "_alvo": "img/p2_0_0.jpg",
        "_modo": "conversa",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_0_0.jpg"
       },
       {
        "n": 1,
@@ -5183,7 +5184,8 @@
        "trecho": "No se vayan, que lo que sigue nos lleva al corazón de la mina.",
        "_alvo": "img/p2_0_14.jpg",
        "_modo": "conversa",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_0_14.jpg"
       }
      ]
     },
@@ -5233,7 +5235,8 @@
        "trecho": "[SFX:madera_cruje] \n\nCarmela sentía un peso extraño sobre sus hombros, como si alguien invisible la estuviera cargando. La sala se temblaba con el eco de un crujido inmenso que venía del techo.",
        "_alvo": "img/p2_1_1.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_1.jpg"
       },
       {
        "n": 2,
@@ -5264,7 +5267,8 @@
        "trecho": "—preguntó, con la voz temblorosa, pero manteniendo la mirada fija en el vacío de la mano izquierda de Lagos.",
        "_alvo": "img/p2_1_3.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_3.jpg"
       },
       {
        "n": 4,
@@ -5280,7 +5284,8 @@
        "trecho": "El inspector, con la cara pálida, sudando frío, respondió con una metódica desesperación. —No duele. Eso es lo que me aterra. No siento nada. Como si la materia simplemente…",
        "_alvo": "img/p2_1_4.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_4.jpg"
       },
       {
        "n": 5,
@@ -5296,7 +5301,8 @@
        "trecho": "perdiera interés en mí. — Su voz se desvanecía, como si un hilo invisible lo tirara de vuelta a la nada. Don Beltrán, de espaldas, se giró lentamente.",
        "_alvo": "img/p2_1_5.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_5.jpg"
       },
       {
        "n": 6,
@@ -5312,7 +5318,8 @@
        "trecho": "Sus manos temblorosas estaban escondidas en los bolsillos de su levita negra. —El ojo requiere precio, Inspector. Usted miró demasiado tiempo lo que no debía.",
        "_alvo": "img/p2_1_6.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_6.jpg"
       },
       {
        "n": 7,
@@ -5328,7 +5335,8 @@
        "trecho": "— La voz de Beltrán resonó con una áspera gravedad que hacía eco en la sala.",
        "_alvo": "img/p2_1_7.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_7.jpg"
       },
       {
        "n": 8,
@@ -5344,7 +5352,8 @@
        "trecho": "El inspector, ahora con la mano izquierda reducida a un muñón pálido que se desintegraba al tocar la corbata, soltó un suspiro que se mezcló con el zumbido. [SFX:susurros] \n\n—¿Qué…",
        "_alvo": "img/p2_1_8.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_8.jpg"
       },
       {
        "n": 9,
@@ -5361,7 +5370,8 @@
        "trecho": "qué es este... “ojo”? — preguntó, intentando mantener la compostura. Beltrán soltó una risa que no era más que un suspiro ahogado. —No es un ojo, es una ventana.",
        "_alvo": "img/p2_1_9.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_9.jpg"
       },
       {
        "n": 10,
@@ -5377,7 +5387,8 @@
        "trecho": "Una ventana al vacío que devora. Y tú, Lagos, has visto demasiado. En ese momento, un crujido inmenso surgió del techo.",
        "_alvo": "img/p2_1_10.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_10.jpg"
       },
       {
        "n": 11,
@@ -5412,7 +5423,8 @@
        "trecho": "El inspector ya no tenía los dedos de la mano izquierda; solo muñones pálidos que se desintegraban al contacto con la corbata. —¿Estás bien?",
        "_alvo": "img/p2_1_12.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_12.jpg"
       },
       {
        "n": 13,
@@ -5428,7 +5440,8 @@
        "trecho": "—preguntó Carmela, con una voz que apenas contenía la preocupación.",
        "_alvo": "img/p2_1_13.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_13.jpg"
       },
       {
        "n": 14,
@@ -5444,7 +5457,8 @@
        "trecho": "—No, no lo estoy —respondió Lagos, con la voz quebrada, mientras la mano izquierda se desvanecía en un parpadeo de aire.",
        "_alvo": "img/p2_1_14.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_14.jpg"
       },
       {
        "n": 15,
@@ -5475,7 +5489,8 @@
        "trecho": "[SFX:latido] \n\nCarmela sintió el peso de la sombra, la presión de la realidad que se desmoronaba a su alrededor.",
        "_alvo": "img/p2_1_16.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_16.jpg"
       },
       {
        "n": 17,
@@ -5491,7 +5506,8 @@
        "trecho": "Cuando se dirigió a la habitación del fondo, la puerta se cerró con un golpe seco.",
        "_alvo": "img/p2_1_17.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_17.jpg"
       },
       {
        "n": 18,
@@ -5522,7 +5538,8 @@
        "trecho": "El inspector, con la mirada perdida, se aferró al cuaderno, su mano izquierda un espectro que se desintegraba en el aire. [SFX:silencio] \n\n—¿Quién… quién controla eso?",
        "_alvo": "img/p2_1_19.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_19.jpg"
       },
       {
        "n": 20,
@@ -5538,7 +5555,8 @@
        "trecho": "—preguntó, y su voz se perdió en la nada. El viento del desierto parecía susurrar respuestas que nadie podía escuchar.",
        "_alvo": "img/p2_1_20.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_20.jpg"
       },
       {
        "n": 21,
@@ -5572,7 +5590,8 @@
        "trecho": "La sombra de Don Beltrán se alzaba, imponente, como un guardián de la oscuridad. —¿Quién es ese? —dijo Carmela, con la voz temblorosa.",
        "_alvo": "img/p2_1_22.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_22.jpg"
       },
       {
        "n": 23,
@@ -5588,7 +5607,8 @@
        "trecho": "—Ese es el que devora— respondió Beltrán, con una sonrisa que no alcanzaba a ocultar su terror. El silencio se hizo más denso, más pesado.",
        "_alvo": "img/p2_1_23.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_23.jpg"
       },
       {
        "n": 24,
@@ -5618,7 +5638,8 @@
        "trecho": "—preguntó Carmela, mientras la sombra se acercaba, y la habitación se llenaba de un olor a mineral y a la nada.",
        "_alvo": "img/p2_1_25.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_1_25.jpg"
       },
       {
        "n": 26,
@@ -5664,7 +5685,8 @@
        "trecho": "Carmela puso el pie en el primer escalón de la escalera principal.",
        "_alvo": "img/p2_2_0.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_2_0.jpg"
       },
       {
        "n": 1,
@@ -5679,7 +5701,8 @@
        "trecho": "La madera de la casona Carvajal no crujió como madera seca; sonó como un quejido, como si los peldaños estuvieran soportando un peso que no debería existir en este mundo.",
        "_alvo": "img/p2_2_1.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_2_1.jpg"
       },
       {
        "n": 2,
@@ -5709,7 +5732,8 @@
        "trecho": "Carmela subió apretando el borde de su delantal, sintiendo que cada paso la alejaba de la luz del día y la internaba en esa neblina de polvo y silencios minerales.",
        "_alvo": "img/p2_2_3.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_2_3.jpg"
       },
       {
        "n": 4,
@@ -5796,7 +5820,8 @@
        "trecho": "[SFX:susurros]\n\nCarmela se acercó con el corazón martilleando contra sus costillas. Don Segundo giró la cabeza con una precisión antinatural, como si pudiera ver el alma de la muchacha.",
        "_alvo": "img/p2_2_9.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_2_9.jpg"
       },
       {
        "n": 10,
@@ -5889,7 +5914,8 @@
        "trecho": "Y tú... tú eres la última pieza. Beltrán necesita tu presencia para poder ver su propia sombra y borrarse de este mundo antes de que los ingleses lo alcancen.",
        "_alvo": "img/p2_2_15.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_2_15.jpg"
       },
       {
        "n": 16,
@@ -6159,7 +6185,8 @@
        "trecho": "[SFX:madera_cruje]\n\nCarmela, con el corazón golpeando en el pecho, se volvió hacia la chimenea, donde el Lente de la Ausencia brillaba con una luz interna opaca.",
        "_alvo": "img/p2_3_8.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_3_8.jpg"
       },
       {
        "n": 9,
@@ -6174,7 +6201,8 @@
        "trecho": "El cristal, que antes parecía frío, ahora ardía como si un fuego invisible lo consumiera.",
        "_alvo": "img/p2_3_9.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_3_9.jpg"
       },
       {
        "n": 10,
@@ -6191,7 +6219,8 @@
        "trecho": "[SFX:grito] “Míralo, Carmela,” dijo Beltrán, y su voz era tan fría que parecía venir de una distancia lejana.",
        "_alvo": "img/p2_3_10.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_3_10.jpg"
       },
       {
        "n": 11,
@@ -6206,7 +6235,8 @@
        "trecho": "“Mira lo que queda de nosotros.” El polvo se levantó, formando una niebla espesa que comenzó a envolver los muebles, las paredes y, lentamente, a Carmela.",
        "_alvo": "img/p2_3_11.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_3_11.jpg"
       },
       {
        "n": 12,
@@ -6277,7 +6307,8 @@
        "trecho": "[SFX:grito] \n\nBeltrán avanzó, y el Lente de la Ausencia en su mano parecía latir con cada paso.",
        "_alvo": "img/p2_3_16.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_3_16.jpg"
       },
       {
        "n": 17,
@@ -6331,7 +6362,8 @@
        "trecho": "Y entonces, mientras la niebla se espesaba y el Lente brillaba como una estrella moribunda, Carmela se dio cuenta de que el peso del mundo se había vuelto tan denso que cada paso era una lucha contra una gravedad invisible.",
        "_alvo": "img/p2_3_20.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_3_20.jpg"
       },
       {
        "n": 21,
@@ -6751,7 +6783,8 @@
        "trecho": "En la palma derecha sostiene el fragmento de obsidiana, frío como el granizo de la sierra.",
        "_alvo": "img/p2_5_1.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_1.jpg"
       },
       {
        "n": 2,
@@ -6842,7 +6875,8 @@
        "trecho": "Su padre jamás fue un peón cualquiera tragado por un socavón fortuito; era un guardián de la sangre primitiva. Don Beltrán nunca la contrató por caridad ni por casualidad.",
        "_alvo": "img/p2_5_7.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_7.jpg"
       },
       {
        "n": 8,
@@ -6858,7 +6892,8 @@
        "trecho": "La llevó a la casona porque requería a la última heredera legítima del pacto para consumar la ofrenda final antes de que la deuda lo devorara a él.",
        "_alvo": "img/p2_5_8.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_8.jpg"
       },
       {
        "n": 9,
@@ -6876,7 +6911,8 @@
        "trecho": "El patrón no quería matarla. Quería forzarla a mirar a través del lente.",
        "_alvo": "img/p2_5_9.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_9.jpg"
       },
       {
        "n": 10,
@@ -6893,7 +6929,8 @@
        "trecho": "Si Carmela hubiera puesto su ojo tras el cristal, su linaje habría activado la digestión absoluta de la entidad, borrando la hacienda entera mientras Beltrán escapaba al extranjero con los bolsillos llenos de plata limpia.",
        "_alvo": "img/p2_5_10.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_10.jpg"
       },
       {
        "n": 11,
