@@ -860,6 +860,9 @@ def reparar():
 
 
 def main():
+    if "testemix" in sys.argv:
+        import testemix
+        return testemix.main()
     if "municao" in sys.argv:   # monta/completa o banco de fichas do investigador e mostra um sorteio de exemplo (sem gastar fichas)
         import municao
         m = municao.construir()
