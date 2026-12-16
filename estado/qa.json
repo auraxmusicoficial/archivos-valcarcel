@@ -518,5 +518,30 @@
   "quando": "2026-12-15T22:45",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-16T03:44",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Carvajal. Capítulo 1."
+ },
+ {
+  "quando": "2026-12-16T03:45",
+  "tipo": "voz",
+  "msg": "o áudio não bate com o texto (semelhança 44%) — gerando de novo (gemini-3.8-flash-tts)"
+ },
+ {
+  "quando": "2026-12-16T03:46",
+  "tipo": "voz",
+  "msg": "conserto: cortei 13.1s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-16T03:47",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-16T03:47",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
