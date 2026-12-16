@@ -1,0 +1,50 @@
+[
+ {
+  "gancho": "El cristal que absorbe sombras",
+  "elemento": "El Lente de la Ausencia (fragmento de vidrio volcánico negro)",
+  "texto": "Una mano temblorosa saca del bolso de seda el fragmento negro. [SFX:madera_cruje] La luz de la lámpara de aceite titila sobre su superficie, y el reflejo parece tragar la llama. Un susurro apenas audible sale del cristal, como un viento seco que arrastra arena. [SFX:susurros] El aire alrededor se vuelve más denso, como si la propia habitación exhalara. [SFX:respiracion] ¿Qué oculta esa oscuridad que no refleja nada? La respuesta está en la profundidad de la mina.\n[SFX:puerta_golpe] [SFX:latido]",
+  "parte": 1
+ },
+ {
+  "gancho": "La foto del salón derretido",
+  "elemento": "Fotografía borrosa del salón con muebles derretidos",
+  "texto": "La imagen muestra un salón donde las sillas se funden en el aire, como si la madera se volviera humo. [SFX:vidrio_roto] Los bordes están quemados, y en el centro se percibe una figura difusa, imposible de definir. [SFX:eco] El papel cruje bajo la presión del dedo que lo examina. [SFX:papel_frotar] Un leve zumbido acompaña la visión, creciendo cuando la foto se acerca a la luz del atardecer. [SFX:zumbido] ¿Qué fuerza hizo que la materia se desvaneciera allí? La pista se oculta en la propia ausencia.\n[SFX:puerta_cruje] [SFX:susurros]",
+  "parte": 1
+ },
+ {
+  "gancho": "El sello de la montaña partida",
+  "elemento": "Sello de cera roja con emblema de montaña partida",
+  "texto": "Sobre el sobre, la cera roja forma una montaña que se rompe en dos, dejando un vacío en su centro. [SFX:cera_fundiendo] Cada línea del sello está marcada con una leve grieta, como si la presión interna la hubiera desgarrado. [SFX:cadena] Al tocarla, la piel se eriza y el sonido de una campana lejana se filtra, apenas perceptible. [SFX:campana] La forma del emblema parece replicar la silueta de la mina. [SFX:eco] ¿Qué mensaje codifica esa ruptura? Tal vez la respuesta yace en la propia división.\n[SFX:puerta_golpe] [SFX:susurros]",
+  "parte": 1
+ },
+ {
+  "gancho": "La sombra que no sigue el sol",
+  "elemento": "Pista: sombras en el jardín que no se mueven con el sol",
+  "texto": "Al caer la camanchaca, las sombras proyectadas por los árboles permanecen inmóviles, como si el tiempo se hubiera detenido. [SFX:viento] Los mineros que pasan las ignoran, pero el ojo atento percibe una ligera distorsión en el aire, como un espejo roto. [SFX:crujido] Cada sombra parece aferrarse a la tierra, sin ceder al movimiento del sol. [SFX:latido] ¿Qué fuerza mantiene esas siluetas atrapadas? La respuesta podría estar en la propia ausencia que devora la luz.\n[SFX:puerta_cruje] [SFX:susurros]",
+  "parte": 1
+ },
+ {
+  "gancho": "El diario del patrón",
+  "elemento": "Diario de Don Beltrán Carvajal",
+  "texto": "Páginas amarillentas revelan trazos apretados y manchas de tinta negra. [SFX:papel_frotar] En una entrada, Beltrán escribe: \"El vacío exige sacrificio, la sombra se alimenta de lo que no vemos\". [SFX:susurros] Una frase subraya la fecha exacta del hallazgo del cristal. [SFX:reloj] La última línea está tachada, como si el propio autor temiera que alguien la leyera. [SFX:rasguño] ¿Qué secreto guarda esa anotación borrada? La pista yace en la palabra que se negó a existir.\n[SFX:puerta_golpe] [SFX:latido]",
+  "parte": 2
+ },
+ {
+  "gancho": "El mapa con anotaciones rojas",
+  "elemento": "Mapa de galerías inferiores de la mina ‘La Inmaculada’ con anotaciones en rojo",
+  "texto": "El pergamino muestra la red de túneles, y en rojo se marcan rutas que nunca fueron excavadas. [SFX:papel_arrugado] Un símbolo desconocido se repite junto a la Galería 13. [SFX:eco] Al pasar la mano, el mapa vibra ligeramente, como si resonara con una energía lejana. [SFX:zumbido] La anotación más reciente señala una “entrada al vacío”. [SFX:susurros] ¿Qué oculta esa ruta prohibida? La respuesta podría estar bajo la tierra, más allá de la mina.\n[SFX:puerta_cruje] [SFX:latido]",
+  "parte": 2
+ },
+ {
+  "gancho": "El susurro del inspector",
+  "elemento": "Testimonio del Inspector Octavio Lagos sobre el caballo que desapareció",
+  "texto": "Lagos relata: \"Vi al corcel galopar, y en un parpadeo, su silueta se disolvió como humo\". [SFX:relincho] La voz del inspector tiembla mientras describe la escena, y el eco de sus palabras parece rebotar en una pared invisible. [SFX:eco] Un latido profundo se mezcla con el susurro del viento, como un latido que proviene de la mina misma. [SFX:latido] ¿Cómo pudo desaparecer un ser tan sólido? La pista yace en el momento en que la luz dejó de abrazarlo.\n[SFX:puerta_golpe] [SFX:susurros]",
+  "parte": 2
+ },
+ {
+  "gancho": "El último grito sin voz",
+  "elemento": "La frase escrita por Carmela al descubrir el diario: \"El lente no borra, desplaza\"",
+  "texto": "Carmela escribe con tinta negra sobre el mármol frío: \"El lente no borra, desplaza\". [SFX:pluma_rasga] La frase queda suspendida, y al leerla, el aire vibra con un temblor sutil. [SFX:vibración] Detrás de ella, una sombra se estira, pero no se mueve. [SFX:susurros] Un leve crujido de madera acompaña la revelación, como si la casa misma se estremeciera. [SFX:madera_cruje] ¿Qué implica realmente desplazar la materia? La respuesta yace en la distancia entre lo visto y lo oculto.\n[SFX:puerta_cruje] [SFX:latido]",
+  "parte": 2
+ }
+]

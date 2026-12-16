@@ -1,0 +1,131 @@
+{
+ "titulo": "El Caso Carvajal · Parte 1 · Cap. 1: El cristal que absorbe sombras",
+ "texto": "El Caso Carvajal. Capítulo 1. Una mano temblorosa saca del bolso de seda el fragmento negro. [SFX:madera_cruje] La luz de la lámpara de aceite titila sobre su superficie, y el reflejo parece tragar la llama. Un susurro apenas audible sale del cristal, como un viento seco que arrastra arena. [SFX:susurros] El aire alrededor se vuelve más denso, como si la propia habitación exhalara. [SFX:respiracion] ¿Qué oculta esa oscuridad que no refleja nada? La respuesta está en la profundidad de la mina.\n[SFX:puerta_golpe] [SFX:latido] Sígueme para el capítulo 2. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide establishing shot, 1876 San Lorenzo de Chañar, Chile: a desolate stone town in the desert, low-key lighting, harsh flat white light from cracks, a mountain silhouette in the background shaped like an open eye, dusty ochre and deep obsidian black palette, atmospheric fog, no people, cinematic, realistic photography",
+   "trecho": "El Caso Carvajal. Capítulo 1.",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "primer plano",
+   "prompt_en": "Close-up, low angle: a trembling hand emerging from a vintage silk purse, holding a jagged, irregular shard of black glass, the 'Lente de la Ausencia', low-key lighting, high contrast, dusty ochre tones, 1876 period style, realistic photography, no face visible",
+   "trecho": "Una mano temblorosa saca del bolso de seda el fragmento negro.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "primer plano",
+   "prompt_en": "Close-up, flickering oil lamp flame in darkness, high contrast, warm yellow light against black shadows, 1876 atmosphere, realistic video",
+   "busca_en": "candle dark room",
+   "trecho": "[SFX:madera_cruje] La luz de la lámpara de aceite titila sobre su superficie, y el reflejo parece tragar la llama.",
+   "_conferido": true,
+   "_video": {
+    "id": 159948,
+    "url": "https://cdn.pixabay.com/video/2023/04/21/159948-820010982_large.mp4"
+   }
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Dark narrow mine tunnel, wind blowing dust, low angle, dim light, atmospheric, 1876, realistic video",
+   "busca_en": "candle dark room",
+   "trecho": "Un susurro apenas audible sale del cristal, como un viento seco que arrastra arena.",
+   "_conferido": true,
+   "_video": {
+    "id": 93480,
+    "url": "https://cdn.pixabay.com/video/2021/10/27/93480-640562082_large.mp4"
+   }
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Thick fog rolling over a desert village, dark, mysterious, low light, 1876, realistic video",
+   "busca_en": "candle dark room",
+   "trecho": "[SFX:susurros] El aire alrededor se vuelve más denso, como si la propia habitación exhalara.",
+   "_conferido": true,
+   "_video": {
+    "id": 95631,
+    "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+   }
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up, macro shot: the black glass shard 'Lente de la Ausencia' held against a dark background, reflecting only a distorted, empty void, no light reflection, deep obsidian black, subtle purple undertones, 1876, realistic photography, mysterious atmosphere",
+   "trecho": "[SFX:respiracion] ¿Qué oculta esa oscuridad que no refleja nada?",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot, low angle: the entrance to a deep, dark mine shaft in the desert, jagged rocks, dust particles in the air, harsh flat light from above, a sense of depth and darkness, 1876, realistic photography, atmospheric",
+   "trecho": "La respuesta está en la profundidad de la mina. [SFX:puerta_golpe] [SFX:latido] Sígueme para el capítulo 2.",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Dark wooden door opening slowly in a stone wall, low light, dust motes, 1876, mysterious, realistic video",
+   "busca_en": "candle dark room",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 124105,
+    "url": "https://cdn.pixabay.com/video/2022/07/14/124105-730195435_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
