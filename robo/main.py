@@ -407,7 +407,7 @@ def fazer_short(teste=False, alvo=None):
                 return fazer_short(teste, alvo)
             cap = caps[n]; num = n + 1
             nome = d.get("titulo", "").split(":")[0].strip()
-            s = {"titulo": f"{nome} · Cap. {num}: {cap.get('gancho', '').strip().rstrip('.')}",
+            s = {"titulo": f"{nome} · Parte {cap.get('parte', 1)} · Cap. {num}: {cap.get('gancho', '').strip().rstrip('.')}",
                  "texto": f"{nome}. Capítulo {num}. " + cap["texto"] + " " + cta_capitulo(c, num, cap, alvo),
                  "capitulo": num, "parte_longo": cap.get("parte", 1),
                  "fim": (f"CAPÍTULO {num + 1} ➜" if num < CASO.N_CAPITULOS else "EL FINAL\\NEN EL CANAL"),
@@ -956,7 +956,38 @@ def tirar_shorts():
     git_salvar("valcarcel: Shorts antigos tirados do agendamento")
 
 
+def renomear_capitulos():
+    """Põe 'Parte N' no título dos Shorts-capítulo já agendados (pedido de Felipe em 15/12/2026)."""
+    import urllib.request
+    from youtube import token
+    h = {"Authorization": "Bearer " + token(), "Content-Type": "application/json"}
+    pub = ler(EST / "publicados.json", [])
+    for x in pub:
+        if x.get("subtipo") != "capitulo" or " · Parte " in x.get("titulo", "") or x["publica"] <= iso(agora()):
+            continue
+        arq = CASOS / x["caso"] / f"short_capitulo_{datetime.fromisoformat(x['publica'].replace('Z', '+00:00')).astimezone(BRT):%Y%m%d%H}.json"
+        caps = ler(CASOS / x["caso"] / "capitulos.json", [])
+        m = re.search(r"Cap\. (\d+)", x["titulo"])
+        if not m or not caps:
+            continue
+        parte = caps[int(m.group(1)) - 1].get("parte", 1)
+        novo = x["titulo"].replace(" · Cap. ", f" · Parte {parte} · Cap. ", 1)
+        v = json.load(urllib.request.urlopen(urllib.request.Request(
+            f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={x['video_id']}", headers=h), timeout=60))["items"][0]["snippet"]
+        corpo = {"id": x["video_id"], "snippet": {"title": novo[:100], "description": v.get("description", ""), "tags": v.get("tags", []),
+                                                   "categoryId": v["categoryId"], "defaultLanguage": "es", "defaultAudioLanguage": "es"}}
+        urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet", json.dumps(corpo).encode(),
+                                                      h, method="PUT"), timeout=60).read()
+        print("título novo:", novo); x["titulo"] = novo
+        if arq.exists():
+            d = ler(arq, {}); d["titulo"] = novo.replace(" #shorts", ""); salvar(arq, d)
+    salvar(EST / "publicados.json", pub)
+    git_salvar("valcarcel: 'Parte N' no título dos capítulos agendados")
+
+
 def main():
+    if "renomear" in sys.argv:
+        return renomear_capitulos()
     if "tirar" in sys.argv:
         tirar_shorts()
         sys.argv = [sys.argv[0], "short"]   # e já faz os Shorts novos nos horários liberados
