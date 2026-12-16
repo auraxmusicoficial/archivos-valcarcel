@@ -573,5 +573,25 @@
   "quando": "2026-12-16T14:42",
   "tipo": "texto",
   "msg": "corrigido (historia): frase repetida"
+ },
+ {
+  "quando": "2026-12-16T17:12",
+  "tipo": "texto",
+  "msg": "corrigido (conversa): IA cortou: —Señor Lagos— dice el inspector,"
+ },
+ {
+  "quando": "2026-12-16T17:19",
+  "tipo": "texto",
+  "msg": "corrigido (historia): frase repetida"
+ },
+ {
+  "quando": "2026-12-16T18:23",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-16T18:24",
+  "tipo": "vídeo",
+  "msg": "parte2.mp4: APROVADO"
  }
 ]

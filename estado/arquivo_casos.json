@@ -39,5 +39,41 @@
    "AnCVtFsMT_I"
   ],
   "ligado": false
+ },
+ {
+  "numero": 47,
+  "titulo": "El Caso Carvajal: El Lente de la Ausencia",
+  "epoca": "1876",
+  "lugar": "San Lorenzo de Chañar, Chile",
+  "personajes": [
+   {
+    "nombre": "Beltrán Carvajal",
+    "rol": "patrón y antagonista",
+    "destino": "Es arrastrado al vacío por las sombras de sus propios ancestros al romperse el lente."
+   },
+   {
+    "nombre": "Carmela Varas",
+    "rol": "testigo principal y víctima",
+    "destino": "Logra escapar de la casona antes de que colapse, pero queda marcada por la visión del vacío."
+   },
+   {
+    "nombre": "Don Segundo Carvajal",
+    "rol": "fuente de información",
+    "destino": "Muere pacíficamente cuando el lente se rompe, como si su alma finalmente hubiera sido liberada."
+   },
+   {
+    "nombre": "Inspector Octavio Lagos",
+    "rol": "investigador",
+    "destino": "Desaparece sin dejar rastro durante la noche final, dejando solo su placa en el suelo."
+   }
+  ],
+  "pruebas": "Un sobre de papel estraza grueso, amarillento por el tiempo, cerrado con tres sellos de lacre rojo oscuro con el emblema de una montaña partida. Adentro contiene: un informe manuscrito del Inspector Lagos, una fotografía borrosa de un salón donde los muebles parecen estar “derretidos” en el aire, un mapa de las galerías inferiores de la mina ‘La Inmaculada’ con anotaciones en rojo, y un pequeño fragmento de vidrio volcánico negro envuelto en seda que se siente inusualmente frío al tacto.",
+  "final": "resuelto",
+  "imagen_final": "Carmela mira a través del fragmento roto del lente hacia el desierto: donde antes no había nada, ahora ve a cientos de figuras grises y silenciosas caminando hacia el pueblo, lideradas por la sombra de Don Beltrán.",
+  "videos": [
+   "mYNgX0WIGsg",
+   "hR7VE2P_IO8"
+  ],
+  "ligado": false
  }
 ]
