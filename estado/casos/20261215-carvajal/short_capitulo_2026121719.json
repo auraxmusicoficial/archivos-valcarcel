@@ -1,0 +1,142 @@
+{
+ "titulo": "El Caso Carvajal · Parte 1 · Cap. 2: La foto del salón derretido",
+ "texto": "El Caso Carvajal. Capítulo 2. La imagen muestra un salón donde las sillas se funden en el aire, como si la madera se volviera humo. [SFX:vidrio_roto] Los bordes están quemados, y en el centro se percibe una figura difusa, imposible de definir. [SFX:eco] El papel cruje bajo la presión del dedo que lo examina. [SFX:papel_frotar] Un leve zumbido acompaña la visión, creciendo cuando la foto se acerca a la luz del atardecer. [SFX:zumbido] ¿Qué fuerza hizo que la materia se desvaneciera allí? La pista se oculta en la propia ausencia.\n[SFX:puerta_cruje] [SFX:susurros] Sígueme para el capítulo 3. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, dusty interior: the empty main hall of La Casona Carvajal, stone walls and adobe pillars, low-key lighting from flickering oil lamps, the silhouette of the mountain-eye motif looming through a cracked window",
+   "prompt_en": "Wide establishing shot of an 1870s stone-and-adobe mansion hall, empty chairs dissolving into smoke, low-key candlelight, dusty air, mountain silhouette like an open eye visible through a cracked window, high contrast shadows",
+   "busca_en": "",
+   "trecho": "El Caso Carvajal. Capítulo 2.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121719_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, low angle: Beltrán Carvajal standing near a table, his hand reaching toward a chair that seems to melt into vapor, candlelight flickering on his stern profile",
+   "prompt_en": "Medium low angle shot of a 19th‑century Chilean landowner in a stone hall, hand hovering over a chair turning into smoke, candlelight casting deep shadows, dusty atmosphere",
+   "busca_en": "",
+   "trecho": "La imagen muestra un salón donde las sillas se funden en el aire,",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up detail, point‑of‑view: the wooden chair legs turning into wisps of gray smoke, edges charred black, candle flame reflected in the ash",
+   "prompt_en": "Close‑up POV of wooden chair legs in an old adobe hall, edges burnt, transforming into gray smoke, candle flame reflected on ash, high contrast lighting",
+   "busca_en": "",
+   "trecho": "como si la madera se volviera humo.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Extreme close‑up, macro: the Lente de la Ausencia lying on a cracked wooden table, its glass surface cloudy, a faint red wax seal glinting, a soft humming emanating from it",
+   "prompt_en": "Extreme macro shot of an antique glass lens on a cracked wooden table, cloudy surface, red wax seal, subtle humming effect, low‑key candlelight",
+   "busca_en": "",
+   "trecho": "[SFX:vidrio_roto] Los bordes están quemados, y en el centro se percibe una figura difusa, imposible de definir.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121719_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, over‑the‑shoulder: Carmela Varas gently turning a brittle paper in the dim gallery, the paper creaking under her fingertip, shadows of the gallery’s high arches surrounding her",
+   "prompt_en": "Medium over‑the‑shoulder shot of a 19th‑century woman in a dim gallery, turning a brittle document, paper creaking, candlelight flickering, high arches casting shadows",
+   "busca_en": "",
+   "trecho": "[SFX:eco] El papel cruje bajo la presión del dedo que lo examina.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121719_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric ambience",
+   "prompt_en": "dusty wind blowing, dark eerie cinematic scene matching:  Un leve zumbido acompaña la visión, creciendo cuando la foto se acerca a la luz del atardecer.",
+   "busca_en": "dusty wind blowing",
+   "trecho": "[SFX:papel_frotar] Un leve zumbido acompaña la visión, creciendo cuando la foto se acerca a la luz del atardecer.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle medium shot: Don Segundo Carvajal leaning against a stone column, his gaze fixed on the empty space where the chair vanished, the desert sun slicing through a narrow crack in the wall",
+   "prompt_en": "Low angle medium shot of an elderly Chilean man leaning on a stone column in an adobe hall, looking at empty space, harsh desert sunlight through a crack, deep shadows",
+   "busca_en": "",
+   "trecho": "[SFX:zumbido] ¿Qué fuerza hizo que la materia se desvaneciera allí?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121719_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up detail, static: a single candle flame trembling, its light revealing a faint, almost invisible outline of a missing chair, the surrounding dust swirling as if drawn to the void",
+   "prompt_en": "Close‑up of a trembling candle flame in an old stone hall, revealing faint outline of an absent chair, dust swirling around the void, low‑key lighting",
+   "busca_en": "",
+   "trecho": "La pista se oculta en la propia ausencia. [SFX:puerta_cruje] [SFX:susurros] Sígueme para el capítulo 3.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_0.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric ambience",
+   "prompt_en": "old oil lamp flickering, dark eerie cinematic scene matching: La Parte uno se estrena este viernes en el canal.",
+   "busca_en": "old oil lamp flickering",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_5.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
