@@ -563,5 +563,15 @@
   "quando": "2026-12-16T14:35",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-16T14:36",
+  "tipo": "texto",
+  "msg": "corrigido (conversa): IA cortou: —Señor Lagos— dice el inspector,"
+ },
+ {
+  "quando": "2026-12-16T14:42",
+  "tipo": "texto",
+  "msg": "corrigido (historia): frase repetida"
  }
 ]
