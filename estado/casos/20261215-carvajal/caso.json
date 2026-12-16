@@ -6963,7 +6963,8 @@
        "trecho": "El vidrio estalló antes de culminar el tránsito, dejando a los hombres desaparecidos, los muebles, los acreedores y al propio Beltrán suspendidos en una nada hambrienta que no termina de tragar.",
        "_alvo": "img/p2_5_12.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_12.jpg"
       },
       {
        "n": 13,
