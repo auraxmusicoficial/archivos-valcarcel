@@ -543,5 +543,25 @@
   "quando": "2026-12-16T03:47",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-16T14:30",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Carvajal. Capítulo 2."
+ },
+ {
+  "quando": "2026-12-16T14:31",
+  "tipo": "voz",
+  "msg": "a voz pulou partes (84% do texto) — gerando de novo (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "quando": "2026-12-16T14:35",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-16T14:35",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
