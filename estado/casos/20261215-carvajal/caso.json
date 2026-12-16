@@ -5001,7 +5001,8 @@
        "trecho": "He estado revisando las notas del Tío Elías sobre la Caja Siete, y me encontré con esa teoría que surgió en los comentarios: que el Inspector Lagos se había bebido la pluma.",
        "_alvo": "img/p2_0_1.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_0_14.jpg"
       },
       {
        "n": 2,
@@ -5031,7 +5032,8 @@
        "trecho": "Recapitulando rápido: la casona está bajo llave, los objetos siguen desapareciendo y, como si el propio desierto quisiera entrar,",
        "_alvo": "img/p2_0_3.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_2.jpg"
       },
       {
        "n": 4,
@@ -5046,7 +5048,8 @@
        "prompt_en": "candle flame closeup, dark eerie cinematic scene matching: el zumbido sordo que antes solo vibraba bajo la camanchaca ahora se cuela hasta dentro de los muros, haciendo temblar el suelo bajo nuestros pies.",
        "_alvo": "img/p2_0_4.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_0_0.jpg"
       },
       {
        "n": 5,
@@ -5059,7 +5062,8 @@
        "trecho": "En las anotaciones de Elías, junto al mapa de las galerías, encontré una frase tachada: “La masa no se va, se queda”. ¿Qué pesa más, la culpa o lo invisible?",
        "_alvo": "img/p2_0_5.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_13.jpg"
       },
       {
        "n": 6,
@@ -5072,7 +5076,8 @@
        "trecho": "Dejadme saber su respuesta mientras seguimos. Me siento frente a la lámpara de aceite, la luz temblorosa dibuja sombras que se estiran como dedos de la noche.",
        "_alvo": "img/p2_0_6.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_8.jpg"
       },
       {
        "n": 7,
@@ -5085,7 +5090,8 @@
        "trecho": "El papel amarillento del informe de Lagos yace sobre la mesa, crujiente bajo mis dedos.",
        "_alvo": "img/p2_0_7.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_3.jpg"
       },
       {
        "n": 8,
@@ -5115,7 +5121,8 @@
        "trecho": "—Señor Lagos— dice el inspector, con su voz metódica, mientras revisa la lista de desaparecidos—, he visto cómo un caballo se desvaneció ante mis ojos.",
        "_alvo": "img/p2_0_9.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_2.jpg"
       },
       {
        "n": 10,
@@ -5128,7 +5135,8 @@
        "trecho": "Un crujido de madera retumba cuando él se levanta, la silla se arrastra contra el suelo polvoriento.",
        "_alvo": "img/p2_0_10.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_0_0.jpg"
       },
       {
        "n": 11,
@@ -5141,7 +5149,8 @@
        "trecho": "Su mirada se queda fija en la ventana, donde la neblina parece tragar la luz.",
        "_alvo": "img/p2_0_11.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_0_14.jpg"
       },
       {
        "n": 12,
@@ -5154,7 +5163,8 @@
        "trecho": "El aire se vuelve más denso, el zumbido se intensifica, y una sombra parece deslizarse bajo la puerta.",
        "_alvo": "img/p2_0_12.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_2.jpg"
       },
       {
        "n": 13,
@@ -5169,7 +5179,8 @@
        "prompt_en": "dust swirling floor, dark eerie cinematic scene matching: ¿Será que la masa que “no se va” está acumulándose bajo nuestros pies, esperando romper el silencio?",
        "_alvo": "img/p2_0_13.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_8.jpg"
       },
       {
        "n": 14,
@@ -5250,7 +5261,8 @@
        "trecho": "Las vigas de madera, antiguas y gruesas, se hundieron un centímetro, y el piso de piedra pulida vibró. —¿Qué está pasando?",
        "_alvo": "img/p2_1_2.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_0.jpg"
       },
       {
        "n": 3,
@@ -5462,13 +5474,13 @@
       },
       {
        "n": 15,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "plano general",
        "prompt_en": "cold fog room silence, dark eerie cinematic scene matching: La sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra.",
-       "busca_en": "cold fog room silence",
+       "busca_en": "candle flame dark",
        "trecho": "La sala se volvió más fría, el zumbido creció, y el aire parecía absorber cada palabra.",
        "_conferido": true,
        "_alvo": "img/p2_1_15.jpg",
@@ -5511,13 +5523,13 @@
       },
       {
        "n": 18,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "plano detalle",
        "prompt_en": "empty stone floor dust, dark eerie cinematic scene matching:  \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo.",
-       "busca_en": "empty stone floor dust",
+       "busca_en": "old stone wall shadows",
        "trecho": "[SFX:golpe_seco] \n\n—No hay nada en el suelo —murmuró, pero el silencio que siguió parecía hablar por sí mismo.",
        "_conferido": true,
        "_alvo": "img/p2_1_18.jpg",
@@ -5622,7 +5634,8 @@
        "trecho": "[SFX:silencio] \n\nEl zumbido del vacío aumentó, y la sombra se acercó, como una ola que se prepara para romper la superficie de un lago de polvo. —¿Hasta dónde llega el precio?",
        "_alvo": "img/p2_1_24.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_20.jpg"
       },
       {
        "n": 25,
@@ -5643,13 +5656,13 @@
       },
       {
        "n": 26,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "plano general",
        "prompt_en": "dense fog swallowing landscape, dark eerie cinematic scene matching: El silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto.",
-       "busca_en": "dense fog swallowing landscape",
+       "busca_en": "moon clouds night",
        "trecho": "El silencio volvió a caer, y la pregunta quedó en el aire, como un eco que se perdería en la neblina del desierto.",
        "_conferido": true,
        "_alvo": "img/p2_1_26.jpg",
@@ -5706,12 +5719,12 @@
       },
       {
        "n": 2,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Wide atmospheric shot",
-       "busca_en": "desert wind whistling through cracks",
+       "busca_en": "rain window night",
        "trecho": "[SFX:madera_cruje] El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo.",
        "_conferido": true,
        "prompt_en": "desert wind whistling through cracks, dark eerie cinematic scene matching:  El viento del desierto se filtraba por las grietas del adobe, un silbido que se transformaba en un lamento humano al rozar las vigas del techo.",
@@ -5746,7 +5759,8 @@
        "trecho": "Al final del pasillo superior, la puerta de la habitación de Don Segundo estaba apenas entornada. Adentro no había ventanas.",
        "_alvo": "img/p2_2_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
       },
       {
        "n": 5,
@@ -5759,16 +5773,17 @@
        "trecho": "El aire olía a encierro, a alcanfor y a cera vieja.",
        "_alvo": "img/p2_2_5.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_14.jpg"
       },
       {
        "n": 6,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Medium atmospheric shot",
-       "busca_en": "single candle flame",
+       "busca_en": "candle flame dark",
        "trecho": "[SFX:puerta_cruje] Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes.",
        "_conferido": true,
        "prompt_en": "single candle flame, dark eerie cinematic scene matching:  Una única vela luchaba por mantenerse encendida sobre la mesa de noche, proyectando sombras que parecían desprenderse de las paredes.",
@@ -5789,7 +5804,8 @@
        "trecho": "Sentado en la cama, envuelto en su bata de seda color vino, estaba el anciano.",
        "_alvo": "img/p2_2_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_9.jpg"
       },
       {
        "n": 8,
@@ -5804,7 +5820,8 @@
        "trecho": "Sus ojos estaban blancos, nublados por la ceguera, pero su boca se movía con una urgencia febril. —Eugenio... Matías... los de la galería doce... —susurraba el viejo, contando ausencias.",
        "_alvo": "img/p2_2_8.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_9.jpg"
       },
       {
        "n": 9,
@@ -5836,7 +5853,8 @@
        "trecho": "—Tienes la marca, hija —dijo con una voz que sonaba a piedra rozando piedra—. La marca de la nuca. No te trajeron para servir el té.",
        "_alvo": "img/p2_2_10.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
       },
       {
        "n": 11,
@@ -5851,7 +5869,8 @@
        "trecho": "Te trajeron para cerrar el ojo de la montaña. Carmela se llevó la mano a la parte posterior del cuello.",
        "_alvo": "img/p2_2_11.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_8.jpg"
       },
       {
        "n": 12,
@@ -5883,7 +5902,8 @@
        "trecho": "[SFX:latido] Recordó a su padre, el minero que nunca volvió de \"La Inmaculada\" hacía tres años. —¿Dónde está él? —preguntó ella en un hilo de voz.",
        "_alvo": "img/p2_2_13.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_16.jpg"
       },
       {
        "n": 14,
@@ -5898,7 +5918,8 @@
        "trecho": "—No murió —soltó Segundo con una sonrisa que helaba la sangre—. Lo guardaron. Como a mi esposa. El vacío no mata, Carmela, el vacío se alimenta de la masa.",
        "_alvo": "img/p2_2_14.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_9.jpg"
       },
       {
        "n": 15,
@@ -5919,12 +5940,12 @@
       },
       {
        "n": 16,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Close atmospheric shot",
-       "busca_en": "cracking glass sound",
+       "busca_en": "storm clouds night",
        "trecho": "De pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total.",
        "_conferido": true,
        "prompt_en": "cracking glass sound, dark eerie cinematic scene matching: De pronto, el zumbido del cristal negro aumentó hasta volverse un dolor físico en los oídos. La vela se apagó de un soplido invisible. Oscuridad total.",
@@ -5943,7 +5964,8 @@
        "trecho": "[SFX:respiracion] Pasos pesados y arrastrados comenzaron a rodear la cama. No eran los pasos de Beltrán. [SFX:pasos]\n\n—Por fin se va —murmuró Segundo en la negrura—.",
        "_alvo": "img/p2_2_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_8.jpg"
       },
       {
        "n": 18,
@@ -5958,7 +5980,8 @@
        "trecho": "La casa va a soltar el peso. La vela volvió a encenderse sola. El viejo estaba inmóvil, con los ojos cerrados en una paz definitiva.",
        "_alvo": "img/p2_2_18.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_6_18.jpg"
       },
       {
        "n": 19,
@@ -5971,7 +5994,8 @@
        "trecho": "Pero en la esquina de la habitación, la sombra proyectada por la cama tenía la forma de un hombre de pie, una silueta densa que parecía absorber la poca luz que quedaba.",
        "_alvo": "img/p2_2_19.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_10.jpg"
       },
       {
        "n": 20,
@@ -5986,16 +6010,17 @@
        "trecho": "[SFX:respiracion]\n\nCarmela salió disparada hacia el pasillo, pero la casona ya no era la misma. Las paredes de adobe parecían hincharse y contraerse, como si el edificio entero estuviera respirando.",
        "_alvo": "img/p2_2_20.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_0.jpg"
       },
       {
        "n": 21,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Abstract hallway shot",
-       "busca_en": "hallway stretching endless",
+       "busca_en": "old stone wall shadows",
        "trecho": "[SFX:madera_cruje] El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo.",
        "_conferido": true,
        "prompt_en": "hallway stretching endless, dark eerie cinematic scene matching:  El pasillo se estiraba frente a ella, las puertas se alejaban y el aire se volvía tan denso como el lodo.",
@@ -6016,7 +6041,8 @@
        "trecho": "Cada paso era una lucha contra una gravedad invisible que intentaba pegarla al suelo, mientras escuchaba, a sus espaldas, que algo pesado comenzaba a arrastrarse por el techo.",
        "_alvo": "img/p2_2_22.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_17.jpg"
       },
       {
        "n": 23,
@@ -6063,7 +6089,8 @@
        "trecho": "El pasillo se extendía como un corredor de espirales, y el polvo, esa fina capa de polvo mineral que se había asentado en la madera, parecía levantarse y formarse en nubes que flotaban sin gravedad.",
        "_alvo": "img/p2_3_0.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
       },
       {
        "n": 1,
@@ -6078,7 +6105,8 @@
        "trecho": "[SFX:pasos] Cada paso que daba Carmela era un susurro en la madera, un crujido que se convertía en un latido que resonaba en el pecho, como si la propia casa estuviera respirando.",
        "_alvo": "img/p2_3_1.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_8.jpg"
       },
       {
        "n": 2,
@@ -6110,7 +6138,8 @@
        "prompt_en": "thick dust swirling, dark eerie cinematic scene matching: \n\nEl aire se volvió denso, casi viscoso, como lodo que se arrastra entre los ladrillos de adobe.",
        "_alvo": "img/p2_3_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
       },
       {
        "n": 4,
@@ -6123,7 +6152,8 @@
        "trecho": "Los ventanales, que antes mostraban el desierto desolado, ahora mostraban sombras que se movían con una lentitud propia, sin la luz del sol.",
        "_alvo": "img/p2_3_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
       },
       {
        "n": 5,
@@ -6138,7 +6168,8 @@
        "prompt_en": "wall whisper, dark eerie cinematic scene matching: Un susurro, casi inaudible, se escuchó a los lados del pasillo, como un murmullo que venía de dentro de la pared misma.",
        "_alvo": "img/p2_3_5.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_10.jpg"
       },
       {
        "n": 6,
@@ -6153,7 +6184,8 @@
        "trecho": "[SFX:susurros] “No es la bruma del desierto,” susurró Beltrán con la voz de un hombre que había visto demasiadas cosas desaparecer.",
        "_alvo": "img/p2_3_6.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_10.jpg"
       },
       {
        "n": 7,
@@ -6168,7 +6200,8 @@
        "trecho": "“Es el eco de lo que queda.” Sus palabras se mezclaron con el crujido de la madera que, de repente, comenzó a vibrar como si algo enorme estuviera moviéndose debajo de ella.",
        "_alvo": "img/p2_3_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_16.jpg"
       },
       {
        "n": 8,
@@ -6249,7 +6282,8 @@
        "trecho": "[SFX:grito_lejano] La niebla, como una capa de seda, se deslizó por el suelo y se convirtió en una especie de manto que cubría a la mujer, casi como si la casa estuviera tratando de engullirla.",
        "_alvo": "img/p2_3_12.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_6_18.jpg"
       },
       {
        "n": 13,
@@ -6264,7 +6298,8 @@
        "prompt_en": "distant raven call, dark eerie cinematic scene matching: El silencio se hizo más profundo. Un sonido, casi imperceptible, resonó en la distancia, como un cuervo que se alza sobre la loma.",
        "_alvo": "img/p2_3_13.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_20.jpg"
       },
       {
        "n": 14,
@@ -6277,7 +6312,8 @@
        "trecho": "[SFX:cuervo] Los ojos de Carmela se abrieron, y en la habitación, donde antes había una mujer, solo había un hueco, una mancha gris que latía con un ritmo que parecía el pulso de una criatura dormida.",
        "_alvo": "img/p2_3_14.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
       },
       {
        "n": 15,
@@ -6290,7 +6326,8 @@
        "trecho": "El polvo, ese polvo que había estado ahí, ahora se movía como si tuviera vida propia.",
        "_alvo": "img/p2_3_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_1.jpg"
       },
       {
        "n": 16,
@@ -6321,7 +6358,8 @@
        "trecho": "La niebla se espesó aún más, borrando los muebles, los cuadros, la propia figura de Carmela.",
        "_alvo": "img/p2_3_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_14.jpg"
       },
       {
        "n": 18,
@@ -6334,7 +6372,8 @@
        "trecho": "En el centro de la habitación, donde ella había estado, el hueco se expandía como un ojo que se abre.",
        "_alvo": "img/p2_3_18.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_0.jpg"
       },
       {
        "n": 19,
@@ -6347,7 +6386,8 @@
        "trecho": "[SFX:campana] La casa, la casa que había sido un refugio, estaba ahora como un organismo que se estaba desmoronando, y los objetos que había visto se desvanecían en un silencio que era más profundo que la nada.",
        "_alvo": "img/p2_3_19.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_7.jpg"
       },
       {
        "n": 20,
@@ -6378,7 +6418,8 @@
        "prompt_en": "ash falling indoor, dark eerie cinematic scene matching: El polvo, como una lluvia de ceniza, caía sobre su cabeza, y el silencio que la rodeaba era tan pesado que podía sentirse en el pecho.",
        "_alvo": "img/p2_3_21.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_5.jpg"
       },
       {
        "n": 22,
@@ -6393,7 +6434,8 @@
        "prompt_en": "slow dust settling, dark eerie cinematic scene matching:  \n\n¿Y si la casa sigue exhalando, si la sombra se vuelve más densa y la niebla se extiende, qué será de esa mancha gris que late en el centro?",
        "_alvo": "img/p2_3_22.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_20.jpg"
       },
       {
        "n": 23,
@@ -6406,7 +6448,8 @@
        "trecho": "¿Se convertirá en algo más que una sombra, o simplemente… será el último latido de la casa?",
        "_alvo": "img/p2_3_23.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_12.jpg"
       }
      ]
     },
@@ -6766,7 +6809,8 @@
        "trecho": "Carmela se deja caer sobre una viga rota, respirando con dificultad entre la nube de caliche y polvo mineral [SFX:respiracion]. Su vestido azul está cubierto de ceniza gris.",
        "_alvo": "img/p2_5_0.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_3.jpg"
       },
       {
        "n": 1,
@@ -6799,7 +6843,8 @@
        "trecho": "No le teme al vidrio, sino al recuerdo de lo que presenció antes de que los muros cedieran.",
        "_alvo": "img/p2_5_2.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_11.jpg"
       },
       {
        "n": 3,
@@ -6814,7 +6859,8 @@
        "trecho": "En su cabeza retumba la voz marchita de Don Segundo [SFX:susurros]: «La marca de la nuca... búscate la marca».",
        "_alvo": "img/p2_5_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_3.jpg"
       },
       {
        "n": 4,
@@ -6829,7 +6875,8 @@
        "trecho": "Levanta la mano izquierda y desliza los dedos bajo la trenza apretada. Ahí, en el nacimiento del cuello, la piel arde con un pulso propio [SFX:latido].",
        "_alvo": "img/p2_5_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_1.jpg"
       },
       {
        "n": 5,
@@ -6844,7 +6891,8 @@
        "trecho": "No es una simple mancha de nacimiento. Es un relieve oscuro, una pequeña hendidura con la forma precisa de un párpado sellado.",
        "_alvo": "img/p2_5_5.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_13.jpg"
       },
       {
        "n": 6,
@@ -6859,7 +6907,8 @@
        "trecho": "La verdad cae sobre ella con la fuerza de un derrumbe subterráneo.",
        "_alvo": "img/p2_5_6.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_2.jpg"
       },
       {
        "n": 7,
@@ -6945,7 +6994,8 @@
        "trecho": "Pero ella resistió.",
        "_alvo": "img/p2_5_11.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_3_6.jpg"
       },
       {
        "n": 12,
@@ -6998,7 +7048,8 @@
        "trecho": "Carmela envuelve el filo de piedra negra en el retazo de seda y lo guarda en el fondo de su delantal. Se pone de pie despacio.",
        "_alvo": "img/p2_5_14.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_5_14.jpg"
       },
       {
        "n": 15,
@@ -7013,7 +7064,8 @@
        "trecho": "Sus botas levantan una arenilla pesada al avanzar entre los cascotes [SFX:pasos].",
        "_alvo": "img/p2_5_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_13.jpg"
       },
       {
        "n": 16,
@@ -7028,7 +7080,8 @@
        "trecho": "La casona ha quedado reducida a un esqueleto de adobe expuesto al cielo; el zumbido asfixiante que vibraba en las vigas se ha disuelto por completo, reemplazado por el silbido seco del viento norte.",
        "_alvo": "img/p2_5_16.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_10.jpg"
       },
       {
        "n": 17,
@@ -7043,7 +7096,8 @@
        "trecho": "Llega al umbral donde solía colgar la pesada puerta de roble, que ahora apenas pende de una bisagra torcida [SFX:puerta_cruje].",
        "_alvo": "img/p2_5_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_3_5.jpg"
       },
       {
        "n": 18,
@@ -7058,7 +7112,8 @@
        "prompt_en": "desert adobe houses sun, dark eerie cinematic scene matching: A lo lejos, las casas de adobe de San Lorenzo de Chañar reposan bajo el sol implacable, y el aullido solitario de un animal rompe la quietud del páramo .",
        "_alvo": "img/p2_5_18.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_22.jpg"
       },
       {
        "n": 19,
@@ -7073,7 +7128,8 @@
        "trecho": "Carmela se detiene. En la nuca, el párpado de carne late como una brasa encendida. La entidad no ha muerto; solo duerme a medias, esperando al portador.",
        "_alvo": "img/p2_5_19.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_1.jpg"
       },
       {
        "n": 20,
@@ -7088,7 +7144,8 @@
        "trecho": "Al dar el primer paso hacia el camino, siente que su pie no toca la tierra firme, sino una densidad invisible que flota sobre el suelo.",
        "_alvo": "img/p2_5_20.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_0.jpg"
       },
       {
        "n": 21,
@@ -7103,7 +7160,8 @@
        "prompt_en": "woman walking desert path night, dark eerie cinematic scene matching: ¿Ha escapado de la trampa, o acaba de aceptar el encargo que la atará para siempre a esa tierra maldita?",
        "_alvo": "img/p2_5_21.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_4.jpg"
       }
      ]
     },
@@ -7134,16 +7192,17 @@
        "trecho": "Se quedó mirándome, la imagen final de Carmela caminando hacia el pueblo. Y yo pensé… ¿y si las sombras no quieren volver a la casa?",
        "_alvo": "img/p2_6_0.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_0.jpg"
       },
       {
        "n": 1,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Medium shot",
-       "busca_en": "foggy desert street",
+       "busca_en": "rain window night",
        "trecho": "¿Y si quieren volver a la nuestra?",
        "_conferido": true,
        "prompt_en": "foggy desert street, dark eerie cinematic scene matching: ¿Y si quieren volver a la nuestra?",
@@ -7166,7 +7225,8 @@
        "trecho": "La lámpara de aceite parpadea sobre la mesa del ático, y el sobre negro que acabo de recibir está tan frío que parece haber bebido el aliento de la mina.",
        "_alvo": "img/p2_6_2.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_2.jpg"
       },
       {
        "n": 3,
@@ -7181,7 +7241,8 @@
        "trecho": "Lo dejo sobre el tablón; la cera del sello rojo se despega con un crujido que suena como un susurro de piedra.",
        "_alvo": "img/p2_6_3.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_3.jpg"
       },
       {
        "n": 4,
@@ -7194,7 +7255,8 @@
        "trecho": "La foto del expediente muestra a Carmela, delgada como una caña, con la mirada clavada en el fragmento roto del lente.",
        "_alvo": "img/p2_6_4.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_11.jpg"
       },
       {
        "n": 5,
@@ -7209,7 +7271,8 @@
        "trecho": "A través del vidrio ennegrecido se abre el desierto y aparecen cientos de figuras grises, como siluetas que caminan sin prisa, lideradas por la sombra alargada de Don Beltrán.",
        "_alvo": "img/p2_6_5.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_9.jpg"
       },
       {
        "n": 6,
@@ -7239,7 +7302,8 @@
        "trecho": "El crujido de sus pies sobre la arena parece resonar dentro de la propia casa, y yo escucho el latido de una campana lejana que nunca suena.",
        "_alvo": "img/p2_6_7.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_0_0.jpg"
       },
       {
        "n": 8,
@@ -7254,7 +7318,8 @@
        "trecho": "En el sobre de la Caja Siete, bajo el mapa, había una nota a lápiz, apenas legible: “Ellos no guardan lo que toman. Lo digieren.",
        "_alvo": "img/p2_6_8.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_8.jpg"
       },
       {
        "n": 9,
@@ -7267,16 +7332,17 @@
        "trecho": "Y lo que digieren, sueña.” La dejo sobre la mesa, como una hoja de papel que se niega a volar.",
        "_alvo": "img/p2_6_9.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_14.jpg"
       },
       {
        "n": 10,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Close-up",
-       "busca_en": "old hand writing",
+       "busca_en": "moon clouds night",
        "trecho": "No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño.",
        "_conferido": true,
        "prompt_en": "old hand writing, dark eerie cinematic scene matching: No sé si Elías sabía lo que estaba pasando aquí en mil ochocientos setenta y seis. Pero sabía que el hambre no muere; solo cambia de dueño.",
@@ -7299,7 +7365,8 @@
        "trecho": "Esta mañana, el correo de la casona trajo un paquete sin remitente. Un sello de cera rojo oscuro, la misma V…",
        "_alvo": "img/p2_6_11.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_11.jpg"
       },
       {
        "n": 12,
@@ -7312,7 +7379,8 @@
        "trecho": "o tal vez una U al revés, que siempre he visto en los sobres de la casa.",
        "_alvo": "img/p2_6_12.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_3.jpg"
       },
       {
        "n": 13,
@@ -7327,7 +7395,8 @@
        "trecho": "Esta vez el sobre es negro y, al tocarlo, el frío me recorre la mano como si el propio vacío hubiera dejado una huella.",
        "_alvo": "img/p2_6_13.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_13.jpg"
       },
       {
        "n": 14,
@@ -7357,16 +7426,17 @@
        "trecho": "¿Será la continuación de lo que Carmela vio, o la prueba de que el vacío ya llegó a la casona? Dejen sus teorías en los comentarios.",
        "_alvo": "img/p2_6_15.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
       },
       {
        "n": 16,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Close-up",
-       "busca_en": "candle flame flicker",
+       "busca_en": "moon clouds night",
        "trecho": "Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz…",
        "_conferido": true,
        "prompt_en": "candle flame flicker, dark eerie cinematic scene matching: Esta noche, cuando enciendas la lámpara, fíjate bien en las sombras de tu habitación. Si alguna no se mueve con el balanceo de la luz…",
@@ -7385,7 +7455,8 @@
        "trecho": "no la mires a los ojos. Solo respira, y espera a que pase. La pregunta queda flotando, como esa sombra que se aleja sin prisa hacia el pueblo.",
        "_alvo": "img/p2_6_17.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_13.jpg"
       }
      ]
     }
