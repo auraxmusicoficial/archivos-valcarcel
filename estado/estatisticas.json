@@ -79,18 +79,18 @@
    "titulo": "El retrato que susurra: la caja bajo Don Rodrigo #shorts",
    "publicado": "2026-12-15T22:00:14Z",
    "status": "public",
-   "views": 209,
+   "views": 210,
    "likes": 7,
    "coment": 0
   },
   {
    "id": "AnCVtFsMT_I",
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
-   "publicado": "2026-12-15T06:07:04Z",
-   "status": "private",
-   "views": 1,
+   "publicado": "2026-12-17T00:00:39Z",
+   "status": "public",
+   "views": 3,
    "likes": 0,
-   "coment": 0
+   "coment": 1
   },
   {
    "id": "mYNgX0WIGsg",
@@ -115,7 +115,7 @@
    "titulo": "El Caso Monteverde · Parte 1 · Cap. 2: La lente de Don Isaías #shorts",
    "publicado": "2026-12-16T22:00:21Z",
    "status": "public",
-   "views": 4,
+   "views": 9,
    "likes": 0,
    "coment": 0
   },
@@ -141,6 +141,15 @@
    "id": "hR7VE2P_IO8",
    "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 2",
    "publicado": "2026-12-16T18:24:10Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "QD8jlC2A4xo",
+   "titulo": "El Caso Carvajal · Parte 1 · Cap. 3: El sello de la montaña partida #s",
+   "publicado": "2026-12-17T03:46:27Z",
    "status": "private",
    "views": 0,
    "likes": 0,
