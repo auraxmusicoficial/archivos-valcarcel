@@ -165,7 +165,12 @@
   "pista_lore": "Julián encuentra en el ático un calendario viejo del tío con días marcados: coinciden con las fechas en que llegaban las cajas.",
   "numero": 76,
   "caja_numero": 7,
-  "sobres_en_caja": 5
+  "sobres_en_caja": 5,
+  "_cenarios": {
+   "e1": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261217-marin/cenarios/e1.jpg",
+   "e2": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261217-marin/cenarios/e2.jpg",
+   "e3": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261217-marin/cenarios/e3.jpg"
+  }
  },
  "partes": {
   "1": {
@@ -204,7 +209,306 @@
        "sonido": "el leve clic del botón de reproducción"
       }
      ],
-     "texto": "La lente de la cámara de Camila Duarte apenas lograba enfocar entre la densa neblina que subía del arroyo de San Ángel. El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. [SFX:reloj]. A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. [SFX:perro_lejos]. Camila dio un paso hacia la orilla, buscando el ángulo perfecto para documentar ese extraño patrón de olas que tanto la obsesionaba en sus investigaciones. Pero el suelo de barro cedió bajo su peso. [SFX:madera_cruje]. De pronto, una silueta se proyectó con violencia sobre el muro de piedra del puente, una sombra alargada y afilada como una lanza antigua lista para el combate. La joven soltó el equipo por el impacto del miedo. [SFX:golpe_seco]. La cámara quedó encallada entre las rocas húmedas, grabando de lado el cielo nublado y el borde del agua que golpeaba rítmicamente contra el cemento. [SFX:agua_gotea]. Mientras la cámara de Camila se apaga, la sombra de la lanza se eleva del agua y desaparece, dejando un susurro que dice: \"¿Quién la verá ahora?\". [SFX:susurros]. Luego, el video se pierde en una lluvia de ruido visual. [SFX:estatica].\n\nVaya forma de cerrar esta primera parte del expediente, ¿no les parece? Aquí, en la quietud de este ático, hasta el menor ruido me pone en alerta. [SFX:madera_cruje]. He estado revisando los márgenes del cuaderno de campo que venía en el sobre y hay detalles que no cuadran con un simple accidente. Por cierto, encontré algo curioso mientras acomodaba los estantes: el tío Elías tenía un calendario viejo aquí arriba, y las fechas en las que llegaban estas cajas de remitente anónimo coinciden exactamente con los días que él marcaba con una cruz de cera roja. [SFX:madera_cruje]. El caso no termina aquí. Roberto Salas cree que puede ocultar su rastro tras leyendas locales, pero esa lanza de madera y la desaparición de Camila Duarte son piezas de un rompecabezas mucho más oscuro. ¿Qué creen que ocurrió realmente en esa orilla? Los espero en la Parte dos para abrir el siguiente sobre de este archivo siete. Compartan sus teorías en los comentarios; a veces ustedes ven lo que a mí se me escapa. Sigan con nosotros."
+     "texto": "La lente de la cámara de Camila Duarte apenas lograba enfocar entre la densa neblina que subía del arroyo de San Ángel. El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. [SFX:reloj]. A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. [SFX:perro_lejos]. Camila dio un paso hacia la orilla, buscando el ángulo perfecto para documentar ese extraño patrón de olas que tanto la obsesionaba en sus investigaciones. Pero el suelo de barro cedió bajo su peso. [SFX:madera_cruje]. De pronto, una silueta se proyectó con violencia sobre el muro de piedra del puente, una sombra alargada y afilada como una lanza antigua lista para el combate. La joven soltó el equipo por el impacto del miedo. [SFX:golpe_seco]. La cámara quedó encallada entre las rocas húmedas, grabando de lado el cielo nublado y el borde del agua que golpeaba rítmicamente contra el cemento. [SFX:agua_gotea]. Mientras la cámara de Camila se apaga, la sombra de la lanza se eleva del agua y desaparece, dejando un susurro que dice: \"¿Quién la verá ahora?\". [SFX:susurros]. Luego, el video se pierde en una lluvia de ruido visual. [SFX:estatica].\n\nVaya forma de cerrar esta primera parte del expediente, ¿no les parece? Aquí, en la quietud de este ático, hasta el menor ruido me pone en alerta. [SFX:madera_cruje]. He estado revisando los márgenes del cuaderno de campo que venía en el sobre y hay detalles que no cuadran con un simple accidente. Por cierto, encontré algo curioso mientras acomodaba los estantes: el tío Elías tenía un calendario viejo aquí arriba, y las fechas en las que llegaban estas cajas de remitente anónimo coinciden exactamente con los días que él marcaba con una cruz de cera roja. [SFX:madera_cruje]. El caso no termina aquí. Roberto Salas cree que puede ocultar su rastro tras leyendas locales, pero esa lanza de madera y la desaparición de Camila Duarte son piezas de un rompecabezas mucho más oscuro. ¿Qué creen que ocurrió realmente en esa orilla? Los espero en la Parte dos para abrir el siguiente sobre de este archivo siete. Compartan sus teorías en los comentarios; a veces ustedes ven lo que a mí se me escapa. Sigan con nosotros.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Medium shot, misty night: camera on tripod half‑submerged in water, fog rolling off the arroyo, lantern light flickering on the wet wood",
+       "prompt_en": "Medium shot, misty night: a handheld video camera half submerged in the muddy water of San Ángel arroyo, dense fog rising, soft amber lantern glow reflecting on the surface, wooden bridge in background, no faces visible",
+       "trecho": "La lente de la cámara de Camila Duarte apenas lograba enfocar entre la densa neblina que subía del arroyo de San Ángel.",
+       "_alvo": "img/p1_0_0.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up digital timer display",
+       "busca_en": "digital clock ticking night",
+       "trecho": "El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. [SFX:reloj].",
+       "_conferido": true,
+       "prompt_en": "digital clock ticking night, dark eerie cinematic scene matching: El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. .",
+       "_alvo": "img/p1_0_1.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Long shot, street at night",
+       "busca_en": "dog bark cobblestone night",
+       "trecho": "A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. [SFX:perro_lejos].",
+       "_conferido": true,
+       "prompt_en": "dog bark cobblestone night, dark eerie cinematic scene matching: A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. .",
+       "_alvo": "img/p1_0_2.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle wide shot, woman stepping toward water: foot splashing, lantern in hand, patterned wave shadows on stone walls",
+       "prompt_en": "Low angle wide shot, woman in 2015 casual clothes stepping toward the arroyo edge, lantern held low, patterned wave shadows cast on the brick walls, mist and rippling water, no face shown",
+       "trecho": "Camila dio un paso hacia la orilla, buscando el ángulo perfecto para documentar ese extraño patrón de olas que tanto la obsesionaba en sus investigaciones.",
+       "_alvo": "img/p1_0_3.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Detail shot, mud giving way: close up of boot sinking into soft mud, water seeping up",
+       "prompt_en": "Detail shot of a boot sole sinking into wet mud of the arroyo, water rising around it, lantern light glinting on the mud, no faces",
+       "trecho": "Pero el suelo de barro cedió bajo su peso. [SFX:madera_cruje].",
+       "_alvo": "img/p1_0_4.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "High angle silhouette: long wooden spear shape projected on stone bridge wall, dramatic contrast",
+       "prompt_en": "High angle silhouette of a long wooden spear projected onto the stone bridge wall, dark against the misty night, lantern amber glow outlining the shape, no people",
+       "trecho": "De pronto, una silueta se proyectó con violencia sobre el muro de piedra del puente, una sombra alargada y afilada como una lanza antigua lista para el combate.",
+       "_alvo": "img/p1_0_5.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up, hands dropping equipment: camera, notebook, lantern falling into water",
+       "prompt_en": "Medium close-up of hands letting go of a handheld camera, notebook, and lantern as they fall into the arroyo, ripples spreading, lantern light flickering, no faces",
+       "trecho": "La joven soltó el equipo por el impacto del miedo. [SFX:golpe_seco].",
+       "_alvo": "img/p1_0_6.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Side view, camera stuck among rocks: lens pointing at cloudy sky, water splashing against cement",
+       "prompt_en": "Side view of a handheld camera lodged among wet rocks, lens aimed at a cloudy sky, water repeatedly hitting the cement edge, amber lantern glow reflected on the metal, no faces",
+       "trecho": "La cámara quedó encallada entre las rocas húmedas, grabando de lado el cielo nublado y el borde del agua que golpeaba rítmicamente contra el cemento. [SFX:agua_gotea].",
+       "_alvo": "img/p1_0_7.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, wooden spear emerging from water, ethereal mist, faint whisper text overlay",
+       "prompt_en": "Medium shot of a wooden spear rising from the arroyo water, mist swirling around it, faint whisper visible as text, lantern amber light in background, no people",
+       "trecho": "Mientras la cámara de Camila se apaga, la sombra de la lanza se eleva del agua y desaparece, dejando un susurro que dice: \"¿Quién la verá ahora?\". [SFX:susurros].",
+       "_alvo": "img/p1_0_8.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Static glitch effect",
+       "busca_en": "video static noise",
+       "trecho": "Luego, el video se pierde en una lluvia de ruido visual. [SFX:estatica]. Vaya forma de cerrar esta primera parte del expediente, ¿no les parece?",
+       "_conferido": true,
+       "_video": {
+        "id": 337120,
+        "url": "https://cdn.pixabay.com/video/2026/02/28/337120_large.mp4"
+       },
+       "_alvo": "img/p1_0_9.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide shot, attic filled with boxes: dust motes in amber lantern light, silhouette of narrator at a desk",
+       "prompt_en": "Wide shot of an attic with wooden boxes stacked to the ceiling, dust motes illuminated by soft amber lanterns, a lone figure standing beside a desk, no facial details",
+       "trecho": "Aquí, en la quietud de este ático, hasta el menor ruido me pone en alerta. [SFX:madera_cruje].",
+       "_alvo": "img/p1_0_10.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up, notebook margins: handwritten notes, ink smudges, red wax seal visible on the edge of a file",
+       "prompt_en": "Close-up of an open field notebook on a wooden desk, margins filled with cramped handwriting, a red wax seal partially visible on a file edge, lantern light casting soft shadows",
+       "trecho": "He estado revisando los márgenes del cuaderno de campo que venía en el sobre y hay detalles que no cuadran con un simple accidente.",
+       "_alvo": "img/p1_0_11.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot, old calendar on attic wall: yellowed pages, red wax cross marks on several dates",
+       "prompt_en": "Medium shot of an old wall calendar hanging in the attic, yellowed paper, several dates marked with a red wax cross, soft amber illumination from a nearby lantern",
+       "trecho": "Por cierto, encontré algo curioso mientras acomodaba los estantes: el tío Elías tenía un calendario viejo aquí arriba,",
+       "_alvo": "img/p1_0_12.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Detail shot, red wax cross aligning with box arrival dates: close-up of calendar beside a wooden box label with matching date",
+       "prompt_en": "Detail shot of a calendar page showing a red wax cross beside a wooden box label bearing the same date, amber lantern light highlighting the wax, no faces",
+       "trecho": "y las fechas en las que llegaban estas cajas de remitente anónimo coinciden exactamente con los días que él marcaba con una cruz de cera roja. [SFX:madera_cruje].",
+       "_alvo": "img/p1_0_13.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Slow pan, empty attic",
+       "busca_en": "empty attic pan night",
+       "trecho": "El caso no termina aquí.",
+       "_conferido": true,
+       "prompt_en": "empty attic pan night, dark eerie cinematic scene matching: El caso no termina aquí.",
+       "_alvo": "img/p1_0_14.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, man holding wooden spear behind his back in dim warehouse, shadows stretching on brick walls",
+       "prompt_en": "Medium shot of a man in 2015 casual attire standing in a dimly lit northern warehouse, holding a wooden spear behind his back, shadows stretching across the red brick walls, amber lantern light from a hanging bulb",
+       "trecho": "Roberto Salas cree que puede ocultar su rastro tras leyendas locales, pero esa lanza de madera y la desaparición de Camila Duarte son piezas de un rompecabezas mucho más oscuro.",
+       "_alvo": "img/p1_0_15.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up, ticking clock hands",
+       "busca_en": "clock hands ticking night",
+       "trecho": "¿Qué creen que ocurrió realmente en esa orilla? Los espero en la Parte dos para abrir el siguiente sobre de este archivo siete.",
+       "_conferido": true,
+       "_video": {
+        "id": 37006,
+        "url": "https://cdn.pixabay.com/video/2020/04/23/37006-413208203_large.mp4"
+       },
+       "_alvo": "img/p1_0_16.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Two‑shot, narrator and second witness sharing theories over a table of opened boxes, lantern light flickering",
+       "prompt_en": "Two‑shot of a narrator and a second witness seated at a wooden table cluttered with opened boxes, lanterns casting soft amber light, both leaning forward, faces not fully visible",
+       "trecho": "Compartan sus teorías en los comentarios; a veces ustedes ven lo que a mí se me escapa. Sigan con nosotros.",
+       "_alvo": "img/p1_0_17.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_17.jpg"
+      }
+     ]
     }
    ],
    "meta": {
@@ -366,5 +670,6 @@
  },
  "k": 3,
  "temporada": 1,
- "id": "20261217-marin"
+ "id": "20261217-marin",
+ "status": {}
 }
