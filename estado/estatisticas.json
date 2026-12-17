@@ -1,6 +1,6 @@
 {
  "inscritos": "4",
- "views_total": "573",
+ "views_total": "587",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -79,7 +79,7 @@
    "titulo": "El retrato que susurra: la caja bajo Don Rodrigo #shorts",
    "publicado": "2026-12-15T22:00:14Z",
    "status": "public",
-   "views": 210,
+   "views": 212,
    "likes": 7,
    "coment": 0
   },
@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "coment": 1
   },
@@ -122,10 +122,10 @@
   {
    "id": "1CLCWGN_A2I",
    "titulo": "El Caso Carvajal · Parte 1 · Cap. 1: El cristal que absorbe sombras #s",
-   "publicado": "2026-12-16T03:47:50Z",
-   "status": "private",
-   "views": 1,
-   "likes": 0,
+   "publicado": "2026-12-17T15:00:22Z",
+   "status": "public",
+   "views": 146,
+   "likes": 2,
    "coment": 0
   },
   {
@@ -152,6 +152,15 @@
    "publicado": "2026-12-17T03:46:27Z",
    "status": "private",
    "views": 1,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "U4yATGR94z4",
+   "titulo": "El Caso Carvajal · Parte 1 · Cap. 4: La sombra que no sigue el sol #sh",
+   "publicado": "2026-12-17T18:45:11Z",
+   "status": "private",
+   "views": 0,
    "likes": 0,
    "coment": 0
   }
