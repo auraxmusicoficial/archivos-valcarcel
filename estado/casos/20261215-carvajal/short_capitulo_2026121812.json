@@ -1,0 +1,130 @@
+{
+ "titulo": "El Caso Carvajal · Parte 1 · Cap. 3: El sello de la montaña partida",
+ "texto": "El Caso Carvajal. Capítulo 3. Sobre el sobre, la cera roja forma una montaña que se rompe en dos, dejando un vacío en su centro. [SFX:cera_fundiendo] Cada línea del sello está marcada con una leve grieta, como si la presión interna la hubiera desgarrado. [SFX:cadena] Al tocarla, la piel se eriza y el sonido de una campana lejana se filtra, apenas perceptible. [SFX:campana] La forma del emblema parece replicar la silueta de la mina. [SFX:eco] ¿Qué mensaje codifica esa ruptura? Tal vez la respuesta yace en la propia división.\n[SFX:puerta_golpe] [SFX:susurros] Sígueme para el capítulo 4. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 3,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 4 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, low angle: dusty stone façade of La Casona Carvajal at dusk, silhouettes of the desert mountains forming an eye in the background, candlelight flickering in a window.",
+   "prompt_en": "Wide low-angle view of a stone-and-adobe mansion in a desert town, twilight, high contrast shadows, candle flame visible through a cracked window, mountain silhouette resembling an eye in the distant hills, dusty ochre tones.",
+   "trecho": "El Caso Carvajal. Capítulo 3.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121812_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up detail shot: red wax seal on an envelope, the seal shaped like a mountain split in two, crack visible across the centre.",
+   "prompt_en": "Close-up of a red wax seal on parchment, mountain-shaped emblem divided in two, fine crack running through the centre, candlelight highlighting the texture, deep obsidian shadows.",
+   "trecho": "Sobre el sobre, la cera roja forma una montaña que se rompe en dos,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121812_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot: the envelope opened slightly, revealing an empty void at the centre of the seal, darkness swallowing the paper.",
+   "prompt_en": "Medium view of an opened envelope, the red wax seal showing a dark empty void at its centre, soft candle illumination, dusty ochre background.",
+   "trecho": "dejando un vacío en su centro.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_10.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up on a hand (Beltrán Carvajal) touching the cracked seal, skin pricking, subtle tremor, faint bell echo visualized as a translucent ripple.",
+   "prompt_en": "Close-up of a man's hand pressing the cracked wax seal, skin slightly raised, faint bell-like vibration depicted as a soft ripple, low-key candlelight.",
+   "trecho": "[SFX:cera_fundiendo] Cada línea del sello está marcada con una leve grieta, como si la presión interna la hubiera desgarrado.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121812_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, atmospheric: flickering candle flame beside a silent wooden table, the faint sound of a distant bell can be heard.",
+   "busca_en": "candle flame closeup",
+   "trecho": "[SFX:cadena] Al tocarla, la piel se eriza y el sonido de una campana lejana se filtra, apenas perceptible.",
+   "_conferido": true,
+   "_video": {
+    "id": 1212,
+    "url": "https://cdn.pixabay.com/video/2015/10/28/1212-143977133_large.mp4"
+   }
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Detail shot: the seal's outline mirrors the silhouette of a mine entrance, tiny stone arches visible within the wax.",
+   "prompt_en": "Detail of red wax seal whose outline replicates a mine entrance silhouette, tiny stone arches embossed in the wax, candlelight casting deep shadows.",
+   "trecho": "[SFX:campana] La forma del emblema parece replicar la silueta de la mina.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_10.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Point-of-view shot: Carmela Varas looking at the split seal, her eyes reflecting curiosity, the split suggesting a hidden message.",
+   "prompt_en": "POV of a woman gazing at the divided wax seal, her eyes catching the crack, soft candlelight, dusty ochre ambience, subtle obsidian contrast.",
+   "trecho": "[SFX:eco] ¿Qué mensaje codifica esa ruptura? Tal vez la respuesta yace en la propia división.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121812_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot: a finger (unseen hand) points toward a second envelope on the table, a subtle arrow drawn in wax, inviting the viewer to continue.",
+   "prompt_en": "Medium view of a hand pointing to another sealed envelope on a wooden desk, red wax, candlelight, desert shadows, low-key lighting.",
+   "trecho": "[SFX:puerta_golpe] [SFX:susurros] Sígueme para el capítulo 4.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_casa_2026121319_17.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up of a candle flame burning low, the flame forming the shape of an eye within the smoke, text overlay implied: 'La Parte uno se estrena este viernes en el canal'.",
+   "prompt_en": "Close-up of a low candle flame, smoke curling into an eye-like shape, deep obsidian background, dusty ochre highlights, atmospheric and inviting.",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
