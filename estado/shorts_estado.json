@@ -13,7 +13,8 @@
   "El Caso Monteverde · Cap. 1: Las campanas mudas de 1924",
   "El Caso Monteverde · Cap. 2: La lente de Don Isaías",
   "El Caso Carvajal · Parte 1 · Cap. 1: El cristal que absorbe sombras",
-  "El Caso Carvajal · Parte 1 · Cap. 2: La foto del salón derretido"
+  "El Caso Carvajal · Parte 1 · Cap. 2: La foto del salón derretido",
+  "El Caso Carvajal · Parte 1 · Cap. 3: El sello de la montaña partida"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -32,14 +33,9 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-18T15:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261215-carvajal",
-   "arq": "estado/casos/20261215-carvajal/short_capitulo_2026121812.json"
   }
  },
- "rodizio": 11,
+ "rodizio": 12,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 2,
  "20261215-carvajal:cap": 3
