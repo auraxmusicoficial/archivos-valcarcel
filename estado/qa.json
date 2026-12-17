@@ -633,5 +633,20 @@
   "quando": "2026-12-17T10:00",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-17T18:41",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Carvajal. Capítulo 4."
+ },
+ {
+  "quando": "2026-12-17T18:45",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-17T18:45",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
