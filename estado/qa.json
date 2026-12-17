@@ -658,5 +658,20 @@
   "quando": "2026-12-17T18:53",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-17T20:43",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Vaya forma de cerrar esta primera parte del expediente, ¿no ; IA cortou: Aquí, en la quietud de este ático, hasta el menor ruido me p; IA cortou: He estado revisando los márgenes del cuaderno de campo que v"
+ },
+ {
+  "quando": "2026-12-17T20:49",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-17T20:49",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
