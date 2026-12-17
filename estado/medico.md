@@ -1,8 +1,7 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 17/12/2026 15:56 (Brasília)
+Atualizado em 17/12/2026 20:32 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
-- 17/12 19:00 — El Caso Carvajal · Parte 1 · Cap. 2: La foto del salón derretido #shorts
 - 18/12 12:00 — El Caso Carvajal · Parte 1 · Cap. 3: El sello de la montaña partida #shorts
 - 18/12 19:00 — El Caso Carvajal · Parte 1 · Cap. 4: La sombra que no sigue el sol #shorts
 - 18/12 21:00 — Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 1
