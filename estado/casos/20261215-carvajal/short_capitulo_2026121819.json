@@ -1,0 +1,165 @@
+{
+ "titulo": "El Caso Carvajal · Parte 1 · Cap. 4: La sombra que no sigue el sol",
+ "texto": "El Caso Carvajal. Capítulo 4. Al caer la camanchaca, las sombras proyectadas por los árboles permanecen inmóviles, como si el tiempo se hubiera detenido. [SFX:viento] Los mineros que pasan las ignoran, pero el ojo atento percibe una ligera distorsión en el aire, como un espejo roto. [SFX:crujido] Cada sombra parece aferrarse a la tierra, sin ceder al movimiento del sol. [SFX:latido] ¿Qué fuerza mantiene esas siluetas atrapadas? La respuesta podría estar en la propia ausencia que devora la luz.\n[SFX:puerta_cruje] [SFX:susurros] Sígueme para el capítulo 5. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 4,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 5 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide shot, dimly lit gallery with dusty wooden frames",
+   "prompt_en": "Wide shot of an old stone gallery interior, dusty wooden frames on the walls, faint candlelight flickering, the title \"El Caso Carvajal. Capítulo 4\" etched on a weathered wooden plaque, low-key lighting, dusty ochre palette",
+   "busca_en": "",
+   "trecho": "El Caso Carvajal. Capítulo 4.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Long shot, atmospheric fog",
+   "prompt_en": "",
+   "busca_en": "dense fog desert",
+   "trecho": "Al caer la camanchaca, las sombras proyectadas por los árboles permanecen inmóviles, como si el tiempo se hubiera detenido.",
+   "_conferido": true,
+   "_video": {
+    "id": 49981,
+    "url": "https://cdn.pixabay.com/video/2020/09/15/49981-459802291_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, Beltrán Carvajal walking past miners",
+   "prompt_en": "Medium shot of a stern man in 1870s mining attire walking past a group of miners in dusty adobe streets, lanterns casting long shadows, low-key lighting, dusty ochre and deep obsidian tones",
+   "busca_en": "",
+   "trecho": "[SFX:viento] Los mineros que pasan las ignoran,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121819_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up, hand holding the Lente de la Ausencia",
+   "prompt_en": "Close-up of a woman's gloved hand holding an antique brass lens with a cracked glass surface, candlelight reflecting on the metal, the lens appears to swallow the surrounding light, deep obsidian background",
+   "busca_en": "",
+   "trecho": "pero el ojo atento percibe una ligera distorsión en el aire,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121819_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Detail shot, shadows clinging to the stone floor",
+   "prompt_en": "Detail shot of elongated, crisp shadows pressed against rough stone floor, the shadows seem to merge with the dust, pale candle flame yellow illumination from a nearby lantern, motif of an eye-shaped mountain faintly visible in the background",
+   "busca_en": "",
+   "trecho": "como un espejo roto.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_12.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, wind through adobe walls",
+   "prompt_en": "wind blowing adobe, dark eerie cinematic scene matching:  Cada sombra parece aferrarse a la tierra, sin ceder al movimiento del sol.",
+   "busca_en": "wind blowing adobe",
+   "trecho": "[SFX:crujido] Cada sombra parece aferrarse a la tierra, sin ceder al movimiento del sol.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Point of view, Don Segundo looking through the lens",
+   "prompt_en": "Point of view shot through an old brass lens, the view outside is a blinding desert sun filtered into a dark void, the lens seems to devour the light, deep obsidian edges frame the scene",
+   "busca_en": "",
+   "trecho": "[SFX:latido] ¿Qué fuerza mantiene esas siluetas atrapadas?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121819_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up, candle flame flickering",
+   "prompt_en": "",
+   "busca_en": "candle flame closeup",
+   "trecho": "La respuesta podría estar en la propia ausencia que devora la luz.",
+   "_conferido": true,
+   "_video": {
+    "id": 325753,
+    "url": "https://cdn.pixabay.com/video/2026/01/03/325753_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, Inspector Octavio Lagos turning a page of a leather-bound ledger",
+   "prompt_en": "Medium shot of a 1870s inspector in a dark coat flipping a heavy leather ledger, his fingers stained with dust, dim candlelight casting deep shadows, the background shows the gallery's stone walls, muted dusty ochre tones",
+   "busca_en": "",
+   "trecho": "[SFX:puerta_cruje] [SFX:susurros] Sígueme para el capítulo 5.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121819_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide shot, desert wind at dusk",
+   "prompt_en": "desert wind dusk, dark eerie cinematic scene matching: La Parte uno se estrena este viernes en el canal.",
+   "busca_en": "desert wind dusk",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_5.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
