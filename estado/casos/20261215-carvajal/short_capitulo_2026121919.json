@@ -1,0 +1,127 @@
+{
+ "titulo": "El mapa con anotaciones rojas | El Caso Carvajal · Parte 2 · Cap. 6",
+ "texto": "El Caso Carvajal. Capítulo 6. El pergamino muestra la red de túneles, y en rojo se marcan rutas que nunca fueron excavadas. [SFX:papel_arrugado] Un símbolo desconocido se repite junto a la Galería 13. [SFX:eco] Al pasar la mano, el mapa vibra ligeramente, como si resonara con una energía lejana. [SFX:zumbido] La anotación más reciente señala una “entrada al vacío”. [SFX:susurros] ¿Qué oculta esa ruta prohibida? La respuesta podría estar bajo la tierra, más allá de la mina.\n[SFX:puerta_cruje] [SFX:latido] Sígueme para el capítulo 7. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 6,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 7 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the stone-and-adobe Carvajal manor at dusk, low-key lighting, dusty ochre walls, deep obsidian shadows, pale candle flame yellow light spilling from a cracked window, silhouette of a mountain resembling an open eye in the background",
+   "busca_en": "",
+   "trecho": "El Caso Carvajal. Capítulo 6.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121919_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, over the shoulder",
+   "prompt_en": "Medium over‑the‑shoulder shot of Beltrán Carvajal unrolling an aged parchment in Gallery 13 of La Inmaculada, candlelight flickering, red ink highlighting tunnel routes that were never dug, dust motes in the air",
+   "busca_en": "",
+   "trecho": "El pergamino muestra la red de túneles, y en rojo se marcan rutas que nunca fueron excavadas.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121919_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close‑up detail",
+   "prompt_en": "Close‑up detail of an unfamiliar symbol repeatedly drawn beside the map in Gallery 13, illuminated by a wavering candle flame, deep obsidian shadows surrounding the parchment",
+   "busca_en": "",
+   "trecho": "[SFX:papel_arrugado] Un símbolo desconocido se repite junto a la Galería 13.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Point‑of‑view shot",
+   "prompt_en": "Point‑of‑view shot of a hand hovering over the parchment, the map faintly vibrating as if resonating with distant energy, candlelight casting a pale yellow glow on the fingertips",
+   "busca_en": "",
+   "trecho": "[SFX:eco] Al pasar la mano, el mapa vibra ligeramente, como si resonara con una energía lejana.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121919_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Extreme close‑up",
+   "prompt_en": "Extreme close‑up of a handwritten annotation in the margin, inked \"entrada al vacío\", the paper creased, candlelight highlighting the ink, deep obsidian shadows framing the note",
+   "busca_en": "",
+   "trecho": "[SFX:zumbido] La anotación más reciente señala una “entrada al vacío”. [SFX:susurros] ¿Qué oculta esa ruta prohibida?",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "",
+   "busca_en": "desert wind night",
+   "trecho": "La respuesta podría estar bajo la tierra, más allá de la mina.",
+   "_conferido": true,
+   "_video": {
+    "id": 307543,
+    "url": "https://cdn.pixabay.com/video/2025/10/02/307543_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up",
+   "prompt_en": "Close‑up of the Lente de la Ausencia, a brass magnifying glass with a cracked darkened lens, placed on an old wooden table, candlelight reflecting off its rim, dust motes swirling around",
+   "busca_en": "",
+   "trecho": "[SFX:puerta_cruje] [SFX:latido] Sígueme para el capítulo 7.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121919_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of a faded newspaper clipping pinned to a wall in the manor, headline partially visible, candlelight casting long shadows, the mountain‑eye motif subtly etched into the paper’s border",
+   "busca_en": "fog night forest",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
