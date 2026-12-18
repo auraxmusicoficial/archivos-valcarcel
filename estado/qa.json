@@ -698,5 +698,20 @@
   "quando": "2026-12-18T09:37",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-18T15:46",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Carvajal. Capítulo 6."
+ },
+ {
+  "quando": "2026-12-18T15:49",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-18T15:49",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
