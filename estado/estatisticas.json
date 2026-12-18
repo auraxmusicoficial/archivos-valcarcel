@@ -1,6 +1,6 @@
 {
  "inscritos": "4",
- "views_total": "739",
+ "views_total": "745",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -94,7 +94,7 @@
   },
   {
    "id": "mYNgX0WIGsg",
-   "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 1",
+   "titulo": "La mano del inspector desaparece al sostener la pluma | El Caso Carvaj",
    "publicado": "2026-12-15T12:53:01Z",
    "status": "private",
    "views": 1,
@@ -139,7 +139,7 @@
   },
   {
    "id": "hR7VE2P_IO8",
-   "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 2",
+   "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal ·",
    "publicado": "2026-12-16T18:24:10Z",
    "status": "private",
    "views": 0,
@@ -148,16 +148,16 @@
   },
   {
    "id": "QD8jlC2A4xo",
-   "titulo": "El Caso Carvajal · Parte 1 · Cap. 3: El sello de la montaña partida #s",
-   "publicado": "2026-12-17T03:46:27Z",
-   "status": "private",
+   "titulo": "El sello de la montaña partida | El Caso Carvajal · Parte 1 · Cap. 3 #",
+   "publicado": "2026-12-18T15:00:20Z",
+   "status": "public",
    "views": 1,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "U4yATGR94z4",
-   "titulo": "El Caso Carvajal · Parte 1 · Cap. 4: La sombra que no sigue el sol #sh",
+   "titulo": "La sombra que no sigue el sol | El Caso Carvajal · Parte 1 · Cap. 4 #s",
    "publicado": "2026-12-17T18:45:11Z",
    "status": "private",
    "views": 0,
@@ -166,8 +166,17 @@
   },
   {
    "id": "Uax1O4Gn338",
-   "titulo": "El Caso Carvajal · Parte 2 · Cap. 5: El diario del patrón #shorts",
+   "titulo": "El diario del patrón | El Caso Carvajal · Parte 2 · Cap. 5 #shorts",
    "publicado": "2026-12-18T09:29:56Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "oAVuwHPPu7U",
+   "titulo": "El mapa con anotaciones rojas | El Caso Carvajal · Parte 2 · Cap. 6 #s",
+   "publicado": "2026-12-18T15:49:48Z",
    "status": "private",
    "views": 0,
    "likes": 0,
