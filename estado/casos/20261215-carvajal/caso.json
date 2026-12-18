@@ -3268,7 +3268,7 @@
     }
    ],
    "meta": {
-    "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 1",
+    "titulo": "La mano del inspector desaparece al sostener la pluma | El Caso Carvajal · Parte 1 · Archivo Nº 047",
     "descripcion": "Un acaudalado minero de Atacama encuentra un misterioso cristal negro que parece devorar la materia. Su empleada doméstica percibe que no desaparecen, sino que son arrastradas por una fuerza invisible. Cada pista revela un vacío que se alimenta de lo cotidiano...",
     "tags": [
      "CasoCarvajal",
@@ -7462,7 +7462,7 @@
     }
    ],
    "meta": {
-    "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 2",
+    "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal · Parte 2 · Archivo Nº 047",
     "descripcion": "El cristal negro no solo oculta objetos; se los come. La真相 que la criada vio en el fondo del pozo no era una sombra, era una boca. Julián abre el último sobre y descubre por qué los Carvajal nunca dejaron de mirar hacia abajo. La verdad está ahí, esperando ser reclamada.",
     "tags": [
      "El Caso Carvajal",
@@ -8953,13 +8953,17 @@
   "1": {
    "video_id": "mYNgX0WIGsg",
    "publica": "2026-12-19T00:00:00Z",
-   "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 1"
+   "titulo": "La mano del inspector desaparece al sostener la pluma | El Caso Carvajal · Parte 1 · Archivo Nº 047"
   },
   "2": {
    "video_id": "hR7VE2P_IO8",
    "publica": "2026-12-21T00:00:00Z",
-   "titulo": "Archivo Nº 047 · El Caso Carvajal: El Lente de la Ausencia | Parte 2"
+   "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal · Parte 2 · Archivo Nº 047"
   }
  },
- "finalizado": true
+ "finalizado": true,
+ "ganchos_titulo": {
+  "1": "La mano del inspector desaparece al sostener la pluma",
+  "2": "Cientos de figuras grises caminan hacia el pueblo"
+ }
 }
