@@ -288,7 +288,7 @@ def video(arq, esperado_s=None, vertical=False, titulo=None, longo=True):
         for b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", r):
             erros.append(f"tela preta de {float(b[1]) - float(b[0]):.0f}s (em {float(b[0]):.0f}s)"); break
     if titulo is not None:
-        if longo and not re.match(r"^Archivo Nº \d{3} · .+ \| Parte [12]$", titulo):
+        if longo and not re.search(r" · Parte [12]( · Archivo Nº \d{3})?$", titulo):
             erros.append("título fora do formato")
         if len(titulo) > 100 or re.search(r"[\[\]*{}]|##|\b(SFX|undefined|None|null|nan)\b", titulo):
             erros.append(f"título com erro: {titulo}")

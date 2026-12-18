@@ -407,7 +407,7 @@ def fazer_short(teste=False, alvo=None):
                 return fazer_short(teste, alvo)
             cap = caps[n]; num = n + 1
             nome = d.get("titulo", "").split(":")[0].strip()
-            s = {"titulo": f"{nome} · Parte {cap.get('parte', 1)} · Cap. {num}: {cap.get('gancho', '').strip().rstrip('.')}",
+            s = {"titulo": titulo_capitulo(nome, cap.get("parte", 1), num, cap.get("gancho", "")),
                  "texto": f"{nome}. Capítulo {num}. " + cap["texto"] + " " + cta_capitulo(c, num, cap, alvo),
                  "capitulo": num, "parte_longo": cap.get("parte", 1),
                  "fim": (f"CAPÍTULO {num + 1} ➜" if num < CASO.N_CAPITULOS else "EL FINAL\\NEN EL CANAL"),
@@ -802,9 +802,7 @@ def produzir_parte(c, parte):
             st["2_teorias"] = True; salvar(pasta / "caso.json", c)
     nome = d.get("titulo", "").split(":")[0].strip(); sub = d.get("titulo", "").split(":", 1)[1].strip() if ":" in d.get("titulo", "") else ""
     m0 = c["partes"][str(parte)]["meta"]
-    m0["titulo"] = f"Archivo Nº {int(d.get('numero') or 0):03d} · {nome}" + (f": {sub}" if sub else "") + f" | Parte {parte}"
-    if len(m0["titulo"]) > 100:
-        m0["titulo"] = f"Archivo Nº {int(d.get('numero') or 0):03d} · {nome} | Parte {parte}"
+    m0["titulo"] = titulo_longo(c, parte)
     c["partes"][str(parte)]["proximo"] = (f"Parte 2 · {nome}" if parte == 1 else "Una nueva caja acaba de llegar")
     import longa
     tmp = RAIZ / "saida" / cid / f"tmp{parte}"
@@ -956,22 +954,51 @@ def tirar_shorts():
     git_salvar("valcarcel: Shorts antigos tirados do agendamento")
 
 
+def titulo_longo(c, parte):
+    """Título do vídeo longo com o MISTÉRIO primeiro (pedido de Felipe em 18/12/2026):
+    'El lente que borra a las personas de las fotos | El Caso Carvajal · Parte 1 · Archivo Nº 047'."""
+    d = c["dossie"]; nome = d.get("titulo", "").split(":")[0].strip(); n = int(d.get("numero") or 0)
+    gs = c.setdefault("ganchos_titulo", {})
+    if not gs.get(str(parte)):
+        gs[str(parte)] = CASO.gancho_titulo_longo(d, parte) or (d.get("titulo", "").split(":", 1)[1].strip() if ":" in d.get("titulo", "") else "")
+    g = gs[str(parte)]
+    for t in (f"{g} | {nome} · Parte {parte} · Archivo Nº {n:03d}", f"{g} | {nome} · Parte {parte}", f"{nome} · Parte {parte} · Archivo Nº {n:03d}"):
+        if g and len(t) <= 100 or t.startswith(nome):
+            return t[:100]
+
+
+def titulo_capitulo(nome, parte, num, gancho):
+    return f"{gancho.strip().rstrip('.')} | {nome} · Parte {parte} · Cap. {num}"
+
+
 def renomear_capitulos():
-    """Põe 'Parte N' no título dos Shorts-capítulo já agendados (pedido de Felipe em 15/12/2026)."""
+    """Põe o título dos vídeos JÁ AGENDADOS no formato novo, com o mistério primeiro (pedido de Felipe em 18/12/2026)."""
     import urllib.request
     from youtube import token
     h = {"Authorization": "Bearer " + token(), "Content-Type": "application/json"}
     pub = ler(EST / "publicados.json", [])
     for x in pub:
-        if x.get("subtipo") != "capitulo" or " · Parte " in x.get("titulo", "") or x["publica"] <= iso(agora()):
+        if x["publica"] <= iso(agora()) or not x.get("caso"):
             continue
-        arq = CASOS / x["caso"] / f"short_capitulo_{datetime.fromisoformat(x['publica'].replace('Z', '+00:00')).astimezone(BRT):%Y%m%d%H}.json"
-        caps = ler(CASOS / x["caso"] / "capitulos.json", [])
-        m = re.search(r"Cap\. (\d+)", x["titulo"])
-        if not m or not caps:
+        pc = CASOS / x["caso"]; c = ler(pc / "caso.json", None)
+        if not c:
             continue
-        parte = caps[int(m.group(1)) - 1].get("parte", 1)
-        novo = x["titulo"].replace(" · Cap. ", f" · Parte {parte} · Cap. ", 1)
+        nome = c["dossie"].get("titulo", "").split(":")[0].strip()
+        if x.get("subtipo") == "capitulo":
+            m = re.search(r"Cap\. (\d+)", x["titulo"]); caps = ler(pc / "capitulos.json", [])
+            if not m or not caps:
+                continue
+            cap = caps[int(m.group(1)) - 1]
+            novo = titulo_capitulo(nome, cap.get("parte", 1), int(m.group(1)), cap.get("gancho", "")) + " #shorts"
+        elif x.get("tipo") == "longo":
+            novo = titulo_longo(c, x["parte"])
+            c["partes"][str(x["parte"])]["meta"]["titulo"] = novo
+            c.setdefault("status", {}).setdefault(str(x["parte"]), {})["titulo"] = novo
+            salvar(pc / "caso.json", c)
+        else:
+            continue
+        if novo == x["titulo"]:
+            continue
         v = json.load(urllib.request.urlopen(urllib.request.Request(
             f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={x['video_id']}", headers=h), timeout=60))["items"][0]["snippet"]
         corpo = {"id": x["video_id"], "snippet": {"title": novo[:100], "description": v.get("description", ""), "tags": v.get("tags", []),
@@ -979,10 +1006,8 @@ def renomear_capitulos():
         urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet", json.dumps(corpo).encode(),
                                                       h, method="PUT"), timeout=60).read()
         print("título novo:", novo); x["titulo"] = novo
-        if arq.exists():
-            d = ler(arq, {}); d["titulo"] = novo.replace(" #shorts", ""); salvar(arq, d)
     salvar(EST / "publicados.json", pub)
-    git_salvar("valcarcel: 'Parte N' no título dos capítulos agendados")
+    git_salvar("valcarcel: títulos com o mistério primeiro")
 
 
 def main():

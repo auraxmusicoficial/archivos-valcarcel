@@ -574,6 +574,20 @@ def capitulos(d, anteriores_textos=(), anteriores_titulos=()):
     return caps
 
 
+def gancho_titulo_longo(d, parte):
+    """Começo do título do vídeo longo: o mistério que faz clicar (sem spoiler). Pedido de Felipe em 18/12/2026."""
+    for _ in range(3):
+        g = _json(f"Expediente del caso:\n{json.dumps(d, ensure_ascii=False)}\n\n"
+                  f"Escribe el GANCHO del título de YouTube de la Parte {parte} de este caso: entre 5 y 9 palabras, en español, que "
+                  "despierte curiosidad inmediata con un detalle concreto e inquietante del caso (un objeto, un hecho imposible, una frase), "
+                  "como 'El lente que borra a las personas de las fotos'. Sin spoilers del final, sin nombre del caso, sin 'Parte', sin "
+                  "comillas, sin emojis, sin signos de exclamación. Responde SOLO JSON: {\"gancho\": \"...\"}", max_tokens=400).get("gancho", "")
+        g = re.sub(r"[\"“”#|*]", "", g or "").strip().rstrip(".")
+        if 15 <= len(g) <= 60:
+            return g[0].upper() + g[1:]
+    return ""
+
+
 # ---------- Shorts de engajamento (um só vídeo, entre os resumos do caso) ----------
 TIPOS_SHORT = {
     "julian": ("Julián se presenta por primera vez: su tío Elías murió a los noventa y siete años y le dejó la casona de la familia en Real de "

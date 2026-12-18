@@ -312,7 +312,7 @@ def conferir_registro(vids):
     if NOME != "archivos-valcarcel":
         return   # os canais de oração conferem o YouTube antes de subir (trava contra duplicado)
     conhecidos = {x.get("video_id") for x in ler(EST / "publicados.json", [])}
-    soltos = [v for v in vids if v["id"] not in conhecidos and v["snippet"]["title"].startswith("Archivo Nº")
+    soltos = [v for v in vids if v["id"] not in conhecidos and ("Archivo Nº" in v["snippet"]["title"] or " · Parte " in v["snippet"]["title"])
               and v["status"].get("privacyStatus") != "deleted"]
     if soltos:
         NOTAS.append("vídeo(s) no YouTube sem registro: " + ", ".join(v["snippet"]["title"][:60] for v in soltos))
