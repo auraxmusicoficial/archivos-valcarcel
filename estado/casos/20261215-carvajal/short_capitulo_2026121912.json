@@ -1,0 +1,132 @@
+{
+ "titulo": "El Caso Carvajal · Parte 2 · Cap. 5: El diario del patrón",
+ "texto": "El Caso Carvajal. Capítulo 5. Páginas amarillentas revelan trazos apretados y manchas de tinta negra. [SFX:papel_frotar] En una entrada, Beltrán escribe: \"El vacío exige sacrificio, la sombra se alimenta de lo que no vemos\". [SFX:susurros] Una frase subraya la fecha exacta del hallazgo del cristal. [SFX:reloj] La última línea está tachada, como si el propio autor temiera que alguien la leyera. [SFX:rasguño] ¿Qué secreto guarda esa anotación borrada? La pista yace en la palabra que se negó a existir.\n[SFX:puerta_golpe] [SFX:latido] Sígueme para el capítulo 6. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 5,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 6 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, dusty desert town at dusk, silhouette of mountain eye motif in background",
+   "prompt_en": "Wide establishing shot of San Lorenzo de Chañar, 1876: stone and adobe houses clustered under a thick camanchaca, low-key lighting from flickering oil lamps, desert sun harshly spilling through cracked walls, dusty ochre tones, deep obsidian shadows, pale candle flame highlights, mountain silhouette resembling an open eye looming behind the town",
+   "trecho": "El Caso Carvajal. Capítulo 5.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121912_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up detail of yellowed pages, ink stains and tight strokes",
+   "prompt_en": "Close-up detail of aged, yellowed parchment pages on a wooden table in Galería 13 de La Inmaculada, ink black stains and cramped handwriting visible, candlelight flickering, dusty ochre palette, deep shadows",
+   "trecho": "Páginas amarillentas revelan trazos apretados y manchas de tinta negra.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121912_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot over the shoulder of Beltrán Carvajal writing at a desk",
+   "prompt_en": "Medium over‑shoulder shot of a stern man in 1876 miner’s attire (Beltrán Carvajal) seated at a heavy wooden desk in the Casona Carvajal, writing with a quill on parchment, oil lamp flame casting strong contrast, dust motes in the air, palette of dusty ochre and obsidian",
+   "trecho": "[SFX:papel_frotar] En una entrada, Beltrán escribe: \"El vacío exige sacrificio, la sombra se alimenta de lo que no vemos\".",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121912_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up of a highlighted date on the page",
+   "prompt_en": "Close-up of a parchment page in Galería 13 de La Inmaculada, a date in 1876 underlined with a faint red wax seal, candlelight emphasizing the ink, deep obsidian shadows around the edges, dusty ochre background",
+   "trecho": "[SFX:susurros] Una frase subraya la fecha exacta del hallazgo del cristal.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_10.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Detail shot of a line crossed out with heavy ink",
+   "prompt_en": "Detail shot of a handwritten line on parchment being violently crossed out with thick black ink, the crossed strokes creating a dark scar across the text, candle flame flickering, dust particles in the air, muted ochre tones",
+   "trecho": "[SFX:reloj] La última línea está tachada, como si el propio autor temiera que alguien la leyera.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "slow pan",
+   "busca_en": "empty stone hallway",
+   "trecho": "[SFX:rasguño] ¿Qué secreto guarda esa anotación borrada?",
+   "_conferido": true,
+   "prompt_en": "empty stone hallway, dark eerie cinematic scene matching:  ¿Qué secreto guarda esa anotación borrada?",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up of the Lente de la Ausencia on a velvet cloth",
+   "prompt_en": "Close-up of the Lente de la Ausencia, an antique brass telescope with dark glass, resting on a velvet cloth on a wooden table in the Casona Carvajal, low-key lighting, pale candle flame highlighting its edges, dusty ochre and obsidian contrast",
+   "trecho": "La pista yace en la palabra que se negó a existir.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026121912_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "wide atmospheric",
+   "busca_en": "fog rolling desert",
+   "trecho": "[SFX:puerta_golpe] [SFX:latido] Sígueme para el capítulo 6.",
+   "_conferido": true,
+   "_video": {
+    "id": 278750,
+    "url": "https://cdn.pixabay.com/video/2025/05/13/278750_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot of a hand holding a vintage flyer announcing the next episode",
+   "prompt_en": "Medium shot of a weather‑worn hand holding a folded vintage flyer with ornate borders, announcing 'Parte dos este domingo en el canal', candlelight creating deep shadows, dusty ochre palette, the flyer’s paper texture visible",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
