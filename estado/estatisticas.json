@@ -1,6 +1,6 @@
 {
  "inscritos": "4",
- "views_total": "587",
+ "views_total": "739",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 5,
+   "views": 8,
    "likes": 0,
    "coment": 1
   },
@@ -159,6 +159,15 @@
    "id": "U4yATGR94z4",
    "titulo": "El Caso Carvajal · Parte 1 · Cap. 4: La sombra que no sigue el sol #sh",
    "publicado": "2026-12-17T18:45:11Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "Uax1O4Gn338",
+   "titulo": "El Caso Carvajal · Parte 2 · Cap. 5: El diario del patrón #shorts",
+   "publicado": "2026-12-18T09:29:56Z",
    "status": "private",
    "views": 0,
    "likes": 0,
