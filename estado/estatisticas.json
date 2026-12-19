@@ -1,6 +1,6 @@
 {
  "inscritos": "4",
- "views_total": "743",
+ "views_total": "778",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -79,7 +79,7 @@
    "titulo": "El retrato que susurra: la caja bajo Don Rodrigo #shorts",
    "publicado": "2026-12-15T22:00:14Z",
    "status": "public",
-   "views": 212,
+   "views": 214,
    "likes": 7,
    "coment": 0
   },
@@ -160,16 +160,16 @@
    "titulo": "La sombra que no sigue el sol | El Caso Carvajal · Parte 1 · Cap. 4 #s",
    "publicado": "2026-12-18T22:00:27Z",
    "status": "public",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "Uax1O4Gn338",
    "titulo": "El diario del patrón | El Caso Carvajal · Parte 2 · Cap. 5 #shorts",
-   "publicado": "2026-12-18T09:29:56Z",
-   "status": "private",
-   "views": 0,
+   "publicado": "2026-12-19T15:00:10Z",
+   "status": "public",
+   "views": 2,
    "likes": 0,
    "coment": 0
   },
@@ -186,6 +186,15 @@
    "id": "oaflPDcMbVU",
    "titulo": "El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7 #shorts",
    "publicado": "2026-12-19T09:07:42Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "dwFhWhES0G8",
+   "titulo": "El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. 8 #shorts",
+   "publicado": "2026-12-19T15:03:06Z",
    "status": "private",
    "views": 0,
    "likes": 0,
