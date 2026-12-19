@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 41,
+   "views": 43,
    "likes": 0,
    "coment": 1
   },
@@ -97,7 +97,7 @@
    "titulo": "La mano del inspector desaparece al sostener la pluma | El Caso Carvaj",
    "publicado": "2026-12-19T00:00:33Z",
    "status": "public",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "coment": 1
   },
@@ -124,7 +124,7 @@
    "titulo": "El Caso Carvajal · Parte 1 · Cap. 1: El cristal que absorbe sombras #s",
    "publicado": "2026-12-17T15:00:22Z",
    "status": "public",
-   "views": 147,
+   "views": 148,
    "likes": 2,
    "coment": 0
   },
@@ -133,7 +133,7 @@
    "titulo": "El Caso Carvajal · Parte 1 · Cap. 2: La foto del salón derretido #shor",
    "publicado": "2026-12-17T22:00:25Z",
    "status": "public",
-   "views": 3,
+   "views": 4,
    "likes": 1,
    "coment": 0
   },
@@ -151,7 +151,7 @@
    "titulo": "El sello de la montaña partida | El Caso Carvajal · Parte 1 · Cap. 3 #",
    "publicado": "2026-12-18T15:00:20Z",
    "status": "public",
-   "views": 14,
+   "views": 16,
    "likes": 0,
    "coment": 0
   },
@@ -160,7 +160,7 @@
    "titulo": "La sombra que no sigue el sol | El Caso Carvajal · Parte 1 · Cap. 4 #s",
    "publicado": "2026-12-18T22:00:27Z",
    "status": "public",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "coment": 0
   },
@@ -177,6 +177,15 @@
    "id": "oAVuwHPPu7U",
    "titulo": "El mapa con anotaciones rojas | El Caso Carvajal · Parte 2 · Cap. 6 #s",
    "publicado": "2026-12-18T15:49:48Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "oaflPDcMbVU",
+   "titulo": "El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7 #shorts",
+   "publicado": "2026-12-19T09:07:42Z",
    "status": "private",
    "views": 0,
    "likes": 0,
