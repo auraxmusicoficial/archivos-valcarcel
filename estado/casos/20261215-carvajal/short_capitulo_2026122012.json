@@ -1,0 +1,143 @@
+{
+ "titulo": "El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7",
+ "texto": "El Caso Carvajal. Capítulo 7. Lagos relata: \"Vi al corcel galopar, y en un parpadeo, su silueta se disolvió como humo\". [SFX:relincho] La voz del inspector tiembla mientras describe la escena, y el eco de sus palabras parece rebotar en una pared invisible. [SFX:eco] Un latido profundo se mezcla con el susurro del viento, como un latido que proviene de la mina misma. [SFX:latido] ¿Cómo pudo desaparecer un ser tan sólido? La pista yace en el momento en que la luz dejó de abrazarlo.\n[SFX:puerta_golpe] [SFX:susurros] Sígueme para el capítulo 8. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 7,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 8 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide shot of the Carvajal mansion exterior at dusk, dusty ochre walls, deep obsidian shadows, candlelight flickering in a window, the silhouette of a mountain eye visible in the background sky",
+   "busca_en": "",
+   "trecho": "El Caso Carvajal. Capítulo 7.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle medium shot, candlelit",
+   "prompt_en": "Inspector Octavio Lagos standing in the dimly lit Gallery 13 of La Inmaculada, holding a leather notebook, his profile illuminated by a trembling flame, dust motes floating in the air",
+   "busca_en": "",
+   "trecho": "Lagos relata: \"Vi al corcel galopar, y en un parpadeo, su silueta se disolvió como humo\".",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up of hands",
+   "prompt_en": "Close-up of Inspector Lagos' shaking hands as he writes in a notebook, candlelight casting deep shadows on his knuckles, the Lens of Absence lying on the table nearby",
+   "busca_en": "",
+   "trecho": "[SFX:relincho] La voz del inspector tiembla mientras describe la escena,",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_3.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "stone corridor echo, dark eerie cinematic scene matching: y el eco de sus palabras parece rebotar en una pared invisible.",
+   "busca_en": "stone corridor echo",
+   "trecho": "y el eco de sus palabras parece rebotar en una pared invisible.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_casa_2026121319_2.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Long shot",
+   "prompt_en": "wind in mine shaft, dark eerie cinematic scene matching:  Un latido profundo se mezcla con el susurro del viento, como un latido que proviene de la mina misma.",
+   "busca_en": "wind in mine shaft",
+   "trecho": "[SFX:eco] Un latido profundo se mezcla con el susurro del viento, como un latido que proviene de la mina misma.",
+   "_conferido": true,
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_5.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Point of view through lens",
+   "prompt_en": "Point-of-view through the Lens of Absence showing a horse's silhouette fading into the desert fog, candle flame reflected on the glass, deep obsidian background",
+   "busca_en": "",
+   "trecho": "[SFX:latido] ¿Cómo pudo desaparecer un ser tan sólido?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Close detail of the Lens of Absence as its glass catches the last flicker of a candle, the flame dying, dust swirling, pale candle flame yellow glow",
+   "busca_en": "",
+   "trecho": "La pista yace en el momento en que la luz dejó de abrazarlo.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, low angle",
+   "prompt_en": "Inspector Lagos gesturing forward with his right hand, the candlelight casting a long shadow on the stone floor, the mountain eye motif visible through a narrow window",
+   "busca_en": "",
+   "trecho": "[SFX:puerta_golpe] [SFX:susurros] Sígueme para el capítulo 8.",
+   "_reuso": true,
+   "_arquivo": "../20261207-monteverde/sh/short_pregunta_2026121019_4.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Title card",
+   "prompt_en": "Dark title card with the words 'Parte 8' in aged parchment texture, candle flame yellow lettering, dusty ochre background, subtle eye-shaped mountain silhouette watermark",
+   "busca_en": "rain window night",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
