@@ -743,5 +743,20 @@
   "quando": "2026-12-18T20:52",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-19T09:04",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Carvajal. Capítulo 7.; IA cortou: Lagos relata:"
+ },
+ {
+  "quando": "2026-12-19T09:07",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-19T09:07",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
