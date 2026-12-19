@@ -768,5 +768,20 @@
   "quando": "2026-12-19T09:15",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-19T14:59",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Carvajal. Capítulo 8."
+ },
+ {
+  "quando": "2026-12-19T15:03",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-19T15:03",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
