@@ -803,5 +803,20 @@
   "quando": "2026-12-19T18:02",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-19T19:56",
+  "tipo": "texto",
+  "msg": "corrigido (cierre): IA cortou: Vaya forma de cerrar esta primera parte del expediente, ¿no "
+ },
+ {
+  "quando": "2026-12-19T20:04",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-19T20:05",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
