@@ -4394,7 +4394,186 @@
       "Menciona la segunda teoría: que Roberto pudo haber usado la sombra como distracción para su secuestro.",
       "Cierra con la pregunta: “¿Qué evidencia nos falta para decidir entre lo imposible y lo humano?”"
      ],
-     "texto": "—Hola, amigos, bienvenidos a la segunda parte del Archivo número setenta‑seis, el Caso Marín. Hoy abrimos la caja número siete, el sobre con la etiqueta “Archivo 7 – Caso Marín” y el lacre rojo que aún huele a cera quemada. [SFX:puerta_cruje] \n\n—El arroyo de San Ángel se volvió un espejo de sombras. La lanza que se hundió en sus aguas, la desaparición de Camila y la voz que susurra bajo la luna. En el foro se ha dividido: una teoría dice que la sombra es el espíritu de una mujer ahogada del siglo pasado. [SFX:susurros] \n\n—La otra, más terrenal, sugiere que Roberto Salas, el dueño del almacén, usó ese mismo reflejo para distraer a la comunidad mientras la atrapaba. [SFX:puerta_golpe] \n\n—Escuchemos la primera voz del foro: “No es una sombra, es un fantasma que se alimenta de la fe de los vecinos. Cuando la luna llena, la lanza se alza y la gente siente su presencia.” [SFX:cuervo] \n\n—Y la segunda: “Roberto se aprovechó de la leyenda para cubrir su fraude. La lanza era una lanza de madera que él había comprado, y la sombra era solo un truco de luz bajo el puente.” [SFX:agua_gotea] \n\n—Entonces, mis queridos oyentes, ¿qué evidencia nos falta para decidir entre lo imposible y lo humano? \n\n—¿Será una prueba física, un testimonio, o algo que el viento todavía guarda en el arroyo? Manténganse con nosotros."
+     "texto": "—Hola, amigos, bienvenidos a la segunda parte del Archivo número setenta‑seis, el Caso Marín. Hoy abrimos la caja número siete, el sobre con la etiqueta “Archivo 7 – Caso Marín” y el lacre rojo que aún huele a cera quemada. [SFX:puerta_cruje] \n\n—El arroyo de San Ángel se volvió un espejo de sombras. La lanza que se hundió en sus aguas, la desaparición de Camila y la voz que susurra bajo la luna. En el foro se ha dividido: una teoría dice que la sombra es el espíritu de una mujer ahogada del siglo pasado. [SFX:susurros] \n\n—La otra, más terrenal, sugiere que Roberto Salas, el dueño del almacén, usó ese mismo reflejo para distraer a la comunidad mientras la atrapaba. [SFX:puerta_golpe] \n\n—Escuchemos la primera voz del foro: “No es una sombra, es un fantasma que se alimenta de la fe de los vecinos. Cuando la luna llena, la lanza se alza y la gente siente su presencia.” [SFX:cuervo] \n\n—Y la segunda: “Roberto se aprovechó de la leyenda para cubrir su fraude. La lanza era una lanza de madera que él había comprado, y la sombra era solo un truco de luz bajo el puente.” [SFX:agua_gotea] \n\n—Entonces, mis queridos oyentes, ¿qué evidencia nos falta para decidir entre lo imposible y lo humano? \n\n—¿Será una prueba física, un testimonio, o algo que el viento todavía guarda en el arroyo? Manténganse con nosotros.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Wide establishing shot, low angle: attic doorway framed by wooden beams, candlelight flickering, dust motes in amber glow",
+       "prompt_en": "Wide establishing shot of a dim attic with wooden beams, a lone oil lamp casting soft amber light, dust particles floating, the silhouette of a man in a dark sweater opening the attic door, night outside faintly visible through a small window",
+       "busca_en": "",
+       "trecho": "—Hola, amigos, bienvenidos a la segunda parte del Archivo número setenta‑seis, el Caso Marín.",
+       "_alvo": "img/p2_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Medium shot, over‑the‑shoulder: hands pulling a thick cardboard box from a wooden shelf, a red wax seal glinting on the lid",
+       "prompt_en": "Medium over‑the‑shoulder view of a man's hands in a dark sweater extracting a heavy cardboard box from a wooden attic shelf, a red wax seal visible on the lid, warm lantern light illuminating the scene",
+       "busca_en": "",
+       "trecho": "Hoy abrimos la caja número siete, el sobre con la etiqueta “Archivo 7 – Caso Marín” y el lacre rojo que aún huele a cera quemada.",
+       "_alvo": "img/p2_0_1.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close‑up detail, top‑down: cracked envelope with a handwritten label, red wax seal still warm, faint scent of burnt wax hinted",
+       "prompt_en": "Close‑up top‑down view of an old envelope with handwritten label, a fresh red wax seal, the texture of aged paper, illuminated by a soft amber lantern flame",
+       "busca_en": "",
+       "trecho": "[SFX:puerta_cruje] \n\n—El arroyo de San Ángel se volvió un espejo de sombras.",
+       "_alvo": "img/p2_0_2.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side view: a carved wooden spear lying on a wooden table, its wave pattern casting shadows on the wall, lantern light highlighting the detail",
+       "prompt_en": "Medium side view of a carved wooden spear with wave motifs resting on an old wooden table, amber lantern light casting patterned shadows on the surrounding brick wall, a man's hand reaching toward it",
+       "busca_en": "",
+       "trecho": "La lanza que se hundió en sus aguas, la desaparición de Camila y la voz que susurra bajo la luna.",
+       "_alvo": "img/p2_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Close‑up, shallow depth: faded photograph partially visible, edges curled, hint of a young woman's silhouette",
+       "prompt_en": "Close‑up of a faded, partially torn photograph on an attic table, the image shows only the blurred silhouette of a young woman, soft amber light emphasizing the paper texture",
+       "busca_en": "",
+       "trecho": "En el foro se ha dividido: una teoría dice que la sombra es el espíritu de una mujer ahogada del siglo pasado.",
+       "_alvo": "img/p2_0_4.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_2.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot, over‑the‑shoulder: notebook opened to a page with handwritten notes, a fountain pen poised above it",
+       "prompt_en": "Medium over‑the‑shoulder view of a man's hands turning pages of an old notebook, handwritten notes visible, a fountain pen hovering, warm lantern glow lighting the scene",
+       "busca_en": "",
+       "trecho": "[SFX:susurros] \n\n—La otra, más terrenal, sugiere que Roberto Salas, el dueño del almacén, usó ese mismo reflejo para distraer a la comunidad mientras la atrapaba.",
+       "_alvo": "img/p2_0_5.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot, night: distant train whistle and broken branches creaking over a moonlit river",
+       "prompt_en": "",
+       "busca_en": "train whistle night, broken branches river",
+       "trecho": "[SFX:puerta_golpe] \n\n—Escuchemos la primera voz del foro: “No es una sombra, es un fantasma que se alimenta de la fe de los vecinos.",
+       "_conferido": true,
+       "_video": {
+        "id": 378719,
+        "url": "https://cdn.pixabay.com/video/2026/09/25/378719_large.mp4"
+       },
+       "_alvo": "img/p2_0_6.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close‑up detail, low angle: vintage handheld recorder placed beside the wooden spear, its microphone pointing outward",
+       "prompt_en": "Close‑up low angle of a vintage handheld audio recorder resting on an attic floor next to a carved wooden spear, amber light catching the metal details",
+       "busca_en": "",
+       "trecho": "Cuando la luna llena, la lanza se alza y la gente siente su presencia.” [SFX:cuervo] \n\n—Y la segunda: “Roberto se aprovechó de la leyenda para cubrir su fraude.",
+       "_alvo": "img/p2_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot, side view: a glass bottle filled with murky water from the arroyo, condensation on its surface, held in a hand",
+       "prompt_en": "Medium side view of a man's hand holding a glass bottle containing dark water, condensation visible, soft lantern light reflecting on the bottle, wooden shelves in the background",
+       "busca_en": "",
+       "trecho": "La lanza era una lanza de madera que él había comprado, y la sombra era solo un truco de luz bajo el puente.” [SFX:agua_gotea] \n\n—Entonces, mis queridos oyentes, ¿qué evidencia nos falta para decidir entre lo imposible y lo humano?",
+       "_alvo": "img/p2_0_8.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "julian"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Wide shot, back view: the man standing with his back to the camera, looking at rows of towering boxes, the lantern flame flickering, shadows forming wave patterns on the walls",
+       "prompt_en": "Wide back view of a man in a dark sweater standing in a dim attic, lantern light casting amber glow, rows of tall cardboard boxes reaching toward the ceiling, wave‑pattern shadows dancing on the brick walls",
+       "busca_en": "",
+       "trecho": "—¿Será una prueba física, un testimonio, o algo que el viento todavía guarda en el arroyo? Manténganse con nosotros.",
+       "_alvo": "img/p2_0_9.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_3.jpg"
+      }
+     ]
     },
     {
      "titulo": "Cold Open – La Sombra que Se Eleva",
@@ -4408,7 +4587,374 @@
       "La cámara de Camila, caída en la orilla, muestra el último fotograma congelado de la sombra.",
       "El sonido se corta abruptamente y la escena se funde a negro con la pregunta: “¿Fue la sombra una ilusión o algo más?”"
      ],
-     "texto": "El barrio de San Ángel de la Luz parece suspendido en una época que ya no existe, donde el tiempo se mide por el goteo constante del arroyo y no por las manecillas de un reloj de pulsera. Esa noche de 2015, la luna brillaba con una palidez casi irreal, iluminando las piedras cubiertas de musgo que encajonan el agua y las fachadas de ladrillo rojo que parecen vigilarse unas a otras. \n\n[SFX:agua_gotea]\n\nLa corriente fluía lenta, arrastrando consigo ese olor a tierra mojada y algas que se pega a la garganta cuando la neblina baja demasiado. En medio del cauce, la lanza de madera tallada descansaba inmóvil, atrapada entre dos rocas oscuras. Sus tallas en forma de olas ondulantes parecían cobrar vida bajo el reflejo plateado, como si el objeto mismo quisiera volver a sumergirse en lo profundo. \n\n[SFX:madera_cruje]\n\nDe pronto, una bruma baja y espesa empezó a brotar de las grietas de los muros de piedra, reptando sobre la superficie del arroyo. No era una niebla común; se movía con una intención casi animal, densa y fría. En ese momento, el reflejo de la lanza en el agua hizo algo que desafía cualquier lógica física. La sombra proyectada no se quedó pegada al fondo lodoso. Empezó a estirarse, a ganar volumen, separándose de la madera como si fuera una piel vieja que se desprende de un cuerpo. \n\n[SFX:susurros]\n\nLa silueta se elevó del agua. Tenía la estatura de un hombre, pero sus bordes eran difusos, hechos de oscuridad líquida y gotas suspendidas en el aire. Permaneció un segundo de pie sobre la ribera, observando las fachadas silenciosas, antes de desvanecerse sin un ruido entre las ramas de los árboles que bordean el callejón. \n\n[SFX:cuervo]\n\nA lo lejos, el silbido del tren de medianoche cortó el aire como una navaja, un sonido metálico y triste que retumbó desde el puente de hierro. \n\n[SFX:madera_cruje]\n\nBajo la corriente, algo se rompió con un crujido seco, una rama o tal vez un objeto hundiéndose en el fango. En la orilla, olvidada entre el cempasúchil marchito de las ofrendas, la cámara de Camila Duarte seguía allí. Su lente apuntaba al vacío. La pequeña pantalla mostraba un fotograma congelado, el último antes de que la humedad apagara el circuito. En esa imagen granulosa, la sombra no era un reflejo caprichoso. Era una figura sólida, con dedos largos que apretaban la lanza con una fuerza física y furiosa. \n\n[SFX:estatica]\n\nEl video se cortó abruptamente, dejando solo un zumbido eléctrico que se perdió en la noche. \n\n[SFX:golpe_seco]\n\nTodo volvió a quedar en calma, excepto por el latido acelerado de quien se sabe observado desde la oscuridad de los balcones de hierro forjado. \n\n[SFX:latido]\n\n¿Fue lo que capturó Camila una ilusión alimentada por el miedo y la antigua leyenda del barrio? ¿O fue el primer vistazo a algo mucho más humano y peligroso que se ocultaba bajo el puente de San Ángel? \n\n[SFX:respiracion]\n\nA veces, la respuesta más aterradora no es la que viene del más allá, sino la que tiene deudas, un nombre y un secreto que proteger. Vamos a ver si el agua está tan limpia como Roberto asegura, porque a veces, lo que flota no es precisamente madera. ¿Están listos para ver qué más encontró la policía en ese almacén?"
+     "texto": "El barrio de San Ángel de la Luz parece suspendido en una época que ya no existe, donde el tiempo se mide por el goteo constante del arroyo y no por las manecillas de un reloj de pulsera. Esa noche de 2015, la luna brillaba con una palidez casi irreal, iluminando las piedras cubiertas de musgo que encajonan el agua y las fachadas de ladrillo rojo que parecen vigilarse unas a otras. \n\n[SFX:agua_gotea]\n\nLa corriente fluía lenta, arrastrando consigo ese olor a tierra mojada y algas que se pega a la garganta cuando la neblina baja demasiado. En medio del cauce, la lanza de madera tallada descansaba inmóvil, atrapada entre dos rocas oscuras. Sus tallas en forma de olas ondulantes parecían cobrar vida bajo el reflejo plateado, como si el objeto mismo quisiera volver a sumergirse en lo profundo. \n\n[SFX:madera_cruje]\n\nDe pronto, una bruma baja y espesa empezó a brotar de las grietas de los muros de piedra, reptando sobre la superficie del arroyo. No era una niebla común; se movía con una intención casi animal, densa y fría. En ese momento, el reflejo de la lanza en el agua hizo algo que desafía cualquier lógica física. La sombra proyectada no se quedó pegada al fondo lodoso. Empezó a estirarse, a ganar volumen, separándose de la madera como si fuera una piel vieja que se desprende de un cuerpo. \n\n[SFX:susurros]\n\nLa silueta se elevó del agua. Tenía la estatura de un hombre, pero sus bordes eran difusos, hechos de oscuridad líquida y gotas suspendidas en el aire. Permaneció un segundo de pie sobre la ribera, observando las fachadas silenciosas, antes de desvanecerse sin un ruido entre las ramas de los árboles que bordean el callejón. \n\n[SFX:cuervo]\n\nA lo lejos, el silbido del tren de medianoche cortó el aire como una navaja, un sonido metálico y triste que retumbó desde el puente de hierro. \n\n[SFX:madera_cruje]\n\nBajo la corriente, algo se rompió con un crujido seco, una rama o tal vez un objeto hundiéndose en el fango. En la orilla, olvidada entre el cempasúchil marchito de las ofrendas, la cámara de Camila Duarte seguía allí. Su lente apuntaba al vacío. La pequeña pantalla mostraba un fotograma congelado, el último antes de que la humedad apagara el circuito. En esa imagen granulosa, la sombra no era un reflejo caprichoso. Era una figura sólida, con dedos largos que apretaban la lanza con una fuerza física y furiosa. \n\n[SFX:estatica]\n\nEl video se cortó abruptamente, dejando solo un zumbido eléctrico que se perdió en la noche. \n\n[SFX:golpe_seco]\n\nTodo volvió a quedar en calma, excepto por el latido acelerado de quien se sabe observado desde la oscuridad de los balcones de hierro forjado. \n\n[SFX:latido]\n\n¿Fue lo que capturó Camila una ilusión alimentada por el miedo y la antigua leyenda del barrio? ¿O fue el primer vistazo a algo mucho más humano y peligroso que se ocultaba bajo el puente de San Ángel? \n\n[SFX:respiracion]\n\nA veces, la respuesta más aterradora no es la que viene del más allá, sino la que tiene deudas, un nombre y un secreto que proteger. Vamos a ver si el agua está tan limpia como Roberto asegura, porque a veces, lo que flota no es precisamente madera. ¿Están listos para ver qué más encontró la policía en ese almacén?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "cobblestone street night fog, dark eerie cinematic scene matching: El barrio de San Ángel de la Luz parece suspendido en una época que ya no existe, donde el tiempo se mide por el goteo constante del arroyo y no por las manecillas de un reloj de pulsera.",
+       "busca_en": "cobblestone street night fog",
+       "trecho": "El barrio de San Ángel de la Luz parece suspendido en una época que ya no existe, donde el tiempo se mide por el goteo constante del arroyo y no por las manecillas de un reloj de pulsera.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_15.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, moonlit night: A narrow street in San Ángel de la Luz with red brick facades and wrought-iron balconies, illuminated by a pale, unnatural moonlight. Moss-covered stones line a waterway in the foreground. The atmosphere is eerie and still, deep midnight blue tones with muted amber accents from distant lanterns.",
+       "busca_en": "",
+       "trecho": "Esa noche de 2015, la luna brillaba con una palidez casi irreal, iluminando las piedras cubiertas de musgo que encajonan el agua y las fachadas de ladrillo rojo que parecen vigilarse unas a otras.",
+       "_alvo": "img/p2_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_10.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "river water close up night",
+       "trecho": "[SFX:agua_gotea]\n\nLa corriente fluía lenta, arrastrando consigo ese olor a tierra mojada y algas que se pega a la garganta cuando la neblina baja demasiado.",
+       "_conferido": true,
+       "_video": {
+        "id": 330898,
+        "url": "https://cdn.pixabay.com/video/2026/01/28/330898_large.mp4"
+       },
+       "_alvo": "img/p2_1_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle from water level: A carved wooden spear with wave patterns rests motionless between two dark rocks in the middle of a slow-flowing stream. The wood is wet and glistening under the moonlight. The water ripples gently around it. Deep blue and grey palette.",
+       "busca_en": "",
+       "trecho": "En medio del cauce, la lanza de madera tallada descansaba inmóvil, atrapada entre dos rocas oscuras.",
+       "_alvo": "img/p2_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up detail: The intricate wave carvings on the wooden spear are highlighted by a shimmering, silver reflection on the water's surface. The texture of the wood is rough and ancient. The reflection seems to undulate independently of the water, creating a subtle sense of movement. Cold blue lighting.",
+       "busca_en": "",
+       "trecho": "Sus tallas en forma de olas ondulantes parecían cobrar vida bajo el reflejo plateado, como si el objeto mismo quisiera volver a sumergirse en lo profundo.",
+       "_alvo": "img/p2_1_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "thick fog rolling street night, dark eerie cinematic scene matching: \n\nDe pronto, una bruma baja y espesa empezó a brotar de las grietas de los muros de piedra, reptando sobre la superficie del arroyo.",
+       "busca_en": "thick fog rolling street night",
+       "trecho": "[SFX:madera_cruje]\n\nDe pronto, una bruma baja y espesa empezó a brotar de las grietas de los muros de piedra, reptando sobre la superficie del arroyo.",
+       "_conferido": true,
+       "_alvo": "img/p2_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_17.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, eye level with the ground: Dense, cold fog crawls out of the cracks in the stone wall, moving unnaturally low and thick over the surface of the stream. The fog has a heavy, almost liquid texture, contrasting with the clear moonlight. Muted amber light from a distant lantern diffuses through the mist.",
+       "busca_en": "",
+       "trecho": "No era una niebla común; se movía con una intención casi animal, densa y fría.",
+       "_alvo": "img/p2_1_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up: The reflection of the wooden spear in the muddy bottom of the stream is not mirroring the object above. The shadow is detached, stretching vertically away from the wood, looking like a dark, elongated form emerging from the depths. The water is still but the reflection moves. Eerie, dark blue tones.",
+       "busca_en": "",
+       "trecho": "En ese momento, el reflejo de la lanza en el agua hizo algo que desafía cualquier lógica física. La sombra proyectada no se quedó pegada al fondo lodoso.",
+       "_alvo": "img/p2_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle: A silhouette rises from the water, separating from the reflection of the spear. The figure is made of dark, liquid shadow and suspended water droplets, defying gravity as it lifts itself out of the stream. The fog swirls around its base. The scene is lit by cold moonlight, creating a high-contrast, terrifying image.",
+       "busca_en": "",
+       "trecho": "Empezó a estirarse, a ganar volumen, separándose de la madera como si fuera una piel vieja que se desprende de un cuerpo. [SFX:susurros]\n\nLa silueta se elevó del agua.",
+       "_alvo": "img/p2_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_3.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot: The shadowy figure stands on the riverbank, human in stature but with blurred, liquid edges. It is composed of darkness and water droplets. The figure faces away from the camera, looking towards the silent brick facades of the street. The atmosphere is heavy and cold, with fog rolling around its feet.",
+       "busca_en": "",
+       "trecho": "Tenía la estatura de un hombre, pero sus bordes eran difusos, hechos de oscuridad líquida y gotas suspendidas en el aire.",
+       "_alvo": "img/p2_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_13.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up: The lower half of the shadowy figure is dissolving into the air, its form becoming transparent and misty. It stands near the branches of a tree that borders the alley, merging with the dark foliage. The movement is silent and ghostly, fading into the night.",
+       "busca_en": "",
+       "trecho": "Permaneció un segundo de pie sobre la ribera, observando las fachadas silenciosas, antes de desvanecerse sin un ruido entre las ramas de los árboles que bordean el callejón.",
+       "_alvo": "img/p2_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 11,
+       "type": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "iron bridge night silhouette",
+       "trecho": "[SFX:cuervo]\n\nA lo lejos, el silbido del tren de medianoche cortó el aire como una navaja, un sonido metálico y triste que retumbó desde el puente de hierro.",
+       "_alvo": "img/p2_1_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, underwater perspective looking up: Something breaks under the surface of the stream, a branch snapping or an object sinking into the mud. Bubbles rise through the dark, murky water. The light from above is distorted and greenish-blue. The sound of a crack is implied by the visual tension of the breaking branch.",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje]\n\nBajo la corriente, algo se rompió con un crujido seco, una rama o tal vez un objeto hundiéndose en el fango.",
+       "_alvo": "img/p2_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_7.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: A small digital video camera lies forgotten on the riverbank, surrounded by withered cempasúchil flowers from a night offering. The lens points at empty space. The camera is slightly wet, with dew or water droplets on its body. The scene is lit by the faint glow of a nearby candle, casting long shadows.",
+       "busca_en": "",
+       "trecho": "En la orilla, olvidada entre el cempasúchil marchito de las ofrendas, la cámara de Camila Duarte seguía allí. Su lente apuntaba al vacío.",
+       "_alvo": "img/p2_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "primer plano",
+       "prompt_en": "Extreme close-up of the camera's small screen: The screen shows a frozen, grainy video frame. In the image, a solid, dark figure with long fingers is gripping a wooden spear with visible force. The image is high contrast, black and white with digital noise. The screen is the only bright object in the dark frame.",
+       "busca_en": "",
+       "trecho": "La pequeña pantalla mostraba un fotograma congelado, el último antes de que la humedad apagara el circuito. En esa imagen granulosa, la sombra no era un reflejo caprichoso.",
+       "_alvo": "img/p2_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up: The digital figure on the camera screen is shown in more detail. The hands are solid and muscular, squeezing the wooden spear so tightly that the wood appears to be warping. The expression on the figure's face is hidden in shadow, but the tension in the arms is palpable. The image is static but intense.",
+       "busca_en": "",
+       "trecho": "Era una figura sólida, con dedos largos que apretaban la lanza con una fuerza física y furiosa.",
+       "_alvo": "img/p2_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up: The camera screen flickers and goes black, leaving only a faint, residual glow. The physical camera sits on the wet ground, its lens reflecting the empty, dark sky. The atmosphere is one of sudden silence after a disturbance. The water in the background flows silently.",
+       "busca_en": "",
+       "trecho": "[SFX:estatica]\n\nEl video se cortó abruptamente, dejando solo un zumbido eléctrico que se perdió en la noche.",
+       "_alvo": "img/p2_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, looking up from the street: The wrought-iron balconies of the red brick buildings loom over the street. From the dark recesses of a balcony, a pair of eyes is barely visible, watching the river below. The scene is lit by the soft, fading light of a lantern, creating deep shadows. The feeling of being observed is strong.",
+       "busca_en": "",
+       "trecho": "[SFX:golpe_seco]\n\nTodo volvió a quedar en calma, excepto por el latido acelerado de quien se sabe observado desde la oscuridad de los balcones de hierro forjado.",
+       "_alvo": "img/p2_1_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_9.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "dark alley fog night, dark eerie cinematic scene matching: \n\n¿Fue lo que capturó Camila una ilusión alimentada por el miedo y la antigua leyenda del barrio?",
+       "busca_en": "dark alley fog night",
+       "trecho": "[SFX:latido]\n\n¿Fue lo que capturó Camila una ilusión alimentada por el miedo y la antigua leyenda del barrio?",
+       "_conferido": true,
+       "_alvo": "img/p2_1_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_14.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, low angle: The underside of the iron bridge is shown, with shadows stretching long and distorted on the water below. The water reflects the bridge's lattice work, creating a web-like pattern of darkness. The water flows slowly, carrying away the mystery. The lighting is minimal, relying on moonlight filtering through the iron.",
+       "busca_en": "",
+       "trecho": "¿O fue el primer vistazo a algo mucho más humano y peligroso que se ocultaba bajo el puente de San Ángel?",
+       "_alvo": "img/p2_1_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_16.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up: A single, dark drop of water falls from a rock into the stream, creating a perfect ripple. The ripples expand outwards, distorting the reflection of the moon. The scene is still and contemplative, emphasizing the quiet danger lurking beneath the surface. Deep blue and black tones.",
+       "busca_en": "",
+       "trecho": "[SFX:respiracion]\n\nA veces, la respuesta más aterradora no es la que viene del más allá, sino la que tiene deudas, un nombre y un secreto que proteger.",
+       "_alvo": "img/p2_1_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_7.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: The wooden spear is shown again, but now it appears slightly different, as if the water has revealed something hidden in the wood. The wave carvings seem to swirl in the water around it. The light is dim, coming from a single, flickering lantern nearby. The object feels alive and dangerous.",
+       "busca_en": "",
+       "trecho": "Vamos a ver si el agua está tan limpia como Roberto asegura, porque a veces, lo que flota no es precisamente madera.",
+       "_alvo": "img/p2_1_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_21.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, interior: The Almacén del Norte is a dark, cluttered storage room with high ceilings. Wooden crates and old furniture are stacked in shadows. A single beam of light from a high window illuminates dust motes in the air. The atmosphere is one of forgotten secrets and police investigation, with a sense of dread. The floor is concrete, stained and damp.",
+       "busca_en": "",
+       "trecho": "¿Están listos para ver qué más encontró la policía en ese almacén?",
+       "_alvo": "img/p2_1_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_11.jpg"
+      }
+     ]
     },
     {
      "titulo": "Revisión del Cuaderno del Historiador",
@@ -4422,7 +4968,380 @@
       "Descubre una nota al margen que menciona: “cuidado con la luz bajo el puente – la sombra engaña”.",
       "La pista se registra como “anotación sobre luz oculta”, y termina con: “¿Quién conocía ese secreto?”"
      ],
-     "texto": "A veces me pregunto si los secretos se quedan pegados a las cosas, como el polvo o el olor a humedad. Este cuaderno de campo, el que perteneció al historiador de San Ángel, tiene esa vibración. Es pequeño, de pastas duras y gastadas, con ese aroma inconfundible a papel que ha pasado demasiado tiempo encerrado. Roberto Salas insistía en que el arroyo tenía voluntad propia, que la sombra era un cobrador de deudas ancestrales. Pero al abrir este registro, la mística empieza a mostrar sus costuras. [SFX:madera_cruje]\n\nAl llegar a la página veintitrés, el ambiente cambia. Hay una marca de lápiz rojo, un trazo grueso y violento que cruza el papel. El dibujo en el centro es detallado, casi obsesivo: una lanza de madera tallada con patrones de ondas, exactamente igual a la que los peritos fotografiaron en el almacén de Roberto. Según las notas del historiador, en mil novecientos doce, el barrio no era el laberinto de ladrillo que es hoy, sino un paraje donde el agua dictaba las reglas. Los antiguos pobladores realizaban un ritual funerario para los que morían trágicamente: disparaban una flecha al corazón del arroyo para liberar el alma. [SFX:agua_gotea]\n\nEl texto dice que, cuando la madera tocaba la superficie, una sombra emergía de las profundidades para escoltar al difunto. Es una imagen poderosa, casi hermosa, si no fuera porque Camila Duarte desapareció intentando cazar esa misma imagen. [SFX:respiracion]\n\nMientras leo, el golpeteo de la lluvia contra el cristal se vuelve más intenso, un repique constante que parece querer entrar. [SFX:trueno] Paso los dedos por el dibujo de la lanza y noto algo que el informe policial pasó por alto. En el margen inferior, con una caligrafía mucho más apresurada y nerviosa, hay una advertencia que lo cambia todo. \"Cuidado con la luz bajo el puente\", reza la nota. \"La sombra engaña\". [SFX:susurros]\n\nNo es una advertencia contra lo sobrenatural. Es una observación técnica. El historiador había descubierto que el ángulo de los viejos faroles de gas, al rebotar en las piedras del puente de hierro, creaba un punto de distorsión óptica. Si alguien proyectaba una luz adicional desde un ángulo oculto, cualquier objeto en el agua —como una lanza— proyectaría una silueta humana perfectamente definida. [SFX:pasos]\n\nCamila no estaba persiguiendo un fantasma; estaba caminando directo hacia una trampa de luces y sombras preparada por alguien que conocía el pasado del barrio mejor que nadie. [SFX:golpe_seco] Alguien que necesitaba que la gente mirara hacia el mito para no ver lo que ocurría en la realidad. [SFX:reloj]\n\n¿Quién más conocía este secreto sobre la luz bajo el puente? ¿Quién tenía la llave de ese almacén que vigila el arroyo desde las sombras? Las respuestas están ahí, flotando, pero el agua de San Ángel todavía guarda un último susurro antes de revelar la verdad. ¿Están listos para escuchar lo que Camila grabó en su último segundo de libertad?"
+     "texto": "A veces me pregunto si los secretos se quedan pegados a las cosas, como el polvo o el olor a humedad. Este cuaderno de campo, el que perteneció al historiador de San Ángel, tiene esa vibración. Es pequeño, de pastas duras y gastadas, con ese aroma inconfundible a papel que ha pasado demasiado tiempo encerrado. Roberto Salas insistía en que el arroyo tenía voluntad propia, que la sombra era un cobrador de deudas ancestrales. Pero al abrir este registro, la mística empieza a mostrar sus costuras. [SFX:madera_cruje]\n\nAl llegar a la página veintitrés, el ambiente cambia. Hay una marca de lápiz rojo, un trazo grueso y violento que cruza el papel. El dibujo en el centro es detallado, casi obsesivo: una lanza de madera tallada con patrones de ondas, exactamente igual a la que los peritos fotografiaron en el almacén de Roberto. Según las notas del historiador, en mil novecientos doce, el barrio no era el laberinto de ladrillo que es hoy, sino un paraje donde el agua dictaba las reglas. Los antiguos pobladores realizaban un ritual funerario para los que morían trágicamente: disparaban una flecha al corazón del arroyo para liberar el alma. [SFX:agua_gotea]\n\nEl texto dice que, cuando la madera tocaba la superficie, una sombra emergía de las profundidades para escoltar al difunto. Es una imagen poderosa, casi hermosa, si no fuera porque Camila Duarte desapareció intentando cazar esa misma imagen. [SFX:respiracion]\n\nMientras leo, el golpeteo de la lluvia contra el cristal se vuelve más intenso, un repique constante que parece querer entrar. [SFX:trueno] Paso los dedos por el dibujo de la lanza y noto algo que el informe policial pasó por alto. En el margen inferior, con una caligrafía mucho más apresurada y nerviosa, hay una advertencia que lo cambia todo. \"Cuidado con la luz bajo el puente\", reza la nota. \"La sombra engaña\". [SFX:susurros]\n\nNo es una advertencia contra lo sobrenatural. Es una observación técnica. El historiador había descubierto que el ángulo de los viejos faroles de gas, al rebotar en las piedras del puente de hierro, creaba un punto de distorsión óptica. Si alguien proyectaba una luz adicional desde un ángulo oculto, cualquier objeto en el agua —como una lanza— proyectaría una silueta humana perfectamente definida. [SFX:pasos]\n\nCamila no estaba persiguiendo un fantasma; estaba caminando directo hacia una trampa de luces y sombras preparada por alguien que conocía el pasado del barrio mejor que nadie. [SFX:golpe_seco] Alguien que necesitaba que la gente mirara hacia el mito para no ver lo que ocurría en la realidad. [SFX:reloj]\n\n¿Quién más conocía este secreto sobre la luz bajo el puente? ¿Quién tenía la llave de ese almacén que vigila el arroyo desde las sombras? Las respuestas están ahí, flotando, pero el agua de San Ángel todavía guarda un último susurro antes de revelar la verdad. ¿Están listos para escuchar lo que Camila grabó en su último segundo de libertad?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "establishing wide shot",
+       "prompt_en": "",
+       "busca_en": "dusty old book",
+       "trecho": "A veces me pregunto si los secretos se quedan pegados a las cosas, como el polvo o el olor a humedad.",
+       "_conferido": true,
+       "_video": {
+        "id": 188807,
+        "url": "https://cdn.pixabay.com/video/2023/11/12/188807-883827737_large.mp4"
+       },
+       "_alvo": "img/p2_2_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "medium shot, soft amber lantern light",
+       "prompt_en": "interior of a modest 2015 Mexican house, wooden table with an old field notebook opened, candlelight flickering, shadows on walls",
+       "busca_en": "",
+       "trecho": "Este cuaderno de campo, el que perteneció al historiador de San Ángel, tiene esa vibración.",
+       "_alvo": "img/p2_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e3.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "close-up, detail of worn leather cover and paper texture",
+       "prompt_en": "close-up of a hardbound notebook, cracked leather, yellowed pages, faint smell of old paper visible as dust motes in lantern glow",
+       "busca_en": "",
+       "trecho": "Es pequeño, de pastas duras y gastadas, con ese aroma inconfundible a papel que ha pasado demasiado tiempo encerrado.",
+       "_alvo": "img/p2_2_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_3.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "low angle medium shot, moonlit",
+       "prompt_en": "Roberto Salas standing at the edge of a misty riverbank, iron lantern in hand, shadows stretching over wet cobblestones",
+       "busca_en": "",
+       "trecho": "Roberto Salas insistía en que el arroyo tenía voluntad propia, que la sombra era un cobrador de deudas ancestrales.",
+       "_alvo": "img/p2_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "",
+       "busca_en": "old parchment turning",
+       "trecho": "Pero al abrir este registro, la mística empieza a mostrar sus costuras. [SFX:madera_cruje]\n\nAl llegar a la página veintitrés, el ambiente cambia.",
+       "_conferido": true,
+       "_video": {
+        "id": 106885,
+        "url": "https://cdn.pixabay.com/video/2022/02/06/106885-674268702_large.mp4"
+       },
+       "_alvo": "img/p2_2_4.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "close-up, detail of red pencil line",
+       "prompt_en": "red pencil stroke crossing a page, thick and jagged, illuminated by a single amber flame",
+       "busca_en": "",
+       "trecho": "Hay una marca de lápiz rojo, un trazo grueso y violento que cruza el papel.",
+       "_alvo": "img/p2_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e3.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot, side light",
+       "prompt_en": "wooden spear with carved wave pattern lying on a dusty warehouse floor, lantern light casting the wave motif onto nearby walls",
+       "busca_en": "",
+       "trecho": "El dibujo en el centro es detallado, casi obsesivo: una lanza de madera tallada con patrones de ondas, exactamente igual a la que los peritos fotografiaron en el almacén de Roberto.",
+       "_alvo": "img/p2_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "establishing wide shot",
+       "prompt_en": "",
+       "busca_en": "historic town street night",
+       "trecho": "Según las notas del historiador, en mil novecientos doce, el barrio no era el laberinto de ladrillo que es hoy, sino un paraje donde el agua dictaba las reglas.",
+       "_conferido": true,
+       "_video": {
+        "id": 257859,
+        "url": "https://cdn.pixabay.com/video/2025/02/12/257859_large.mp4"
+       },
+       "_alvo": "img/p2_2_7.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot, twilight",
+       "prompt_en": "silhouetted figure drawing a wooden arrow and releasing it into the river, ripples catching lantern reflections",
+       "busca_en": "",
+       "trecho": "Los antiguos pobladores realizaban un ritual funerario para los que morían trágicamente: disparaban una flecha al corazón del arroyo para liberar el alma.",
+       "_alvo": "img/p2_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_21.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "",
+       "busca_en": "water ripple shadow",
+       "trecho": "[SFX:agua_gotea]\n\nEl texto dice que, cuando la madera tocaba la superficie, una sombra emergía de las profundidades para escoltar al difunto.",
+       "_conferido": true,
+       "_video": {
+        "id": 8615,
+        "url": "https://cdn.pixabay.com/video/2017/04/09/8615-212566582_large.mp4"
+       },
+       "_alvo": "img/p2_2_9.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "point of view, low angle",
+       "prompt_en": "Camila Duarte reaching for a wooden spear half-submerged, her hand trembling, lantern light glinting on the water surface",
+       "busca_en": "",
+       "trecho": "Es una imagen poderosa, casi hermosa, si no fuera porque Camila Duarte desapareció intentando cazar esa misma imagen.",
+       "_alvo": "img/p2_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "",
+       "busca_en": "rain on window night",
+       "trecho": "[SFX:respiracion]\n\nMientras leo, el golpeteo de la lluvia contra el cristal se vuelve más intenso, un repique constante que parece querer entrar.",
+       "_conferido": true,
+       "_video": {
+        "id": 143862,
+        "url": "https://cdn.pixabay.com/video/2022/12/22/143862-784164183_large.mp4"
+       },
+       "_alvo": "img/p2_2_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "close-up, hand detail",
+       "prompt_en": "María Elena Torres fingertips tracing the spear drawing in the notebook, candlelight highlighting the grain of the paper",
+       "busca_en": "",
+       "trecho": "[SFX:trueno] Paso los dedos por el dibujo de la lanza y noto algo que el informe policial pasó por alto.",
+       "_alvo": "img/p2_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "detail shot, overhead",
+       "prompt_en": "marginal handwritten note in hurried script, the words 'Cuidado con la luz bajo el puente' visible, ink slightly smudged",
+       "busca_en": "",
+       "trecho": "En el margen inferior, con una caligrafía mucho más apresurada y nerviosa, hay una advertencia que lo cambia todo. \"Cuidado con la luz bajo el puente\", reza la nota.",
+       "_alvo": "img/p2_2_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "old lantern flicker, dark eerie cinematic scene matching: \"La sombra engaña\". \n\nNo es una advertencia contra lo sobrenatural. Es una observación técnica.",
+       "busca_en": "moon clouds night",
+       "trecho": "\"La sombra engaña\". [SFX:susurros]\n\nNo es una advertencia contra lo sobrenatural. Es una observación técnica.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot, side lighting",
+       "prompt_en": "diagram sketched in notebook showing angles of gas lanterns over stone bridge, shadows forming a distorted point",
+       "busca_en": "",
+       "trecho": "El historiador había descubierto que el ángulo de los viejos faroles de gas, al rebotar en las piedras del puente de hierro, creaba un punto de distorsión óptica.",
+       "_alvo": "img/p2_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_17.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "close-up, silhouette",
+       "prompt_en": "projected silhouette of a human figure formed by a wooden spear's shadow on water, bright spot of extra light hidden behind a crate",
+       "busca_en": "",
+       "trecho": "Si alguien proyectaba una luz adicional desde un ángulo oculto, cualquier objeto en el agua —como una lanza— proyectaría una silueta humana perfectamente definida.",
+       "_alvo": "img/p2_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p3",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "over‑the‑shoulder shot, dusk",
+       "prompt_en": "Camila walking along the riverbank toward a glowing trap, Roberto watching from the shadows behind a warehouse doorway, spear silhouette looming in the water",
+       "busca_en": "",
+       "trecho": "[SFX:pasos]\n\nCamila no estaba persiguiendo un fantasma; estaba caminando directo hacia una trampa de luces y sombras preparada por alguien que conocía el pasado del barrio mejor que nadie.",
+       "_alvo": "img/p2_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "mysterious figure silhouette night, dark eerie cinematic scene matching:  Alguien que necesitaba que la gente mirara hacia el mito para no ver lo que ocurría en la realidad. \n\n¿Quién más conocía este secreto sobre la luz bajo el puente?",
+       "busca_en": "old stone wall shadows",
+       "trecho": "[SFX:golpe_seco] Alguien que necesitaba que la gente mirara hacia el mito para no ver lo que ocurría en la realidad. [SFX:reloj]\n\n¿Quién más conocía este secreto sobre la luz bajo el puente?",
+       "_conferido": true,
+       "_alvo": "img/p2_2_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "low angle medium shot",
+       "prompt_en": "Martín Rivas holding an old iron key, standing in the dim warehouse, lantern light catching the pattern of waves carved on the wooden beams",
+       "busca_en": "",
+       "trecho": "¿Quién tenía la llave de ese almacén que vigila el arroyo desde las sombras?",
+       "_alvo": "img/p2_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "establishing wide shot",
+       "prompt_en": "",
+       "busca_en": "river mist night",
+       "trecho": "Las respuestas están ahí, flotando, pero el agua de San Ángel todavía guarda un último susurro antes de revelar la verdad.",
+       "_conferido": true,
+       "_video": {
+        "id": 355607,
+        "url": "https://cdn.pixabay.com/video/2026/05/30/355607_large.mp4"
+       },
+       "_alvo": "img/p2_2_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "point of view, handheld",
+       "prompt_en": "Camila's handheld camera lying on a wet stone, screen showing a brief flicker of her last recorded footage, water droplets reflecting lantern glow",
+       "busca_en": "",
+       "trecho": "¿Están listos para escuchar lo que Camila grabó en su último segundo de libertad?",
+       "_alvo": "img/p2_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_21.jpg"
+      }
+     ]
     },
     {
      "titulo": "Entrevista con María Elena",
@@ -4436,7 +5355,325 @@
       "Julián reconoce el mismo sello de cera del sobre 7, indicando una posible conexión con el remitente.",
       "María Elena susurra: “Siempre supe que la sombra guardaba un secreto…”, dejando la pregunta: “¿Qué oculta esa marca?”"
      ],
-     "texto": "El informe policial detalla que la búsqueda de respuestas condujo a los agentes hasta una modesta casa de adobe en el callejón de San Ángel. Al cruzar el umbral, una pesada puerta de madera crujió contra el marco de cantera. [SFX:puerta_cruje] Adentro, el ambiente era espeso, impregnado por el vapor constante de una olla de frijoles que hervía a fuego lento y el aroma a maíz recién quebrado. María Elena Torres los esperaba de pie, con su vestido oscuro de algodón bordado y los dedos arrugados apretando con fuerza las cuentas de un rosario de madera.\n\nCon una lentitud pesada, la mujer apartó una banca rústica para ofrecer asiento al oficial a cargo. [SFX:silla_arrastre] No había reproche en su mirada, solo una melancolía añeja. El péndulo de un viejo reloj de pared marcaba el ritmo de la tarde, implacable, con un tic-tac metálico. [SFX:reloj] Cuando el investigador mencionó la desaparición de Camila y la extraña sombra vista en la superficie del agua, María Elena bajó los ojos. Su voz se volvió un hilo delgado, apenas audible sobre el borboteo de la cazuela.\n\nContó la historia que su madre le repetía durante las madrugadas de niebla. Dijo que en mil novecientos doce, los antiguos pobladores realizaban un ritual funerario en la ribera del arroyo. Lanzaban una flecha tallada con ondas hacia la corriente para liberar el alma de los difuntos, pero el disparo no ocurría en cualquier instante: esperaban el silbido lejano del tren nocturno cruzando el puente de hierro. [SFX:respiracion] Era ese estruendo a la misma hora exacta, cada noche, el que ocultaba el impacto de la madera hundiéndose en el agua. [SFX:agua_gotea]\n\n\"Camila quería entender lo que pasó con los que se fueron\", susurró la anciana, levantándose despacio hacia un altar esquinero. Sus pasos lentos resonaron sobre el suelo de barro cocido. [SFX:pasos] Sobre la repisa descansaba el retrato de su hermana menor, desaparecida sin dejar rastro en mil novecientos noventa y ocho. Al deslizar su mano temblorosa por la moldura para limpiar el polvo acumulado, un golpe seco se escuchó cuando el marco chocó contra el muro. [SFX:golpe_seco] \n\nFue entonces cuando la luz ámbar del quinqué iluminó la esquina trasera del portarretratos. Oculta bajo el cartón deshilachado, asomaba una pequeña marca circular, un sello de cera roja perfectamente endurecido con el relieve de una luna creciente. Un murmullo helado pareció recorrer la habitación en penumbra. [SFX:susurros]\n\nMaría Elena clavó su mirada en los agentes, apretando el marco contra su pecho:\n—Siempre supe que la sombra guardaba un secreto... pero no sabía que ese secreto había tocado a mi propia sangre.\n\n¿Quién había colocado esa cera escarlata en la fotografía de una joven desaparecida casi veinte años antes? ¿Y qué relación guardaba con el arroyo donde Camila acababa de desvanecerse?"
+     "texto": "El informe policial detalla que la búsqueda de respuestas condujo a los agentes hasta una modesta casa de adobe en el callejón de San Ángel. Al cruzar el umbral, una pesada puerta de madera crujió contra el marco de cantera. [SFX:puerta_cruje] Adentro, el ambiente era espeso, impregnado por el vapor constante de una olla de frijoles que hervía a fuego lento y el aroma a maíz recién quebrado. María Elena Torres los esperaba de pie, con su vestido oscuro de algodón bordado y los dedos arrugados apretando con fuerza las cuentas de un rosario de madera.\n\nCon una lentitud pesada, la mujer apartó una banca rústica para ofrecer asiento al oficial a cargo. [SFX:silla_arrastre] No había reproche en su mirada, solo una melancolía añeja. El péndulo de un viejo reloj de pared marcaba el ritmo de la tarde, implacable, con un tic-tac metálico. [SFX:reloj] Cuando el investigador mencionó la desaparición de Camila y la extraña sombra vista en la superficie del agua, María Elena bajó los ojos. Su voz se volvió un hilo delgado, apenas audible sobre el borboteo de la cazuela.\n\nContó la historia que su madre le repetía durante las madrugadas de niebla. Dijo que en mil novecientos doce, los antiguos pobladores realizaban un ritual funerario en la ribera del arroyo. Lanzaban una flecha tallada con ondas hacia la corriente para liberar el alma de los difuntos, pero el disparo no ocurría en cualquier instante: esperaban el silbido lejano del tren nocturno cruzando el puente de hierro. [SFX:respiracion] Era ese estruendo a la misma hora exacta, cada noche, el que ocultaba el impacto de la madera hundiéndose en el agua. [SFX:agua_gotea]\n\n\"Camila quería entender lo que pasó con los que se fueron\", susurró la anciana, levantándose despacio hacia un altar esquinero. Sus pasos lentos resonaron sobre el suelo de barro cocido. [SFX:pasos] Sobre la repisa descansaba el retrato de su hermana menor, desaparecida sin dejar rastro en mil novecientos noventa y ocho. Al deslizar su mano temblorosa por la moldura para limpiar el polvo acumulado, un golpe seco se escuchó cuando el marco chocó contra el muro. [SFX:golpe_seco] \n\nFue entonces cuando la luz ámbar del quinqué iluminó la esquina trasera del portarretratos. Oculta bajo el cartón deshilachado, asomaba una pequeña marca circular, un sello de cera roja perfectamente endurecido con el relieve de una luna creciente. Un murmullo helado pareció recorrer la habitación en penumbra. [SFX:susurros]\n\nMaría Elena clavó su mirada en los agentes, apretando el marco contra su pecho:\n—Siempre supe que la sombra guardaba un secreto... pero no sabía que ese secreto había tocado a mi propia sangre.\n\n¿Quién había colocado esa cera escarlata en la fotografía de una joven desaparecida casi veinte años antes? ¿Y qué relación guardaba con el arroyo donde Camila acababa de desvanecerse?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "Wide establishing shot of a modest adobe house in a narrow cobblestone alley of San Ángel at night, lantern amber glow spilling onto the street, deep midnight blue sky",
+       "trecho": "El informe policial detalla que la búsqueda de respuestas condujo a los agentes hasta una modesta casa de adobe en el callejón de San Ángel.",
+       "_alvo": "img/p2_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_5.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "",
+       "busca_en": "old wooden door creaking",
+       "trecho": "Al cruzar el umbral, una pesada puerta de madera crujió contra el marco de cantera.",
+       "_conferido": true,
+       "_video": {
+        "id": 20462,
+        "url": "https://cdn.pixabay.com/video/2019/01/04/20462-309694552_large.mp4"
+       },
+       "_alvo": "img/p2_3_1.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot inside a dim kitchen, steam rising from a pot of beans over a charcoal fire, amber lantern light reflecting on clay walls, deep midnight blue shadows",
+       "trecho": "[SFX:puerta_cruje] Adentro, el ambiente era espeso, impregnado por el vapor constante de una olla de frijoles que hervía a fuego lento y el aroma a maíz recién quebrado.",
+       "_alvo": "img/p2_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of a woman in a dark embroidered cotton dress, hands clasping a wooden rosary, standing near a low wooden bench, soft amber lantern light",
+       "trecho": "María Elena Torres los esperaba de pie, con su vestido oscuro de algodón bordado y los dedos arrugados apretando con fuerza las cuentas de un rosario de madera.",
+       "_alvo": "img/p2_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Full shot",
+       "prompt_en": "Full shot of the woman gently moving a rustic bench to make space for a police officer, melancholy expression, moonlight filtering through a small window",
+       "trecho": "Con una lentitud pesada, la mujer apartó una banca rústica para ofrecer asiento al oficial a cargo. [SFX:silla_arrastre] No había reproche en su mirada, solo una melancolía añeja.",
+       "_alvo": "img/p2_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_13.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "old clock pendulum ticking, dark eerie cinematic scene matching: El péndulo de un viejo reloj de pared marcaba el ritmo de la tarde, implacable, con un tic-tac metálico.",
+       "busca_en": "old clock pendulum ticking",
+       "trecho": "El péndulo de un viejo reloj de pared marcaba el ritmo de la tarde, implacable, con un tic-tac metálico.",
+       "_conferido": true,
+       "_alvo": "img/p2_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_3.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of the woman's eyes dropping, faint reflection of water in her gaze, amber lantern flickering, deep midnight blue background",
+       "trecho": "[SFX:reloj] Cuando el investigador mencionó la desaparición de Camila y la extraña sombra vista en la superficie del agua, María Elena bajó los ojos.",
+       "_alvo": "img/p2_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_3.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of the woman whispering, hands trembling over a wooden rosary, steam from the pot blurring the background, soft amber glow",
+       "trecho": "Su voz se volvió un hilo delgado, apenas audible sobre el borboteo de la cazuela. Contó la historia que su madre le repetía durante las madrugadas de niebla.",
+       "_alvo": "img/p2_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_6.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Establishing shot",
+       "prompt_en": "historic riverbank night, dark eerie cinematic scene matching: Dijo que en mil novecientos doce, los antiguos pobladores realizaban un ritual funerario en la ribera del arroyo.",
+       "busca_en": "historic riverbank night",
+       "trecho": "Dijo que en mil novecientos doce, los antiguos pobladores realizaban un ritual funerario en la ribera del arroyo.",
+       "_conferido": true,
+       "_alvo": "img/p2_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_15.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail shot of a wooden spear carved with wave patterns, lying on the riverbank, amber lantern light casting wave-shaped shadows on the water",
+       "trecho": "Lanzaban una flecha tallada con ondas hacia la corriente para liberar el alma de los difuntos, pero el disparo no ocurría en cualquier instante: esperaban el silbido lejano del tren nocturno cruzando el puente de hierro.",
+       "_alvo": "img/p2_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Long shot",
+       "prompt_en": "train whistle night, dark eerie cinematic scene matching:  Era ese estruendo a la misma hora exacta, cada noche, el que ocultaba el impacto de la madera hundiéndose en el agua.",
+       "busca_en": "train whistle night",
+       "trecho": "[SFX:respiracion] Era ese estruendo a la misma hora exacta, cada noche, el que ocultaba el impacto de la madera hundiéndose en el agua.",
+       "_conferido": true,
+       "_alvo": "img/p2_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_21.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of the elderly woman rising slowly toward a corner altar, her silhouette framed by moonlit window, soft amber lantern light",
+       "trecho": "[SFX:agua_gotea]\n\n\"Camila quería entender lo que pasó con los que se fueron\", susurró la anciana, levantándose despacio hacia un altar esquinero. Sus pasos lentos resonaron sobre el suelo de barro cocido.",
+       "_alvo": "img/p2_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of an old framed portrait of a young woman on a dusty shelf, amber light highlighting the faded canvas, deep midnight blue shadows",
+       "trecho": "[SFX:pasos] Sobre la repisa descansaba el retrato de su hermana menor, desaparecida sin dejar rastro en mil novecientos noventa y ocho.",
+       "_alvo": "img/p2_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_11.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "",
+       "busca_en": "wooden frame thud",
+       "trecho": "Al deslizar su mano temblorosa por la moldura para limpiar el polvo acumulado, un golpe seco se escuchó cuando el marco chocó contra el muro.",
+       "_conferido": true,
+       "_video": {
+        "id": 182289,
+        "url": "https://cdn.pixabay.com/video/2023/09/25/182289-868067173_large.mp4"
+       },
+       "_alvo": "img/p2_3_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle shot",
+       "prompt_en": "Low angle shot of a quinqué lamp casting amber light on the back corner of the portrait stand, shadows of wave patterns stretching on the wall",
+       "trecho": "[SFX:golpe_seco] \n\nFue entonces cuando la luz ámbar del quinqué iluminó la esquina trasera del portarretratos.",
+       "_alvo": "img/p2_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail shot of a circular red wax seal with a crescent moon relief, lying on torn cardboard behind the portrait, illuminated by amber lamp",
+       "trecho": "Oculta bajo el cartón deshilachado, asomaba una pequeña marca circular, un sello de cera roja perfectamente endurecido con el relieve de una luna creciente.",
+       "_alvo": "img/p2_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_12.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "",
+       "busca_en": "cold breath fog",
+       "trecho": "Un murmullo helado pareció recorrer la habitación en penumbra.",
+       "_conferido": true,
+       "_video": {
+        "id": 21554,
+        "url": "https://cdn.pixabay.com/video/2019/02/20/21554-318720532_large.mp4"
+       },
+       "_alvo": "img/p2_3_16.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of the woman gripping the portrait frame to her chest, eyes fierce, amber light highlighting the wax seal in her hands",
+       "trecho": "[SFX:susurros]\n\nMaría Elena clavó su mirada en los agentes, apretando el marco contra su pecho:\n—Siempre supe que la sombra guardaba un secreto...",
+       "_alvo": "img/p2_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_11.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of the woman's lips forming a whisper, breath visible in the cold air, lantern flame flickering, deep midnight blue background",
+       "trecho": "pero no sabía que ese secreto había tocado a mi propia sangre. ¿Quién había colocado esa cera escarlata en la fotografía de una joven desaparecida casi veinte años antes?",
+       "_alvo": "img/p2_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of the woman looking toward the river window, hands clasped around the frame, expression haunted, amber lantern light mixing with moonlight",
+       "trecho": "¿Y qué relación guardaba con el arroyo donde Camila acababa de desvanecerse?",
+       "_alvo": "img/p2_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_13.jpg"
+      }
+     ]
     },
     {
      "titulo": "Descubrimiento en el Almacén",
@@ -4450,7 +5687,358 @@
       "Dentro, una pequeña botella idéntica a la del sobre contiene una gota de tinta azul brillante.",
       "La pista de “tinta azul en corcho” se confirma, y la sección cierra con: “¿Quién habría dejado la botella allí?”"
      ],
-     "texto": "Esa conexión entre el pasado de María Elena y la desaparición de Camila me dejó helado. Es curioso cómo un simple trozo de cera roja puede unir dos tragedias separadas por décadas. Pero el expediente no se detiene en los recuerdos; el informe de los agentes detalla cómo Martín Rivas, impulsado por una mezcla de culpa y desesperación, decidió entrar esa misma noche al Almacén del Norte. Al leer estas páginas, casi puedo sentir el aire viciado de ese lugar.\n\nMartín no quería estar ahí solo. Sus manos, todavía manchadas por la grasa del taller, temblaban al sostener la linterna mientras buscaba la entrada trasera. [SFX:llave_cerradura] La cerradura cedió tras un forcejeo violento y la pesada puerta soltó un quejido que pareció alertar a todo el barrio de San Ángel. [SFX:puerta_cruje] Adentro, el aire era denso, saturado de un olor metálico y el polvo acumulado de años de abandono. Los pasos de Martín sobre las tablas de madera vieja resonaban con una pesadez que le oprimía el pecho. [SFX:pasos] El almacén se sentía como una garganta oscura, inmensa y hambrienta.\n\nAlumbró hacia el fondo, tal como sugerían las anotaciones al margen del cuaderno del historiador que la policía encontró después. Entre dos estantes de madera podrida, apoyada contra la pared de ladrillo rojo, estaba ella. La lanza. [SFX:madera_cruje] No era un simple objeto decorativo. La luz de la linterna recorrió el fuste oscuro y allí apareció el motivo visual que nos ha estado persiguiendo: las ondas talladas que serpenteaban por la madera, imitando el flujo del agua del arroyo. Martín se detuvo en seco, su respiración se volvió errática y ruidosa en el silencio. [SFX:respiracion]\n\n—Roberto juró que se había deshecho de esto —susurró para sí mismo, aunque su voz sonó extraña en el vacío del local—. ¿Por qué esconderla aquí?\n\nAl intentar mover la lanza, su bota tropezó con una tabla que emitió un sonido hueco, distinto al resto del piso. [SFX:madera_cruje] Martín se arrodilló, apartando un par de cajas de conservas oxidadas. Al presionar un extremo de la madera, se escuchó un leve clic mecánico, un golpe seco que no pertenecía a la naturaleza de la construcción. [SFX:golpe_seco] Una de las tablas se levantó apenas un par de pulgadas. Martín metió los dedos y tiró hacia arriba con un esfuerzo que hizo crujir la estructura. [SFX:madera_cruje]\n\nDentro del hueco, protegida por un trapo sucio, descansaba una pequeña botella de vidrio. Es idéntica a la que tengo aquí ahora, con su corcho poroso y el cristal empañado. Pero lo inquietante fue el contenido. Al inclinarla frente al haz de luz, una gota de tinta azul brillante, casi eléctrica, se deslizó pesadamente por la pared interior del frasco. [SFX:susurros] Martín retrocedió, golpeando un estante por el susto. \n\nEl rastro de tinta azul en el corcho ya no era una coincidencia. Era la marca de alguien que conocía demasiado bien los secretos del almacén y del arroyo. El silencio regresó, solo interrumpido por el goteo rítmico de una tubería lejana. [SFX:agua_gotea] ¿Quién habría dejado la botella allí, sabiendo que su hallazgo desmoronaría toda la leyenda del arroyo?"
+     "texto": "Esa conexión entre el pasado de María Elena y la desaparición de Camila me dejó helado. Es curioso cómo un simple trozo de cera roja puede unir dos tragedias separadas por décadas. Pero el expediente no se detiene en los recuerdos; el informe de los agentes detalla cómo Martín Rivas, impulsado por una mezcla de culpa y desesperación, decidió entrar esa misma noche al Almacén del Norte. Al leer estas páginas, casi puedo sentir el aire viciado de ese lugar.\n\nMartín no quería estar ahí solo. Sus manos, todavía manchadas por la grasa del taller, temblaban al sostener la linterna mientras buscaba la entrada trasera. [SFX:llave_cerradura] La cerradura cedió tras un forcejeo violento y la pesada puerta soltó un quejido que pareció alertar a todo el barrio de San Ángel. [SFX:puerta_cruje] Adentro, el aire era denso, saturado de un olor metálico y el polvo acumulado de años de abandono. Los pasos de Martín sobre las tablas de madera vieja resonaban con una pesadez que le oprimía el pecho. [SFX:pasos] El almacén se sentía como una garganta oscura, inmensa y hambrienta.\n\nAlumbró hacia el fondo, tal como sugerían las anotaciones al margen del cuaderno del historiador que la policía encontró después. Entre dos estantes de madera podrida, apoyada contra la pared de ladrillo rojo, estaba ella. La lanza. [SFX:madera_cruje] No era un simple objeto decorativo. La luz de la linterna recorrió el fuste oscuro y allí apareció el motivo visual que nos ha estado persiguiendo: las ondas talladas que serpenteaban por la madera, imitando el flujo del agua del arroyo. Martín se detuvo en seco, su respiración se volvió errática y ruidosa en el silencio. [SFX:respiracion]\n\n—Roberto juró que se había deshecho de esto —susurró para sí mismo, aunque su voz sonó extraña en el vacío del local—. ¿Por qué esconderla aquí?\n\nAl intentar mover la lanza, su bota tropezó con una tabla que emitió un sonido hueco, distinto al resto del piso. [SFX:madera_cruje] Martín se arrodilló, apartando un par de cajas de conservas oxidadas. Al presionar un extremo de la madera, se escuchó un leve clic mecánico, un golpe seco que no pertenecía a la naturaleza de la construcción. [SFX:golpe_seco] Una de las tablas se levantó apenas un par de pulgadas. Martín metió los dedos y tiró hacia arriba con un esfuerzo que hizo crujir la estructura. [SFX:madera_cruje]\n\nDentro del hueco, protegida por un trapo sucio, descansaba una pequeña botella de vidrio. Es idéntica a la que tengo aquí ahora, con su corcho poroso y el cristal empañado. Pero lo inquietante fue el contenido. Al inclinarla frente al haz de luz, una gota de tinta azul brillante, casi eléctrica, se deslizó pesadamente por la pared interior del frasco. [SFX:susurros] Martín retrocedió, golpeando un estante por el susto. \n\nEl rastro de tinta azul en el corcho ya no era una coincidencia. Era la marca de alguien que conocía demasiado bien los secretos del almacén y del arroyo. El silencio regresó, solo interrumpido por el goteo rítmico de una tubería lejana. [SFX:agua_gotea] ¿Quién habría dejado la botella allí, sabiendo que su hallazgo desmoronaría toda la leyenda del arroyo?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "Close-up shot, dim amber lantern light: A weathered hand rests on a dark wooden table, fingers trembling slightly, casting long shadows. The background is blurred but suggests a rustic living room with vintage textures, conveying a sense of frozen realization and cold dread.",
+       "trecho": "Esa conexión entre el pasado de María Elena y la desaparición de Camila me dejó helado.",
+       "_alvo": "img/p2_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "macro",
+       "prompt_en": "Macro shot, soft moonlight: A small, irregular fragment of deep red candle wax sits on an old, open leather journal page. The texture of the wax is rough and cracked, contrasting with the aged paper, symbolizing a fragile connection between past and present tragedies.",
+       "trecho": "Es curioso cómo un simple trozo de cera roja puede unir dos tragedias separadas por décadas.",
+       "_alvo": "img/p2_4_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_5.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "prompt_en": "Wide shot, deep midnight blue atmosphere: A man in a worn work jacket stands before the massive, rusted iron door of an old brick warehouse. He looks small against the imposing structure, his posture tense, illuminated only by a faint streetlamp in the distance, capturing his desperate intrusion.",
+       "trecho": "Pero el expediente no se detiene en los recuerdos; el informe de los agentes detalla cómo Martín Rivas, impulsado por una mezcla de culpa y desesperación, decidió entrar esa misma noche al Almacén del Norte.",
+       "_alvo": "img/p2_4_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot, low angle: The man's face is partially visible in profile, illuminated by the beam of a handheld flashlight. His expression is one of fear and isolation, sweat glistening on his forehead, as he peers into the absolute darkness of the warehouse entrance, the air around him seeming thick and oppressive.",
+       "trecho": "Al leer estas páginas, casi puedo sentir el aire viciado de ese lugar. Martín no quería estar ahí solo.",
+       "_alvo": "img/p2_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_19.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "Close-up shot, harsh flashlight beam: Two hands, stained with black grease and dirt, grip the handle of a rusty padlock mechanism. The fingers are visibly trembling, highlighting the physical manifestation of his inner turmoil and the difficulty of the task at hand.",
+       "trecho": "Sus manos, todavía manchadas por la grasa del taller, temblaban al sostener la linterna mientras buscaba la entrada trasera.",
+       "_alvo": "img/p2_4_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_17.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "low angle",
+       "prompt_en": "Low angle shot, dramatic lighting: The heavy wooden door of the warehouse groans open, revealing a sliver of pitch-black interior. The man's hand, still on the latch, is backlit by a single distant streetlamp, emphasizing the violence of the opening and the ominous invitation of the space within.",
+       "trecho": "[SFX:llave_cerradura] La cerradura cedió tras un forcejeo violento y la pesada puerta soltó un quejido que pareció alertar a todo el barrio de San Ángel.",
+       "_alvo": "img/p2_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_2.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "interior wide",
+       "prompt_en": "Interior wide shot, dim ambient light: The inside of the abandoned warehouse is vast and empty. Dust motes dance in the sparse light filtering through high, grungy windows. The air appears dense with suspended particles, creating a suffocating, metallic atmosphere of decay and neglect.",
+       "trecho": "[SFX:puerta_cruje] Adentro, el aire era denso, saturado de un olor metálico y el polvo acumulado de años de abandono.",
+       "_alvo": "img/p2_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "tracking shot",
+       "prompt_en": "Tracking shot from behind, low angle: The man walks carefully on creaking, uneven wooden floorboards. His silhouette is distorted by the flickering light of his flashlight, casting long, wavering shadows that seem to stretch toward him, making the warehouse feel like a living, hungry entity.",
+       "trecho": "Los pasos de Martín sobre las tablas de madera vieja resonaban con una pesadez que le oprimía el pecho. [SFX:pasos] El almacén se sentía como una garganta oscura, inmensa y hambrienta.",
+       "_alvo": "img/p2_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "POV",
+       "prompt_en": "Point of view shot, flashlight beam: The beam cuts through the darkness, illuminating the deep corner of the warehouse where shadows gather. The light sweeps slowly, revealing the contours of decaying shelves and the far wall, creating a sense of anxious exploration and anticipation.",
+       "trecho": "Alumbró hacia el fondo, tal como sugerían las anotaciones al margen del cuaderno del historiador que la policía encontró después.",
+       "_alvo": "img/p2_4_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_19.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Medium shot, focused lighting: A long, dark wooden spear leans against a red brick wall between two rotting wooden shelves. It is not a decorative item; it looks like a tool of purpose, standing out starkly against the peeling paint and dust of the abandoned space.",
+       "trecho": "Entre dos estantes de madera podrida, apoyada contra la pared de ladrillo rojo, estaba ella. La lanza. [SFX:madera_cruje] No era un simple objeto decorativo.",
+       "_alvo": "img/p2_4_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "close-up",
+       "prompt_en": "Close-up shot, raking light: The flashlight beam glides over the surface of the wooden spear, highlighting intricate carvings of water waves. The patterns are deep and deliberate, mimicking the flow of a river, catching the light in a way that emphasizes the craftsmanship and mystery of the object.",
+       "trecho": "La luz de la linterna recorrió el fuste oscuro y allí apareció el motivo visual que nos ha estado persiguiendo: las ondas talladas que serpenteaban por la madera, imitando el flujo del agua del arroyo.",
+       "_alvo": "img/p2_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "profile close-up",
+       "prompt_en": "Profile close-up, high contrast: The man's face is frozen, his breath visible in the cold air, his eyes wide with a mix of recognition and terror. The light from the flashlight hits his cheekbone, leaving the rest of his face in shadow, capturing a moment of abrupt, chaotic realization.",
+       "trecho": "Martín se detuvo en seco, su respiración se volvió errática y ruidosa en el silencio.",
+       "_alvo": "img/p2_4_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_19.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "over-the-shoulder",
+       "prompt_en": "Over-the-shoulder shot, dim: The man stares at the spear, his posture rigid. The focus is on the distance between him and the object, the air between them feeling heavy. His hand hovers near the weapon, unwilling to touch it, conveying the weight of the secret he has just uncovered.",
+       "trecho": "[SFX:respiracion]\n\n—Roberto juró que se había deshecho de esto —susurró para sí mismo, aunque su voz sonó extraña en el vacío del local—. ¿Por qué esconderla aquí?",
+       "_alvo": "img/p2_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "low angle feet",
+       "prompt_en": "Low angle shot focused on feet: One boot kicks lightly against a wooden floorboard, which doesn't move but emits a visual cue of instability through the dust cloud it raises. The other foot is planted, waiting for the reaction, the sound of a hollow thud implied by the tension in the pose.",
+       "trecho": "Al intentar mover la lanza, su bota tropezó con una tabla que emitió un sonido hueco, distinto al resto del piso.",
+       "_alvo": "img/p2_4_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_2.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "kneeling medium",
+       "prompt_en": "Medium shot, kneeling: The man kneels on the dusty floor, his hands pushing aside rusted tins of preserved food. His movements are slow and deliberate, the flashlight beam casting shadows of the tins against the wall, highlighting the clutter of his search.",
+       "trecho": "[SFX:madera_cruje] Martín se arrodilló, apartando un par de cajas de conservas oxidadas.",
+       "_alvo": "img/p2_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "extreme close-up",
+       "prompt_en": "Extreme close-up, hands only: A finger presses down on the edge of a loose wooden plank. The wood shifts slightly, revealing a mechanical hinge or latch beneath. The tension in the knuckles is visible, the moment of mechanical discovery captured in sharp detail.",
+       "trecho": "Al presionar un extremo de la madera, se escuchó un leve clic mecánico, un golpe seco que no pertenecía a la naturaleza de la construcción.",
+       "_alvo": "img/p2_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_17.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "low angle action",
+       "prompt_en": "Low angle shot, dynamic: The wooden floorboard lifts up, revealing a dark, narrow gap below. The man's arms are straining, veins visible on his forearms, as he pulls the heavy wood upward. The effort is physical and exhausting, the wood creaking under the strain.",
+       "trecho": "[SFX:golpe_seco] Una de las tablas se levantó apenas un par de pulgadas. Martín metió los dedos y tiró hacia arriba con un esfuerzo que hizo crujir la estructura.",
+       "_alvo": "img/p2_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "insert shot",
+       "prompt_en": "Insert shot, soft diffused light: Inside the hidden compartment, wrapped in a stained, dirty cloth, rests a small glass bottle. The cork is porous and aged, the glass cloudy with age. It sits quietly in the darkness, a preserved secret waiting to be found.",
+       "trecho": "[SFX:madera_cruje]\n\nDentro del hueco, protegida por un trapo sucio, descansaba una pequeña botella de vidrio. Es idéntica a la que tengo aquí ahora, con su corcho poroso y el cristal empañado.",
+       "_alvo": "img/p2_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "macro",
+       "prompt_en": "Macro shot, backlit: The bottle is tilted, and a single drop of bright, electric blue ink slides slowly down the inner wall of the glass. The color is vivid and unnatural against the murky water, catching the light in a way that seems almost alive and ominous.",
+       "trecho": "Pero lo inquietante fue el contenido. Al inclinarla frente al haz de luz, una gota de tinta azul brillante, casi eléctrica, se deslizó pesadamente por la pared interior del frasco.",
+       "_alvo": "img/p2_4_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "wide reaction",
+       "prompt_en": "Wide shot, sudden movement: The man stumbles back, his elbow knocking a shelf that shakes with dust. He holds the bottle up, the blue ink still visible, his face a mask of shock. The environment reacts to his fear, the dust settling around the disturbed space.",
+       "trecho": "[SFX:susurros] Martín retrocedió, golpeando un estante por el susto. El rastro de tinta azul en el corcho ya no era una coincidencia.",
+       "_alvo": "img/p2_4_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "atmospheric wide",
+       "busca_en": "old warehouse dripping pipe silence",
+       "trecho": "Era la marca de alguien que conocía demasiado bien los secretos del almacén y del arroyo. El silencio regresó, solo interrumpido por el goteo rítmico de una tubería lejana.",
+       "_conferido": true,
+       "_video": {
+        "id": 180728,
+        "url": "https://cdn.pixabay.com/video/2023/09/15/180728-864967837_large.mp4"
+       },
+       "_alvo": "img/p2_4_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "final wide",
+       "prompt_en": "Final wide shot, fading light: The warehouse empty, the open floorboard in the foreground, the spear leaning against the wall in the background. The light from the flashlight is gone, leaving only the deep midnight blue tones and the lingering sense of a mystery that has just expanded, waiting for the viewer to piece it together.",
+       "trecho": "[SFX:agua_gotea] ¿Quién habría dejado la botella allí, sabiendo que su hallazgo desmoronaría toda la leyenda del arroyo?",
+       "_alvo": "img/p2_4_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_10.jpg"
+      }
+     ]
     },
     {
      "titulo": "El Video Corrupto y la Prueba Final",
@@ -4464,7 +6052,315 @@
       "Se oye el sonido del agua golpeando la orilla y el eco del tren que se desvanece.",
       "Julián apunta la pista: “pluma de Roberto = culpable”, y pregunta: “¿Qué motivó a Roberto a usar la sombra?”"
      ],
-     "texto": "El sonido de la cámara se apaga, y el silencio del ático se vuelve un susurro profundo que se cuela entre las paredes de madera. \n \n“Vamos, Camila, camina… ahí, allá.” Sus pasos se escuchan sobre el polvo del suelo. \n \n\nEl video se desplaza como un reloj sin manecillas: la cámara sigue la figura de la joven, sus ojos abiertos, la cámara a la altura de su cintura, el arroyo al fondo. \nLa flecha de madera se lanza, el agua chisporrotea. \n \n\nEl tren, esa vieja locomotora que cruza el puente de hierro, silba en la distancia. \n \n\nEl cuadro se vuelve una grieta, la imagen se distorsiona como si el agua hubiera absorbido la luz. \nUn destello, una sombra que se alarga, y aparece una figura. \nUn hombre, alto, con la lanza en la mano, la cabeza ligeramente inclinada. \nLa cámara se congela en el último segundo, el aire parece detenerse. \n\nEl sonido del agua golpeando la orilla se vuelve un latido. \n \n\nLa cámara se vuelve borrosa, pero algo se destaca: la pluma de Roberto, la misma que había usado para escribir la nota de la banca, está firmemente en la mano del hombre. \n \n\nEl eco del tren se desvanece, y en el silencio, el susurro de la brisa se mezcla con el susurro de las hojas. \n \n\n“¡Súper! —exclamo— ¡Eso es! No es un truco, es una confesión escrita con tinta y fuego.” \n \n\n“¿Y qué la motivó? ¿Qué le hizo usar esa sombra, esa lanza, ese ritual?” \nEl aire se hace más denso, el polvo se levanta en un haz de luz de la lámpara de la pared. \n \n\nLa cámara hace una pausa, un silencio que pesa como un peso de hierro. \n“Es algo que va más allá de la mera ganancia, algo de miedo… de control.” \n\nEl sonido de la pluma se vuelve un golpe de verdad. \n \n\nEl agua, el tren, la sombra… todo se entrelaza en una tela de engaño y miedo. \n“Roberto usó el ritual como un espejo, una máscara para esconder su fraude.” \n \n\nEl último fotograma se desvanece en una sombra que se desvanece al mismo tiempo que el sonido del tren se apaga. \n“¿Y si la sombra es la propia culpa, el eco de un alma que no puede dejar de recordar el día de la flecha?” \n\nEl silencio se vuelve una pregunta sin respuesta, una chispa de duda que me hace querer seguir buscando, seguir desvelando. \n“Entonces, ¿qué es la sombra que sigue rondando el arroyo? ¿Es una señal de algo más grande que Roberto o simplemente una eco de un pasado que nadie quiere recordar?”"
+     "texto": "El sonido de la cámara se apaga, y el silencio del ático se vuelve un susurro profundo que se cuela entre las paredes de madera. \n \n“Vamos, Camila, camina… ahí, allá.” Sus pasos se escuchan sobre el polvo del suelo. \n \n\nEl video se desplaza como un reloj sin manecillas: la cámara sigue la figura de la joven, sus ojos abiertos, la cámara a la altura de su cintura, el arroyo al fondo. \nLa flecha de madera se lanza, el agua chisporrotea. \n \n\nEl tren, esa vieja locomotora que cruza el puente de hierro, silba en la distancia. \n \n\nEl cuadro se vuelve una grieta, la imagen se distorsiona como si el agua hubiera absorbido la luz. \nUn destello, una sombra que se alarga, y aparece una figura. \nUn hombre, alto, con la lanza en la mano, la cabeza ligeramente inclinada. \nLa cámara se congela en el último segundo, el aire parece detenerse. \n\nEl sonido del agua golpeando la orilla se vuelve un latido. \n \n\nLa cámara se vuelve borrosa, pero algo se destaca: la pluma de Roberto, la misma que había usado para escribir la nota de la banca, está firmemente en la mano del hombre. \n \n\nEl eco del tren se desvanece, y en el silencio, el susurro de la brisa se mezcla con el susurro de las hojas. \n \n\n“¡Súper! —exclamo— ¡Eso es! No es un truco, es una confesión escrita con tinta y fuego.” \n \n\n“¿Y qué la motivó? ¿Qué le hizo usar esa sombra, esa lanza, ese ritual?” \nEl aire se hace más denso, el polvo se levanta en un haz de luz de la lámpara de la pared. \n \n\nLa cámara hace una pausa, un silencio que pesa como un peso de hierro. \n“Es algo que va más allá de la mera ganancia, algo de miedo… de control.” \n\nEl sonido de la pluma se vuelve un golpe de verdad. \n \n\nEl agua, el tren, la sombra… todo se entrelaza en una tela de engaño y miedo. \n“Roberto usó el ritual como un espejo, una máscara para esconder su fraude.” \n \n\nEl último fotograma se desvanece en una sombra que se desvanece al mismo tiempo que el sonido del tren se apaga. \n“¿Y si la sombra es la propia culpa, el eco de un alma que no puede dejar de recordar el día de la flecha?” \n\nEl silencio se vuelve una pregunta sin respuesta, una chispa de duda que me hace querer seguir buscando, seguir desvelando. \n“Entonces, ¿qué es la sombra que sigue rondando el arroyo? ¿Es una señal de algo más grande que Roberto o simplemente una eco de un pasado que nadie quiere recordar?”",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "low angle night",
+       "prompt_en": "",
+       "busca_en": "camera shutter silence",
+       "trecho": "El sonido de la cámara se apaga, y el silencio del ático se vuelve un susurro profundo que se cuela entre las paredes de madera. “Vamos, Camila, camina…",
+       "_conferido": true,
+       "_video": {
+        "id": 62822,
+        "url": "https://cdn.pixabay.com/video/2021/01/25/62822-505080350_large.mp4"
+       },
+       "_alvo": "img/p2_5_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Cinematic photo of María Elena standing on dusty floor, hands clasped, faint light from a window, night ambiance",
+       "trecho": "ahí, allá.” Sus pasos se escuchan sobre el polvo del suelo.",
+       "_alvo": "img/p2_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "low angle",
+       "prompt_en": "Cinematic photo of young Camila walking along the riverbank, shoulders slightly hunched, river reflected in moonlight, night ambiance",
+       "trecho": "El video se desplaza como un reloj sin manecillas: la cámara sigue la figura de la joven, sus ojos abiertos, la cámara a la altura de su cintura, el arroyo al fondo.",
+       "_alvo": "img/p2_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "close up",
+       "prompt_en": "Cinematic photo of a wooden spear launching into water, splashing droplets, night ambiance, lantern light",
+       "trecho": "La flecha de madera se lanza, el agua chisporrotea. El tren, esa vieja locomotora que cruza el puente de hierro, silba en la distancia.",
+       "_alvo": "img/p2_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Cinematic photo of Camila’s silhouette fading into a crack in the stone wall, water rippling, night ambiance",
+       "trecho": "El cuadro se vuelve una grieta, la imagen se distorsiona como si el agua hubiera absorbido la luz. Un destello, una sombra que se alarga, y aparece una figura.",
+       "_alvo": "img/p2_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_2.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "low angle",
+       "prompt_en": "Cinematic photo of a tall man with a spear, silhouette in moonlight, night ambiance, shadows stretching",
+       "trecho": "Un hombre, alto, con la lanza en la mano, la cabeza ligeramente inclinada. La cámara se congela en el último segundo, el aire parece detenerse.",
+       "_alvo": "img/p2_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "high angle night",
+       "prompt_en": "river splash heart beat, dark eerie cinematic scene matching: El sonido del agua golpeando la orilla se vuelve un latido.",
+       "busca_en": "fog night forest",
+       "trecho": "El sonido del agua golpeando la orilla se vuelve un latido.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Cinematic photo of Roberto holding a feathered pen, his hand steady, night ambiance, lantern glow",
+       "trecho": "La cámara se vuelve borrosa, pero algo se destaca: la pluma de Roberto, la misma que había usado para escribir la nota de la banca, está firmemente en la mano del hombre.",
+       "_alvo": "img/p2_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "mid shot night",
+       "prompt_en": "train whistle fade, dark eerie cinematic scene matching: El eco del tren se desvanece, y en el silencio, el susurro de la brisa se mezcla con el susurro de las hojas. “¡Súper! —exclamo— ¡Eso es!",
+       "busca_en": "old stone wall shadows",
+       "trecho": "El eco del tren se desvanece, y en el silencio, el susurro de la brisa se mezcla con el susurro de las hojas. “¡Súper! —exclamo— ¡Eso es!",
+       "_conferido": true,
+       "_alvo": "img/p2_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "low angle night",
+       "prompt_en": "",
+       "busca_en": "ink burning",
+       "trecho": "No es un truco, es una confesión escrita con tinta y fuego.” \n \n\n“¿Y qué la motivó?",
+       "_conferido": true,
+       "_video": {
+        "id": 8647,
+        "url": "https://cdn.pixabay.com/video/2017/04/11/8647-212843910_large.mp4"
+       },
+       "_alvo": "img/p2_5_9.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "close up",
+       "prompt_en": "Cinematic photo of Roberto’s hand tightening the spear, shadow over his face, night ambiance",
+       "trecho": "¿Qué le hizo usar esa sombra, esa lanza, ese ritual?” \nEl aire se hace más denso, el polvo se levanta en un haz de luz de la lámpara de la pared.",
+       "_alvo": "img/p2_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Cinematic photo of Roberto standing with spear, silhouette against river, night ambiance, lantern light",
+       "trecho": "La cámara hace una pausa, un silencio que pesa como un peso de hierro. “Es algo que va más allá de la mera ganancia, algo de miedo…",
+       "_alvo": "img/p2_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "high angle night",
+       "prompt_en": "train whistle echo, dark eerie cinematic scene matching: de control.” \n\nEl sonido de la pluma se vuelve un golpe de verdad. El agua, el tren, la sombra… todo se entrelaza en una tela de engaño y miedo.",
+       "busca_en": "fog night forest",
+       "trecho": "de control.” \n\nEl sonido de la pluma se vuelve un golpe de verdad. El agua, el tren, la sombra… todo se entrelaza en una tela de engaño y miedo.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "mid shot night",
+       "prompt_en": "",
+       "busca_en": "shadow fade",
+       "trecho": "“Roberto usó el ritual como un espejo, una máscara para esconder su fraude.” \n \n\nEl último fotograma se desvanece en una sombra que se desvanece al mismo tiempo que el sonido del tren se apaga.",
+       "_conferido": true,
+       "_video": {
+        "id": 33855,
+        "url": "https://cdn.pixabay.com/video/2020/03/18/33855-398473521_large.mp4"
+       },
+       "_alvo": "img/p2_5_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "low angle night",
+       "prompt_en": "train whistle fade, dark eerie cinematic scene matching: “¿Y si la sombra es la propia culpa,",
+       "busca_en": "old stone wall shadows",
+       "trecho": "“¿Y si la sombra es la propia culpa,",
+       "_conferido": true,
+       "_alvo": "img/p2_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "mid shot night",
+       "prompt_en": "",
+       "busca_en": "shadow echo",
+       "trecho": "el eco de un alma que no puede dejar de recordar el día de la flecha?” \n\nEl silencio se vuelve una pregunta sin respuesta,",
+       "_conferido": true,
+       "_video": {
+        "id": 90447,
+        "url": "https://cdn.pixabay.com/video/2021/10/01/90447-626004877_large.mp4"
+       },
+       "_alvo": "img/p2_5_15.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "low angle night",
+       "prompt_en": "",
+       "busca_en": "river whisper",
+       "trecho": "una chispa de duda que me hace querer seguir buscando, seguir desvelando. “Entonces, ¿qué es la sombra que sigue rondando el arroyo?",
+       "_conferido": true,
+       "_video": {
+        "id": 191289,
+        "url": "https://cdn.pixabay.com/video/2023/11/29/191289-889685047_large.mp4"
+       },
+       "_alvo": "img/p2_5_16.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "mid shot night",
+       "prompt_en": "",
+       "busca_en": "river echo",
+       "trecho": "¿Es una señal de algo más grande que Roberto o simplemente una eco de un pasado que nadie quiere recordar?”",
+       "_conferido": true,
+       "_video": {
+        "id": 181901,
+        "url": "https://cdn.pixabay.com/video/2023/09/23/181901-867575991_large.mp4"
+       },
+       "_alvo": "img/p2_5_17.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "Confrontación y Arresto",
@@ -4478,7 +6374,412 @@
       "Se oye el trueno y el chirrido de la lanza al caer al suelo.",
       "Julián recoge la lanza como pieza de evidencia y concluye: “El miedo fue su arma”."
      ],
-     "texto": "No es fácil cargar con un secreto cuando el cielo parece que se te va a caer encima. El diez de abril de dos mil quince, una tormenta de esas que solo se ven en el centro del país golpeó el barrio de San Ángel de la Luz con una violencia inusual. [SFX:trueno] El agua bajaba con furia por las calles empedradas, alimentando el arroyo hasta que los muros de piedra parecían gemir bajo la presión de la corriente. En el Almacén del Norte, las luces de los faroles de gas parpadeaban con un tono ámbar moribundo, arrojando sombras largas y deformes contra las fachadas de ladrillo rojo.\n\nMartín Rivas estaba allí, empapado, con la mandíbula apretada y la mirada clavada en la puerta de metal oxidada del almacén. Junto a él, tres oficiales de policía esperaban la señal, sus rostros iluminados por los relámpagos que cortaban el cielo. Roberto Salas, adentro, no esperaba visitas a esa hora. [SFX:golpes_puerta] El sonido del metal siendo golpeado retumbó en toda la calle, mezclándose con el rugido constante del cielo. Al no obtener respuesta, los agentes no perdieron tiempo y forzaron la entrada con un golpe seco. [SFX:madera_cruje]\n\nEncontraron a Roberto en el sótano, un espacio húmedo donde el agua goteaba desde el techo. [SFX:agua_gotea] Estaba encorvado, con la respiración agitada y los ojos desorbitados por el pánico. [SFX:respiracion] Sostenía con fuerza la lanza de madera tallada, esa pieza oscura con motivos de ondas que imitaban el movimiento del agua. Estaba intentando ocultarla detrás de una tabla del suelo falso, pero sus movimientos eran torpes. Al verlo, Martín dio un paso al frente, contenido por un oficial: \"¿Dónde está ella, Roberto? ¡Dime qué le hiciste a Camila!\". Roberto no respondió con palabras, sino con un grito de animal acorralado.\n\nLa policía lo redujo contra el suelo de concreto. [SFX:golpe_seco] Fue en ese forcejeo cuando la luz de las linternas reveló el detalle que el expediente subraya con tinta roja. En los dedos de Roberto, y justo en el cuello de la lanza, brillaba un rastro casi imperceptible de tinta azul. Era la misma tinta que los peritos habían hallado en el corcho de la botella de agua del arroyo, la prueba de que él había manipulado cada objeto para alimentar la paranoia del barrio.\n\n\"¡No entienden nada!\", gritaba Roberto mientras sentía el frío del metal en sus muñecas. [SFX:llave_cerradura] \"¡La sombra era una señal del agua! ¡Ella lo descubrió, ella sabía que el arroyo tiene hambre!\". Un trueno sacudió el edificio entero, y por un segundo, la lanza, tirada en el piso, pareció vibrar bajo el reflejo de la tormenta. [SFX:trueno]\n\nAl leer estas páginas, no puedo evitar sentir un escalofrío por la frialdad de este hombre. Roberto no creía en lo sobrenatural, pero conocía perfectamente los puntos débiles de su comunidad. Usó la fe y los miedos ancestrales de San Ángel para esconder un crimen miserable, un simple desfalco de dinero que Camila había descubierto. El miedo fue su arma más efectiva, y el arroyo, su cómplice involuntario. Sin embargo, hay algo en el testimonio de Martín que me inquieta. Él asegura que, mientras se llevaban a Roberto, el nivel del agua en el sótano subió de golpe sin que hubiera una fuga. ¿Fue solo la presión de la tormenta, o el arroyo realmente estaba reclamando lo que se le había quitado?"
+     "texto": "No es fácil cargar con un secreto cuando el cielo parece que se te va a caer encima. El diez de abril de dos mil quince, una tormenta de esas que solo se ven en el centro del país golpeó el barrio de San Ángel de la Luz con una violencia inusual. [SFX:trueno] El agua bajaba con furia por las calles empedradas, alimentando el arroyo hasta que los muros de piedra parecían gemir bajo la presión de la corriente. En el Almacén del Norte, las luces de los faroles de gas parpadeaban con un tono ámbar moribundo, arrojando sombras largas y deformes contra las fachadas de ladrillo rojo.\n\nMartín Rivas estaba allí, empapado, con la mandíbula apretada y la mirada clavada en la puerta de metal oxidada del almacén. Junto a él, tres oficiales de policía esperaban la señal, sus rostros iluminados por los relámpagos que cortaban el cielo. Roberto Salas, adentro, no esperaba visitas a esa hora. [SFX:golpes_puerta] El sonido del metal siendo golpeado retumbó en toda la calle, mezclándose con el rugido constante del cielo. Al no obtener respuesta, los agentes no perdieron tiempo y forzaron la entrada con un golpe seco. [SFX:madera_cruje]\n\nEncontraron a Roberto en el sótano, un espacio húmedo donde el agua goteaba desde el techo. [SFX:agua_gotea] Estaba encorvado, con la respiración agitada y los ojos desorbitados por el pánico. [SFX:respiracion] Sostenía con fuerza la lanza de madera tallada, esa pieza oscura con motivos de ondas que imitaban el movimiento del agua. Estaba intentando ocultarla detrás de una tabla del suelo falso, pero sus movimientos eran torpes. Al verlo, Martín dio un paso al frente, contenido por un oficial: \"¿Dónde está ella, Roberto? ¡Dime qué le hiciste a Camila!\". Roberto no respondió con palabras, sino con un grito de animal acorralado.\n\nLa policía lo redujo contra el suelo de concreto. [SFX:golpe_seco] Fue en ese forcejeo cuando la luz de las linternas reveló el detalle que el expediente subraya con tinta roja. En los dedos de Roberto, y justo en el cuello de la lanza, brillaba un rastro casi imperceptible de tinta azul. Era la misma tinta que los peritos habían hallado en el corcho de la botella de agua del arroyo, la prueba de que él había manipulado cada objeto para alimentar la paranoia del barrio.\n\n\"¡No entienden nada!\", gritaba Roberto mientras sentía el frío del metal en sus muñecas. [SFX:llave_cerradura] \"¡La sombra era una señal del agua! ¡Ella lo descubrió, ella sabía que el arroyo tiene hambre!\". Un trueno sacudió el edificio entero, y por un segundo, la lanza, tirada en el piso, pareció vibrar bajo el reflejo de la tormenta. [SFX:trueno]\n\nAl leer estas páginas, no puedo evitar sentir un escalofrío por la frialdad de este hombre. Roberto no creía en lo sobrenatural, pero conocía perfectamente los puntos débiles de su comunidad. Usó la fe y los miedos ancestrales de San Ángel para esconder un crimen miserable, un simple desfalco de dinero que Camila había descubierto. El miedo fue su arma más efectiva, y el arroyo, su cómplice involuntario. Sin embargo, hay algo en el testimonio de Martín que me inquieta. Él asegura que, mientras se llevaban a Roberto, el nivel del agua en el sótano subió de golpe sin que hubiera una fuga. ¿Fue solo la presión de la tormenta, o el arroyo realmente estaba reclamando lo que se le había quitado?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Establishing wide shot",
+       "prompt_en": "stormy night city, dark eerie cinematic scene matching: No es fácil cargar con un secreto cuando el cielo parece que se te va a caer encima.",
+       "busca_en": "fog night forest",
+       "trecho": "No es fácil cargar con un secreto cuando el cielo parece que se te va a caer encima.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot of rain-soaked streets",
+       "prompt_en": "rain on cobblestone street night, dark eerie cinematic scene matching: El diez de abril de dos mil quince, una tormenta de esas que solo se ven en el centro del país golpeó el barrio de San Ángel de la Luz con una violencia inusual.",
+       "busca_en": "rain window night",
+       "trecho": "El diez de abril de dos mil quince, una tormenta de esas que solo se ven en el centro del país golpeó el barrio de San Ángel de la Luz con una violencia inusual.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle wide shot of the arroyo swelling",
+       "prompt_en": "",
+       "busca_en": "flooded stream night",
+       "trecho": "[SFX:trueno] El agua bajaba con furia por las calles empedradas, alimentando el arroyo hasta que los muros de piedra parecían gemir bajo la presión de la corriente.",
+       "_conferido": true,
+       "_video": {
+        "id": 191289,
+        "url": "https://cdn.pixabay.com/video/2023/11/29/191289-889685047_large.mp4"
+       },
+       "_alvo": "img/p2_6_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, gas lanterns flickering on brick façade",
+       "prompt_en": "Exterior of a brick warehouse at night, gas lanterns sputtering amber light, wet cobblestones, deep midnight blue sky",
+       "trecho": "En el Almacén del Norte, las luces de los faroles de gas parpadeaban con un tono ámbar moribundo, arrojando sombras largas y deformes contra las fachadas de ladrillo rojo.",
+       "_alvo": "img/p2_6_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_4.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, profile of a drenched man gripping a rusted metal door",
+       "prompt_en": "Man in wet shirt, jaw clenched, standing before a rusted metal door of a warehouse, rain dripping, amber lantern light",
+       "trecho": "Martín Rivas estaba allí, empapado, con la mandíbula apretada y la mirada clavada en la puerta de metal oxidada del almacén.",
+       "_alvo": "img/p2_6_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_19.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, three police officers illuminated by lightning, a shadowed figure inside",
+       "prompt_en": "Three police officers in raincoat, faces lit by flash of lightning, interior doorway showing a silhouette of a man inside the warehouse",
+       "trecho": "Junto a él, tres oficiales de policía esperaban la señal, sus rostros iluminados por los relámpagos que cortaban el cielo. Roberto Salas, adentro, no esperaba visitas a esa hora.",
+       "_alvo": "img/p2_6_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up of metal being struck",
+       "prompt_en": "",
+       "busca_en": "metal clang rain night",
+       "trecho": "[SFX:golpes_puerta] El sonido del metal siendo golpeado retumbó en toda la calle, mezclándose con el rugido constante del cielo.",
+       "_conferido": true,
+       "_video": {
+        "id": 182289,
+        "url": "https://cdn.pixabay.com/video/2023/09/25/182289-868067173_large.mp4"
+       },
+       "_alvo": "img/p2_6_6.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, police battering the door",
+       "prompt_en": "Police officer swinging a heavy metal bar against a rusted warehouse door, rain splashing, lantern light casting long shadows",
+       "trecho": "Al no obtener respuesta, los agentes no perdieron tiempo y forzaron la entrada con un golpe seco.",
+       "_alvo": "img/p2_6_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_11.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, dim basement with dripping ceiling",
+       "prompt_en": "Damp basement beneath the warehouse, water dripping from ceiling, low amber lantern light, a terrified man huddled in the corner",
+       "trecho": "[SFX:madera_cruje]\n\nEncontraron a Roberto en el sótano, un espacio húmedo donde el agua goteaba desde el techo. [SFX:agua_gotea] Estaba encorvado, con la respiración agitada y los ojos desorbitados por el pánico.",
+       "_alvo": "img/p2_6_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_11.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, hand gripping a carved wooden spear",
+       "prompt_en": "Close-up of a hand clutching a dark wooden spear with wave-like carvings, rainwater glistening on the wood",
+       "trecho": "[SFX:respiracion] Sostenía con fuerza la lanza de madera tallada, esa pieza oscura con motivos de ondas que imitaban el movimiento del agua.",
+       "_alvo": "img/p2_6_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, man trying to hide spear behind a floorboard",
+       "prompt_en": "Man crouching, attempting to slide the wooden spear behind a loose floorboard, lantern light creating deep shadows",
+       "trecho": "Estaba intentando ocultarla detrás de una tabla del suelo falso, pero sus movimientos eran torpes.",
+       "_alvo": "img/p2_6_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Two-shot, police officer restraining a man as another steps forward",
+       "prompt_en": "Police officer holding a trembling man, another officer (Martín) stepping forward, rain-soaked walls, amber light",
+       "trecho": "Al verlo, Martín dio un paso al frente, contenido por un oficial: \"¿Dónde está ella, Roberto? ¡Dime qué le hiciste a Camila!\".",
+       "_alvo": "img/p2_6_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up, man's face twisted in a animalistic scream",
+       "prompt_en": "Close-up of a man's face contorted in a scream, eyes wide, water dripping from his hair, lantern light highlighting his expression",
+       "trecho": "Roberto no respondió con palabras, sino con un grito de animal acorralado. La policía lo redujo contra el suelo de concreto.",
+       "_alvo": "img/p2_6_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_14.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Detail shot, flashlight beam revealing a faint red ink stain",
+       "prompt_en": "Beam of a flashlight illuminating a faint red ink smear on a wooden surface, droplets of water around it",
+       "trecho": "[SFX:golpe_seco] Fue en ese forcejeo cuando la luz de las linternas reveló el detalle que el expediente subraya con tinta roja.",
+       "_alvo": "img/p2_6_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_16.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, blue ink glimmering on spear neck",
+       "prompt_en": "Close-up of the neck of the wooden spear, a barely visible blue ink trace shimmering under lantern light",
+       "trecho": "En los dedos de Roberto, y justo en el cuello de la lanza, brillaba un rastro casi imperceptible de tinta azul.",
+       "_alvo": "img/p2_6_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up, cork of a water bottle with blue ink residue",
+       "prompt_en": "Close-up of a glass water bottle cork from the arroyo, blue ink residue visible on its surface, rain droplets",
+       "trecho": "Era la misma tinta que los peritos habían hallado en el corcho de la botella de agua del arroyo, la prueba de que él había manipulado cada objeto para alimentar la paranoia del barrio.",
+       "_alvo": "img/p2_6_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, man shouting, hands bound with metal cuffs",
+       "prompt_en": "Man with metal handcuffs shouting, rainwater pooling at his feet, lantern light flickering, expression frantic",
+       "trecho": "\"¡No entienden nada!\", gritaba Roberto mientras sentía el frío del metal en sus muñecas. [SFX:llave_cerradura] \"¡La sombra era una señal del agua!",
+       "_alvo": "img/p2_6_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot, rain intensifying",
+       "prompt_en": "heavy rain night street, dark eerie cinematic scene matching: ¡Ella lo descubrió, ella sabía que el arroyo tiene hambre!\".",
+       "busca_en": "candle flame dark",
+       "trecho": "¡Ella lo descubrió, ella sabía que el arroyo tiene hambre!\".",
+       "_conferido": true,
+       "_alvo": "img/p2_6_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, spear on floor vibrating with reflected lightning",
+       "prompt_en": "Wooden spear lying on wet floor, subtle vibration as lightning flashes reflect off the metal cuffs and water",
+       "trecho": "Un trueno sacudió el edificio entero, y por un segundo, la lanza, tirada en el piso, pareció vibrar bajo el reflejo de la tormenta.",
+       "_alvo": "img/p2_6_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_6.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up, breath fogging in cold air",
+       "prompt_en": "",
+       "busca_en": "cold breath night",
+       "trecho": "[SFX:trueno]\n\nAl leer estas páginas, no puedo evitar sentir un escalofrío por la frialdad de este hombre.",
+       "_conferido": true,
+       "_video": {
+        "id": 166393,
+        "url": "https://cdn.pixabay.com/video/2023/06/09/166393-834930266_large.mp4"
+       },
+       "_alvo": "img/p2_6_19.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, man looking skeptical, lantern light casting shadows",
+       "prompt_en": "Man with a skeptical expression, eyes darting, lantern light creating deep shadows on his face",
+       "trecho": "Roberto no creía en lo sobrenatural, pero conocía perfectamente los puntos débiles de su comunidad.",
+       "_alvo": "img/p2_6_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_10.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, empty warehouse interior with scattered money bundles",
+       "prompt_en": "Empty warehouse interior, rainwater pooling, scattered bundles of paper money on the floor, amber lanterns",
+       "trecho": "Usó la fe y los miedos ancestrales de San Ángel para esconder un crimen miserable, un simple desfalco de dinero que Camila había descubierto.",
+       "_alvo": "img/p2_6_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_8.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up, Martín's hand gripping a wet railing, eyes uneasy",
+       "prompt_en": "Close-up of a man's hand clutching a wet metal railing, eyes filled with unease, lantern light reflecting on water",
+       "trecho": "El miedo fue su arma más efectiva, y el arroyo, su cómplice involuntario. Sin embargo, hay algo en el testimonio de Martín que me inquieta.",
+       "_alvo": "img/p2_6_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot, water level rising rapidly in a basement",
+       "prompt_en": "rising water basement night, dark eerie cinematic scene matching: Él asegura que, mientras se llevaban a Roberto, el nivel del agua en el sótano subió de golpe sin que hubiera una fuga.",
+       "busca_en": "rising water basement night",
+       "trecho": "Él asegura que, mientras se llevaban a Roberto, el nivel del agua en el sótano subió de golpe sin que hubiera una fuga.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_23.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_3.jpg"
+      },
+      {
+       "n": 24,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, arroyo swollen, dark waves licking the banks",
+       "prompt_en": "Nighttime arroyo swollen with dark water, waves crashing against stone banks, lanterns reflected on surface",
+       "trecho": "¿Fue solo la presión de la tormenta, o el arroyo realmente estaba reclamando lo que se le había quitado?",
+       "_alvo": "img/p2_6_24.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_15.jpg"
+      }
+     ]
     },
     {
      "titulo": "Cierre – La Sombra del Tío y la Próxima Caja",
@@ -4492,7 +6793,256 @@
       "Julián comenta la pista del calendario del tío que coincidía con la llegada de esta caja, sin revelar su contenido.",
       "Cierra diciendo: “Otra pieza del rompecabezas ha llegado… ¿Qué guardará esta vez?”"
      ],
-     "texto": "Regreso al ático y el aire se siente más denso que de costumbre, como si la humedad del arroyo de San Ángel se hubiera filtrado por las vigas. Las escaleras de madera protestan bajo mis pies [SFX:madera_cruje] mientras subo cargando con esta lanza tallada que rescaté de las pruebas. La dejo sobre el escritorio del tío Elías; el golpe de la madera vieja suena a algo definitivo, un peso que por fin descansa. Al encender la lámpara de aceite [SFX:fosforo], la llama vacilante empieza a lamer las sombras de las paredes, haciendo que los grabados de ondas en la lanza parezcan moverse, cobrando una vida líquida bajo la luz ámbar.\n\nMiren bien esta última fotografía que venía al fondo del sobre. Es la toma nocturna que Camila nunca llegó a ver. La lanza está ahí, sumergida, capturando la luz de la luna en un ángulo perfecto. Pero si observan el reflejo en la superficie, hay algo que la lógica no explica. Roberto Salas ya está en una celda, pero en el agua se dibuja nítida una silueta humana, una sombra larga y encorvada que parece emerger de la corriente para vigilarnos. [SFX:agua_gotea]. ¿Era solo un juego de luces, o el ritual de mil novecientos doce despertó algo que el fraude de un hombre no pudo contener?\n\nMientras guardo las fotos, noto algo en el estante de abajo que no había visto. Es un calendario antiguo de mi tío, de mil novecientos ochenta y cuatro. Tiene círculos trazados con tinta roja en días específicos. Al compararlos con los registros de entrada de estas cajas, la piel se me pone de gallina: coinciden día por día. Elías no solo recibía archivos; él los esperaba. Sabía el ritmo exacto de este remitente anónimo.\n\nDe pronto, el cajón central del escritorio, ese que siempre ha estado atascado, se desliza hacia afuera por sí solo con un golpe seco. [SFX:golpe_seco]. Me quedo quieto, escuchando solo mi propia respiración acelerada. [SFX:respiracion]. En el fondo del cajón aparece un sobre nuevo, pesado, con el lacre rojo brillando como sangre fresca. El sello es el mismo: una luna creciente que parece observarme desde el papel kraft. [SFX:madera_cruje]. \n\nOtra pieza del rompecabezas ha llegado a mis manos antes de que pudiera cerrar la anterior. Me pregunto si el tío también sentía este frío en la nuca. Suscríbanse y dejen sus teorías, porque el archivo setenta y siete me está llamando y no creo que me deje dormir esta noche. ¿Qué verdad tan oscura guardará esta vez?"
+     "texto": "Regreso al ático y el aire se siente más denso que de costumbre, como si la humedad del arroyo de San Ángel se hubiera filtrado por las vigas. Las escaleras de madera protestan bajo mis pies [SFX:madera_cruje] mientras subo cargando con esta lanza tallada que rescaté de las pruebas. La dejo sobre el escritorio del tío Elías; el golpe de la madera vieja suena a algo definitivo, un peso que por fin descansa. Al encender la lámpara de aceite [SFX:fosforo], la llama vacilante empieza a lamer las sombras de las paredes, haciendo que los grabados de ondas en la lanza parezcan moverse, cobrando una vida líquida bajo la luz ámbar.\n\nMiren bien esta última fotografía que venía al fondo del sobre. Es la toma nocturna que Camila nunca llegó a ver. La lanza está ahí, sumergida, capturando la luz de la luna en un ángulo perfecto. Pero si observan el reflejo en la superficie, hay algo que la lógica no explica. Roberto Salas ya está en una celda, pero en el agua se dibuja nítida una silueta humana, una sombra larga y encorvada que parece emerger de la corriente para vigilarnos. [SFX:agua_gotea]. ¿Era solo un juego de luces, o el ritual de mil novecientos doce despertó algo que el fraude de un hombre no pudo contener?\n\nMientras guardo las fotos, noto algo en el estante de abajo que no había visto. Es un calendario antiguo de mi tío, de mil novecientos ochenta y cuatro. Tiene círculos trazados con tinta roja en días específicos. Al compararlos con los registros de entrada de estas cajas, la piel se me pone de gallina: coinciden día por día. Elías no solo recibía archivos; él los esperaba. Sabía el ritmo exacto de este remitente anónimo.\n\nDe pronto, el cajón central del escritorio, ese que siempre ha estado atascado, se desliza hacia afuera por sí solo con un golpe seco. [SFX:golpe_seco]. Me quedo quieto, escuchando solo mi propia respiración acelerada. [SFX:respiracion]. En el fondo del cajón aparece un sobre nuevo, pesado, con el lacre rojo brillando como sangre fresca. El sello es el mismo: una luna creciente que parece observarme desde el papel kraft. [SFX:madera_cruje]. \n\nOtra pieza del rompecabezas ha llegado a mis manos antes de que pudiera cerrar la anterior. Me pregunto si el tío también sentía este frío en la nuca. Suscríbanse y dejen sus teorías, porque el archivo setenta y siete me está llamando y no creo que me deje dormir esta noche. ¿Qué verdad tan oscura guardará esta vez?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, interior of a dark attic filled with hundreds of labeled wooden boxes on shelves. The air appears thick with visible mist or humidity catching the light. A single shaft of moonlight cuts through the gloom. Deep midnight blue palette with muted amber highlights. Cinematic, realistic, atmospheric.",
+       "busca_en": "",
+       "trecho": "Regreso al ático y el aire se siente más denso que de costumbre, como si la humedad del arroyo de San Ángel se hubiera filtrado por las vigas.",
+       "_alvo": "img/p2_7_0.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle looking up a narrow, creaking wooden staircase. A pair of hands (Julián's, off-screen implied) are visible at the bottom holding a carved wooden spear with wave patterns. The wood looks old and heavy. Lighting is dim, motivated by a distant lantern. Deep midnight blue and amber tones.",
+       "busca_en": "",
+       "trecho": "Las escaleras de madera protestan bajo mis pies [SFX:madera_cruje] mientras subo cargando con esta lanza tallada que rescaté de las pruebas.",
+       "_alvo": "img/p2_7_1.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_3.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detallado",
+       "prompt_en": "Close-up shot of a carved wooden spear being placed firmly on an old, dusty desk. The wood grain is visible, the wave carvings distinct. The desk surface shows signs of age and use. Lighting is soft amber from a nearby source, casting long shadows. No faces visible, only hands and object.",
+       "busca_en": "",
+       "trecho": "La dejo sobre el escritorio del tío Elías; el golpe de la madera vieja suena a algo definitivo, un peso que por fin descansa.",
+       "_alvo": "img/p2_7_2.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_9.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "oil lamp flame flickering, dark eerie cinematic scene matching: Al encender la lámpara de aceite , la llama vacilante empieza a lamer las sombras de las paredes, haciendo que los grabados de ondas en la lanza parezcan moverse, cobrando una vida líquida bajo la luz",
+       "busca_en": "moon clouds night",
+       "trecho": "Al encender la lámpara de aceite [SFX:fosforo], la llama vacilante empieza a lamer las sombras de las paredes, haciendo que los grabados de ondas en la lanza parezcan moverse, cobrando una vida líquida bajo la luz ámbar.",
+       "_conferido": true,
+       "_alvo": "img/p2_7_3.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "plano inserto",
+       "prompt_en": "Insert shot, a vintage film photograph lying on a desk. The photo shows a dark river at night, moonlight reflecting on the water. A carved wooden spear is partially submerged, catching the light. The image is grainy, high contrast, realistic photographic style. Deep blue and silver tones.",
+       "busca_en": "",
+       "trecho": "Miren bien esta última fotografía que venía al fondo del sobre. Es la toma nocturna que Camila nunca llegó a ver.",
+       "_alvo": "img/p2_7_4.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_14.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano macro",
+       "prompt_en": "Extreme close-up of the surface of dark water in a photograph. The reflection of the carved spear is visible, but the ripples distort the light in a way that looks unnatural. The texture of the water is detailed, showing the play of moonlight and shadows. Cool blue tones with amber reflections.",
+       "busca_en": "",
+       "trecho": "La lanza está ahí, sumergida, capturando la luz de la luna en un ángulo perfecto. Pero si observan el reflejo en la superficie, hay algo que la lógica no explica.",
+       "_alvo": "img/p2_7_5.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of the water surface in the photograph again. A long, dark, human-like silhouette is reflected in the water, appearing to rise or loom over the scene. The silhouette is blurred by the water's movement but distinct enough to be unsettling. Dark midnights blue, ominous atmosphere.",
+       "busca_en": "",
+       "trecho": "Roberto Salas ya está en una celda, pero en el agua se dibuja nítida una silueta humana, una sombra larga y encorvada que parece emerger de la corriente para vigilarnos.",
+       "_alvo": "img/p2_7_6.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "misty river night shadow",
+       "trecho": "[SFX:agua_gotea]. ¿Era solo un juego de luces, o el ritual de mil novecientos doce despertó algo que el fraude de un hombre no pudo contener?",
+       "_conferido": true,
+       "_video": {
+        "id": 249876,
+        "url": "https://cdn.pixabay.com/video/2024/12/31/249876_large.mp4"
+       },
+       "_alvo": "img/p2_7_7.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, a hand reaching into a lower shelf of a wooden cabinet in the dimly lit attic. The hand pulls out an old, yellowed calendar from 1984. The paper looks brittle. The lighting is focused on the object, leaving the background in shadow. Amber light source.",
+       "busca_en": "candle flame dark",
+       "trecho": "Mientras guardo las fotos, noto algo en el estante de abajo que no había visto. Es un calendario antiguo de mi tío, de mil novecientos ochenta y cuatro.",
+       "_alvo": "img/p2_7_8.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano macro",
+       "prompt_en": "Extreme close-up of the open calendar page. Specific dates are circled in faint red ink. The ink looks old and slightly faded. The texture of the paper is visible. The camera focuses sharply on the red circles, blurring the rest of the page. Warm amber light on the paper.",
+       "busca_en": "moon clouds night",
+       "trecho": "Tiene círculos trazados con tinta roja en días específicos. Al compararlos con los registros de entrada de estas cajas, la piel se me pone de gallina: coinciden día por día.",
+       "_alvo": "img/p2_7_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of a ledger book open next to the calendar. The dates in the ledger align with the circled dates on the calendar. A hand holds the pages steady. The lighting highlights the coincidence between the two documents. Deep shadows surrounding the objects.",
+       "busca_en": "dust light beam dark",
+       "trecho": "Elías no solo recibía archivos; él los esperaba. Sabía el ritmo exacto de este remitente anónimo.",
+       "_alvo": "img/p2_7_10.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of an old wooden desk drawer. The drawer is sliding open slowly by itself, no hand visible. The wood looks dry and aged. The movement is subtle but clear. The lighting is low, creating a sense of unease. Amber light from a lamp in the background.",
+       "busca_en": "fog night forest",
+       "trecho": "De pronto, el cajón central del escritorio, ese que siempre ha estado atascado, se desliza hacia afuera por sí solo con un golpe seco. [SFX:golpe_seco].",
+       "_alvo": "img/p2_7_11.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up inside the open drawer. A thick, heavy envelope made of kraft paper sits at the bottom. The envelope is sealed with a bright red wax seal that gleams in the dim light. The seal looks fresh, contrasting with the old wood. No faces, just the object.",
+       "busca_en": "",
+       "trecho": "Me quedo quieto, escuchando solo mi propia respiración acelerada. [SFX:respiracion]. En el fondo del cajón aparece un sobre nuevo, pesado, con el lacre rojo brillando como sangre fresca.",
+       "_alvo": "img/p2_7_12.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_2.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano macro",
+       "prompt_en": "Extreme close-up of the red wax seal on the envelope. The seal depicts a crescent moon design. The wax texture is detailed, with slight imperfections. The light catches the edge of the seal, making it shine. Dark background, focus only on the seal.",
+       "busca_en": "",
+       "trecho": "El sello es el mismo: una luna creciente que parece observarme desde el papel kraft. [SFX:madera_cruje].",
+       "_alvo": "img/p2_7_13.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_3.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of a hand hovering over the mysterious envelope in the drawer. The fingers are slightly tense. The lighting casts long shadows on the hand, emphasizing the hesitation. The atmosphere is cold and tense. Deep blue shadows, amber highlight on the hand.",
+       "busca_en": "",
+       "trecho": "Otra pieza del rompecabezas ha llegado a mis manos antes de que pudiera cerrar la anterior. Me pregunto si el tío también sentía este frío en la nuca.",
+       "_alvo": "img/p2_7_14.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_6.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "dark attic night silence, dark eerie cinematic scene matching: Suscríbanse y dejen sus teorías, porque el archivo setenta y siete me está llamando y no creo que me deje dormir esta noche. ¿Qué verdad tan oscura guardará esta vez?",
+       "busca_en": "old wooden stairs dark",
+       "trecho": "Suscríbanse y dejen sus teorías, porque el archivo setenta y siete me está llamando y no creo que me deje dormir esta noche. ¿Qué verdad tan oscura guardará esta vez?",
+       "_conferido": true,
+       "_alvo": "img/p2_7_15.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      }
+     ]
     }
    ],
    "meta": {
