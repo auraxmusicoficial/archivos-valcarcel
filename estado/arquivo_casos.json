@@ -75,5 +75,46 @@
    "hR7VE2P_IO8"
   ],
   "ligado": false
+ },
+ {
+  "numero": 76,
+  "titulo": "El Caso Marín: La sombra del agua",
+  "epoca": "2015",
+  "lugar": "Barrio San Ángel de la Luz, Ciudad de México, México",
+  "personajes": [
+   {
+    "nombre": "María Elena Torres",
+    "rol": "testigo",
+    "destino": "Sobrevive y se convierte en la guardiana no oficial de la memoria del barrio, revelando la verdad histórica parcial a la policía."
+   },
+   {
+    "nombre": "Martín Rivas",
+    "rol": "sospechoso",
+    "destino": "Es liberado de toda sospecha cuando se descubre que la lanza no era suya, sino de Roberto, y que su alianza con Camila era genuina."
+   },
+   {
+    "nombre": "Camila Duarte",
+    "rol": "víctima",
+    "destino": "Su cuerpo nunca se encuentra (presumida muerta o desaparecida permanentemente); su cámara es hallada en la orilla con un video incompleto que apunta al culpable."
+   },
+   {
+    "nombre": "Roberto Salas",
+    "rol": "culpable",
+    "destino": "Es arrestado tras la confesión forzada por la grabación del video de Camila y la prueba de la tinta azul."
+   },
+   {
+    "nombre": "Ana Lucía Méndez",
+    "rol": "testigo",
+    "destino": "Sobrevive y entrega el registro histórico que ayuda a desmentir la versión sobrenatural de Roberto."
+   }
+  ],
+  "pruebas": "Sobre grueso de papel kraft, 23×30 cm, etiqueta escrita a mano con tinta negra que dice \"Archivo 7 – Caso Marín\", lacre de cera roja con un sello de una luna creciente. Dentro: informe policial de 2015 (PDF impreso), 12 fotografías nocturnas del arroyo, tres cartas anónimas con tinta borrada, recorte de periódico del 2016 sobre la desaparición de la joven Luisa (error en el texto original, corregido a Camila), cuaderno de campo del historiador local (páginas con notas y dibujos del ritual de ofrenda), una pequeña botella de vidrio con agua del arroyo y una pluma de ave acuática.",
+  "final": "resuelto",
+  "imagen_final": "Una fotografía nocturna del arroyo, con la lanza sumergida reflejando la luna; en el reflejo, la silueta de una figura humana se dibuja en el agua, como si el pasado aún vigilara.",
+  "videos": [
+   "YidIEly_T4o",
+   "r7IFJFirstQ"
+  ],
+  "ligado": false
  }
 ]
