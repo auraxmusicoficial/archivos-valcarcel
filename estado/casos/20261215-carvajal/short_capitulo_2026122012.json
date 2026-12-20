@@ -1,0 +1,140 @@
+{
+ "titulo": "El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7",
+ "texto": "El Caso Carvajal. Capítulo 7. Lagos relata: \"Vi al corcel galopar, y en un parpadeo, su silueta se disolvió como humo\". [SFX:relincho] La voz del inspector tiembla mientras describe la escena, y el eco de sus palabras parece rebotar en una pared invisible. [SFX:eco] Un latido profundo se mezcla con el susurro del viento, como un latido que proviene de la mina misma. [SFX:latido] ¿Cómo pudo desaparecer un ser tan sólido? La pista yace en el momento en que la luz dejó de abrazarlo.\n[SFX:puerta_golpe] [SFX:susurros] Sígueme para el capítulo 8. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 7,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 8 ➜",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close‑up of an aged leather‑bound book opened to a page, candlelight flickering on the parchment, dust motes in the air",
+   "prompt_en": "Close‑up, candlelit: aged leather book opened to a page showing the title \"El Caso Carvajal. Capítulo 7.\", dust particles floating, low‑key lighting, dusty ochre palette, eye‑shaped mountain silhouette reflected in the candle flame",
+   "busca_en": "",
+   "trecho": "El Caso Carvajal. Capítulo 7.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, side view: Inspector Octavio Lagos standing before a dimly lit altar in Galería 13, his hand gripping a brass lantern",
+   "prompt_en": "Medium shot, side view: Inspector Octavio Lagos in 1876 attire, standing in Galería 13 of La Inmaculada, lantern casting deep shadows, low‑key lighting, dusty ochre and obsidian tones, mountain eye silhouette faintly visible through a stained‑glass window",
+   "busca_en": "",
+   "trecho": "Lagos relata: \"Vi al corcel galopar, y en un parpadeo, su silueta se disolvió como humo\".",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close‑up of a trembling oil lamp flame, the wick quivering as if caught by an unseen breath",
+   "prompt_en": "Close‑up, candlelit: oil lamp flame trembling, wick flickering, warm candle flame yellow against deep obsidian background, subtle dust in the air, low‑key lighting, the visual echo of a trembling voice",
+   "busca_en": "",
+   "trecho": "[SFX:relincho] La voz del inspector tiembla mientras describe la escena,",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide shot, low angle: an empty stone corridor in the casona, the walls covered in a thin veil of camanchaca, a faint reverberation suggested by rippling dust",
+   "prompt_en": "Wide shot, low angle: empty stone corridor, camanchaca fog seeping through cracks, dust swirling, deep obsidian shadows, pale candle flame yellow light leaking from a distant doorway, mountain eye motif subtly reflected in the fog",
+   "busca_en": "",
+   "trecho": "y el eco de sus palabras parece rebotar en una pared invisible.",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot: The Lente de la Ausencia resting on a wooden table, its glass dark and empty, a faint heartbeat pulse visualized as a soft glow around its rim",
+   "prompt_en": "Detail shot, candlelit: Lente de la Ausencia on a rough wooden table, dark glass absorbing light, faint pulsing glow suggesting a deep heartbeat, dusty ochre background, high contrast shadows, mountain eye silhouette faintly reflected in the lens",
+   "busca_en": "",
+   "trecho": "[SFX:eco] Un latido profundo se mezcla con el susurro del viento, como un latido que proviene de la mina misma.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle full shot: Beltrán Carvajal on a black‑haired horse, galloping out of the casona doorway, his silhouette beginning to dissolve into the camanchaca",
+   "prompt_en": "Low angle full shot, desert sun harsh white light through cracks: Beltrán Carvajal on a horse, galloping, his solid form turning into mist, camanchaca swirling, dusty ochre and deep obsidian contrast, mountain eye motif looming in the background",
+   "busca_en": "",
+   "trecho": "[SFX:latido] ¿Cómo pudo desaparecer un ser tan sólido?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122012_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up of the Lente de la Ausencia catching the last flicker of a candle, the flame suddenly extinguishing",
+   "prompt_en": "Close‑up, candlelit: Lente de la Ausencia focusing on a candle flame that abruptly goes out, darkness spreading, pale candle flame yellow turning to deep obsidian, dust motes illuminated for a split second, mountain eye silhouette hinted in the darkness",
+   "busca_en": "",
+   "trecho": "La pista yace en el momento en que la luz dejó de abrazarlo.",
+   "_reuso": true
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, point‑of‑view: a gloved hand pointing toward a darkened doorway, the frame of the door framed by the mountain eye motif carved in the wood",
+   "prompt_en": "Medium shot, point‑of‑view: gloved hand pointing to a doorway, carved mountain eye motif visible on the wood, low‑key lighting, candlelight flickering, dusty ochre shadows, the invitation to the next chapter felt in the gesture",
+   "busca_en": "",
+   "trecho": "[SFX:puerta_golpe] [SFX:susurros] Sígueme para el capítulo 8.",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Establishing shot, atmospheric: the desert town of San Lorenzo de Chañar under a thick camanchaca, distant wind howling through stone streets",
+   "prompt_en": "",
+   "busca_en": "desert town fog",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 111101,
+    "url": "https://cdn.pixabay.com/video/2022/03/18/111101-689925384_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
