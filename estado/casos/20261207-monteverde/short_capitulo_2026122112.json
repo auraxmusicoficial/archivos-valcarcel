@@ -1,0 +1,223 @@
+{
+ "titulo": "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3",
+ "texto": "El Caso Monteverde. Capítulo 3. Hay tres cartas en este sobre, todas firmadas por Doña Rosaura Quesada. [SFX:madera_cruje] Era la viuda del minero más rico, pero en 1924, su apellido solo valía deudas. [SFX:susurros] \"Mi hijo es mi única riqueza\", escribió en el margen de este recibo bancario con una urgencia aterradora. Lo extraño no es la deuda, sino el rastro de cera roja en el papel, el mismo sello que usaba el Padre Monteverde para sus documentos privados. [SFX:llave_cerradura] En San Miguel se decía que la piedad de Rosaura era una fachada para proteger un secreto enterrado en las minas abandonadas. [SFX:golpes_puerta] Ella sabía algo que el banquero Peralta deseaba con desesperación. Mientras la neblina bajaba de la montaña, Rosaura esperaba en su sala oscura, sosteniendo un rosario que no era de madera, sino de plata pura. [SFX:perro_lejos] ¿Qué estarías dispuesto a sacrificar para que el honor no caiga al pozo? [SFX:respiracion] Sígueme para el capítulo 4. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 3,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 4 ➜",
+ "cartela": {
+  "numero": 38,
+  "nome": "El Caso Monteverde"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, misty evening: the stone façade of San Miguel de la Cuesta Church under a heavy cloud, its broken bronze bell hanging silent on the tower.",
+   "prompt_en": "Wide establishing shot of a 1920s stone church on a steep hillside, mist rolling in, broken bronze bell visible on the tower, dim twilight lighting, no people.",
+   "busca_en": "",
+   "trecho": "El Caso Monteverde. Capítulo 3.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122112_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot from behind a velvet curtain, Rosaura Quesada's hands placing a red wax sealed envelope on an oak desk, candlelight flickering.",
+   "prompt_en": "Medium shot of a woman's hands in 1920s attire placing a red wax sealed envelope on an antique desk, candlelight, interior of a mansion, no faces visible.",
+   "busca_en": "",
+   "trecho": "Hay tres cartas en este sobre, todas firmadas por Doña Rosaura Quesada.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122112_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Close-up of a handwritten bank receipt on a lace‑edged table, the margin highlighted with a trembling ink stroke, dim lamplight.",
+   "prompt_en": "Close-up of a 1924 bank receipt with handwritten notes in the margin, illuminated by a single oil lamp, vintage paper texture, no faces.",
+   "busca_en": "",
+   "trecho": "[SFX:madera_cruje] Era la viuda del minero más rico, pero en 1924, su apellido solo valía deudas.",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot of red wax seal imprint on thick paper, the seal's edge slightly cracked, soft amber light.",
+   "prompt_en": "Detail shot of a red wax seal imprint on thick paper, cracked edge, warm candlelight, period-appropriate stationery, no people.",
+   "busca_en": "",
+   "trecho": "[SFX:susurros] \"Mi hijo es mi única riqueza\", escribió en el margen de este recibo bancario con una urgencia aterradora.",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle tracking shot: shadows crawl along stone walls of a crypt as a lone lantern swings.",
+   "prompt_en": "dark crypt lantern swing, dark eerie cinematic scene matching: Lo extraño no es la deuda,",
+   "busca_en": "dark crypt lantern swing",
+   "trecho": "Lo extraño no es la deuda,",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, point‑of‑view from behind Father Alejandro Monteverde as he reaches for a red‑wax sealed envelope placed on the altar, stained‑glass light filtering.",
+   "prompt_en": "Medium POV shot of a priest's hands reaching for a red wax sealed envelope on a church altar, stained glass windows casting colored light, 1924 setting.",
+   "busca_en": "",
+   "trecho": "sino el rastro de cera roja en el papel,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122112_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Over‑the‑shoulder shot of Don Isaías Fuentes examining a sepia photographic plate on a wooden table, soft window light.",
+   "prompt_en": "Over‑the‑shoulder view of a man in 1920s clothing studying a sepia photographic plate on a wooden table, daylight through a curtained window, no faces.",
+   "busca_en": "",
+   "trecho": "el mismo sello que usaba el Padre Monteverde para sus documentos privados.",
+   "_reuso": true
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e5",
+   "objetos": [],
+   "encuadre": "Wide aerial pan (simulated) over abandoned mine entrance, fog spilling out, distant echo of a distant bell.",
+   "prompt_en": "abandoned mine fog night, dark eerie cinematic scene matching:  En San Miguel se decía que la piedad de Rosaura era una fachada para proteger un secreto enterrado en las minas abandonadas.",
+   "busca_en": "abandoned mine fog night",
+   "trecho": "[SFX:llave_cerradura] En San Miguel se decía que la piedad de Rosaura era una fachada para proteger un secreto enterrado en las minas abandonadas.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close‑up of Rosaura's hands clasping a silver rosary, the beads glinting, a faint sulphur scent suggested by a nearby jute sack.",
+   "prompt_en": "Close‑up of a woman's hands holding a silver rosary, faint sulphur odor implied by a jute sack in the background, dim interior lighting, 1924 mansion.",
+   "busca_en": "",
+   "trecho": "[SFX:golpes_puerta] Ella sabía algo que el banquero Peralta deseaba con desesperación.",
+   "_reuso": true
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e5",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "Medium shot of Mateo the sacristan slipping a pocket watch stopped at 3:33 AM into a hidden pocket of his coat, mine shaft darkness behind him.",
+   "prompt_en": "Medium shot of a young man in 1920s clerical attire inserting a stopped pocket watch (3:33 AM) into his coat pocket, dim mine shaft backdrop, no faces.",
+   "busca_en": "",
+   "trecho": "Mientras la neblina bajaba de la montaña, Rosaura esperaba en su sala oscura,",
+   "_reuso": true
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Slow dolly into crypt darkness, candle flame wavering, distant echo of dripping water.",
+   "prompt_en": "crypt candle drip, dark eerie cinematic scene matching: sosteniendo un rosario que no era de madera, sino de plata pura.",
+   "busca_en": "crypt candle drip",
+   "trecho": "sosteniendo un rosario que no era de madera, sino de plata pura.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "p2",
+    "p5"
+   ],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Two‑shot, low angle, Don Isaías confronting Mateo near a large camera, the sepia plate illuminated by a single lamp, tension evident.",
+   "prompt_en": "Low angle two‑person shot of a man confronting another near an old camera, sepia photographic plate lit by a lamp, 1920s studio, shadows emphasizing tension.",
+   "busca_en": "",
+   "trecho": "[SFX:perro_lejos] ¿Qué estarías dispuesto a sacrificar para que el honor no caiga al pozo?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122112_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Time‑lapse of church bells rusted and unmoving as night deepens, fog rolling in through open doors.",
+   "prompt_en": "church bell night fog, dark eerie cinematic scene matching:  Sígueme para el capítulo 4.",
+   "busca_en": "church bell night fog",
+   "trecho": "[SFX:respiracion] Sígueme para el capítulo 4.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Detail shot of the broken bronze bell hanging cracked, dust motes floating in the weak lantern light, hint of a red wax seal imprint on its side.",
+   "prompt_en": "Detail of a cracked bronze bell hanging in a dimly lit church tower, dust particles in lantern light, faint red wax seal impression visible on metal.",
+   "busca_en": "",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1924"
+}
