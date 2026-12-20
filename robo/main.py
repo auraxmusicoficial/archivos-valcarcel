@@ -179,9 +179,12 @@ def _prioridade(pl, anterior_esc):
             + (2 if pl.get("escenario") and pl.get("escenario") != anterior_esc else 0) + 1)
 
 
-def orcamento(planos, limite, existe):
-    """Marca como reaproveitamento (_reuso) os planos de imagem menos importantes, para gerar no máximo `limite` imagens novas."""
+def orcamento(planos, limite, existe, primeiro_novo=False):
+    """Marca como reaproveitamento (_reuso) os planos de imagem menos importantes, para gerar no máximo `limite` imagens novas.
+    primeiro_novo: a 1ª imagem (a capa do Short) é sempre nova (19/12/2026: capas iguais por reaproveitamento)."""
     imgs = [pl for pl in planos if pl.get("tipo") == "img"]
+    if primeiro_novo and imgs and not existe(imgs[0]):
+        imgs[0]["_capa"] = True
     feitos = [pl for pl in imgs if existe(pl)]
     resto = [pl for pl in imgs if not existe(pl)]
     vagas = max(0, limite - len(feitos))
@@ -190,13 +193,13 @@ def orcamento(planos, limite, existe):
         if pl in resto:
             notas.append((_prioridade(pl, esc_ant), -len(notas), pl))
         esc_ant = pl.get("escenario") or esc_ant
-    notas.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    notas.sort(key=lambda x: (1 if x[2].get("_capa") else 0, x[0], x[1]), reverse=True)
     for k, (_, _, pl) in enumerate(notas):
-        pl["_reuso"] = k >= vagas
+        pl["_reuso"] = k >= max(vagas, 1 if pl.get("_capa") else 0)
     return sum(1 for pl in resto if not pl["_reuso"])
 
 
-def reaproveitar(planos, acervo):
+def reaproveitar(planos, acervo, unico=False):
     """Cada plano marcado _reuso recebe a imagem já feita mais parecida (mesmo lugar, mesmos personagens e objetos, mesma ação),
     sem repetir a imagem do plano vizinho. acervo = [{"arq", "pers", "esc", "objs", "pal"}]."""
     usos, ant = {}, None
@@ -213,7 +216,7 @@ def reaproveitar(planos, acervo):
             def parecido(a):
                 return (bool(pl.get("escenario") and a["esc"] == pl.get("escenario")) or bool(pers & a["pers"]) or bool(objs & a["objs"])
                         or len(pal & a["pal"]) / (len(pal | a["pal"]) or 1) >= 0.12) and a.get("mundo", mundo) == mundo
-            bons = [a for a in acervo if parecido(a) and a["arq"] not in (ant, prox)]
+            bons = [a for a in acervo if parecido(a) and a["arq"] not in (ant, prox) and not (unico and usos.get(a["arq"]))]
             if not bons:   # nada parecido de verdade: cena de atmosfera (melhor que uma imagem errada)
                 pl["tipo"] = "vid"; pl["busca_en"] = ATMOSFERA[k % len(ATMOSFERA)] if mundo == "caso" else ATMOSFERA_HOJE[k % len(ATMOSFERA_HOJE)]
                 continue
@@ -239,16 +242,41 @@ def acervo_cenarios(d, base):
             for eid, f in (d.get("_cenarios") or {}).items() if Path(f).exists()]
 
 
-def acervo_shorts(base):
-    """Imagens verticais de todos os Shorts já feitos (de todos os casos)."""
-    out = []
+MAX_USOS_IMG = 2   # cada imagem aparece em no máximo 2 Shorts (19/12/2026)
+
+
+def usos_imagens():
+    """Quantas vezes cada imagem (caminho completo) já apareceu em Shorts."""
+    cont = {}
     for f in CASOS.glob("*/short_*.json"):
         try:
             sj = json.loads(f.read_text())
         except Exception:
             continue
-        out += acervo_de(sj.get("planos") or [], base, f.parent)
-    return out
+        for pl in sj.get("planos") or []:
+            if pl.get("tipo") == "img" and pl.get("_arquivo"):
+                k = str((f.parent / pl["_arquivo"]).resolve()); cont[k] = cont.get(k, 0) + 1
+    return cont
+
+
+def acervo_shorts(base, caso_id=None):
+    """Imagens verticais dos Shorts já feitos DO MESMO CASO (nunca de outro caso: época e lugares diferentes),
+    só as que ainda apareceram menos de MAX_USOS_IMG vezes."""
+    out, cont = [], usos_imagens()
+    for f in CASOS.glob("*/short_*.json"):
+        if caso_id and f.parent.name != caso_id:
+            continue
+        try:
+            sj = json.loads(f.read_text())
+        except Exception:
+            continue
+        out += [a for a in acervo_de(sj.get("planos") or [], base, f.parent)
+                if cont.get(str((Path(base) / a["arq"]).resolve()), 0) < MAX_USOS_IMG]
+    vistos, uni = set(), []
+    for a in out:
+        if a["arq"] not in vistos:
+            vistos.add(a["arq"]); uni.append(a)
+    return uni
 
 
 def subir_legenda(vid, legendas):
@@ -441,7 +469,7 @@ def fazer_short(teste=False, alvo=None):
     s.setdefault("epoca", d.get("epoca") if tipo.startswith("resumo") or tipo == "capitulo" else "hoy, dentro de una casona colonial antigua de 1631")
     confirmar_videos(s["planos"], {"epoca": s.get("epoca", "")}, 1); salvar(arq, s)
     pers, rts = retratos_todos(c)
-    novas = orcamento(s["planos"], LIMITE_IMG_SHORT, lambda pl: bool(pl.get("_arquivo")) and not pl.get("_reuso"))
+    novas = orcamento(s["planos"], LIMITE_IMG_SHORT, lambda pl: bool(pl.get("_arquivo")) and not pl.get("_reuso"), primeiro_novo=True)
     print(f"Short: {novas} imagens novas; o resto reaproveita o acervo")
     try:
         _so_novas = [pl if not pl.get("_reuso") else {**pl, "tipo": "_pula"} for pl in s["planos"]]
@@ -456,7 +484,10 @@ def fazer_short(teste=False, alvo=None):
         for pl in s["planos"]:
             if pl.get("tipo") == "img" and not pl.get("_arquivo"):
                 pl["_reuso"] = True
-    reaproveitar(s["planos"], acervo_shorts(pc))
+    primeira = next((pl for pl in s["planos"] if pl.get("tipo") == "img"), None)
+    if primeira is not None and not primeira.get("_arquivo"):   # sem cota para a capa: abre com vídeo de banco (nunca capa repetida)
+        primeira["tipo"] = "vid"; primeira.setdefault("busca_en", ATMOSFERA[0])
+    reaproveitar(s["planos"], acervo_shorts(pc, c["id"]), unico=True)
     for pl in s["planos"]:   # sem nenhuma imagem possível: vira vídeo de banco
         if pl.get("tipo") == "img" and not pl.get("_arquivo"):
             pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark room")
