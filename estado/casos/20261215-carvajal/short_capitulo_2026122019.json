@@ -1,0 +1,134 @@
+{
+ "titulo": "El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. 8",
+ "texto": "El Caso Carvajal. Capítulo 8. Carmela escribe con tinta negra sobre el mármol frío: \"El lente no borra, desplaza\". [SFX:pluma_rasga] La frase queda suspendida, y al leerla, el aire vibra con un temblor sutil. [SFX:vibración] Detrás de ella, una sombra se estira, pero no se mueve. [SFX:susurros] Un leve crujido de madera acompaña la revelación, como si la casa misma se estremeciera. [SFX:madera_cruje] ¿Qué implica realmente desplazar la materia? La respuesta yace en la distancia entre lo visto y lo oculto.\n[SFX:puerta_cruje] [SFX:latido] Y el final... solo en el video completo. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 8,
+ "parte_longo": 2,
+ "fim": "EL FINAL\\NEN EL CANAL",
+ "cartela": {
+  "numero": 47,
+  "nome": "El Caso Carvajal"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, dusty ochre sunrise: the stone-and-adobe Carvajal mansion silhouetted against the desert horizon, low-key shadows, the eye‑shaped mountain looming in the background.",
+   "prompt_en": "Wide establishing shot of a 19th‑century stone and adobe mansion in an arid Chilean desert, early morning light casting deep shadows, dusty ochre palette, mountain silhouette resembling an open eye in the distance.",
+   "trecho": "El Caso Carvajal. Capítulo 8.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122019_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, candlelight on marble: Carmela Varas seated at a cold marble desk, her hand holding a quill, black ink dripping as she writes.",
+   "prompt_en": "Medium shot of a woman in 1870s attire writing with a quill on a cold marble surface, candle flame flickering, low-key lighting, dusted ochre tones.",
+   "trecho": "Carmela escribe con tinta negra sobre el mármol frío: \"El lente no borra, desplaza\".",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122019_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up of dust motes swirling in a shaft of light",
+   "busca_en": "dust swirling",
+   "trecho": "[SFX:pluma_rasga] La frase queda suspendida, y al leerla, el aire vibra con un temblor sutil.",
+   "_conferido": true,
+   "prompt_en": "dust swirling, dark eerie cinematic scene matching:  La frase queda suspendida, y al leerla, el aire vibra con un temblor sutil.",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle silhouette shot, candlelit: Carmela’s back as a long, thin shadow stretches behind her across the stone floor, never moving.",
+   "prompt_en": "Low angle silhouette of a woman standing before a candle, a thin elongated shadow stretching behind her across a stone floor, high contrast lighting.",
+   "trecho": "[SFX:vibración] Detrás de ella, una sombra se estira, pero no se mueve.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122019_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Detail shot, creaking wood: a close‑up of an old wooden beam flexing, a faint crack audible, candlelight catching the grain.",
+   "prompt_en": "Close‑up detail of an old wooden beam in a 19th‑century house, subtle flex and crack, candlelight highlighting the texture.",
+   "trecho": "[SFX:susurros] Un leve crujido de madera acompaña la revelación, como si la casa misma se estremeciera.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide shot of desert fog rolling",
+   "busca_en": "desert fog rolling",
+   "trecho": "[SFX:madera_cruje] ¿Qué implica realmente desplazar la materia?",
+   "_conferido": true,
+   "_video": {
+    "id": 76340,
+    "url": "https://cdn.pixabay.com/video/2021/06/03/76340-559113193_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, dim gallery lighting: The Lente de la Ausencia resting on an aged wooden table, its glass dark and reflective, a faint amber glow from a nearby oil lamp.",
+   "prompt_en": "Medium shot of an antique dark glass lens on a wooden table inside a dimly lit 19th‑century gallery, oil lamp flame casting pale yellow light, dusty ochre atmosphere.",
+   "trecho": "La respuesta yace en la distancia entre lo visto y lo oculto.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122019_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up, candle flame flickering: the flame dances, casting a trembling shadow that hints at an unseen presence.",
+   "prompt_en": "Close‑up of a candle flame flickering in a dark room, pale yellow light, deep shadows, high contrast.",
+   "trecho": "[SFX:puerta_cruje] [SFX:latido] Y el final... solo en el video completo.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, vintage newspaper on a table: a torn page with the words “Parte dos” partially visible, candlelight illuminating the edge.",
+   "prompt_en": "Medium shot of a weathered 19th‑century newspaper page on a wooden table, candlelight highlighting the corner where \"Parte dos\" is faintly readable, dusty ochre palette.",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1876"
+}
