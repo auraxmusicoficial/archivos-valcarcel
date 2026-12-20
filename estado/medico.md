@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 19/12/2026 21:46 (Brasília)
+Atualizado em 20/12/2026 04:55 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 20/12 12:00 — El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7 #shorts
@@ -7,10 +7,10 @@ Atualizado em 19/12/2026 21:46 (Brasília)
 - 20/12 21:00 — Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal · Parte 2 ·
 
 ## O que eu fiz agora
-- nada: estava tudo certo
+- rodei producao.yml de novo — reparar o registro de vídeos já agendados (evita duplicado)
 
 ## Observações
-- nenhuma
+- vídeo(s) no YouTube sem registro: El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. , El susurro del inspector | El Caso Carvajal · Parte 2 · Cap.
 
 ## Avisos abertos
 - nenhum
