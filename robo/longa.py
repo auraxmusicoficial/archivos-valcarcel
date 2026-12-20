@@ -251,6 +251,25 @@ def capa(d, m, parte, imagem, saida):
     im.save(saida, quality=92)
 
 
+def variante(arq, k, saida):
+    """Outro enquadramento da mesma imagem quando ela se repete (20/12/2026): 2ª vez mais perto pela esquerda; 3ª espelhada e mais
+    perto pela direita. O corte fica perto do alto (onde ficam os rostos) para não cortar cabeças."""
+    import cv2
+    im = cv2.imread(str(arq))
+    if im is None:
+        return arq
+    h, w = im.shape[:2]
+    f = 0.74 if k == 1 else 0.70
+    cw, ch = int(w * f), int(h * f)
+    x0 = 0 if k == 1 else w - cw
+    y0 = int((h - ch) * 0.2)
+    rec = im[y0:y0 + ch, x0:x0 + cw]
+    if k >= 2:
+        rec = cv2.flip(rec, 1)
+    cv2.imwrite(str(saida), cv2.resize(rec, (w, h), interpolation=cv2.INTER_CUBIC), [cv2.IMWRITE_JPEG_QUALITY, 92])
+    return saida
+
+
 def render(caso, parte, pasta, tmp, rnd=None):
     import voz, trilha, profundidade, qa
     rnd = rnd or random.Random(f"{caso['id']}-{parte}")
@@ -284,6 +303,7 @@ def render(caso, parte, pasta, tmp, rnd=None):
     clipes, segs, usados, n = [], [], set(), 0
     from concurrent.futures import ThreadPoolExecutor
     pool, futs = ThreadPoolExecutor(2), {}   # fotos animadas em paralelo (2 processadores); vídeos de banco seguem em sequência
+    vezes = {}   # quantas vezes cada imagem já apareceu nesta parte: a repetição mostra outro pedaço dela (20/12/2026)
     for i, s in enumerate(P["secoes"]):
         ini, dd = secs_t[i]
         fim = (secs_t[i + 1][0] if i + 1 < len(secs_t) else total)
@@ -297,7 +317,9 @@ def render(caso, parte, pasta, tmp, rnd=None):
             try:
                 img = pl.get("_arquivo")
                 if pl.get("tipo") == "img" and img and Path(pasta / img).exists():
-                    futs[len(clipes)] = pool.submit(profundidade.clipe, pasta / img, c, seg, "terror", n, W, H)
+                    k = vezes.get(img, 0); vezes[img] = k + 1
+                    fonte = variante(pasta / img, k, tmp / f"var{n:03d}.jpg") if k else pasta / img
+                    futs[len(clipes)] = pool.submit(profundidade.clipe, fonte, c, seg, "terror", n + 7 * k, W, H)
                 else:
                     ultimo = (i == len(P["secoes"]) - 1 and j == len(planos) - 1)
                     clipe_video("candle flame dark" if ultimo else (pl.get("busca_en") or "dark forest night"), seg, c, rnd, usados,

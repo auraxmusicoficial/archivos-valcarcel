@@ -199,7 +199,7 @@ def orcamento(planos, limite, existe, primeiro_novo=False):
     return sum(1 for pl in resto if not pl["_reuso"])
 
 
-def reaproveitar(planos, acervo, unico=False):
+def reaproveitar(planos, acervo, unico=False, max_reuso=None):
     """Cada plano marcado _reuso recebe a imagem já feita mais parecida (mesmo lugar, mesmos personagens e objetos, mesma ação),
     sem repetir a imagem do plano vizinho. acervo = [{"arq", "pers", "esc", "objs", "pal"}]."""
     usos, ant = {}, None
@@ -216,7 +216,8 @@ def reaproveitar(planos, acervo, unico=False):
             def parecido(a):
                 return (bool(pl.get("escenario") and a["esc"] == pl.get("escenario")) or bool(pers & a["pers"]) or bool(objs & a["objs"])
                         or len(pal & a["pal"]) / (len(pal | a["pal"]) or 1) >= 0.12) and a.get("mundo", mundo) == mundo
-            bons = [a for a in acervo if parecido(a) and a["arq"] not in (ant, prox) and not (unico and usos.get(a["arq"]))]
+            bons = [a for a in acervo if parecido(a) and a["arq"] not in (ant, prox) and not (unico and usos.get(a["arq"]))
+                    and not (max_reuso is not None and usos.get(a["arq"], 0) >= max_reuso)]
             if not bons:   # nada parecido de verdade: cena de atmosfera (melhor que uma imagem errada)
                 pl["tipo"] = "vid"; pl["busca_en"] = ATMOSFERA[k % len(ATMOSFERA)] if mundo == "caso" else ATMOSFERA_HOJE[k % len(ATMOSFERA_HOJE)]
                 continue
@@ -811,7 +812,7 @@ def produzir_parte(c, parte):
         acervo = acervo_de(todos, pasta, pasta) + acervo_cenarios(d, pasta)
         if parte == 2:
             acervo += acervo_de([x for s_ in c["partes"]["1"]["secoes"] for x in s_.get("planos", [])], pasta, pasta)
-        reaproveitar(todos, acervo)
+        reaproveitar(todos, acervo, max_reuso=2)   # cada imagem no máximo 3 vezes por parte (20/12/2026); o resto vira vídeo de banco
         for pl in todos:
             if pl.get("tipo") == "img" and not pl.get("_arquivo"):
                 pl["tipo"] = "vid"; pl.setdefault("busca_en", "candle dark room")
