@@ -863,5 +863,20 @@
   "quando": "2026-12-20T09:31",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-20T14:24",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Monteverde. Capítulo 4. El reloj de bolsillo del Pad"
+ },
+ {
+  "quando": "2026-12-20T14:28",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-20T14:28",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]

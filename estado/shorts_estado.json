@@ -20,7 +20,8 @@
   "El mapa con anotaciones rojas | El Caso Carvajal · Parte 2 · Cap. 6",
   "El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7",
   "El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. 8",
-  "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3"
+  "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3",
+  "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -39,14 +40,9 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-21T22:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261207-monteverde",
-   "arq": "estado/casos/20261207-monteverde/short_capitulo_2026122119.json"
   }
  },
- "rodizio": 20,
+ "rodizio": 21,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8
