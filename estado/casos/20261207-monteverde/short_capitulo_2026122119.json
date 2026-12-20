@@ -1,0 +1,209 @@
+{
+ "titulo": "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4",
+ "texto": "El Caso Monteverde. Capítulo 4. El reloj de bolsillo del Padre Monteverde. [SFX:reloj] Lo encontraron en el fondo del pozo de las campanas, cubierto de polvo de cantera. El cristal está roto, pero las manecillas están clavadas en una hora exacta: las tres con treinta y tres de la mañana. [SFX:golpe_seco] A esa misma hora, Don Isaías vio una luz encenderse en la cripta, un lugar que debía estar bajo llave hace siglos. [SFX:llave_cerradura] En los registros del tío Elías hay una nota a lápiz que dice: \"El tiempo no se detiene por accidente, se detiene por miedo\". [SFX:latido] El Padre era un hombre de orden, obsesionado con la puntualidad, pero su reloj marca el inicio de un silencio que duró décadas. [SFX:susurros] Si el capellán estaba en la cripta, ¿quién estaba haciendo sonar el bronce en lo alto de la torre? El misterio de Monteverde se hunde en la tierra. [SFX:campana] Sígueme para el capítulo 5. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 4,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 5 ➜",
+ "cartela": {
+  "numero": 38,
+  "nome": "El Caso Monteverde"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of a red wax sealed envelope lying on an aged wooden table in a dimly lit 1924 church, candlelight flickering, dust motes in the air",
+   "busca_en": null,
+   "trecho": "El Caso Monteverde. Capítulo 4. El reloj de bolsillo del Padre Monteverde.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122119_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e5",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "old stone well interior, dark eerie cinematic scene matching:  Lo encontraron en el fondo del pozo de las campanas, cubierto de polvo de cantera.",
+   "busca_en": "old stone well interior",
+   "trecho": "[SFX:reloj] Lo encontraron en el fondo del pozo de las campanas, cubierto de polvo de cantera.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail of a pocket watch with cracked crystal, its hands frozen, placed on a wooden altar in a 1924 church, low light from stained glass",
+   "busca_en": null,
+   "trecho": "El cristal está roto, pero las manecillas están clavadas en una hora exacta:",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122119_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of the pocket watch hands pointing exactly at three thirty‑three, the background a blurred nave of the church, soft shadows",
+   "busca_en": null,
+   "trecho": "las tres con treinta y tres de la mañana.",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of a man in a 1920s dark suit standing at the stone entrance of a crypt, a faint lantern light spilling out, his face half hidden in shadow",
+   "busca_en": null,
+   "trecho": "[SFX:golpe_seco] A esa misma hora, Don Isaías vio una luz encenderse en la cripta,",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle shot",
+   "prompt_en": "Low angle view of an ancient iron door with a rusted lock, the crypt doorway looming dark beyond, dust hanging in the narrow beam of lantern light",
+   "busca_en": null,
+   "trecho": "un lugar que debía estar bajo llave hace siglos.",
+   "_reuso": true
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e4",
+   "objetos": [
+    "o5"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of a sepia photographic plate lying beside a pencil‑written note on a wooden desk, soft window light casting gentle shadows in a 1924 photography studio",
+   "busca_en": null,
+   "trecho": "[SFX:llave_cerradura] En los registros del tío Elías hay una nota a lápiz que dice:",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122119_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": null,
+   "busca_en": "candle flame closeup",
+   "trecho": "\"El tiempo no se detiene por accidente, se detiene por miedo\".",
+   "_conferido": true,
+   "_video": {
+    "id": 325753,
+    "url": "https://cdn.pixabay.com/video/2026/01/03/325753_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o4"
+   ],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of a priest in 1924 vestments adjusting his pocket watch, solemn expression, wooden pews blurred behind him, candlelight flickering",
+   "busca_en": null,
+   "trecho": "[SFX:latido] El Padre era un hombre de orden, obsesionado con la puntualidad,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122119_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "prompt_en": null,
+   "busca_en": "empty church interior night",
+   "trecho": "pero su reloj marca el inicio de un silencio que duró décadas.",
+   "_conferido": true,
+   "_video": {
+    "id": 46348,
+    "url": "https://cdn.pixabay.com/video/2020/08/04/46348-447447981_large.mp4"
+   }
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail of a broken bronze bell hanging in the church tower, a shadowed figure in a dark coat glimpsed behind it, dim twilight filtering through clouds",
+   "busca_en": null,
+   "trecho": "[SFX:susurros] Si el capellán estaba en la cripta, ¿quién estaba haciendo sonar el bronce en lo alto de la torre?",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e5",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "prompt_en": null,
+   "busca_en": "misty mine entrance",
+   "trecho": "El misterio de Monteverde se hunde en la tierra. [SFX:campana] Sígueme para el capítulo 5.",
+   "_conferido": true,
+   "_video": {
+    "id": 382582,
+    "url": "https://cdn.pixabay.com/video/2026/10/14/382582_large.mp4"
+   }
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of a red wax sealed envelope lying on a wooden desk, faint light from a nearby oil lamp, the envelope's seal glinting subtly",
+   "busca_en": null,
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1924"
+}
