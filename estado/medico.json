@@ -1,7 +1,7 @@
 {
  "dia": "2026-12-20",
  "despachos": {
-  "producao.yml": 2
+  "producao.yml": 3
  },
  "tratados": [
   48715341604,
@@ -25,5 +25,7 @@
    "vezes": 1
   }
  },
- "alertados": {}
+ "alertados": {
+  "falta:vídeo longo:2026-12-22T00:00:00+00:00": "2026-12-20T19:56:38.489431+00:00"
+ }
 }
