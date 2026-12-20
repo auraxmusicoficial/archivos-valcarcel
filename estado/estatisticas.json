@@ -1,6 +1,6 @@
 {
  "inscritos": "5",
- "views_total": "797",
+ "views_total": "819",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 47,
+   "views": 57,
    "likes": 0,
    "coment": 1
   },
@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "coment": 1
   },
@@ -160,7 +160,7 @@
    "titulo": "La sombra que no sigue el sol | El Caso Carvajal · Parte 1 · Cap. 4 #s",
    "publicado": "2026-12-18T22:00:27Z",
    "status": "public",
-   "views": 15,
+   "views": 16,
    "likes": 1,
    "coment": 0
   },
@@ -169,7 +169,7 @@
    "titulo": "El diario del patrón | El Caso Carvajal · Parte 2 · Cap. 5 #shorts",
    "publicado": "2026-12-19T15:00:10Z",
    "status": "public",
-   "views": 7,
+   "views": 8,
    "likes": 1,
    "coment": 0
   },
@@ -185,9 +185,9 @@
   {
    "id": "5BVmTz0KNJ8",
    "titulo": "El susurro del inspector | El Caso Carvajal · Parte 2 · Cap. 7 #shorts",
-   "publicado": "2026-12-20T02:16:56Z",
-   "status": "private",
-   "views": 0,
+   "publicado": "2026-12-20T15:00:20Z",
+   "status": "public",
+   "views": 2,
    "likes": 0,
    "coment": 0
   },
@@ -204,6 +204,15 @@
    "id": "7dLBAJjWQbw",
    "titulo": "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3 #shorts",
    "publicado": "2026-12-20T09:23:10Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "AQSQGn1oKTw",
+   "titulo": "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4 #shorts",
+   "publicado": "2026-12-20T14:28:13Z",
    "status": "private",
    "views": 0,
    "likes": 0,
