@@ -176,359 +176,391 @@
   "1": {
    "secoes": [
     {
-     "titulo": "8. Cierre y cliffhanger",
+     "titulo": "Apertura de la caja y saludo",
+     "modo": "conversa",
+     "intensidad": 1,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Ático de la casona, luz tenue de lámpara de aceite",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "¡Buenas, amigos! Hoy nos llegó el sobre número siete, con el caso que lleva el apellido Marín. Vamos a abrirlo juntos.",
+       "pista": "El sobre lleva una etiqueta de tinta negra y un lacre de cera roja con una luna creciente.",
+       "sonido": "[SFX: crujido de la tapa del sobre al abrirse]"
+      },
+      {
+       "lugar": "Mismo",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Dentro hay un informe policial, fotos, cartas y una botella de agua del arroyo. Todo muy curioso.",
+       "pista": "El informe policial está fechado en enero de 2015.",
+       "sonido": "[SFX: papel desdoblándose]"
+      },
+      {
+       "lugar": "Mismo",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Les cuento que este caso se desarrolla en el barrio San Ángel de la Luz, un rincón viejo de la ciudad donde el arroyo parece susurrar.",
+       "pista": "El sobre menciona la “sombra del agua”.",
+       "sonido": "[SFX: leve murmullo de agua, eco distante]"
+      },
+      {
+       "lugar": "Mismo",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "¿Listos para adentrarnos en la historia? Vamos a descubrir qué ocurrió en febrero de 2015.",
+       "pista": "El primer registro de la línea del tiempo: 3 de diciembre de 2014, publicación de Instagram de Camila.",
+       "sonido": "[SFX: clic de la cámara]"
+      }
+     ],
+     "texto": "¿Qué tal, amigos? Qué bueno que se dan una vuelta por la loma. Hoy el ático se siente distinto. Estaba revisando el escritorio del tío Elías y encontré un calendario viejo, de esos de pared, con fechas marcadas en rojo que coinciden justo con los días en que llegaban estas cajas a la casa. [SFX:madera_cruje] Es como si el tío supiera exactamente cuándo sonaría el timbre del mensajero. Pero bueno, pasemos a lo nuestro. Aquí tengo la caja número siete. De los cinco sobres que guarda, hoy sacaremos el Archivo setenta y seis. [SFX:golpe_seco] La etiqueta, con una caligrafía muy firme, dice: El Caso Marín: La sombra del agua. Año 2015. Ciudad de México. Rompamos este lacre de cera roja con el sello de una luna creciente. [SFX:llave_cerradura] Al abrirlo, sale un olor a lodo y metal. Hay un informe policial, doce fotos del arroyo San Ángel y una pequeña botella de vidrio con agua turbia que todavía conserva algo de musgo en el fondo. [SFX:agua_gotea] El barrio de San Ángel de la Luz es un rincón de fachadas de ladrillo y calles empedradas donde los pasos de la gente siempre resuenan con un eco extraño. [SFX:pasos] En febrero de 2015, esa paz se rompió. Camila Duarte, una estudiante de historia, desapareció mientras investigaba una vieja leyenda local. El expediente menciona que el arroyo parece susurrar nombres cuando la luna está alta. [SFX:susurros] El primer registro es una foto de Camila en diciembre de 2014; se ve feliz, con su cámara al hombro, ignorando que el tiempo se le estaba agotando. [SFX:reloj] ¿Qué capturó su lente en esa oscuridad que la policía no quiso ver? [SFX:estatica] Vamos a abrir el informe."
+    },
+    {
+     "titulo": "Cold open: la sombra que se eleva",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "Arroyo de San Ángel, noche sin luna",
+       "personajes": [
+        "Camila Duarte"
+       ],
+       "dialogo": "Camila murmura para sí misma mientras ajusta la cámara: “Esta será la mejor parte del documental…”.",
+       "pista": "La cámara de Camila está grabando en formato digital, con la luz de la linterna de su mochila.",
+       "sonido": "[SFX: chapoteo leve del agua]"
+      },
+      {
+       "lugar": "Arroyo de San Ángel",
+       "personajes": [
+        "Camila Duarte"
+       ],
+       "dialogo": "Lanza la flecha de madera al agua y dice en voz baja: “Que el río guarde el secreto”.",
+       "pista": "La flecha lleva tallados idénticos a la lanza encontrada en el almacén.",
+       "sonido": "[SFX: silbido del tren a lo lejos, sincronizado con el impacto]"
+      },
+      {
+       "lugar": "Arroyo de San Ángel",
+       "personajes": [
+        "Camila Duarte"
+       ],
+       "dialogo": "Al volver la cámara, la sombra de la lanza se proyecta sobre la superficie y parece elevarse.",
+       "pista": "Una sombra acuática aparece en la foto número 3 del sobre.",
+       "sonido": "[SFX: susurro apenas audible del viento entre las rocas]"
+      },
+      {
+       "lugar": "Arroyo de San Ángel",
+       "personajes": [
+        "Camila Duarte"
+       ],
+       "dialogo": "La cámara se apaga repentinamente, y el último frame muestra una silueta humana al fondo del agua.",
+       "pista": "El archivo de video está incompleto y muestra distorsión por humedad.",
+       "sonido": "[SFX: clic de la cámara al apagarse]"
+      }
+     ],
+     "texto": "La noche del cinco de febrero de dos mil quince no había luna sobre San Ángel de la Luz. Las viejas casas de ladrillo rojo y balcones de hierro parecían dormir, pero el arroyo... el arroyo arrastraba su corriente espesa con olor a limo y tierra mojada.\n\nCamila Duarte bajó con cuidado por la rampa de piedra. [SFX:pasos] Llevaba su cámara digital colgada al cuello y una pequeña linterna sujeta a la mochila, iluminando apenas unos palmos frente a sus botas. En las grabaciones recuperadas se escucha el eco constante del canal, ese goteo subterráneo que nunca descansa en el barrio. [SFX:agua_gotea] Camila se detuvo a medio puente, acomodó el lente y murmuró para sí misma: «Esta será la mejor parte del documental...».\n\nA lo lejos, en algún callejón empedrado, un perro ladró sin convicción. [SFX:perro_lejos] Hacía frío. Camila contuvo el aliento un segundo. [SFX:respiracion] De su bolso sacó una delgada vara de madera oscura, afilada en un extremo y labrada a mano con pequeñas incisiones onduladas: olas diminutas que imitaban el cauce del agua. La policía confirmaría más tarde que ese tallado era idéntico a una lanza antigua registrada en el almacén de la esquina. Camila se asomó a la baranda de hierro, extendió el brazo sobre el fondo oscuro y soltó en un murmullo tembloroso: «Que el río guarde el secreto».\n\nLa madera cayó de punta contra el agua. [SFX:golpe_seco]\n\nJusto en ese milisegundo exacto, a tres cuadras de ahí, el puente ferroviario vibró con el paso nocturno del tren. Los durmientes viejos crujieron con un lamento metálico que resonó bajo el agua. [SFX:madera_cruje] Camila apuntó el visor de la cámara hacia el centro del arroyo. Debería haber visto solo ondas circulares deshaciéndose en la penumbra. Pero la fotografía número tres del expediente muestra otra cosa.\n\nLa sombra proyectada por la madera no se hundió. Bajo la débil luz ámbar del farol, la silueta oscura pareció engrosarse, estirarse sobre la superficie del agua y levantarse, como si una presencia líquida se pusiera de pie en medio de la corriente. Entre las piedras de la ribera corrió un rumor helado, un silbido que parecía articular palabras perdidas. [SFX:susurros]\n\nEl pulso de Camila se disparó frente al visor. [SFX:latido] La imagen empezó a vibrar con una interferencia extraña, líneas grises devorando los colores de la pantalla digital. [SFX:estatica] En el último cuadro útil del archivo, medio segundo antes de apagarse por completo, el lente capturó algo más en el fondo del agua: no era el lecho pedregoso, sino los hombros inmóviles de una silueta humana que miraba directamente hacia la orilla.\n\nLa cámara se apagó. Y Camila Duarte nunca volvió a subir la rampa."
+    },
+    {
+     "titulo": "Los testigos del barrio",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "Casa de María Elena, patio iluminado por una farola de gas",
+       "personajes": [
+        "María Elena Torres",
+        "Julián (voz en off)"
+       ],
+       "dialogo": "María Elena recuerda: “En 1912 se hacía un ritual donde la flecha liberaba el alma…”.",
+       "pista": "En su cuaderno de campo escribe: “Ritual de flecha al agua, sombra cada vez que toca”.",
+       "sonido": "[SFX: crujido de la silla de madera]"
+      },
+      {
+       "lugar": "Casa de María Elena",
+       "personajes": [
+        "María Elena Torres"
+       ],
+       "dialogo": "Menciona que Roberto Salas siempre hablaba de “limpiar la zona” y que ella temía ser culpable.",
+       "pista": "Roberto había intentado comprar la casa de María Elena años atrás.",
+       "sonido": "[SFX: suave murmullo de la brisa nocturna]"
+      },
+      {
+       "lugar": "Almacén del Norte, interior",
+       "personajes": [
+        "Ana Lucía Méndez"
+       ],
+       "dialogo": "Ana Lucía muestra una caja con ofrendas antiguas, incluye una botella similar a la del sobre.",
+       "pista": "La botella tiene la misma tipo de corcho que el del sobre, pero con una gota de tinta azul.",
+       "sonido": "[SFX: eco de pasos sobre tablas oxidadas]"
+      },
+      {
+       "lugar": "Almacén del Norte",
+       "personajes": [
+        "Ana Lucía Méndez"
+       ],
+       "dialogo": "Comenta que la sombra que la gente ve es “solo la luz jugando con el agua”.",
+       "pista": "Una carta anónima menciona: “No todo lo que brilla es mito”.",
+       "sonido": "[SFX: tenue tintineo de una cadena]"
+      }
+     ],
+     "texto": "La desaparición de Camila Duarte no fue recibida con sorpresa por todos; en San Ángel de la Luz, el silencio es una forma de protección. El informe policial detalla la primera visita a la casa de María Elena Torres. Imaginen un patio pequeño, rodeado de muros de adobe, donde el olor a tierra mojada se mezcla con el gas de la farola que chisporrotea en la entrada.\n\n[SFX:madera_cruje]\n\nMaría Elena se acomoda en su silla de roble, con los ojos fijos en la corriente que pasa a pocos metros de su puerta. «En mil novecientos doce —dice con una voz que suena a ceniza—, no le teníamos miedo al arroyo. Se hacía un ritual donde la flecha liberaba el alma del que ya no estaba». El historiador que llevaba el cuaderno de campo anotó con pulso rápido: Ritual de flecha al agua, sombra cada vez que toca. María Elena no es una mujer de fantasías; ella recuerda que, antes de la desaparición, Roberto Salas andaba merodeando con demasiada frecuencia. «Él siempre hablaba de limpiar la zona, de quitar los estorbos», confiesa ella mientras [SFX:susurros] el murmullo de la brisa nocturna agita las enredaderas del patio. Roberto no solo quería el progreso; años atrás, intentó comprar la casa de María Elena por una miseria, buscando adueñarse de cada metro que colindaba con el cauce del agua.\n\nLa atmósfera cambia cuando el expediente nos lleva al Almacén del Norte. Es un edificio de ladrillo rojo, imponente, que parece absorber la humedad del barrio.\n\n[SFX:pasos]\n\nLos pasos de la policía sobre las tablas oxidadas del interior generan un eco hueco, como si el edificio estuviera vacío por dentro. Ana Lucía Méndez los recibe con una manta de lana sobre los hombros. No parece asustada, sino cansada. Ella saca de una estantería una caja con ofrendas antiguas que ha ido recogiendo de la ribera a lo largo de los meses. Entre ellas hay una botella de vidrio, hermana de la que tengo ahora sobre mi escritorio, pero con un detalle que rompe la lógica del tiempo: el corcho tiene una diminuta gota de tinta azul, fresca, demasiado brillante para ser una reliquia.\n\n[SFX:agua_gotea]\n\n«La sombra que la gente ve es solo la luz jugando con el agua —dice Ana Lucía, aunque sus manos tiemblan al cerrar la caja—. Son reflejos de los faroles, nada más». Sin embargo, la policía encontró una carta anónima escondida entre los sacos de grano del almacén. La caligrafía es errática, casi violenta. Solo dice: No todo lo que brilla es mito.\n\n[SFX:cadenas]\n\nUn tenue tintineo de una cadena se escucha desde el sótano del almacén, un sonido metálico que corta el aire viciado. [SFX:puerta_cruje] Una de las puertas interiores se abre apenas unos centímetros por la corriente, revelando una oscuridad que parece tener peso propio. Si la sombra es solo un juego de luces, ¿por qué el nombre de Roberto Salas aparece en cada rincón del barrio, como una mancha de aceite que el agua no puede lavar? ¿Y qué hacía esa gota de tinta fresca en una ofrenda que se supone olvidada?"
+    },
+    {
+     "titulo": "El sospechoso mecánico",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "Almacén del Norte, oficina trasera",
+       "personajes": [
+        "Martín Rivas",
+        "Roberto Salas"
+       ],
+       "dialogo": "Martín revisa su reloj y pregunta por unas herramientas que desaparecieron.",
+       "pista": "Roberto menciona que la lanza estaba en el almacén para “inventario”.",
+       "sonido": "[SFX: clic de una caja registradora]"
+      },
+      {
+       "lugar": "Almacén del Norte",
+       "personajes": [
+        "Roberto Salas"
+       ],
+       "dialogo": "Roberto, con tono calculador, dice: “Si la gente cree en la sombra, podemos movernos sin ser vistos”.",
+       "pista": "En una carta anónima se escribe: “El truco está en la luz”.",
+       "sonido": "[SFX: susurro de una puerta que se cierra]"
+      },
+      {
+       "lugar": "Almacén del Norte, sótano oculto",
+       "personajes": [
+        "Martín Rivas"
+       ],
+       "dialogo": "Martín descubre una caja con una lanza de madera tallada, idéntica a la que usó Camila.",
+       "pista": "Marcas de quemado en la base coinciden con el fuego de una linterna usada bajo el puente.",
+       "sonido": "[SFX: eco de una gota de agua golpeando el suelo]"
+      },
+      {
+       "lugar": "Almacén del Norte",
+       "personajes": [
+        "Martín Rivas"
+       ],
+       "dialogo": "Se lleva la lanza sin saber que está vinculada al ritual.",
+       "pista": "En el informe policial se anota que la lanza estaba catalogada como “herramienta de obra”.",
+       "sonido": "[SFX: crujido de la madera al ser arrastrada]"
+      }
+     ],
+     "texto": "Esa misma noche, el aire dentro del Almacén del Norte olía a polvo viejo y cartón húmedo. Martín Rivas entró a la oficina trasera limpiándose las manos con un trapo sucio de grasa. Miró la esfera de su reloj de pulsera [SFX:reloj], nervioso, marcando los segundos con un tic tac que parecía rebotar contra los anaqueles metálicos. Frente a él, Roberto Salas pasaba las hojas de un libro de contabilidad sin mirarlo a los ojos.\n\n—Me faltan dos llaves de tuercas y la barra de hierro —soltó Martín, con la voz áspera y el ceño fruncido—. Te alquilé el espacio del fondo para guardar herramienta limpia, Roberto. No para que me falten cosas.\n\nRoberto cerró el libro con calma [SFX:golpe_seco]. Levantó la vista, ajustándose el reloj dorado en la muñeca, y dibujó una sonrisa fría, ensayada, que no le llegaba a los párpados.\n\n—Nadie te ha robado nada, muchacho —respondió en un tono bajo y calculador—. Moví unas cajas para el inventario. Entre ellas, una lanza de madera que me dejaron a consignación. Todo está registrado.\n\nMartín apretó la mandíbula. Había algo turbio en la tranquilidad del comerciante, una frialdad que no encajaba con el pánico que carcomía al barrio por la ausencia de Camila. Roberto se inclinó ligeramente sobre el escritorio, bajando la voz hasta convertirla casi en un murmullo entre dientes.\n\n—Si la gente sigue entretenida rezándole a la sombra del arroyo —dijo Roberto—, nosotros podemos movernos sin que nadie meta las narices donde no debe.\n\nUna de las cartas anónimas recopiladas en el expediente contenía una línea escrita con máquina que cobraría sentido mucho después: «El truco no está en el agua; el truco está en la luz».\n\n[SFX:puerta_cruje] Roberto salió hacia la entrada principal, cerrando la mampara con un giro seco de pestillo [SFX:llave_cerradura]. Martín esperó a escuchar sus pisadas alejarse por la acera de piedra [SFX:pasos]. En cuanto quedó solo, caminó hacia el rincón del fondo, retiró unas tarimas apiladas y levantó la trampilla disimulada en el suelo.\n\nEl sótano era una cavidad fría y angosta donde el olor a moho se mezclaba con la humedad subterránea del canal vecino. [SFX:agua_gotea] Una gota caía a intervalos exactos contra el cemento, marcando un ritmo lento. Con una linterna de mano, Martín alumbró una caja alargada de madera vieja. Al abrirla, la vio.\n\nEra la lanza tallada con ondas semejantes a corrientes de agua, de punta afilada y oscura. Al examinar el extremo inferior, la luz reveló manchas circulares de hollín reciente, marcas idénticas al calor concentrado de una lámpara de carburo usada bajo la arcada del puente. Sin comprender el peligro, Martín la tomó para sacarla de allí, arrastrándola sobre el entarimado [SFX:madera_cruje], creyendo que solo recuperaba un objeto ajeno. En los registros oficiales, aquel madero figuraría días más tarde como una simple herramienta de obra, un error burocrático que casi sepulta la verdad.\n\nPero al subir la trampilla, Martín sintió que un aire helado le rozaba la nuca. ¿Por qué una supuesta reliquia de inventario guardaba el rastro fresco de fuego reciente junto al arroyo?"
+    },
+    {
+     "titulo": "La desaparición y la investigación",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "Arroyo de San Ángel, madrugada del 5 de febrero",
+       "personajes": [
+        "Camila Duarte",
+        "Martín Rivas (breve aparición)"
+       ],
+       "dialogo": "Camila grita: “¡Martín, ayuda!”. Martín corre, pero la sombra se refleja antes de que él la alcance.",
+       "pista": "El video muestra la flecha impactando y, justo después, una silueta humana bajo el agua.",
+       "sonido": "[SFX: silbido del tren que se vuelve más fuerte]"
+      },
+      {
+       "lugar": "Comisaría local",
+       "personajes": [
+        "Policía (voz en off), Julián (voz en off)"
+       ],
+       "dialogo": "El informe policial describe la escena, menciona la lanza encontrada y la falta de testigos claros.",
+       "pista": "El informe señala que la botella de agua tenía una pequeña mancha azul.",
+       "sonido": "[SFX: papel rasgándose]"
+      },
+      {
+       "lugar": "Casa de María Elena",
+       "personajes": [
+        "María Elena Torres"
+       ],
+       "dialogo": "María Elena repite el relato del ritual y advierte: “Si alguien usa la sombra, el río guardará su secreto”.",
+       "pista": "En su cuaderno aparece una anotación marginal sobre una flecha de madera disparada en 1912.",
+       "sonido": "[SFX: campanilla de la iglesia distante]"
+      },
+      {
+       "lugar": "Almacén del Norte",
+       "personajes": [
+        "Roberto Salas"
+       ],
+       "dialogo": "Roberto susurra al teléfono: “Todo está listo, la sombra hará que nadie nos busque”.",
+       "pista": "Una carta anónima dirigida a Roberto menciona “el plan bajo la luna”.",
+       "sonido": "[SFX: zumbido bajo del motor de un coche]"
+      }
+     ],
+     "texto": "La madrugada del cinco de febrero, el frío en el Barrio de San Ángel no era solo climático; era una presencia física que se pegaba a los huesos y te obligaba a mirar por encima del hombro. Tengo aquí el informe policial original, y es curioso notar cómo la caligrafía del oficial se vuelve más errática a medida que avanza el texto. Es como si el papel mismo transmitiera la urgencia de cerrar el expediente antes de que cayera la noche. [SFX:golpe_seco] Camila Duarte estaba allí, en la orilla del arroyo, con su cámara ajustada para captar lo que el ojo humano suele ignorar por miedo o por simple rutina. El agua, densa y oscura, apenas se movía bajo los viejos puentes de piedra, reflejando el ámbar mortecino de los faroles de gas que chisporroteaban con el viento. De pronto, un impacto seco cortó el aire. [SFX:agua_gotea]\n\n—¡Martín, ayuda! —el grito de Camila desgarró el silencio absoluto de la calle empedrada. [SFX:grito]\n\nMartín Rivas, que apenas se había alejado unos metros para revisar una avería en el callejón, corrió desesperado. Sus botas resonaban con violencia contra la piedra húmeda [SFX:pasos], pero cuando llegó a la ribera, solo encontró el trípode volcado y la cámara grabando hacia el vacío de la corriente. En la superficie del agua, una sombra alargada, similar a una lanza negra, se hundía lentamente, desafiando toda lógica de la luz. Al fondo, el silbido de un tren lejano vibraba en el suelo, pero no había rastro de la joven.\n\nEl informe policial de dos mil quince describe la escena con una frialdad que asusta. Mencionan la lanza de madera hallada días después cerca del Almacén del Norte, pero señalan la falta absoluta de testigos claros. Sin embargo, hay un detalle que la policía anotó casi como una curiosidad sin importancia: en el corcho de la pequeña botella de vidrio con agua del arroyo, la prueba O-dos, se detectó una minúscula mancha de tinta azul. [SFX:estatica]\n\nFui a buscar respuestas en las notas de María Elena Torres. En su pequeña casa de adobe, el olor a maíz y cempasúchil parece detener el tiempo mientras la campana de la iglesia suena a lo lejos. [SFX:campana]\n\n—Si alguien usa la sombra, el río guardará su secreto —me dijo María Elena con una voz que parecía venir de otra época.\n\nEn su cuaderno de campo, en un margen amarillento, encontré una anotación de mil novecientos doce. Los antiguos del barrio realizaban un ritual funerario: disparaban una flecha de madera al agua para liberar las almas. Según el registro, la sombra aparecía siempre antes de que la madera tocara el fondo.\n\nMientras tanto, en la penumbra del Almacén del Norte, Roberto Salas sostenía un auricular con manos que no dejaban de sudar. [SFX:telefono_antiguo]\n\n—Todo está listo —susurró hacia la oscuridad—. La sombra hará que nadie nos busque. [SFX:susurros]\n\nSobre su escritorio descansaba una carta anónima que mencionaba el plan bajo la luna. Pero, ¿qué había captado realmente la cámara de Camila antes de caer? Justo cuando el video parece cortarse por la humedad, se distingue algo imposible: una silueta humana moviéndose bajo la corriente, donde no debería haber aire para respirar. [SFX:latido]"
+    },
+    {
+     "titulo": "La prueba de la tinta azul",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Ático, mesa del escritorio",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián examina la botella y descubre una minúscula huella de tinta azul en el corcho.",
+       "pista": "La tinta coincide con la pluma de Roberto, encontrada entre sus pertenencias.",
+       "sonido": "[SFX: crujido del corcho al abrirse]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Compara la tinta con la pluma del sobre de Roberto y confirma la coincidencia.",
+       "pista": "El sello de cera roja del sobre tiene la misma marca de la pluma.",
+       "sonido": "[SFX: chisporroteo de la lámpara de aceite]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Menciona que la tinta azul era usada por Roberto para marcar documentos falsos.",
+       "pista": "En el informe policial se menciona que Roberto falsificaba inventarios.",
+       "sonido": "[SFX: susurro del viento fuera de la ventana]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Concluye que la botella fue manipulada por Roberto para crear la pista falsa.",
+       "pista": "La botella contiene agua del arroyo, pero el sello de cera indica manipulación posterior.",
+       "sonido": "[SFX: gota de agua cayendo sobre la mesa]"
+      }
+     ],
+     "texto": "Esa silueta en el video... les juro que me hizo apartar la vista un segundo. No es solo el movimiento fluido bajo la corriente, es la intención que se percibe en esa sombra acechando desde el fondo. Pero miren esto que encontré entre las pruebas, porque aquí es donde la historia da un giro que te hace dudar de qué es más aterrador: si un fantasma o la desesperación de un hombre acorralado.\n\nTomo la pequeña botella de vidrio que venía protegida en el sobre número siete. [SFX:agua_gotea]. El agua del arroyo de San Ángel sigue ahí, turbia, atrapada en el tiempo desde aquel 2015. Al girarla bajo la luz, noté algo que a simple vista parece una mancha de humedad o moho bajo el lacre. Pero usé la lupa y la verdad es otra. En el borde del corcho, atrapada entre las fibras de la madera y el cristal, hay una huella mínima de tinta azul. Un azul cobalto muy específico, casi eléctrico. [SFX:madera_cruje].\n\nBusqué entre los anexos del informe policial y encontré la referencia a la pluma de Roberto Salas. Era su posesión más preciada, una herramienta de precisión que usaba para algo mucho más oscuro que firmar recibos: con ella falsificaba los inventarios del almacén, borrando deudas y creando activos fantasma para engañar a los prestamistas que ya le pisaban los talones. [SFX:reloj]. Al comparar la muestra de la botella con los documentos incautados, la coincidencia fue absoluta. Roberto no solo conocía la leyenda del arroyo; él la estaba fabricando.\n\nImaginen la escena: Roberto, sudando bajo la luz de la luna, llenando botellas con agua sucia para dejarlas como \"ofrendas\" en la ribera, alimentando la paranoia de vecinas como María Elena para que nadie se acercara al almacén. [SFX:susurros]. Quería que el barrio mirara hacia lo sobrenatural, que culparan a los maleficios de las ancianas, mientras él ocultaba el fraude que le estaba destruyendo la vida. Pero en su prisa, en ese nerviosismo de quien se sabe perseguido, manchó el corcho con sus propios dedos. Un error humano que desmorona todo su teatro. [SFX:pasos].\n\nSin embargo, hay un problema que no me deja tranquilo. Si Roberto fabricó las pruebas para encubrir sus crímenes, ¿cómo explicamos lo que Camila grabó realmente? [SFX:latido]. Porque mientras él jugaba a ser un espíritu con lanzas de madera y botellas de tinta, algo más se movía en las profundidades de San Ángel. Algo que no necesitaba trucos de luz para helar la sangre. En la última página del cuaderno del historiador, hay un boceto de lo que se encontró pegado a los pilares del puente de hierro poco después de que el video se cortara. [SFX:agua_gotea]. No era madera, ni era humano. ¿Qué fue lo que Camila Duarte vio en el reflejo antes de que el arroyo se la llevara para siempre? [SFX:golpe_seco]."
+    },
+    {
+     "titulo": "El desenlace de la captura",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "Almacén del Norte, noche de arresto",
+       "personajes": [
+        "Roberto Salas",
+        "Policía",
+        "Julián (voz en off)"
+       ],
+       "dialogo": "Roberto es confrontado con el video de Camila que muestra su rostro sosteniendo la lanza.",
+       "pista": "El video, aunque dañado, revela la silueta de Roberto bajo la luz del tren.",
+       "sonido": "[SFX: sirena policial distante]"
+      },
+      {
+       "lugar": "Almacén del Norte",
+       "personajes": [
+        "Roberto Salas"
+       ],
+       "dialogo": "Roberto, bajo presión, confiesa que usó la sombra para distraer mientras secuestraba a Camila.",
+       "pista": "Admite haber comprado la lanza en un mercado de antigüedades.",
+       "sonido": "[SFX: puerta de metal cerrándose]"
+      },
+      {
+       "lugar": "Comisaría",
+       "personajes": [
+        "Policía",
+        "Julián (voz en off)"
+       ],
+       "dialogo": "Se registra la confesión y se asegura la lanza como evidencia.",
+       "pista": "El informe final menciona la coincidencia de la marca de la lanza con la de Roberto.",
+       "sonido": "[SFX: máquina de escribir antigua]"
+      },
+      {
+       "lugar": "Arroyo de San Ángel, madrugada del 20 de mayo",
+       "personajes": [
+        "María Elena Torres",
+        "Ana Lucía Méndez"
+       ],
+       "dialogo": "Organizan una ceremonia para cerrar el arroyo; sin embargo, la sombra reaparece brevemente en el agua.",
+       "pista": "La sombra se muestra solo como reflejo de la lanza bajo la luna, sin movimiento propio.",
+       "sonido": "[SFX: eco del agua y el silbido del tren que se aleja]"
+      }
+     ],
+     "texto": "La respuesta a esa pregunta estaba atrapada en un archivo digital que la humedad del lodo casi devora por completo. Cuando los agentes de investigación entraron al Almacén del Norte aquella madrugada, el aire olía a moho, a hierro oxidado y a una desesperación que se podía cortar con un cuchillo. [SFX:puerta_golpe]. Roberto Salas no se movió de su viejo escritorio de roble; permaneció sentado, con la mirada perdida en el segundero de un reloj de pared que marcaba el tiempo con una insistencia macabra. [SFX:reloj]. Los oficiales colocaron la cámara de Camila, aún manchada de sedimentos, frente a él. \"Mire la pantalla, Roberto\", ordenó el inspector jefe con una frialdad que helaba los huesos. Al principio, el video solo mostraba la oscuridad absoluta del arroyo, pero de pronto, el silbido lejano del tren de las tres de la mañana atravesó la grabación. Fue entonces cuando la luz del ferrocarril barrió el puente de hierro, iluminando por un segundo exacto la silueta de un hombre que sostenía la lanza de madera tallada sobre el agua. [SFX:estatica]. \n\nRoberto bajó la cabeza, y el patrón de ondas tallado en la madera de la lanza que estaba recargada contra la pared de su oficina pareció cobrar vida bajo la luz de las lámparas. \"Ella no debió bajar al cauce esa noche\", susurró con una voz que sonaba como el crujido de ramas secas. [SFX:respiracion]. \"El banco no entiende de leyendas, solo de deudas. Yo solo necesitaba que el barrio tuviera miedo, que nadie se acercara al almacén mientras movía la mercancía\". [SFX:silla_arrastre]. Esa noche, mientras el metal de las esposas se cerraba en sus muñecas con un chasquido definitivo, Roberto confesó que había comprado la lanza en un mercado de antigüedades para simular el ritual de 1912. La sombra que aterrorizaba a los vecinos no era más que el reflejo de la madera manipulada con trucos de luz y espejos ocultos bajo el puente. [SFX:llave_cerradura]. \n\nEl caso parecía cerrado con el rigor de un informe policial. Sin embargo, el 20 de mayo, antes de que el sol lograra romper la neblina de San Ángel, María Elena Torres y Ana Lucía Méndez se reunieron en la orilla del arroyo para una última ceremonia. No hubo gritos, solo el murmullo de oraciones y el aroma del cempasúchil flotando en el agua estancada. [SFX:agua_gotea]. Querían despedir a Camila y silenciar el miedo. Pero justo cuando el silencio era más profundo, un chapoteo rítmico las obligó a mirar hacia el centro del cauce. [SFX:susurros]. Una sombra alargada y oscura emergió de las profundidades, moviéndose con una voluntad propia que desafiaba toda lógica. Si el culpable estaba tras las rejas y la lanza bajo custodia policial... ¿de quién era el reflejo que las observaba desde el fondo del agua? [SFX:golpe_seco]."
+    },
+    {
+     "titulo": "Cierre y llamado a la Parte 2",
      "modo": "cierre",
      "intensidad": 3,
      "ambiente": "interior_silencio",
      "que_pasa": [
       {
-       "lugar": "escritorio",
+       "lugar": "Ático, luz de la lámpara titilando",
        "personajes": [
         "Julián"
        ],
-       "accion": "Julián cierra la caja con la cera roja",
-       "dialogo": "“El caso no termina aquí”",
-       "sonido": "el crujido del sello"
+       "dialogo": "Bueno, amigos, ahí lo tienen. La sombra del agua tenía una explicación muy humana, pero el eco del arroyo sigue allí.",
+       "pista": "El calendario del tío Elías que Julián encontró muestra marcas en los mismos días que llegaron cajas, una pista que aún no hemos explorado.",
+       "sonido": "[SFX: chasquido de la llama de la lámpara]"
       },
       {
-       "lugar": "escritorio",
+       "lugar": "Ático",
        "personajes": [
         "Julián"
        ],
-       "accion": "Mira a la cámara, una sonrisa suave",
-       "dialogo": "“¿Qué creen que ocurrió?”",
-       "sonido": "el silencio que sigue"
+       "dialogo": "¿Qué opinan? ¿Creen que la sombra fue sólo truco de luz o hay algo más bajo la superficie?",
+       "pista": "La carta anónima sin tinta sugiere que alguien más observaba los hechos.",
+       "sonido": "[SFX: crujido de la madera del suelo]"
       },
       {
-       "lugar": "escritorio",
+       "lugar": "Ático",
        "personajes": [
         "Julián"
        ],
-       "accion": "Invita a la audiencia a la Parte 2",
-       "dialogo": "“Sigan con nosotros, y compartan sus teorías”",
-       "sonido": "el leve clic del botón de reproducción"
+       "dialogo": "En la próxima caja encontraremos otro fragmento que podría conectar el caso Marín con la historia de la casona. No se lo pierdan.",
+       "pista": "Una foto del archivo muestra una sombra similar en otro lugar del pueblo.",
+       "sonido": "[SFX: susurro del viento entrando por la ventana]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Dejen sus teorías en los comentarios y nos vemos en la Parte 2. La noche es larga y los archivos siguen llegando.",
+       "pista": "Ninguna, el llamado a la comunidad es la última pieza.",
+       "sonido": "[SFX: silencio prolongado, solo el leve zumbido de la lámpara]"
       }
      ],
-     "texto": "La lente de la cámara de Camila Duarte apenas lograba enfocar entre la densa neblina que subía del arroyo de San Ángel. El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. [SFX:reloj]. A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. [SFX:perro_lejos]. Camila dio un paso hacia la orilla, buscando el ángulo perfecto para documentar ese extraño patrón de olas que tanto la obsesionaba en sus investigaciones. Pero el suelo de barro cedió bajo su peso. [SFX:madera_cruje]. De pronto, una silueta se proyectó con violencia sobre el muro de piedra del puente, una sombra alargada y afilada como una lanza antigua lista para el combate. La joven soltó el equipo por el impacto del miedo. [SFX:golpe_seco]. La cámara quedó encallada entre las rocas húmedas, grabando de lado el cielo nublado y el borde del agua que golpeaba rítmicamente contra el cemento. [SFX:agua_gotea]. Mientras la cámara de Camila se apaga, la sombra de la lanza se eleva del agua y desaparece, dejando un susurro que dice: \"¿Quién la verá ahora?\". [SFX:susurros]. Luego, el video se pierde en una lluvia de ruido visual. [SFX:estatica].\n\nVaya forma de cerrar esta primera parte del expediente, ¿no les parece? Aquí, en la quietud de este ático, hasta el menor ruido me pone en alerta. [SFX:madera_cruje]. He estado revisando los márgenes del cuaderno de campo que venía en el sobre y hay detalles que no cuadran con un simple accidente. Por cierto, encontré algo curioso mientras acomodaba los estantes: el tío Elías tenía un calendario viejo aquí arriba, y las fechas en las que llegaban estas cajas de remitente anónimo coinciden exactamente con los días que él marcaba con una cruz de cera roja. [SFX:madera_cruje]. El caso no termina aquí. Roberto Salas cree que puede ocultar su rastro tras leyendas locales, pero esa lanza de madera y la desaparición de Camila Duarte son piezas de un rompecabezas mucho más oscuro. ¿Qué creen que ocurrió realmente en esa orilla? Los espero en la Parte dos para abrir el siguiente sobre de este archivo siete. Compartan sus teorías en los comentarios; a veces ustedes ven lo que a mí se me escapa. Sigan con nosotros.",
-     "planos": [
-      {
-       "n": 0,
-       "tipo": "img",
-       "personajes": [
-        "p3"
-       ],
-       "escenario": "e1",
-       "objetos": [
-        "o3"
-       ],
-       "encuadre": "Medium shot, misty night: camera on tripod half‑submerged in water, fog rolling off the arroyo, lantern light flickering on the wet wood",
-       "prompt_en": "Medium shot, misty night: a handheld video camera half submerged in the muddy water of San Ángel arroyo, dense fog rising, soft amber lantern glow reflecting on the surface, wooden bridge in background, no faces visible",
-       "trecho": "La lente de la cámara de Camila Duarte apenas lograba enfocar entre la densa neblina que subía del arroyo de San Ángel.",
-       "_alvo": "img/p1_0_0.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_0.jpg"
-      },
-      {
-       "n": 1,
-       "tipo": "img",
-       "personajes": [],
-       "escenario": "",
-       "objetos": [],
-       "encuadre": "Close-up digital timer display",
-       "busca_en": "digital clock ticking night",
-       "trecho": "El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. [SFX:reloj].",
-       "_conferido": true,
-       "prompt_en": "digital clock ticking night, dark eerie cinematic scene matching: El segundero digital avanzaba implacable en la esquina de la pantalla, marcando el pulso de una noche que no perdonaba. .",
-       "_alvo": "img/p1_0_1.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_1.jpg"
-      },
-      {
-       "n": 2,
-       "tipo": "img",
-       "personajes": [],
-       "escenario": "",
-       "objetos": [],
-       "encuadre": "Long shot, street at night",
-       "busca_en": "dog bark cobblestone night",
-       "trecho": "A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. [SFX:perro_lejos].",
-       "_conferido": true,
-       "prompt_en": "dog bark cobblestone night, dark eerie cinematic scene matching: A lo lejos, el ladrido de un perro solitario rompía el silencio de las calles empedradas, anunciando que la medianoche ya estaba sobre el barrio. .",
-       "_alvo": "img/p1_0_2.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_2.jpg"
-      },
-      {
-       "n": 3,
-       "tipo": "img",
-       "personajes": [
-        "p3"
-       ],
-       "escenario": "e1",
-       "objetos": [],
-       "encuadre": "Low angle wide shot, woman stepping toward water: foot splashing, lantern in hand, patterned wave shadows on stone walls",
-       "prompt_en": "Low angle wide shot, woman in 2015 casual clothes stepping toward the arroyo edge, lantern held low, patterned wave shadows cast on the brick walls, mist and rippling water, no face shown",
-       "trecho": "Camila dio un paso hacia la orilla, buscando el ángulo perfecto para documentar ese extraño patrón de olas que tanto la obsesionaba en sus investigaciones.",
-       "_alvo": "img/p1_0_3.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_3.jpg"
-      },
-      {
-       "n": 4,
-       "tipo": "img",
-       "personajes": [
-        "p3"
-       ],
-       "escenario": "e1",
-       "objetos": [],
-       "encuadre": "Detail shot, mud giving way: close up of boot sinking into soft mud, water seeping up",
-       "prompt_en": "Detail shot of a boot sole sinking into wet mud of the arroyo, water rising around it, lantern light glinting on the mud, no faces",
-       "trecho": "Pero el suelo de barro cedió bajo su peso. [SFX:madera_cruje].",
-       "_alvo": "img/p1_0_4.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_4.jpg"
-      },
-      {
-       "n": 5,
-       "tipo": "img",
-       "personajes": [],
-       "escenario": "e1",
-       "objetos": [
-        "o1"
-       ],
-       "encuadre": "High angle silhouette: long wooden spear shape projected on stone bridge wall, dramatic contrast",
-       "prompt_en": "High angle silhouette of a long wooden spear projected onto the stone bridge wall, dark against the misty night, lantern amber glow outlining the shape, no people",
-       "trecho": "De pronto, una silueta se proyectó con violencia sobre el muro de piedra del puente, una sombra alargada y afilada como una lanza antigua lista para el combate.",
-       "_alvo": "img/p1_0_5.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_5.jpg"
-      },
-      {
-       "n": 6,
-       "tipo": "img",
-       "personajes": [
-        "p3"
-       ],
-       "escenario": "e1",
-       "objetos": [],
-       "encuadre": "Medium close-up, hands dropping equipment: camera, notebook, lantern falling into water",
-       "prompt_en": "Medium close-up of hands letting go of a handheld camera, notebook, and lantern as they fall into the arroyo, ripples spreading, lantern light flickering, no faces",
-       "trecho": "La joven soltó el equipo por el impacto del miedo. [SFX:golpe_seco].",
-       "_alvo": "img/p1_0_6.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_6.jpg"
-      },
-      {
-       "n": 7,
-       "tipo": "img",
-       "personajes": [],
-       "escenario": "e1",
-       "objetos": [
-        "o3"
-       ],
-       "encuadre": "Side view, camera stuck among rocks: lens pointing at cloudy sky, water splashing against cement",
-       "prompt_en": "Side view of a handheld camera lodged among wet rocks, lens aimed at a cloudy sky, water repeatedly hitting the cement edge, amber lantern glow reflected on the metal, no faces",
-       "trecho": "La cámara quedó encallada entre las rocas húmedas, grabando de lado el cielo nublado y el borde del agua que golpeaba rítmicamente contra el cemento. [SFX:agua_gotea].",
-       "_alvo": "img/p1_0_7.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_7.jpg"
-      },
-      {
-       "n": 8,
-       "tipo": "img",
-       "personajes": [],
-       "escenario": "e1",
-       "objetos": [
-        "o1"
-       ],
-       "encuadre": "Medium shot, wooden spear emerging from water, ethereal mist, faint whisper text overlay",
-       "prompt_en": "Medium shot of a wooden spear rising from the arroyo water, mist swirling around it, faint whisper visible as text, lantern amber light in background, no people",
-       "trecho": "Mientras la cámara de Camila se apaga, la sombra de la lanza se eleva del agua y desaparece, dejando un susurro que dice: \"¿Quién la verá ahora?\". [SFX:susurros].",
-       "_alvo": "img/p1_0_8.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_8.jpg"
-      },
-      {
-       "n": 9,
-       "tipo": "vid",
-       "personajes": [],
-       "escenario": "",
-       "objetos": [],
-       "encuadre": "Static glitch effect",
-       "busca_en": "video static noise",
-       "trecho": "Luego, el video se pierde en una lluvia de ruido visual. [SFX:estatica]. Vaya forma de cerrar esta primera parte del expediente, ¿no les parece?",
-       "_conferido": true,
-       "_video": {
-        "id": 337120,
-        "url": "https://cdn.pixabay.com/video/2026/02/28/337120_large.mp4"
-       },
-       "_alvo": "img/p1_0_9.jpg",
-       "_modo": "cierre"
-      },
-      {
-       "n": 10,
-       "tipo": "img",
-       "personajes": [
-        "p1"
-       ],
-       "escenario": "e3",
-       "objetos": [],
-       "encuadre": "Wide shot, attic filled with boxes: dust motes in amber lantern light, silhouette of narrator at a desk",
-       "prompt_en": "Wide shot of an attic with wooden boxes stacked to the ceiling, dust motes illuminated by soft amber lanterns, a lone figure standing beside a desk, no facial details",
-       "trecho": "Aquí, en la quietud de este ático, hasta el menor ruido me pone en alerta. [SFX:madera_cruje].",
-       "_alvo": "img/p1_0_10.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_10.jpg"
-      },
-      {
-       "n": 11,
-       "tipo": "img",
-       "personajes": [
-        "p1"
-       ],
-       "escenario": "e3",
-       "objetos": [
-        "o3"
-       ],
-       "encuadre": "Close-up, notebook margins: handwritten notes, ink smudges, red wax seal visible on the edge of a file",
-       "prompt_en": "Close-up of an open field notebook on a wooden desk, margins filled with cramped handwriting, a red wax seal partially visible on a file edge, lantern light casting soft shadows",
-       "trecho": "He estado revisando los márgenes del cuaderno de campo que venía en el sobre y hay detalles que no cuadran con un simple accidente.",
-       "_alvo": "img/p1_0_11.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_11.jpg"
-      },
-      {
-       "n": 12,
-       "tipo": "img",
-       "personajes": [
-        "p1"
-       ],
-       "escenario": "e3",
-       "objetos": [],
-       "encuadre": "Medium shot, old calendar on attic wall: yellowed pages, red wax cross marks on several dates",
-       "prompt_en": "Medium shot of an old wall calendar hanging in the attic, yellowed paper, several dates marked with a red wax cross, soft amber illumination from a nearby lantern",
-       "trecho": "Por cierto, encontré algo curioso mientras acomodaba los estantes: el tío Elías tenía un calendario viejo aquí arriba,",
-       "_alvo": "img/p1_0_12.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_12.jpg"
-      },
-      {
-       "n": 13,
-       "tipo": "img",
-       "personajes": [
-        "p1"
-       ],
-       "escenario": "e3",
-       "objetos": [],
-       "encuadre": "Detail shot, red wax cross aligning with box arrival dates: close-up of calendar beside a wooden box label with matching date",
-       "prompt_en": "Detail shot of a calendar page showing a red wax cross beside a wooden box label bearing the same date, amber lantern light highlighting the wax, no faces",
-       "trecho": "y las fechas en las que llegaban estas cajas de remitente anónimo coinciden exactamente con los días que él marcaba con una cruz de cera roja. [SFX:madera_cruje].",
-       "_alvo": "img/p1_0_13.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_13.jpg"
-      },
-      {
-       "n": 14,
-       "tipo": "img",
-       "personajes": [],
-       "escenario": "",
-       "objetos": [],
-       "encuadre": "Slow pan, empty attic",
-       "busca_en": "empty attic pan night",
-       "trecho": "El caso no termina aquí.",
-       "_conferido": true,
-       "prompt_en": "empty attic pan night, dark eerie cinematic scene matching: El caso no termina aquí.",
-       "_alvo": "img/p1_0_14.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_14.jpg"
-      },
-      {
-       "n": 15,
-       "tipo": "img",
-       "personajes": [
-        "p4"
-       ],
-       "escenario": "e2",
-       "objetos": [
-        "o1"
-       ],
-       "encuadre": "Medium shot, man holding wooden spear behind his back in dim warehouse, shadows stretching on brick walls",
-       "prompt_en": "Medium shot of a man in 2015 casual attire standing in a dimly lit northern warehouse, holding a wooden spear behind his back, shadows stretching across the red brick walls, amber lantern light from a hanging bulb",
-       "trecho": "Roberto Salas cree que puede ocultar su rastro tras leyendas locales, pero esa lanza de madera y la desaparición de Camila Duarte son piezas de un rompecabezas mucho más oscuro.",
-       "_alvo": "img/p1_0_15.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_15.jpg"
-      },
-      {
-       "n": 16,
-       "tipo": "vid",
-       "personajes": [],
-       "escenario": "",
-       "objetos": [],
-       "encuadre": "Close-up, ticking clock hands",
-       "busca_en": "clock hands ticking night",
-       "trecho": "¿Qué creen que ocurrió realmente en esa orilla? Los espero en la Parte dos para abrir el siguiente sobre de este archivo siete.",
-       "_conferido": true,
-       "_video": {
-        "id": 37006,
-        "url": "https://cdn.pixabay.com/video/2020/04/23/37006-413208203_large.mp4"
-       },
-       "_alvo": "img/p1_0_16.jpg",
-       "_modo": "cierre"
-      },
-      {
-       "n": 17,
-       "tipo": "img",
-       "personajes": [
-        "p1",
-        "p5"
-       ],
-       "escenario": "e3",
-       "objetos": [],
-       "encuadre": "Two‑shot, narrator and second witness sharing theories over a table of opened boxes, lantern light flickering",
-       "prompt_en": "Two‑shot of a narrator and a second witness seated at a wooden table cluttered with opened boxes, lanterns casting soft amber light, both leaning forward, faces not fully visible",
-       "trecho": "Compartan sus teorías en los comentarios; a veces ustedes ven lo que a mí se me escapa. Sigan con nosotros.",
-       "_alvo": "img/p1_0_17.jpg",
-       "_modo": "cierre",
-       "_reuso": false,
-       "_arquivo": "img/p1_0_17.jpg"
-      }
-     ]
+     "texto": "En el último fotograma de esa grabación recuperada, justo cuando la batería cede, la silueta se desprende de la corriente. Mientras la cámara de Camila se apaga, la sombra de la lanza se eleva del agua y desaparece, dejando un susurro que hiela la sangre: \"¿Quién la verá ahora?\". [SFX:susurros].\n\nY la pantalla se fue a negro.\n\nBueno, amigos... ahí lo tienen. La sombra del agua tenía una explicación muy humana, pero el eco del arroyo sigue allí. El archivo cierra su primera parte dejándonos con más preguntas que certezas. Por un lado, tenemos la frialdad de Roberto Salas, la codicia y una farsa montada para encubrir un crimen; pero por el otro... ese murmullo entre las rocas que se niega a desaparecer.\n\n[SFX:madera_cruje].\n\nAquí en el ático, mientras ordenaba los documentos de este sobre número siete, me topé con algo inquietante en el escritorio. Encontré un calendario viejo de mi tío Elías, con varios días marcados a lápiz. Al compararlos con el libro de registro de la casona, me di cuenta de que coinciden de manera exacta con las fechas en que llegaron las cajas a la puerta. No sé todavía qué significa, pero es una pieza que no encaja del todo.\n\n¿Qué opinan ustedes? ¿Creen que la sombra fue sólo un elaborado truco de luz y reflejos sobre la corriente, o realmente habita algo más bajo la superficie de ese viejo barrio? ¿Por qué la última carta anónima del expediente vino con la tinta completamente borrada?\n\nEn la Parte Dos vamos a revisar los informes periciales que faltan, el análisis de esa pequeña botella de vidrio y el desenlace de esta investigación. No se lo pierdan, porque lo que descubrió la policía cambia por completo el sentido de la historia.\n\nDejen todas sus teorías en los comentarios; los leo a todos con calma. La noche es larga, la neblina ya cubre Real de Ánimas y los archivos siguen llegando. Nos vemos en la Parte Dos."
     }
    ],
    "meta": {
     "titulo": "El Caso Marín: La sombra del agua | Parte 1",
-    "descricao": "Un arroyo que atraviesa el viejo barrio se convierte en el epicentro de extrañas desapariciones. Los vecinos escuchan susurros que se arrastran entre la corriente y el silencio. ¿Miedo, burla o verdad? La historia apenas comienza.",
+    "descricao": "Un arroyo que atraviesa el viejo barrio se vuelve el eco de voces que desaparecen. Los vecinos se dividen entre el miedo y la burla, mientras los susurros persisten. Cada noche, la corriente guarda un secreto que nadie ha logrado desvelar.",
     "tags": [
-     "ElCasoMarín",
-     "sombredelagua",
-     "misterio",
-     "desapariciones",
-     "arroyo",
-     "RealDeÁnimas",
-     "archivosValcárcel",
-     "terror",
-     "investigación",
-     "paranormal",
-     "casoParte1",
-     "youtubeEspañol"
+     "CasoMarín",
+     "Misterio",
+     "Desapariciones",
+     "Arroyo",
+     "LeyendasUrbanas",
+     "Terror",
+     "Investigación",
+     "RealdeÁnimas",
+     "ArchivoValcárcel",
+     "Paranormal",
+     "Suspenso",
+     "Narración"
     ],
-    "texto_capa": "AGUA SOMBRÍA"
+    "texto_capa": "AGUA MORTAL"
    }
   },
   "2": {
