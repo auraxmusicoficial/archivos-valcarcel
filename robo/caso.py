@@ -221,7 +221,12 @@ def estrutura(d, parte):
          "sección, pero contadas en profundidad. La primera sección de historia abre con un cold open (una imagen inquietante concreta); "
          "cada sección termina con una pregunta o mini giro; la intensidad sube en ondas (calma, tensión, respiro, más tensión), con el pico "
          "en la penúltima sección de historia. Responde SOLO JSON: {\"secciones\": [...]}")
-    return _json(p)["secciones"][:8]
+    for _ in range(3):
+        secs = (_json(p).get("secciones") or [])[:8]
+        if len(secs) >= 6:
+            return secs
+        print("estrutura com poucas seções:", len(secs), "— peço de novo")
+    return secs
 
 
 def garantir_sfx(texto, minimo):
@@ -398,20 +403,10 @@ def meta(d, parte):
     return m
 
 
-def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False, guia_serie="", permitir_lore=False, fichas=None):
+def escrever_parte(d, parte, numero, pista, especial180=False, serie=None):
+    """Escreve as seções de uma parte. Refaz se sair curta demais (20/12/2026: a Parte 1 do caso Marín saiu com 1 seção e 2,6 min)."""
     serie = serie or {}
-    d = dossie(rnd, usados, ligacao, especial180, guia_serie, permitir_lore, fichas=fichas); print("dossiê:", d.get("titulo"))
-    d["_permitir_lore"] = permitir_lore
-    if especial180:
-        d["especial180"] = True; d["final"] = "abierto"
-    if ligacao:
-        d["ligacao"] = {"numero": ligacao["numero"], "titulo": ligacao["titulo"], "videos": ligacao.get("videos", []),
-                        "como": d.get("conexion", "")}
-    d = ambientacao(revisar(d)); d["pista_lore"] = pista; d["numero"] = numero
-    if caixa:
-        d["caja_numero"], d["sobres_en_caja"] = caixa["caja"], caixa["sobres"]
-    caso = {"dossie": d, "partes": {}}
-    for parte in (1, 2):
+    for tentativa in range(3):
         secs = estrutura(d, parte); anterior = ""
         for i, s in enumerate(secs):
             extra = ""
@@ -444,7 +439,28 @@ def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None,
                 extra = f"Termina en este cliffhanger: {d.get('gancho_parte1')}. Luego Julián invita a la Parte 2 y a dejar teorías en los comentarios, sin decir adiós."
             s["texto"] = escrever_secao(d, parte, s, i, anterior, extra); anterior = s["texto"]
             print(f"  parte {parte} seção {i + 1}: {len(s['texto'].split())} palavras")
-        caso["partes"][str(parte)] = {"secoes": secs, "meta": meta(d, parte)}
+        total = sum(len(s_["texto"].split()) for s_ in secs)
+        if len(secs) >= 6 and total >= 2500:
+            break
+        print(f"PARTE {parte} curta demais ({len(secs)} seções, {total} palavras): refaço")
+    return {"secoes": secs, "meta": meta(d, parte)}
+
+
+def criar(rnd, usados, pista, numero=None, caixa=None, ligacao=None, serie=None, especial180=False, guia_serie="", permitir_lore=False, fichas=None):
+    serie = serie or {}
+    d = dossie(rnd, usados, ligacao, especial180, guia_serie, permitir_lore, fichas=fichas); print("dossiê:", d.get("titulo"))
+    d["_permitir_lore"] = permitir_lore
+    if especial180:
+        d["especial180"] = True; d["final"] = "abierto"
+    if ligacao:
+        d["ligacao"] = {"numero": ligacao["numero"], "titulo": ligacao["titulo"], "videos": ligacao.get("videos", []),
+                        "como": d.get("conexion", "")}
+    d = ambientacao(revisar(d)); d["pista_lore"] = pista; d["numero"] = numero
+    if caixa:
+        d["caja_numero"], d["sobres_en_caja"] = caixa["caja"], caixa["sobres"]
+    caso = {"dossie": d, "partes": {}}
+    for parte in (1, 2):
+        caso["partes"][str(parte)] = escrever_parte(d, parte, numero, pista, especial180, serie)
     return caso
 
 

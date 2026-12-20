@@ -344,10 +344,10 @@ def escolher_tipo_short(alvo, sh_estado):
             sem_data.append(c)
     if futuros:
         return "capitulo", min(futuros, key=lambda x: x[0])[1]
+    if sem_data:   # o próximo caso (ainda sem data) vem antes de um caso que já terminou
+        return "capitulo", sem_data[0]
     if recentes:
         return "capitulo", max(recentes, key=lambda x: x[0])[1]
-    if sem_data:
-        return "capitulo", sem_data[0]
     return "familia", caso_atual()
 
 
@@ -1045,6 +1045,16 @@ def renomear_capitulos():
 def main():
     if "renomear" in sys.argv:
         return renomear_capitulos()
+    if "refazer1" in sys.argv:   # reescreve a Parte 1 do próximo caso que ainda não saiu (ex.: roteiro curto demais) e já produz
+        for c in casos_fila():
+            if not _pub(c, "1"):
+                d = c["dossie"]
+                c["partes"]["1"] = CASO.escrever_parte(d, 1, d.get("numero"), d.get("pista_lore", ""), d.get("especial180", False))
+                c.get("ganchos_titulo", {}).pop("1", None); c.get("status", {}).pop("1", None)
+                salvar(CASOS / c["id"] / "caso.json", c); git_salvar(f"valcarcel: Parte 1 de {c['id']} reescrita")
+                print("Parte 1 reescrita:", c["id"], [len(s_["texto"].split()) for s_ in c["partes"]["1"]["secoes"]])
+                break
+        sys.argv = [sys.argv[0], "longo"]
     if "tirar" in sys.argv:
         tirar_shorts()
         sys.argv = [sys.argv[0], "short"]   # e já faz os Shorts novos nos horários liberados
