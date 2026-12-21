@@ -1,6 +1,6 @@
 {
  "inscritos": "5",
- "views_total": "819",
+ "views_total": "902",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 65,
+   "views": 68,
    "likes": 0,
    "coment": 1
   },
@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 14,
+   "views": 17,
    "likes": 0,
    "coment": 1
   },
@@ -97,7 +97,7 @@
    "titulo": "La mano del inspector desaparece al sostener la pluma | El Caso Carvaj",
    "publicado": "2026-12-19T00:00:33Z",
    "status": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "coment": 1
   },
@@ -142,7 +142,7 @@
    "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal ·",
    "publicado": "2026-12-21T00:00:21Z",
    "status": "public",
-   "views": 32,
+   "views": 36,
    "likes": 1,
    "coment": 1
   },
@@ -196,16 +196,16 @@
    "titulo": "El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. 8 #shorts",
    "publicado": "2026-12-20T22:00:08Z",
    "status": "public",
-   "views": 10,
+   "views": 16,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "7dLBAJjWQbw",
    "titulo": "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3 #shorts",
-   "publicado": "2026-12-20T09:23:10Z",
-   "status": "private",
-   "views": 0,
+   "publicado": "2026-12-21T15:00:30Z",
+   "status": "public",
+   "views": 1,
    "likes": 0,
    "coment": 0
   },
@@ -214,7 +214,7 @@
    "titulo": "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4 #shorts",
    "publicado": "2026-12-20T14:28:13Z",
    "status": "private",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "coment": 0
   },
@@ -231,6 +231,24 @@
    "id": "r7IFJFirstQ",
    "titulo": "La botella que guardaba la tinta del culpable | El Caso Marín · Parte ",
    "publicado": "2026-12-20T23:29:44Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "8CZVMMDDXJ4",
+   "titulo": "El agua que nunca calla | El Caso Marín · Parte 1 · Cap. 1 #shorts",
+   "publicado": "2026-12-21T10:31:24Z",
+   "status": "private",
+   "views": 1,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "WyjvxANfBPM",
+   "titulo": "La cámara en la orilla | El Caso Marín · Parte 1 · Cap. 2 #shorts",
+   "publicado": "2026-12-21T10:36:48Z",
    "status": "private",
    "views": 0,
    "likes": 0,
