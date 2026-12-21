@@ -1,0 +1,198 @@
+{
+ "titulo": "El agua que nunca calla | El Caso Marín · Parte 1 · Cap. 1",
+ "texto": "El Caso Marín. Capítulo 1. San Ángel de la Luz es un barrio de fachadas rojas donde el tiempo parece espesarse junto al arroyo. En 2015, este cauce dejó de ser un simple adorno del paisaje. [SFX:agua_gotea] Los vecinos dicen que el agua tiene memoria y que, al caer la noche, el sonido de la corriente se transforma en algo distinto. [SFX:susurros] Hola, soy Julián. Acabo de abrir un sobre de la caja siete que me dejó el tío Elías. Contiene doce fotos nocturnas donde la neblina parece tener dedos. [SFX:madera_cruje] Hay una tensión extraña en las notas del expediente; hablan de una sombra que no se proyecta desde la orilla, sino que emerge desde el fondo. [SFX:latido] ¿Qué es lo que realmente arrastra esa corriente cuando los faroles de gas empiezan a chisporrotear? [SFX:golpe_seco] El barrio se divide entre el miedo y el silencio. Sígueme para el capítulo 2. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 76,
+  "nome": "El Caso Marín"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of a dimly lit wooden warehouse interior, dust motes in amber lantern light, deep midnight blue shadows, carved wave pattern visible on a wooden beam, night",
+   "trecho": "El Caso Marín. Capítulo 1.",
+   "_capa": true,
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Long shot",
+   "prompt_en": "Long shot of San Ángel de la Luz street, red brick facades, iron wrought balconies, cobblestones glistening with rain, gas lanterns flickering, deep midnight blue sky, amber glow",
+   "trecho": "San Ángel de la Luz es un barrio de fachadas rojas donde el tiempo parece espesarse junto al arroyo.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of the arroyo at night, water reflecting amber lantern light, faint algae smell hinted by mist, carved wave pattern rippling on the surface, moonlight",
+   "trecho": "En 2015, este cauce dejó de ser un simple adorno del paisaje.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of water flowing over stones, faint echo of distant train whistle, branches cracking under water, deep midnight blue tones, amber highlights",
+   "trecho": "[SFX:agua_gotea] Los vecinos dicen que el agua tiene memoria y que, al caer la noche,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "man speaking softly",
+   "trecho": "el sonido de la corriente se transforma en algo distinto. [SFX:susurros] Hola, soy Julián.",
+   "_conferido": true,
+   "_video": {
+    "id": 135320,
+    "url": "https://cdn.pixabay.com/video/2022/10/17/135320-761287316_large.mp4"
+   }
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Medium shot over the shoulder",
+   "prompt_en": "Medium over‑the‑shoulder shot of María Elena Torres opening an old envelope on a wooden table, amber lantern casting soft light, a vintage camera recording device visible beside the envelope, carved wave pattern shadow on the wall",
+   "trecho": "Acabo de abrir un sobre de la caja siete que me dejó el tío Elías.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close‑up of a photograph spread on the table, night fog swirling, faint hands of María Elena adjusting the frame, the image shows a dark river with misty fingers, amber glow from lantern",
+   "trecho": "Contiene doce fotos nocturnas donde la neblina parece tener dedos.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of María Elena reading handwritten notes, candlelight flickering, her face half‑lit, tension evident in her posture, carved wave pattern reflected in a nearby glass of water",
+   "trecho": "[SFX:madera_cruje] Hay una tensión extraña en las notas del expediente;",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Point‑of‑view shot",
+   "prompt_en": "POV shot from the riverbank looking into the water, a dark shape rising from the depths, no visible source on the shore, deep midnight blue water, amber lanterns in the background",
+   "trecho": "hablan de una sombra que no se proyecta desde la orilla,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle shot",
+   "prompt_en": "Low angle shot of gas lanterns sputtering, their flames casting elongated shadows that mimic wave patterns on the cobblestones, distant train whistle echoing",
+   "trecho": "sino que emerge desde el fondo.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "prompt_en": "Wide night view of the barrio divided by a faint line of illuminated houses, some windows dark, others amber, the river cutting through, atmosphere of fear and silence",
+   "trecho": "[SFX:latido] ¿Qué es lo que realmente arrastra esa corriente cuando los faroles de gas empiezan a chisporrotear?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "street lantern flicker",
+   "trecho": "[SFX:golpe_seco] El barrio se divide entre el miedo y el silencio.",
+   "_conferido": true,
+   "prompt_en": "street lantern flicker, dark eerie cinematic scene matching:  El barrio se divide entre el miedo y el silencio.",
+   "_reuso": true
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of a wooden crate labeled 'Parte 2' stacked among other boxes in the warehouse, amber light from a hanging lantern, carved wave motif shadowing the floor",
+   "trecho": "Sígueme para el capítulo 2.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "Close‑up of a handwritten note tucked inside a folder, the ink slightly smudged, the words unreadable, amber glow highlighting the paper’s edge, wave pattern reflected in a nearby puddle",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2015"
+}
