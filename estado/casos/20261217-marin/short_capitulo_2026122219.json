@@ -1,0 +1,179 @@
+{
+ "titulo": "La cámara en la orilla | El Caso Marín · Parte 1 · Cap. 2",
+ "texto": "El Caso Marín. Capítulo 2. Ayer les hablé del arroyo, pero hoy el archivo me muestra un rostro: Camila Duarte. Una estudiante de historia que buscaba documentar lo que otros preferían olvidar. [SFX:pasos] El expediente dice que su mochila apareció intacta sobre una piedra húmeda, pero ella no. [SFX:estatica] Lo más inquietante es su cámara digital. Al encenderla, los peritos encontraron una sola toma fija hacia el puente de hierro. [SFX:viento] No hay gritos, solo el sonido rítmico del agua y, de pronto, un crujido que no pertenece a la naturaleza. [SFX:madera_cruje] Camila siempre decía que quería capturar la verdad, pero parece que la verdad la capturó a ella primero. [SFX:respiracion] ¿Por qué alguien dejaría atrás su equipo más preciado sin señales de lucha? [SFX:golpes_puerta] Hay algo en ese video que hiela la sangre. Sígueme para el capítulo 3. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 76,
+  "nome": "El Caso Marín"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the San Ángel arroyo at night, cobblestone banks, iron lanterns flickering amber, deep midnight blue sky, subtle wave pattern reflected on water",
+   "trecho": "El Caso Marín. Capítulo 2.",
+   "_capa": true,
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of Camila Duarte standing on the balcony of her house, back to camera, looking over the arroyo, lantern light casting amber glow, wave pattern shadow on wall",
+   "trecho": "Ayer les hablé del arroyo, pero hoy el archivo me muestra un rostro: Camila Duarte.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of Camila's hands holding a leather-bound notebook, candlelight flickering, the carved wave pattern visible on the wooden table surface",
+   "trecho": "Una estudiante de historia que buscaba documentar lo que otros preferían olvidar.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail shot of a wet stone by the arroyo with a backpack lying open, water droplets glistening, a bottle of arroyo water half-submerged beside it, amber lantern glow in background",
+   "trecho": "[SFX:pasos] El expediente dice que su mochila apareció intacta sobre una piedra húmeda, pero ella no.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of a digital camera lying on the stone, screen dark, the carved wave pattern reflected on its metal body, soft lantern light illuminating",
+   "trecho": "[SFX:estatica] Lo más inquietante es su cámara digital.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Point of view",
+   "busca_en": "camera screen bridge",
+   "trecho": "Al encenderla, los peritos encontraron una sola toma fija hacia el puente de hierro.",
+   "_conferido": true,
+   "_video": {
+    "id": 31851,
+    "url": "https://cdn.pixabay.com/video/2020/02/01/31851-389009390_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Long shot",
+   "busca_en": "river night ambience",
+   "trecho": "[SFX:viento] No hay gritos, solo el sonido rítmico del agua y, de pronto,",
+   "_conferido": true,
+   "_video": {
+    "id": 191289,
+    "url": "https://cdn.pixabay.com/video/2023/11/29/191289-889685047_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle shot",
+   "prompt_en": "Low angle shot of the iron bridge over the arroyo at night, distant train whistle echoing, a broken branch snapping over the water, shadows forming wave pattern on the bridge arches",
+   "trecho": "un crujido que no pertenece a la naturaleza.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium close-up",
+   "prompt_en": "Medium close-up of Camila's profile turned away, lips slightly moving as if speaking, lantern light catching the edge of her hair, the wave motif visible on the wall behind her",
+   "trecho": "[SFX:madera_cruje] Camila siempre decía que quería capturar la verdad, pero parece que la verdad la capturó a ella primero.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of Martín Rivas entering the dimly lit northern warehouse, lantern in hand, dust motes floating, wooden crates casting long shadows with wave pattern silhouettes",
+   "trecho": "[SFX:respiracion] ¿Por qué alguien dejaría atrás su equipo más preciado sin señales de lucha?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "busca_en": "cold breath night",
+   "trecho": "[SFX:golpes_puerta] Hay algo en ese video que hiela la sangre. Sígueme para el capítulo 3.",
+   "_conferido": true,
+   "prompt_en": "cold breath night, dark eerie cinematic scene matching:  Hay algo en ese video que hiela la sangre. Sígueme para el capítulo 3.",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "prompt_en": "Wide shot of María Elena's living room at night, lanterns casting amber light, the carved wave pattern recurring on a wooden beam, a faint silhouette of a figure in the doorway, atmosphere heavy with mystery",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2015"
+}
