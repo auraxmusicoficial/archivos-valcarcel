@@ -998,5 +998,25 @@
   "quando": "2026-12-21T10:36",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-21T22:13",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Corte a 1953."
+ },
+ {
+  "quando": "2026-12-21T22:19",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Porque el informe de la inspección sanitaria que tengo aquí "
+ },
+ {
+  "quando": "2026-12-21T23:19",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-21T23:20",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
