@@ -983,5 +983,20 @@
   "quando": "2026-12-21T10:31",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-21T10:32",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Marín. Capítulo 2."
+ },
+ {
+  "quando": "2026-12-21T10:36",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-21T10:36",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
