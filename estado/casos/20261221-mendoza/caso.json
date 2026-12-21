@@ -4637,7 +4637,224 @@
       "Señala el cuerno de madera sobre la mesa. 'Y este objeto... curiosamente, aparece en el recorte de periódico de 1953 como un símbolo, pero nadie explicó por qué está aquí, en el fondo de una mina olvidada.'",
       "Abre el diario de Joaquín, el joven minero. 'Vamos al grano. Si el llanto es un eco, ¿qué lo genera? Y si Joaquín murió atrapado, ¿cuál fue el último sonido que escuchó antes del derrumbe? Abramos el expediente completo.'"
      ],
-     "texto": "El sonido de mis pasos en la madera vieja es el único ruido que rompe el silencio del ático. [SFX:pasos] La puerta se cierra con un chasquido suave, como si estuviera aceptando la visita. [SFX:puerta_golpe] Me acerco al escritorio del tío y saco el sobre de la Caja 11, colocándolo sobre la mesa con una reverencia casi reverente. “Señores, estamos aquí. La Parte 1 nos dejó con el informe sanitario y esa foto del atardecer que no terminaba de encajar. Comentaron mucho sobre si el llanto era un fantasma o un truco, ¿no? Yo también lo pensaba.”\n\nMiro a los presentes y, con una sonrisa que no llega a los ojos, digo: “Algunos decían que era la viuda, María Luisa, llorando de noche. Pero recordemos: la carta decía que ella pidió la muerte del ingeniero para salvar a la familia, no para maldecirlos.” El aire se vuelve denso, como si las palabras estuvieran cargadas de polvo y pólvora.\n\nColoco el cuerno de madera sobre la mesa. Su superficie rugosa brilla bajo la lámpara de aceite. “Y este objeto… curiosamente aparece en el recorte de periódico de 1953 como un símbolo, pero nadie explicó por qué está aquí, en el fondo de una mina olvidada.” [SFX:cuerno] Suena como un eco lejano de un tambor que ya no suena.\n\nAbro el diario de Joaquín. Sus páginas crujen suavemente. “Vamos al grano. Si el llanto es un eco, ¿qué lo genera? Y si Joaquín murió atrapado, ¿cuál fue el último sonido que escuchó antes del derrumbe?” [SFX:diario] Sus palabras se mezclan con el susurro del viento que se cuela por la ventana abierta, haciendo que la habitación parezca un escenario de un viejo teatro.\n\nEl silencio se vuelve casi audible, antes de que un leve latido se escuche en la pared, como si la propia casa respirara. [SFX:latido] ¿Qué será lo que escuchó el último hombre antes de que la tierra lo abrazara?"
+     "texto": "El sonido de mis pasos en la madera vieja es el único ruido que rompe el silencio del ático. [SFX:pasos] La puerta se cierra con un chasquido suave, como si estuviera aceptando la visita. [SFX:puerta_golpe] Me acerco al escritorio del tío y saco el sobre de la Caja 11, colocándolo sobre la mesa con una reverencia casi reverente. “Señores, estamos aquí. La Parte 1 nos dejó con el informe sanitario y esa foto del atardecer que no terminaba de encajar. Comentaron mucho sobre si el llanto era un fantasma o un truco, ¿no? Yo también lo pensaba.”\n\nMiro a los presentes y, con una sonrisa que no llega a los ojos, digo: “Algunos decían que era la viuda, María Luisa, llorando de noche. Pero recordemos: la carta decía que ella pidió la muerte del ingeniero para salvar a la familia, no para maldecirlos.” El aire se vuelve denso, como si las palabras estuvieran cargadas de polvo y pólvora.\n\nColoco el cuerno de madera sobre la mesa. Su superficie rugosa brilla bajo la lámpara de aceite. “Y este objeto… curiosamente aparece en el recorte de periódico de 1953 como un símbolo, pero nadie explicó por qué está aquí, en el fondo de una mina olvidada.” [SFX:cuerno] Suena como un eco lejano de un tambor que ya no suena.\n\nAbro el diario de Joaquín. Sus páginas crujen suavemente. “Vamos al grano. Si el llanto es un eco, ¿qué lo genera? Y si Joaquín murió atrapado, ¿cuál fue el último sonido que escuchó antes del derrumbe?” [SFX:diario] Sus palabras se mezclan con el susurro del viento que se cuela por la ventana abierta, haciendo que la habitación parezca un escenario de un viejo teatro.\n\nEl silencio se vuelve casi audible, antes de que un leve latido se escuche en la pared, como si la propia casa respirara. [SFX:latido] ¿Qué será lo que escuchó el último hombre antes de que la tierra lo abrazara?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Low angle wide shot, dim lantern light",
+       "prompt_en": "attic with old wooden floor, close-up of a pair of hands stepping on creaking boards, soft lantern glow, dust motes in air",
+       "trecho": "El sonido de mis pasos en la madera vieja es el único ruido que rompe el silencio del ático.",
+       "_alvo": "img/p2_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot, side view",
+       "prompt_en": "old attic door swinging shut, wooden hinges creaking, warm oil lamp illumination, hands reaching for the handle",
+       "trecho": "[SFX:pasos] La puerta se cierra con un chasquido suave, como si estuviera aceptando la visita.",
+       "_alvo": "img/p2_0_1.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up of hands placing a sealed envelope on a desk",
+       "prompt_en": "weathered desk in attic, hands gently set a thick red-waxed envelope from Box 11 onto the surface, oil lamp flickering",
+       "trecho": "[SFX:puerta_golpe] Me acerco al escritorio del tío y saco el sobre de la Caja 11, colocándolo sobre la mesa con una reverencia casi reverente. “Señores, estamos aquí.",
+       "_alvo": "img/p2_0_2.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old photograph sliding",
+       "trecho": "La Parte 1 nos dejó con el informe sanitario y esa foto del atardecer que no terminaba de encajar.",
+       "_conferido": true,
+       "prompt_en": "old photograph sliding, dark eerie cinematic scene matching: La Parte 1 nos dejó con el informe sanitario y esa foto del atardecer que no terminaba de encajar.",
+       "_alvo": "img/p2_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_0.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "whispering wind",
+       "trecho": "Comentaron mucho sobre si el llanto era un fantasma o un truco, ¿no?",
+       "_conferido": true,
+       "_video": {
+        "id": 26790,
+        "url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4"
+       },
+       "_alvo": "img/p2_0_4.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot, over the shoulder",
+       "prompt_en": "hands of a man in a dark sweater gesturing while speaking, attic walls lined with boxes, soft lamp light casting long shadows",
+       "trecho": "Yo también lo pensaba.”\n\nMiro a los presentes y, con una sonrisa que no llega a los ojos, digo: “Algunos decían que era la viuda, María Luisa, llorando de noche.",
+       "_alvo": "img/p2_0_5.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Close-up, detail",
+       "prompt_en": "crumpled parchment with faint ink, hands turning the page, dust swirling, lamp flame trembling",
+       "trecho": "Pero recordemos: la carta decía que ella pidió la muerte del ingeniero para salvar a la familia, no para maldecirlos.” El aire se vuelve denso, como si las palabras estuvieran cargadas de polvo y pólvora.",
+       "_alvo": "img/p2_0_6.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side lighting",
+       "prompt_en": "rough wooden horn placed on the desk, its grain catching amber candlelight, hands adjusting its position, faint echo visualized as ripple",
+       "trecho": "Coloco el cuerno de madera sobre la mesa. Su superficie rugosa brilla bajo la lámpara de aceite. “Y este objeto…",
+       "_alvo": "img/p2_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "old newspaper clipping from 1953, visible only as texture, the wooden horn silhouette faintly embossed, hands tracing the image",
+       "trecho": "curiosamente aparece en el recorte de periódico de 1953 como un símbolo, pero nadie explicó por qué está aquí, en el fondo de una mina olvidada.” [SFX:cuerno] Suena como un eco lejano de un tambor que ya no suena.",
+       "_alvo": "img/p2_0_8.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Medium shot, low angle",
+       "prompt_en": "hands opening a leather-bound diary, pages rustling, attic shadows deepening, oil lamp flame steady",
+       "trecho": "Abro el diario de Joaquín. Sus páginas crujen suavemente. “Vamos al grano. Si el llanto es un eco, ¿qué lo genera?",
+       "_alvo": "img/p2_0_9.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Close-up, point of view",
+       "prompt_en": "view through an open attic window, wind whipping paper, faint howl outside, hands holding the diary steady",
+       "trecho": "Y si Joaquín murió atrapado, ¿cuál fue el último sonido que escuchó antes del derrumbe?” [SFX:diario] Sus palabras se mezclan con el susurro del viento que se cuela por la ventana abierta, haciendo que la habitación parezca un escenario de un viejo teatro.",
+       "_alvo": "img/p2_0_10.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "heartbeat echo",
+       "trecho": "El silencio se vuelve casi audible, antes de que un leve latido se escuche en la pared, como si la propia casa respirara.",
+       "_conferido": true,
+       "prompt_en": "heartbeat echo, dark eerie cinematic scene matching: El silencio se vuelve casi audible, antes de que un leve latido se escuche en la pared, como si la propia casa respirara.",
+       "_alvo": "img/p2_0_11.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_7.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "attic",
+       "objetos": [],
+       "encuadre": "Extreme close-up, detail",
+       "prompt_en": "hands hovering above a sealed envelope, fingertips barely touching, lamp light reflecting on red wax seal, anticipation in the air",
+       "trecho": "[SFX:latido] ¿Qué será lo que escuchó el último hombre antes de que la tierra lo abrazara?",
+       "_alvo": "img/p2_0_12.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_12.jpg"
+      }
+     ]
     },
     {
      "titulo": "La vibración del suelo",
@@ -4652,7 +4869,377 @@
       "El suelo vibra. No es un terremoto, es una presión. Las paredes de piedra emiten un sonido metálico, como si la roca misma estuviera respirando. Joaquín da un paso atrás. El tambor, sin ser golpeado, emite un sonido grave, resonante, que parece venir de todas partes a la vez. [SFX: El primer 'thump' del tambor, eco infinito]",
       "Termina con: 'Joaquín no escuchó un llanto. Escuchó el primer latido de la tierra. Y para él, ese latido acababa de empezar a contar hacia cero.'"
      ],
-     "texto": "El valle de San Lorenzo yace bajo una noche de niebla que se arrastra lenta, como si el propio aire quisiera ocultar algo. Un golpe sordo retumba en la distancia, profundo, el latido de la tierra que apenas se percibe bajo el susurro del viento. [SFX:viento] Ese “thump” no es un llanto, es el primer suspiro de una montaña que guarda un secreto.\n\nDentro de la mina, la escalera de madera cruje bajo los pasos de Joaquín Ríos. [SFX:madera_cruje] Su respiración, corta y temblorosa, se mezcla con el olor a tierra húmeda y metal oxidado. [SFX:respiracion] Los faroles de aceite parpadean, proyectando sombras que bailan sobre la piedra rugosa.\n\nJoaquín llega a la cámara profunda donde el tambor de guerra yace, cubierto de polvo y telarañas. Saca un pañuelo de su bolsillo y lo pasa sobre la superficie de madera, intentando ver más allá del velo grisáceo. [SFX:susurros] Sus dedos, todavía temblorosos, rozan el cuero gastado del tambor.\n\n—Dicen que si lo tocas, la montaña te escucha —murmura para sí, la voz apenas audible entre el eco de la mina. —No quiero que la promesa me atrape. Solo quiero ver qué hay ahí abajo.\n\nApoya su mano sobre el tambor, sin golpearlo. Un silencio absoluto se extiende, como si la propia roca estuviera conteniendo la respiración. Tres segundos pasan, y entonces el suelo vibra. No es un temblor, es una presión que recorre la piedra, un susurro metálico que parece provenir de las entrañas mismas de la montaña. [SFX:latido] El tambor, sin ser golpeado, emite un sonido grave, resonante, que rebota en cada rincón, como si la madera cantara una canción olvidada.\n\nJoaquín da un paso atrás, sus botas de lona crujen sobre la grava suelta. [SFX:pasos] El eco del tambor se expande, llenando la cámara y luego escapando por los túneles, arrastrándose hasta la superficie donde los aldeanos, al otro lado del río, escucharán el mismo latido que ahora llama a la montaña.\n\n—¿Qué será eso? —se pregunta, y su voz se pierde en el murmullo de la piedra. [SFX:agua_gotea] El tambor vibra una vez más, más fuerte, y una corriente de aire helado se cuela por una grieta, haciendo que una pequeña lámpara se balancee y proyecte una sombra alargada sobre la pared. En ese instante, un cuervo distante grazna, como si anunciara el presagio de algo que está por venir. [SFX:cuervo]\n\nEl joven siente que el suelo bajo sus pies empieza a ceder, una presión creciente que parece contar hacia cero. El tambor repite su latido, ahora acompañado por un crujido sordo de rocas que se desprenden. Joaquín mira hacia el tambor, hacia la pared, y por un breve momento todo se detiene: el sonido, el eco, el latido… y luego, el vacío.\n\n¿Qué escuchó realmente el último hombre antes de que la tierra lo abrazara? [SFX:trueno] La respuesta se esconde en la vibración que aún retumba bajo los pies de los que permanecen en la superficie, esperando que la montaña revele su verdad."
+     "texto": "El valle de San Lorenzo yace bajo una noche de niebla que se arrastra lenta, como si el propio aire quisiera ocultar algo. Un golpe sordo retumba en la distancia, profundo, el latido de la tierra que apenas se percibe bajo el susurro del viento. [SFX:viento] Ese “thump” no es un llanto, es el primer suspiro de una montaña que guarda un secreto.\n\nDentro de la mina, la escalera de madera cruje bajo los pasos de Joaquín Ríos. [SFX:madera_cruje] Su respiración, corta y temblorosa, se mezcla con el olor a tierra húmeda y metal oxidado. [SFX:respiracion] Los faroles de aceite parpadean, proyectando sombras que bailan sobre la piedra rugosa.\n\nJoaquín llega a la cámara profunda donde el tambor de guerra yace, cubierto de polvo y telarañas. Saca un pañuelo de su bolsillo y lo pasa sobre la superficie de madera, intentando ver más allá del velo grisáceo. [SFX:susurros] Sus dedos, todavía temblorosos, rozan el cuero gastado del tambor.\n\n—Dicen que si lo tocas, la montaña te escucha —murmura para sí, la voz apenas audible entre el eco de la mina. —No quiero que la promesa me atrape. Solo quiero ver qué hay ahí abajo.\n\nApoya su mano sobre el tambor, sin golpearlo. Un silencio absoluto se extiende, como si la propia roca estuviera conteniendo la respiración. Tres segundos pasan, y entonces el suelo vibra. No es un temblor, es una presión que recorre la piedra, un susurro metálico que parece provenir de las entrañas mismas de la montaña. [SFX:latido] El tambor, sin ser golpeado, emite un sonido grave, resonante, que rebota en cada rincón, como si la madera cantara una canción olvidada.\n\nJoaquín da un paso atrás, sus botas de lona crujen sobre la grava suelta. [SFX:pasos] El eco del tambor se expande, llenando la cámara y luego escapando por los túneles, arrastrándose hasta la superficie donde los aldeanos, al otro lado del río, escucharán el mismo latido que ahora llama a la montaña.\n\n—¿Qué será eso? —se pregunta, y su voz se pierde en el murmullo de la piedra. [SFX:agua_gotea] El tambor vibra una vez más, más fuerte, y una corriente de aire helado se cuela por una grieta, haciendo que una pequeña lámpara se balancee y proyecte una sombra alargada sobre la pared. En ese instante, un cuervo distante grazna, como si anunciara el presagio de algo que está por venir. [SFX:cuervo]\n\nEl joven siente que el suelo bajo sus pies empieza a ceder, una presión creciente que parece contar hacia cero. El tambor repite su latido, ahora acompañado por un crujido sordo de rocas que se desprenden. Joaquín mira hacia el tambor, hacia la pared, y por un breve momento todo se detiene: el sonido, el eco, el latido… y luego, el vacío.\n\n¿Qué escuchó realmente el último hombre antes de que la tierra lo abrazara? [SFX:trueno] La respuesta se esconde en la vibración que aún retumba bajo los pies de los que permanecen en la superficie, esperando que la montaña revele su verdad.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "prompt_en": "",
+       "busca_en": "fog rolling over valley night",
+       "trecho": "El valle de San Lorenzo yace bajo una noche de niebla que se arrastra lenta, como si el propio aire quisiera ocultar algo.",
+       "_conferido": true,
+       "_video": {
+        "id": 242905,
+        "url": "https://cdn.pixabay.com/video/2024/11/23/242905_large.mp4"
+       },
+       "_alvo": "img/p2_1_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A dimly lit plaza under a gray sky, faint tremor echoing through stone, soft lantern glow, muted earth tones, subtle amber light casting long shadows",
+       "trecho": "Un golpe sordo retumba en la distancia, profundo, el latido de la tierra que apenas se percibe bajo el susurro del viento.",
+       "_alvo": "img/p2_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "close‑up detail",
+       "prompt_en": "A close‑up of trembling stone with faint ripples, the valley’s mist swirling, a faint echo of a distant thump, soft candlelight reflecting off wet cobblestones",
+       "trecho": "[SFX:viento] Ese “thump” no es un llanto, es el primer suspiro de una montaña que guarda un secreto.",
+       "_alvo": "img/p2_1_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_11.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín Ríos descending a wooden staircase in the mine, his boots crunching on splintered boards, oil lamp light flickering, dust swirling in shafts of light, muted earth tones",
+       "trecho": "Dentro de la mina, la escalera de madera cruje bajo los pasos de Joaquín Ríos.",
+       "_alvo": "img/p2_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín’s breath visible in the cold air of the mine, his hands shaking, oil lamp flame casting shadows on rough stone, faint metallic scent in the background",
+       "trecho": "[SFX:madera_cruje] Su respiración, corta y temblorosa, se mezcla con el olor a tierra húmeda y metal oxidado. [SFX:respiracion] Los faroles de aceite parpadean, proyectando sombras que bailan sobre la piedra rugosa.",
+       "_alvo": "img/p2_1_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín entering a deep chamber, the stone walls covered with cobwebs, a dim lantern light illuminating the space, a low rumble in the distance",
+       "trecho": "Joaquín llega a la cámara profunda donde el tambor de guerra yace, cubierto de polvo y telarañas.",
+       "_alvo": "img/p2_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close‑up detail",
+       "prompt_en": "Joaquín pulling a handkerchief from his pocket, the cloth wrinkled, his fingers hovering over the dusty surface, soft lamp light reflecting on his hand",
+       "trecho": "Saca un pañuelo de su bolsillo y lo pasa sobre la superficie de madera, intentando ver más allá del velo grisáceo.",
+       "_alvo": "img/p2_1_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close‑up detail",
+       "prompt_en": "Joaquín’s trembling fingers touching the worn leather of the drum, the surface cold, a faint sheen of dust, oil lamp glow creating subtle shadows",
+       "trecho": "[SFX:susurros] Sus dedos, todavía temblorosos, rozan el cuero gastado del tambor.",
+       "_alvo": "img/p2_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín whispering to himself, his head tilted, the echo of his voice bouncing off stone, lamp light flickering, muted earth palette",
+       "trecho": "—Dicen que si lo tocas, la montaña te escucha —murmura para sí, la voz apenas audible entre el eco de la mina. —No quiero que la promesa me atrape.",
+       "_alvo": "img/p2_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín placing his hand on the drum, the surface unhit, silence heavy, oil lamp light casting long shadows on stone, subtle amber glow",
+       "trecho": "Solo quiero ver qué hay ahí abajo. Apoya su mano sobre el tambor, sin golpearlo. Un silencio absoluto se extiende, como si la propia roca estuviera conteniendo la respiración.",
+       "_alvo": "img/p2_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "rock vibration mine night",
+       "trecho": "Tres segundos pasan, y entonces el suelo vibra.",
+       "_conferido": true,
+       "_video": {
+        "id": 17868,
+        "url": "https://cdn.pixabay.com/video/2018/08/20/17868-286460800_large.mp4"
+       },
+       "_alvo": "img/p2_1_10.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "The drum vibrates, a metallic hum rising, Joaquín’s face in profile, the stone walls trembling, lamp light flickering, muted earth tones",
+       "trecho": "No es un temblor, es una presión que recorre la piedra, un susurro metálico que parece provenir de las entrañas mismas de la montaña.",
+       "_alvo": "img/p2_1_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close‑up detail",
+       "prompt_en": "A low resonant thud emanating from the drum, the vibration visible in the stone, oil lamp flame trembling, subtle amber glow on the walls",
+       "trecho": "[SFX:latido] El tambor, sin ser golpeado, emite un sonido grave, resonante, que rebota en cada rincón, como si la madera cantara una canción olvidada.",
+       "_alvo": "img/p2_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_9.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín taking a step back, his boots crunching on loose gravel, the chamber’s light dimming, a faint echo of the drum in the background, muted earth palette",
+       "trecho": "Joaquín da un paso atrás, sus botas de lona crujen sobre la grava suelta.",
+       "_alvo": "img/p2_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_8.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "The echo of the drum expanding through the mine, sound traveling through tunnels, Joaquín’s silhouette against the lantern light, subtle amber glow",
+       "trecho": "[SFX:pasos] El eco del tambor se expande, llenando la cámara y luego escapando por los túneles, arrastrándose hasta la superficie donde los aldeanos, al otro lado del río, escucharán el mismo latido que ahora llama a la montaña.",
+       "_alvo": "img/p2_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_4.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "echo echoing tunnel mine night",
+       "trecho": "—¿Qué será eso? —se pregunta, y su voz se pierde en el murmullo de la piedra.",
+       "_conferido": true,
+       "prompt_en": "echo echoing tunnel mine night, dark eerie cinematic scene matching: —¿Qué será eso? —se pregunta, y su voz se pierde en el murmullo de la piedra.",
+       "_alvo": "img/p2_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_0.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close‑up detail",
+       "prompt_en": "The drum vibrates again, a stronger pulse, a cold wind rushing through a crack, a small lamp swaying, its flame casting elongated shadows on the wall, muted earth tones",
+       "trecho": "[SFX:agua_gotea] El tambor vibra una vez más, más fuerte, y una corriente de aire helado se cuela por una grieta, haciendo que una pequeña lámpara se balancee y proyecte una sombra alargada sobre la pared.",
+       "_alvo": "img/p2_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_11.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A distant raven caws, its silhouette against the dim lantern light, the echo of its call mixing with the drum’s thud, subtle amber glow",
+       "trecho": "En ese instante, un cuervo distante grazna, como si anunciara el presagio de algo que está por venir.",
+       "_alvo": "img/p2_1_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_6.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín’s expression tense as the ground beneath his boots seems to give way, the stone shifting, lamp light flickering, muted earth palette",
+       "trecho": "[SFX:cuervo]\n\nEl joven siente que el suelo bajo sus pies empieza a ceder, una presión creciente que parece contar hacia cero.",
+       "_alvo": "img/p2_1_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_3.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "The drum’s pulse repeats, accompanied by a dull crack of falling rocks, Joaquín’s face in profile, the mine’s darkness deepening, subtle amber glow",
+       "trecho": "El tambor repite su latido, ahora acompañado por un crujido sordo de rocas que se desprenden.",
+       "_alvo": "img/p2_1_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_7.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín staring at the drum, the wall, a moment of stillness, the sound, echo, pulse all pause, then vanish, lamp light dimming, muted earth tones",
+       "trecho": "Joaquín mira hacia el tambor, hacia la pared, y por un breve momento todo se detiene: el sonido, el eco, el latido… y luego, el vacío.",
+       "_alvo": "img/p2_1_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_11.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "silence after thump mine night",
+       "trecho": "¿Qué escuchó realmente el último hombre antes de que la tierra lo abrazara?",
+       "_conferido": true,
+       "_video": {
+        "id": 130513,
+        "url": "https://cdn.pixabay.com/video/2022/09/07/130513-747472688_large.mp4"
+       },
+       "_alvo": "img/p2_1_21.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Joaquín’s silhouette against the dim lamp, the vibration still echoing in the stone, his face a shadow, muted earth palette, subtle amber glow",
+       "trecho": "[SFX:trueno] La respuesta se esconde en la vibración que aún retumba bajo los pies de los que permanecen en la superficie, esperando que la montaña revele su verdad.",
+       "_alvo": "img/p2_1_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_8.jpg"
+      }
+     ]
     },
     {
      "titulo": "Las voces del pueblo",
@@ -4667,7 +5254,411 @@
       "María Luisa saca un papel doblado de su bolsillo (la carta de 1951). La mira, pero no la abre. 'Yo hice lo que tenía que hacer para que no nos echaran. Si esto es castigo, que me caiga a mí.' El viento sopla fuerte, casi arrancando el papel de su mano. [SFX: El papel crujiente contra el viento]",
       "Termina con: 'En ese momento, el sonido del tambor llegó a la plaza. No era un grito. Era un ritmo. Lento. Pesado. Y en el río, el agua comenzó a vibrar, forming small waves that defied the wind.'"
      ],
-     "texto": "Bueno, antes de que la montaña nos cuente su último susurro, déjenme recordarles que, a veces, el viento es solo el pretexto que usan los recuerdos para colarse entre las grietas. \n\nLa plaza se había convertido en un escenario de sombras. El viento, como una mano áspera, golpeaba las tablas de los postes de gas, levantando una sinfonía de crujidos que se mezclaban con el susurro de la gente. César Mendoza, encorvado sobre el banco de madera, sostenía su abrigo de lana como si fuera un escudo contra el frío y contra los ecos que ya no eran sólo sonido, sino presagio.\n\n[SFX:pasos] María Luisa González llegó apresurada, el chal de lana arrugándose contra su cuerpo. Cada paso resonaba contra el empedrado, marcando un ritmo que competía con el latido que la montaña había dejado atrás. Se detuvo frente a César, sus ojos brillaban con una mezcla de temor y determinación.\n\n—César, no me digas que es la montaña. No puede ser —murmuró, la voz temblorosa pero firme—. \n—El llanto me recuerda al trueno de la mina, María. Pero hoy… suena distinto. Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo.\n\nEl viento se coló entre los muros de adobe, levantando la falda del chal de María Luisa. Un viejo minero despedido, con la cara surcada por el tiempo, surgió de entre la multitud. Sus ojos, duros como la piedra, se clavaron en ella.\n\n—La compañía quiere cobrar la tierra, doña. Y el llanto… el llanto nos dice que la tierra se la está comiendo —gruñó, mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda.\n\nMaría Luisa sacó de su bolsillo el papel arrugado, la carta de 1951. El viento intentó arrancarla, pero sus dedos, temblorosos, la aferraron con la fuerza de quien guarda un secreto demasiado pesado.\n\n—Yo hice lo que tenía que hacer para que no nos echaran. Si esto es castigo, que me caiga a mí —dijo, sin abrir la carta, como si la tinta pudiera quemar su piel.\n\n[SFX:susurros] El murmullo del pueblo se volvió un susurro colectivo, una corriente que arrastraba historias y miedos. De repente, el ritmo de un tambor, profundo y lento, resonó desde la mina. No era un grito, era un latido que se arrastraba por el valle, marcando el pulso de la tierra misma.\n\n[SFX:latido] El agua del río, que hasta entonces había corrido en silencio, empezó a vibrar. Pequeñas ondas surgieron, desafiando la brisa, como si el propio cauce intentara responder al tambor. Los mineros, al oír ese sonido, se detuvieron, sus miradas se cruzaron, y un escalofrío recorrió la plaza.\n\n  En medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría. ¿Qué buscaba en la oscuridad de la montaña? ¿Una respuesta, o quizá la confirmación de que el eco de la guerra había encontrado un nuevo hogar en el corazón del valle?\n\n[SFX:trueno] Y mientras el tambor marcaba su último compás, la pregunta quedó suspendida en el aire frío: ¿Quién, al fin, controla el ritmo de ese llanto que ahora vibra bajo nuestros pies?"
+     "texto": "Bueno, antes de que la montaña nos cuente su último susurro, déjenme recordarles que, a veces, el viento es solo el pretexto que usan los recuerdos para colarse entre las grietas. \n\nLa plaza se había convertido en un escenario de sombras. El viento, como una mano áspera, golpeaba las tablas de los postes de gas, levantando una sinfonía de crujidos que se mezclaban con el susurro de la gente. César Mendoza, encorvado sobre el banco de madera, sostenía su abrigo de lana como si fuera un escudo contra el frío y contra los ecos que ya no eran sólo sonido, sino presagio.\n\n[SFX:pasos] María Luisa González llegó apresurada, el chal de lana arrugándose contra su cuerpo. Cada paso resonaba contra el empedrado, marcando un ritmo que competía con el latido que la montaña había dejado atrás. Se detuvo frente a César, sus ojos brillaban con una mezcla de temor y determinación.\n\n—César, no me digas que es la montaña. No puede ser —murmuró, la voz temblorosa pero firme—. \n—El llanto me recuerda al trueno de la mina, María. Pero hoy… suena distinto. Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo.\n\nEl viento se coló entre los muros de adobe, levantando la falda del chal de María Luisa. Un viejo minero despedido, con la cara surcada por el tiempo, surgió de entre la multitud. Sus ojos, duros como la piedra, se clavaron en ella.\n\n—La compañía quiere cobrar la tierra, doña. Y el llanto… el llanto nos dice que la tierra se la está comiendo —gruñó, mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda.\n\nMaría Luisa sacó de su bolsillo el papel arrugado, la carta de 1951. El viento intentó arrancarla, pero sus dedos, temblorosos, la aferraron con la fuerza de quien guarda un secreto demasiado pesado.\n\n—Yo hice lo que tenía que hacer para que no nos echaran. Si esto es castigo, que me caiga a mí —dijo, sin abrir la carta, como si la tinta pudiera quemar su piel.\n\n[SFX:susurros] El murmullo del pueblo se volvió un susurro colectivo, una corriente que arrastraba historias y miedos. De repente, el ritmo de un tambor, profundo y lento, resonó desde la mina. No era un grito, era un latido que se arrastraba por el valle, marcando el pulso de la tierra misma.\n\n[SFX:latido] El agua del río, que hasta entonces había corrido en silencio, empezó a vibrar. Pequeñas ondas surgieron, desafiando la brisa, como si el propio cauce intentara responder al tambor. Los mineros, al oír ese sonido, se detuvieron, sus miradas se cruzaron, y un escalofrío recorrió la plaza.\n\n  En medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría. ¿Qué buscaba en la oscuridad de la montaña? ¿Una respuesta, o quizá la confirmación de que el eco de la guerra había encontrado un nuevo hogar en el corazón del valle?\n\n[SFX:trueno] Y mientras el tambor marcaba su último compás, la pregunta quedó suspendida en el aire frío: ¿Quién, al fin, controla el ritmo de ese llanto que ahora vibra bajo nuestros pies?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Establishing wide shot",
+       "prompt_en": "",
+       "busca_en": "misty valley night",
+       "trecho": "Bueno, antes de que la montaña nos cuente su último susurro, déjenme recordarles que, a veces, el viento es solo el pretexto que usan los recuerdos para colarse entre las grietas.",
+       "_conferido": true,
+       "_video": {
+        "id": 218352,
+        "url": "https://cdn.pixabay.com/video/2024/06/26/218352_large.mp4"
+       },
+       "_alvo": "img/p2_2_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, low angle: plaza bathed in dim lantern light, long shadows across stone pavement",
+       "prompt_en": "wide shot, low angle, dim lanterns illuminate a 1953 Chilean adobe plaza at night, long shadows on cobblestones, muted earth tones",
+       "busca_en": "",
+       "trecho": "La plaza se había convertido en un escenario de sombras.",
+       "_alvo": "img/p2_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "",
+       "busca_en": "wind rustling lanterns",
+       "trecho": "El viento, como una mano áspera, golpeaba las tablas de los postes de gas, levantando una sinfonía de crujidos que se mezclaban con el susurro de la gente.",
+       "_conferido": true,
+       "_video": {
+        "id": 266428,
+        "url": "https://cdn.pixabay.com/video/2025/03/21/266428_large.mp4"
+       },
+       "_alvo": "img/p2_2_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, over‑the‑shoulder: César Mendoza hunches on a wooden bench, clutching a wool coat, his breath visible in the cold air",
+       "prompt_en": "medium over‑shoulder shot, 1950s miner, wool coat, wooden bench, cold breath, soft lantern light, muted earth tones",
+       "busca_en": "",
+       "trecho": "César Mendoza, encorvado sobre el banco de madera, sostenía su abrigo de lana como si fuera un escudo contra el frío y contra los ecos que ya no eran sólo sonido, sino presagio.",
+       "_alvo": "img/p2_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_19.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Full shot, tracking: María Luisa González rushes into the plaza, her wool shawl fluttering, boots kicking up dust",
+       "prompt_en": "full tracking shot, 1953 Chilean woman in wool shawl, rushing through adobe plaza, dust, soft lantern glow, muted earth tones",
+       "busca_en": "",
+       "trecho": "[SFX:pasos] María Luisa González llegó apresurada, el chal de lana arrugándose contra su cuerpo.",
+       "_alvo": "img/p2_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_2.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close up",
+       "prompt_en": "footsteps on stone night, dark eerie cinematic scene matching: Cada paso resonaba contra el empedrado, marcando un ritmo que competía con el latido que la montaña había dejado atrás.",
+       "busca_en": "footsteps on stone night",
+       "trecho": "Cada paso resonaba contra el empedrado, marcando un ritmo que competía con el latido que la montaña había dejado atrás.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_23.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Two‑shot, eye level: María Luisa stops in front of César, eyes wide with fear and resolve, lantern light catching the edge of her shawl",
+       "prompt_en": "two‑shot, eye level, 1953 miners' plaza, woman confronting man, fear and determination in eyes, lantern light, muted earth tones",
+       "busca_en": "",
+       "trecho": "Se detuvo frente a César, sus ojos brillaban con una mezcla de temor y determinación. —César, no me digas que es la montaña.",
+       "_alvo": "img/p2_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close‑up, shallow focus: César’s rugged face, mouth moving, voice hoarse from dust, background blurred plaza",
+       "prompt_en": "close up, shallow focus, rugged miner speaking, dust‑stained beard, dim lantern background, muted earth tones",
+       "busca_en": "",
+       "trecho": "No puede ser —murmuró, la voz temblorosa pero firme—. —El llanto me recuerda al trueno de la mina, María. Pero hoy… suena distinto.",
+       "_alvo": "img/p2_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_18.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "wind through adobe walls, dark eerie cinematic scene matching: Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo.",
+       "busca_en": "wind through adobe walls",
+       "trecho": "Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Detail shot, low angle: wind lifts the edge of María Luisa’s shawl, fabric rippling like a ghost",
+       "prompt_en": "detail low angle, shawl lifted by wind, 1953 adobe plaza night, soft lantern glow, muted earth tones",
+       "busca_en": "",
+       "trecho": "El viento se coló entre los muros de adobe, levantando la falda del chal de María Luisa.",
+       "_alvo": "img/p2_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_4.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: an old miner with weathered face emerges from the crowd, eyes hard as stone, lantern light catching his jawline",
+       "prompt_en": "medium side view, aged miner emerging from crowd, stone‑hard eyes, 1953 night plaza, lantern illumination, muted earth tones",
+       "busca_en": "",
+       "trecho": "Un viejo minero despedido, con la cara surcada por el tiempo, surgió de entre la multitud. Sus ojos, duros como la piedra, se clavaron en ella.",
+       "_alvo": "img/p2_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_1.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p3",
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Two‑shot, over‑the‑shoulder: the old miner leans toward María Luisa, whispering, his hand gripping a wooden cuerno partially visible",
+       "prompt_en": "two‑shot over‑the‑shoulder, miner whispering to woman, wooden horn partially shown, dim lantern light, muted earth tones",
+       "busca_en": "",
+       "trecho": "—La compañía quiere cobrar la tierra, doña. Y el llanto…",
+       "_alvo": "img/p2_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close up",
+       "prompt_en": "smoke and gunpowder scent, dark eerie cinematic scene matching: el llanto nos dice que la tierra se la está comiendo —gruñó, mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda.",
+       "busca_en": "smoke and gunpowder scent",
+       "trecho": "el llanto nos dice que la tierra se la está comiendo —gruñó, mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_2.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close‑up, hand detail: María Luisa pulls a crumpled paper from her pocket, the edge of the 1951 letter trembling",
+       "prompt_en": "close‑up hand, crumpled 1951 letter, fingers trembling, dim lantern glow, muted earth tones",
+       "busca_en": "",
+       "trecho": "María Luisa sacó de su bolsillo el papel arrugado, la carta de 1951.",
+       "_alvo": "img/p2_2_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_4.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Detail shot, medium close: wind tries to snatch the letter, María Luisa’s fingers clamp down with desperate strength",
+       "prompt_en": "detail medium close, wind tugging at paper, woman's fingers gripping tightly, lantern light, muted earth tones",
+       "busca_en": "",
+       "trecho": "El viento intentó arrancarla, pero sus dedos, temblorosos, la aferraron con la fuerza de quien guarda un secreto demasiado pesado.",
+       "_alvo": "img/p2_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_11.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "silent night tension, dark eerie cinematic scene matching: —Yo hice lo que tenía que hacer para que no nos echaran.",
+       "busca_en": "silent night tension",
+       "trecho": "—Yo hice lo que tenía que hacer para que no nos echaran.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close‑up, profile: María Luisa looks at the sealed letter, eyes flickering, as if the ink could burn her skin",
+       "prompt_en": "close‑up profile, woman staring at sealed letter, lantern shadows, muted earth tones",
+       "busca_en": "",
+       "trecho": "Si esto es castigo, que me caiga a mí —dijo, sin abrir la carta, como si la tinta pudiera quemar su piel.",
+       "_alvo": "img/p2_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_6.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Wide shot, low angle: deep, slow drumbeat echoes from the mine shaft, a wooden horn rests against the entrance, catching the faint lantern glow",
+       "prompt_en": "wide low angle, mine entrance, deep drum echo, wooden horn leaning against shaft, dim lantern light, muted earth tones",
+       "busca_en": "",
+       "trecho": "[SFX:susurros] El murmullo del pueblo se volvió un susurro colectivo, una corriente que arrastraba historias y miedos. De repente, el ritmo de un tambor, profundo y lento, resonó desde la mina.",
+       "_alvo": "img/p2_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close up",
+       "prompt_en": "vibration of earth night, dark eerie cinematic scene matching: No era un grito, era un latido que se arrastraba por el valle, marcando el pulso de la tierra misma.",
+       "busca_en": "vibration of earth night",
+       "trecho": "No era un grito, era un latido que se arrastraba por el valle, marcando el pulso de la tierra misma.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_21.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: river water trembling, small ripples forming as the drum’s pulse travels through the valley",
+       "prompt_en": "medium side view, river at night, water vibrating, subtle ripples, moonlight filtered by mist, muted earth tones",
+       "busca_en": "",
+       "trecho": "[SFX:latido] El agua del río, que hasta entonces había corrido en silencio, empezó a vibrar. Pequeñas ondas surgieron, desafiando la brisa, como si el propio cauce intentara responder al tambor.",
+       "_alvo": "img/p2_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_11.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2",
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Group shot, eye level: miners freeze, eyes meeting, a chill runs through the plaza as the drum reverberates",
+       "prompt_en": "group eye level, miners frozen, night plaza, lantern light, subtle shiver, muted earth tones",
+       "busca_en": "",
+       "trecho": "Los mineros, al oír ese sonido, se detuvieron, sus miradas se cruzaron, y un escalofrío recorrió la plaza.",
+       "_alvo": "img/p2_2_20.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_20.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "old miner gazing into darkness, dark eerie cinematic scene matching: En medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría. ¿Qué buscaba en la oscuridad de la montaña?",
+       "busca_en": "old miner gazing into darkness",
+       "trecho": "En medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría. ¿Qué buscaba en la oscuridad de la montaña?",
+       "_conferido": true,
+       "_alvo": "img/p2_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_0.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close‑up, atmospheric: lantern flame flickers, casting long shadows that suggest war memories lingering in the valley",
+       "prompt_en": "close‑up lantern flame, flickering shadows, night plaza, hint of war memory, muted earth tones",
+       "busca_en": "",
+       "trecho": "¿Una respuesta, o quizá la confirmación de que el eco de la guerra había encontrado un nuevo hogar en el corazón del valle?",
+       "_alvo": "img/p2_2_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_18.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, low angle: the wooden horn rests on a stone slab, its mouth open as if echoing the final drumbeat, darkness swallowing it",
+       "prompt_en": "detail low angle, wooden horn on stone slab, open mouth, final drum echo, dim lantern glow, muted earth tones",
+       "busca_en": "",
+       "trecho": "[SFX:trueno] Y mientras el tambor marcaba su último compás, la pregunta quedó suspendida en el aire frío: ¿Quién, al fin, controla el ritmo de ese llanto que ahora vibra bajo nuestros pies?",
+       "_alvo": "img/p2_2_23.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_23.jpg"
+      }
+     ]
     },
     {
      "titulo": "El derrumbe silencioso",
@@ -4682,7 +5673,370 @@
       "Corte a negro. El sonido del tambor continúa un segundo más, y luego se detiene de golpe. [SFX: Silencio]",
       "Termina con: 'Nadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto. Y en la mina, el eco había hecho su trabajo.'"
      ],
-     "texto": "El eco del tambor se arrastra como una sombra que no encuentra luz. La lámpara de aceite parpadea una última vez, proyectando en la pared de la mina figuras alargadas que parecen manos que se aferran al techo. [SFX:fosforo] El aire huele a tierra mojada y a hierro oxidado, y el frío se cuela por los pliegues de la chaqueta de Joaquín, haciéndole temblar los dedos mientras aprieta la herramienta de hierro. \n\n—¡Alguien! —grita, la voz quebrada por la desesperación—. ¡Estoy aquí! —el sonido se ahoga en la densidad del polvo, y la lámpara se apaga con un suspiro de cera. [SFX:silencio] Un silencio absoluto que pesa como una losa sobre el pecho del joven minero. \n\nEn la negra inmensidad, el tambor no es ya un eco distante; vibra bajo sus pies como un latido que marca el ritmo de una muerte inminente. Cada golpe de la herramienta contra la viga de hierro resuena como un tambor de guerra que se niega a callar. [SFX:golpes_seco] El metal chirría, pero el ruido se pierde en la resonancia del suelo que tiembla. Joaquín, con la respiración entrecortada, siente cómo la humedad de la tierra se eleva por su ropa, como si la mina misma estuviera exhalando un aliento helado. \n\n—¡El suelo se está moviendo! —exclama, intentando que la palabra atraviese la densa niebla que se forma alrededor de su garganta. Sus palabras se desvanecen en el vacío, y una ráfaga de viento hace crujir la madera de la estructura, como si la mina susurrara un último adiós. [SFX:madera_cruje] \n\nEl tambor, ahora más cercano, vibra en la garganta de la montaña. Cada pulsación parece golpear la piedra con la fuerza de un martillo, levantando una nube de polvo que envuelve la luz moribunda de la lámpara. Joaquín golpea la viga una vez más, con la esperanza de abrir una rendija, pero el hierro se mantiene imperturbable. Un temblor sutil recorre la mina, y la roca bajo sus pies empieza a ceder. \n\n—¡No…! —gime, el sonido se corta abruptamente cuando la lámpara se consume por completo, dejando a la oscuridad como única testigo. Un estruendo sordo, pesado, surge de la profundidad, no como un grito, sino como la boca de la tierra que se cierra. [SFX:estrujo] El polvo se asienta, y la vibración del tambor se vuelve un susurro que se desvanece en el vacío. \n\nEn la superficie, la plaza queda inmóvil, bajo la mirada de un viejo minero que, con los ojos hundidos, parece escuchar el último latido de la montaña. El tambor se detiene, y con él, el llanto que había perseguido al valle durante tantas noches. [SFX:trueno] \n\nNadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto. Y en la mina, el eco había hecho su trabajo. Pero… ¿qué fue lo que realmente movió la piedra, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?"
+     "texto": "El eco del tambor se arrastra como una sombra que no encuentra luz. La lámpara de aceite parpadea una última vez, proyectando en la pared de la mina figuras alargadas que parecen manos que se aferran al techo. [SFX:fosforo] El aire huele a tierra mojada y a hierro oxidado, y el frío se cuela por los pliegues de la chaqueta de Joaquín, haciéndole temblar los dedos mientras aprieta la herramienta de hierro. \n\n—¡Alguien! —grita, la voz quebrada por la desesperación—. ¡Estoy aquí! —el sonido se ahoga en la densidad del polvo, y la lámpara se apaga con un suspiro de cera. [SFX:silencio] Un silencio absoluto que pesa como una losa sobre el pecho del joven minero. \n\nEn la negra inmensidad, el tambor no es ya un eco distante; vibra bajo sus pies como un latido que marca el ritmo de una muerte inminente. Cada golpe de la herramienta contra la viga de hierro resuena como un tambor de guerra que se niega a callar. [SFX:golpes_seco] El metal chirría, pero el ruido se pierde en la resonancia del suelo que tiembla. Joaquín, con la respiración entrecortada, siente cómo la humedad de la tierra se eleva por su ropa, como si la mina misma estuviera exhalando un aliento helado. \n\n—¡El suelo se está moviendo! —exclama, intentando que la palabra atraviese la densa niebla que se forma alrededor de su garganta. Sus palabras se desvanecen en el vacío, y una ráfaga de viento hace crujir la madera de la estructura, como si la mina susurrara un último adiós. [SFX:madera_cruje] \n\nEl tambor, ahora más cercano, vibra en la garganta de la montaña. Cada pulsación parece golpear la piedra con la fuerza de un martillo, levantando una nube de polvo que envuelve la luz moribunda de la lámpara. Joaquín golpea la viga una vez más, con la esperanza de abrir una rendija, pero el hierro se mantiene imperturbable. Un temblor sutil recorre la mina, y la roca bajo sus pies empieza a ceder. \n\n—¡No…! —gime, el sonido se corta abruptamente cuando la lámpara se consume por completo, dejando a la oscuridad como única testigo. Un estruendo sordo, pesado, surge de la profundidad, no como un grito, sino como la boca de la tierra que se cierra. [SFX:estrujo] El polvo se asienta, y la vibración del tambor se vuelve un susurro que se desvanece en el vacío. \n\nEn la superficie, la plaza queda inmóvil, bajo la mirada de un viejo minero que, con los ojos hundidos, parece escuchar el último latido de la montaña. El tambor se detiene, y con él, el llanto que había perseguido al valle durante tantas noches. [SFX:trueno] \n\nNadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto. Y en la mina, el eco había hecho su trabajo. Pero… ¿qué fue lo que realmente movió la piedra, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "dark cave misty echo, dark eerie cinematic scene matching: El eco del tambor se arrastra como una sombra que no encuentra luz.",
+       "busca_en": "dark cave misty echo",
+       "trecho": "El eco del tambor se arrastra como una sombra que no encuentra luz.",
+       "_conferido": true,
+       "_alvo": "img/p2_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_21.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of a flickering oil lamp inside a dim mine tunnel, casting long, distorted shadows on the rough stone wall that resemble grasping hands, amber candlelight against muted earth tones, 1950s Chilean mining setting, cinematic lighting, no faces",
+       "busca_en": "",
+       "trecho": "La lámpara de aceite parpadea una última vez, proyectando en la pared de la mina figuras alargadas que parecen manos que se aferran al techo.",
+       "_alvo": "img/p2_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_5.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of a miner in 1950s work clothes and wool cap, shivering, gripping an iron tool tightly, hands trembling, face partially obscured by shadow and sweat, cold atmosphere, oil lamp light illuminating his profile, dust in air, muted earth tones",
+       "busca_en": "",
+       "trecho": "[SFX:fosforo] El aire huele a tierra mojada y a hierro oxidado, y el frío se cuela por los pliegues de la chaqueta de Joaquín, haciéndole temblar los dedos mientras aprieta la herramienta de hierro.",
+       "_alvo": "img/p2_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_7.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Extreme close-up of a miner's mouth open in a desperate shout, breath visible in cold air, eyes wide with fear, oil lamp flame flickering violently in the background, deep shadows, high contrast lighting, 1950s mining context",
+       "busca_en": "",
+       "trecho": "—¡Alguien! —grita, la voz quebrada por la desesperación—. ¡Estoy aquí! —el sonido se ahoga en la densidad del polvo, y la lámpara se apaga con un suspiro de cera.",
+       "_alvo": "img/p2_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "contrapicado",
+       "prompt_en": "Low angle shot looking up at a miner standing still in a narrow vertical mine shaft, surrounded by towering dark rock walls, sense of isolation and weight, dim light from below, oppressive atmosphere, 1950s Chilean mine",
+       "busca_en": "",
+       "trecho": "[SFX:silencio] Un silencio absoluto que pesa como una losa sobre el pecho del joven minero.",
+       "_alvo": "img/p2_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_10.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of the soles of heavy leather boots on stone ground, vibrating slightly, dust particles dancing in the air, dark underground environment, subtle motion blur suggesting sound waves, moody lighting",
+       "busca_en": "",
+       "trecho": "En la negra inmensidad, el tambor no es ya un eco distante; vibra bajo sus pies como un latido que marca el ritmo de una muerte inminente.",
+       "_alvo": "img/p2_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_6.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of a miner striking an iron beam with a heavy tool, sparks flying, intense focus on the impact point, dynamic motion, dust cloud rising, dim mine lighting, amber highlights on metal",
+       "busca_en": "",
+       "trecho": "Cada golpe de la herramienta contra la viga de hierro resuena como un tambor de guerra que se niega a callar.",
+       "_alvo": "img/p2_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_10.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up of iron metal vibrating and screeching, surface texture visible, sparks and dust, dark background, high tension, cinematic lighting, 1950s industrial aesthetic",
+       "busca_en": "",
+       "trecho": "[SFX:golpes_seco] El metal chirría, pero el ruido se pierde en la resonancia del suelo que tiembla.",
+       "_alvo": "img/p2_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_16.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "punto de vista",
+       "prompt_en": "First-person view of a miner's own wet, shaking hands holding a tool, looking down at the ground, vapor rising from the clothes, cold misty atmosphere, dark mine environment, intense claustrophobia",
+       "busca_en": "",
+       "trecho": "Joaquín, con la respiración entrecortada, siente cómo la humedad de la tierra se eleva por su ropa, como si la mina misma estuviera exhalando un aliento helado.",
+       "_alvo": "img/p2_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_9.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of a miner's face, mouth open shouting, fog swirling around his head, eyes wide with alarm, dramatic side lighting from a single source, dark background, 1950s setting",
+       "busca_en": "",
+       "trecho": "—¡El suelo se está moviendo! —exclama, intentando que la palabra atraviese la densa niebla que se forma alrededor de su garganta.",
+       "_alvo": "img/p2_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_12.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of wooden support beams creaking and bending under pressure, dust falling, a miner in the background looking up with fear, dim lighting, tension in the structure, muted earth tones",
+       "busca_en": "",
+       "trecho": "Sus palabras se desvanecen en el vacío, y una ráfaga de viento hace crujir la madera de la estructura, como si la mina susurrara un último adiós.",
+       "_alvo": "img/p2_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_7.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "dark tunnel vibration sound",
+       "trecho": "[SFX:madera_cruje] \n\nEl tambor, ahora más cercano, vibra en la garganta de la montaña.",
+       "_conferido": true,
+       "_video": {
+        "id": 45341,
+        "url": "https://cdn.pixabay.com/video/2020/07/23/45341-443057020_large.mp4"
+       },
+       "_alvo": "img/p2_3_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of a dying oil lamp flame being surrounded by a thick cloud of dust, the light flickering and weakening, particles floating in the beam, intense atmosphere, dark surroundings",
+       "busca_en": "",
+       "trecho": "Cada pulsación parece golpear la piedra con la fuerza de un martillo, levantando una nube de polvo que envuelve la luz moribunda de la lámpara.",
+       "_alvo": "img/p2_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_11.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of a miner pushing against a solid iron beam with all his strength, muscles tense, face showing exertion, the beam remains unmoved, harsh shadows, dim mine lighting",
+       "busca_en": "",
+       "trecho": "Joaquín golpea la viga una vez más, con la esperanza de abrir una rendija, pero el hierro se mantiene imperturbable.",
+       "_alvo": "img/p2_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_22.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "picado",
+       "prompt_en": "High angle shot looking down at a miner kneeling as the ground cracks and rocks begin to slide, looking up in horror, dust cloud rising, dynamic movement, dark and chaotic environment",
+       "busca_en": "",
+       "trecho": "Un temblor sutil recorre la mina, y la roca bajo sus pies empieza a ceder. —¡No…!",
+       "_alvo": "img/p2_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_9.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Extreme close-up of an oil lamp flame extinguishing, leaving only a wisp of smoke, the face of a miner fading into complete darkness, final moments of light, dramatic and ominous",
+       "busca_en": "",
+       "trecho": "—gime, el sonido se corta abruptamente cuando la lámpara se consume por completo, dejando a la oscuridad como única testigo.",
+       "_alvo": "img/p2_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of a dark mine tunnel collapsing in the distance, dust clouds billowing, total darkness swallowing the light, sense of massive scale and destruction, no visible figures, ominous atmosphere",
+       "busca_en": "",
+       "trecho": "Un estruendo sordo, pesado, surge de la profundidad, no como un grito, sino como la boca de la tierra que se cierra.",
+       "_alvo": "img/p2_3_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of dust particles settling slowly in a beam of weak light, silence implied, fine powder floating in the air, dark background, calm after the storm, muted tones",
+       "busca_en": "",
+       "trecho": "[SFX:estrujo] El polvo se asienta, y la vibración del tambor se vuelve un susurro que se desvanece en el vacío.",
+       "_alvo": "img/p2_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_21.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of an old miner with deep-set eyes standing in a town square at night, looking up into the fog, lantern light illuminating his weathered face, quiet and somber, 1950s Chilean village setting",
+       "busca_en": "",
+       "trecho": "En la superficie, la plaza queda inmóvil, bajo la mirada de un viejo minero que, con los ojos hundidos, parece escuchar el último latido de la montaña.",
+       "_alvo": "img/p2_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of an empty town square under a grey sky, fog rolling in, stone houses with adobe walls, a single distant light, silence and stillness, muted earth tones, 1950s atmosphere",
+       "busca_en": "",
+       "trecho": "El tambor se detiene, y con él, el llanto que había perseguido al valle durante tantas noches. [SFX:trueno] \n\nNadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto.",
+       "_alvo": "img/p2_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "dark stone texture close up, dark eerie cinematic scene matching: Y en la mina, el eco había hecho su trabajo. Pero…",
+       "busca_en": "dark stone texture close up",
+       "trecho": "Y en la mina, el eco había hecho su trabajo. Pero…",
+       "_conferido": true,
+       "_alvo": "img/p2_3_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of a curved wooden horn placed on a stone surface in the dark, a single ray of light hitting it, symbolizing the echo, mystery and silence, muted earth tones, cinematic lighting",
+       "busca_en": "",
+       "trecho": "¿qué fue lo que realmente movió la piedra, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
+       "_alvo": "img/p2_3_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_21.jpg"
+      }
+     ]
     },
     {
      "titulo": "La verdad en el barro",
@@ -4697,7 +6051,403 @@
       "El ingeniero señala el punto en el mapa donde Joaquín estaba atrapado. 'Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración. Y el sonido... el sonido salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto.'",
       "Termina con: 'La ciencia explicó el sonido. Pero no explicó por qué Joaquín eligió ese punto. No explicó por qué el cuerno estaba allí, esperando. Y no explicó por qué, al extraer los restos de Joaquín, las botas estaban llenas de barro... y en el barro, había una marca. No de pies. De una espiral.'"
      ],
-     "texto": "[SFX:agua_gotea] La lluvia golpea con fuerza la entrada de la mina, el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas. César Mendoza, con la cara tan pálida que parece reflejar la tormenta, se apoya en una viga de madera, el aliento entrecortado por el vapor que sube de su pecho. \n\n—¿Qué hacemos ahora? —murmura, la voz rasgada por el polvo y el miedo. \n\nUn ingeniero de la compañía, de rostro serio y gafas empañadas, revisa el mapa amarillento de la mina mientras el agua corre por la piedra, creando un ritmo constante, casi un latido. \n\n[SFX:latido] \n\nMaría Luisa González llega empapada, los tacones de su vestido de lino chapotean en el barro. En sus manos lleva el cuerno de madera, la espiral tallada reluce bajo la tenue luz de una lámpara de aceite. \n\n—Esto estaba en la cabaña de Joaquín —dice, entregándolo al ingeniero sin apartar la mirada del suelo. \n\nEl ingeniero lo toma, lo gira, lo observa como si fuera una pieza de otro tiempo. \n\n—No es un cuerno de música —explica—. Es un resonador. Lo usaban para amplificar los sonidos en las galerías más profundas. \n\n[SFX:puerta_cruje] \n\nMientras habla, la lluvia golpea la entrada como un tambor, y el sonido se vuelve más denso, como si la montaña misma estuviera respirando. \n\n—La presión del suelo aquí es inestable —continúa, señalando con el dedo una zona del mapa donde las líneas se cruzan—. Cuando el agua sube, el aire atrapado en las grietas actúa como un tambor. El cuerno capta esa vibración y la proyecta. Joaquín no tocó un tambor mágico; tocó el punto exacto donde la presión era crítica. \n\nCésar interrumpe, la garganta seca, los ojos se le vuelven vidriosos. \n\n—Yo vi a mi hermano caer en una grieta similar. No hubo fantasma. Hubo piedra. Y silencio. \n\n[SFX:golpe_seco] \n\nMaría Luisa baja la cabeza, la lluvia le empapa la melena, y su voz se quiebra. \n\n—Entonces, el llanto… \n\n—Es el aire. El aire que la montaña no puede soltar —responde el ingeniero, con la mirada fija en la espiral del cuerno. \n\nEl ingeniero señala el punto del mapa donde quedó atrapado Joaquín. \n\n—Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración. Y el sonido… salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto. \n\n[SFX:trueno] \n\nUn silencio se extiende, pesado como la niebla que cubre el valle. La lluvia sigue cayendo, el agua golpea la piedra, y en la oscuridad se percibe un leve susurro, como un eco que se aleja. \n\nCésar, con la mirada perdida, se agacha y descubre algo entre la tierra y el barro: una marca en espiral, no de pies, sino tallada en el lodo, como si alguien hubiera dibujado un símbolo antes de desaparecer. \n\n—¿Qué es eso? —pregunta, la voz temblorosa. \n\nEl ingeniero se inclina, sus dedos rozan la espiral, y una sombra parece pasar bajo la luz tenue. \n\n[SFX:madera_cruje] \n\nLa pregunta queda suspendida en el aire, mientras la lluvia sigue su canto y el valle, por primera vez en años, guarda un secreto que aún no ha revelado su voz. \n\n¿Qué intención ocultó esa espiral en el barro, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?"
+     "texto": "[SFX:agua_gotea] La lluvia golpea con fuerza la entrada de la mina, el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas. César Mendoza, con la cara tan pálida que parece reflejar la tormenta, se apoya en una viga de madera, el aliento entrecortado por el vapor que sube de su pecho. \n\n—¿Qué hacemos ahora? —murmura, la voz rasgada por el polvo y el miedo. \n\nUn ingeniero de la compañía, de rostro serio y gafas empañadas, revisa el mapa amarillento de la mina mientras el agua corre por la piedra, creando un ritmo constante, casi un latido. \n\n[SFX:latido] \n\nMaría Luisa González llega empapada, los tacones de su vestido de lino chapotean en el barro. En sus manos lleva el cuerno de madera, la espiral tallada reluce bajo la tenue luz de una lámpara de aceite. \n\n—Esto estaba en la cabaña de Joaquín —dice, entregándolo al ingeniero sin apartar la mirada del suelo. \n\nEl ingeniero lo toma, lo gira, lo observa como si fuera una pieza de otro tiempo. \n\n—No es un cuerno de música —explica—. Es un resonador. Lo usaban para amplificar los sonidos en las galerías más profundas. \n\n[SFX:puerta_cruje] \n\nMientras habla, la lluvia golpea la entrada como un tambor, y el sonido se vuelve más denso, como si la montaña misma estuviera respirando. \n\n—La presión del suelo aquí es inestable —continúa, señalando con el dedo una zona del mapa donde las líneas se cruzan—. Cuando el agua sube, el aire atrapado en las grietas actúa como un tambor. El cuerno capta esa vibración y la proyecta. Joaquín no tocó un tambor mágico; tocó el punto exacto donde la presión era crítica. \n\nCésar interrumpe, la garganta seca, los ojos se le vuelven vidriosos. \n\n—Yo vi a mi hermano caer en una grieta similar. No hubo fantasma. Hubo piedra. Y silencio. \n\n[SFX:golpe_seco] \n\nMaría Luisa baja la cabeza, la lluvia le empapa la melena, y su voz se quiebra. \n\n—Entonces, el llanto… \n\n—Es el aire. El aire que la montaña no puede soltar —responde el ingeniero, con la mirada fija en la espiral del cuerno. \n\nEl ingeniero señala el punto del mapa donde quedó atrapado Joaquín. \n\n—Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración. Y el sonido… salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto. \n\n[SFX:trueno] \n\nUn silencio se extiende, pesado como la niebla que cubre el valle. La lluvia sigue cayendo, el agua golpea la piedra, y en la oscuridad se percibe un leve susurro, como un eco que se aleja. \n\nCésar, con la mirada perdida, se agacha y descubre algo entre la tierra y el barro: una marca en espiral, no de pies, sino tallada en el lodo, como si alguien hubiera dibujado un símbolo antes de desaparecer. \n\n—¿Qué es eso? —pregunta, la voz temblorosa. \n\nEl ingeniero se inclina, sus dedos rozan la espiral, y una sombra parece pasar bajo la luz tenue. \n\n[SFX:madera_cruje] \n\nLa pregunta queda suspendida en el aire, mientras la lluvia sigue su canto y el valle, por primera vez en años, guarda un secreto que aún no ha revelado su voz. \n\n¿Qué intención ocultó esa espiral en el barro, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "rain on mine entrance, dark eerie cinematic scene matching:  La lluvia golpea con fuerza la entrada de la mina, el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas.",
+       "busca_en": "rain on mine entrance",
+       "trecho": "[SFX:agua_gotea] La lluvia golpea con fuerza la entrada de la mina, el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas.",
+       "_conferido": true,
+       "_alvo": "img/p2_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_6.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low angle, lantern light",
+       "prompt_en": "César Mendoza leaning against a wooden beam inside a dark mine, pale face illuminated by a soft lantern, steam rising from his chest",
+       "trecho": "César Mendoza, con la cara tan pálida que parece reflejar la tormenta, se apoya en una viga de madera, el aliento entrecortado por el vapor que sube de su pecho.",
+       "_alvo": "img/p2_4_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_20.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "",
+       "busca_en": "mouth whisper rain",
+       "trecho": "—¿Qué hacemos ahora? —murmura, la voz rasgada por el polvo y el miedo.",
+       "_conferido": true,
+       "_video": {
+        "id": 132279,
+        "url": "https://cdn.pixabay.com/video/2022/09/23/132279-753175489_large.mp4"
+       },
+       "_alvo": "img/p2_4_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, over the shoulder, candlelight",
+       "prompt_en": "Engineer in a soot‑stained coat examining a yellowed mine map, glasses fogged, water streaming over stone walls",
+       "trecho": "Un ingeniero de la compañía, de rostro serio y gafas empañadas, revisa el mapa amarillento de la mina mientras el agua corre por la piedra, creando un ritmo constante, casi un latido.",
+       "_alvo": "img/p2_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_7.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "",
+       "busca_en": "mud splash rain",
+       "trecho": "[SFX:latido] \n\nMaría Luisa González llega empapada, los tacones de su vestido de lino chapotean en el barro.",
+       "_conferido": true,
+       "_video": {
+        "id": 262304,
+        "url": "https://cdn.pixabay.com/video/2025/03/03/262304_large.mp4"
+       },
+       "_alvo": "img/p2_4_4.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side view, oil lamp glow",
+       "prompt_en": "María Luisa González entering the mine entrance, drenched dress, holding a wooden horn with a carved spiral, lamp light catching the horn's shine",
+       "trecho": "En sus manos lleva el cuerno de madera, la espiral tallada reluce bajo la tenue luz de una lámpara de aceite.",
+       "_alvo": "img/p2_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, hand focus, soft lantern",
+       "prompt_en": "María Luisa extending the wooden horn to the engineer, her hands trembling, mud splattering the floor",
+       "trecho": "—Esto estaba en la cabaña de Joaquín —dice, entregándolo al ingeniero sin apartar la mirada del suelo.",
+       "_alvo": "img/p2_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, detail shot, candlelight",
+       "prompt_en": "Engineer turning the wooden horn, examining its interior, noting its resonator shape",
+       "trecho": "El ingeniero lo toma, lo gira, lo observa como si fuera una pieza de otro tiempo. —No es un cuerno de música —explica—. Es un resonador.",
+       "_alvo": "img/p2_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side lighting",
+       "prompt_en": "Engineer explaining the horn's purpose, pointing to its hollow chamber, faint echo visible in the background",
+       "trecho": "Lo usaban para amplificar los sonidos en las galerías más profundas.",
+       "_alvo": "img/p2_4_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "",
+       "busca_en": "rain drumming stone",
+       "trecho": "[SFX:puerta_cruje] \n\nMientras habla, la lluvia golpea la entrada como un tambor, y el sonido se vuelve más denso, como si la montaña misma estuviera respirando.",
+       "_conferido": true,
+       "_video": {
+        "id": 74232,
+        "url": "https://cdn.pixabay.com/video/2021/05/16/74232-550033532_large.mp4"
+       },
+       "_alvo": "img/p2_4_9.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Overhead shot, map focus, lantern light",
+       "prompt_en": "Engineer pointing a finger at a crossing of lines on the yellowed map, indicating unstable ground",
+       "trecho": "—La presión del suelo aquí es inestable —continúa, señalando con el dedo una zona del mapa donde las líneas se cruzan—.",
+       "_alvo": "img/p2_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_15.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, detail, low light",
+       "prompt_en": "Wooden horn capturing vibrations, water droplets on stone creating a drum‑like rhythm, visualized as subtle ripples",
+       "trecho": "Cuando el agua sube, el aire atrapado en las grietas actúa como un tambor. El cuerno capta esa vibración y la proyecta.",
+       "_alvo": "img/p2_4_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low angle, lantern flicker",
+       "prompt_en": "César Mendoza interrupting, throat dry, eyes glassy, gesturing toward the cavernous wall",
+       "trecho": "Joaquín no tocó un tambor mágico; tocó el punto exacto donde la presión era crítica. César interrumpe, la garganta seca, los ojos se le vuelven vidriosos.",
+       "_alvo": "img/p2_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_20.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "",
+       "busca_en": "quiet stone echo",
+       "trecho": "—Yo vi a mi hermano caer en una grieta similar. No hubo fantasma. Hubo piedra. Y silencio.",
+       "_conferido": true,
+       "_video": {
+        "id": 152972,
+        "url": "https://cdn.pixabay.com/video/2023/03/03/152972-804514535_large.mp4"
+       },
+       "_alvo": "img/p2_4_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, profile, rain streaks on hair",
+       "prompt_en": "María Luisa lowering her head, rain soaking her hair, voice trembling as she speaks",
+       "trecho": "[SFX:golpe_seco] \n\nMaría Luisa baja la cabeza, la lluvia le empapa la melena, y su voz se quiebra. —Entonces, el llanto… —Es el aire.",
+       "_alvo": "img/p2_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_6.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, horn spiral, candlelight",
+       "prompt_en": "Engineer focusing on the spiral of the wooden horn, his gaze intense, lantern flame reflecting on the wood",
+       "trecho": "El aire que la montaña no puede soltar —responde el ingeniero, con la mirada fija en la espiral del cuerno.",
+       "_alvo": "img/p2_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, over the shoulder, map illuminated",
+       "prompt_en": "Engineer pointing to the exact spot on the map where Joaquín was trapped, indicating maximum pressure",
+       "trecho": "El ingeniero señala el punto del mapa donde quedó atrapado Joaquín. —Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración.",
+       "_alvo": "img/p2_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_8.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, dusk, lanterns in plaza",
+       "prompt_en": "Plaza of San Lorenzo at night, faint amber lanterns, distant river reflecting a faint sound wave visual metaphor",
+       "trecho": "Y el sonido… salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto.",
+       "_alvo": "img/p2_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_24.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Slow pan",
+       "prompt_en": "",
+       "busca_en": "misty valley silence",
+       "trecho": "[SFX:trueno] \n\nUn silencio se extiende, pesado como la niebla que cubre el valle.",
+       "_conferido": true,
+       "_video": {
+        "id": 218352,
+        "url": "https://cdn.pixabay.com/video/2024/06/26/218352_large.mp4"
+       },
+       "_alvo": "img/p2_4_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "",
+       "busca_en": "rain echo night",
+       "trecho": "La lluvia sigue cayendo, el agua golpea la piedra, y en la oscuridad se percibe un leve susurro, como un eco que se aleja.",
+       "_conferido": true,
+       "_video": {
+        "id": 86184,
+        "url": "https://cdn.pixabay.com/video/2021/08/23/86184-593059166_large.mp4"
+       },
+       "_alvo": "img/p2_4_19.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle close-up, mud detail",
+       "prompt_en": "César kneeling, hand brushing aside mud to reveal a spiral carving in the wet earth",
+       "trecho": "César, con la mirada perdida, se agacha y descubre algo entre la tierra y el barro: una marca en espiral, no de pies, sino tallada en el lodo, como si alguien hubiera dibujado un símbolo antes de desaparecer.",
+       "_alvo": "img/p2_4_20.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_20.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side lighting, shadow play",
+       "prompt_en": "César asking, engineer leaning forward, fingers tracing the spiral, a faint shadow slipping behind the dim lantern",
+       "trecho": "—¿Qué es eso? —pregunta, la voz temblorosa. El ingeniero se inclina, sus dedos rozan la espiral, y una sombra parece pasar bajo la luz tenue.",
+       "_alvo": "img/p2_4_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_23.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, rain continues",
+       "prompt_en": "",
+       "busca_en": "rain continues valley night",
+       "trecho": "[SFX:madera_cruje] \n\nLa pregunta queda suspendida en el aire, mientras la lluvia sigue su canto y el valle, por primera vez en años, guarda un secreto que aún no ha revelado su voz.",
+       "_conferido": true,
+       "_video": {
+        "id": 305,
+        "url": "https://cdn.pixabay.com/video/2015/08/11/305-135918495_large.mp4"
+       },
+       "_alvo": "img/p2_4_22.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, horn silhouette against darkness",
+       "prompt_en": "Wooden horn lying in mud, spiral imprint visible, faint echo of a drumbeat suggested by visual distortion",
+       "trecho": "¿Qué intención ocultó esa espiral en el barro, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
+       "_alvo": "img/p2_4_23.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_23.jpg"
+      }
+     ]
     },
     {
      "titulo": "La espiral en el barro",
@@ -4713,7 +6463,421 @@
       "Termina con: '¿Por qué Joaquín activó el colapso? ¿Para vengarse de la deuda? ¿Para salvar a María Luisa del castigo de la montaña? O... ¿para que el llanto nunca se detuviera y cobrara la atención que la verdad de la promesa rota merecía? El cuerno estaba intacto. Pero la espiral en el barro brillaba, como si el sonido hubiera quedado atrapado en la materia.'",
       "Pregunta final de la sección: 'Si el llanto es una vibración física, ¿qué pasa si alguien sopla el cuerno ahora, en esta casa, frente al viento que sopla desde la mina?'"
      ],
-     "texto": "El fuego de la chimenea se estremece como un corazón que late en la oscuridad de la sala. La luz ámbar baila sobre las paredes de adobe, y el crujido de la leña se vuelve el pulso de la historia. César Mendoza, con su abrigo de lana y la barba que aún guarda la señal de una vida de trabajo, sostiene el cuerno de madera sobre la mesa. María Luisa González, con la mirada fija en la pieza de barro que el ingeniero examina con una lupa, se inclina hacia delante como si pudiera escuchar el susurro de la tierra. El ingeniero, su rostro marcado por la fatiga de los años, coloca la lupa sobre el barro y su respiración se vuelve una nota grave.\n\n—Esta espiral no la hizo la roca. Ni el agua. Es un patrón de erosión específico. Alguien lo talló aquí, hace años. Antes de que Joaquín llegara —murmura el ingeniero, su voz un eco entre los muros.\n\nMaría Luisa se pone rígida. —¿Tallado? ¿Por quién? —pregunta, y el silencio se convierte en un suspiro que no llega.\n\nCésar toma el cuerno. Lo lleva a sus labios, pero no sopla. Lo mira fijamente. —Mi padre… mi padre decía que la montaña cantaba cuando el viento cambiaba. Pero no era un canto. Era una advertencia —dice, y su mano tiembla sobre el cuerno. [SFX:madera_cruje] El sonido de la madera bajo la mesa parece un latido de un corazón que late bajo la superficie.\n\nUn flashback se desborda en su mente: 1952, la compañía minera amenazaba con tomar la tierra. Su padre encontró el cuerno en lo profundo de la mina, lo guardó y juró que si lo tocaban, la tierra se abriría. Se escondió bajo el piso de la cabaña de Joaquín, sin decírselo. —El cuerno era peligroso, y Joaquín lo usó… ¿para qué? —pregunta María Luisa, cerrando los ojos como si pudiera ver la escena.\n\nEl ingeniero sonda el barro con una herramienta. —Hay huellas de pulgar. Joaquín lo sostuvo aquí, en la espiral, justo antes de que la presión explotara. No fue un accidente. Fue una activación —dice, y el eco de la lupa al tocar el barro suena como un susurro bajo la mesa. [SFX:latido]\n\nCésar cierra los ojos y mira el cuerno. —¿Por qué Joaquín activó el colapso? ¿Para vengarse de la deuda? ¿Para salvar a María Luisa del castigo de la montaña? O… ¿para que el llanto nunca se detuviera y cobrara la atención que la verdad de la promesa rota merecía? —la voz se vuelve un murmullo que se pierde en la niebla de la habitación.\n\nEl cuerno permanece intacto, y la espiral en el barro brilla como si el sonido hubiera quedado atrapado en la materia. [SFX:agua_gotea] El agua de la lluvia que cae contra las ventanas se mezcla con el crepitar de la madera y el susurro del viento que entra por la ventana abierta, llevando el eco del tambor de guerra que había estado dormido bajo la tierra.\n\n—Si el llanto es una vibración física, ¿qué pasa si alguien sopla el cuerno ahora, en esta casa, frente al viento que sopla desde la mina? —pregunta, y el silencio se vuelve una pregunta que se queda suspendida en el aire, como si la respuesta estuviera esperando a que el viento lo revele."
+     "texto": "El fuego de la chimenea se estremece como un corazón que late en la oscuridad de la sala. La luz ámbar baila sobre las paredes de adobe, y el crujido de la leña se vuelve el pulso de la historia. César Mendoza, con su abrigo de lana y la barba que aún guarda la señal de una vida de trabajo, sostiene el cuerno de madera sobre la mesa. María Luisa González, con la mirada fija en la pieza de barro que el ingeniero examina con una lupa, se inclina hacia delante como si pudiera escuchar el susurro de la tierra. El ingeniero, su rostro marcado por la fatiga de los años, coloca la lupa sobre el barro y su respiración se vuelve una nota grave.\n\n—Esta espiral no la hizo la roca. Ni el agua. Es un patrón de erosión específico. Alguien lo talló aquí, hace años. Antes de que Joaquín llegara —murmura el ingeniero, su voz un eco entre los muros.\n\nMaría Luisa se pone rígida. —¿Tallado? ¿Por quién? —pregunta, y el silencio se convierte en un suspiro que no llega.\n\nCésar toma el cuerno. Lo lleva a sus labios, pero no sopla. Lo mira fijamente. —Mi padre… mi padre decía que la montaña cantaba cuando el viento cambiaba. Pero no era un canto. Era una advertencia —dice, y su mano tiembla sobre el cuerno. [SFX:madera_cruje] El sonido de la madera bajo la mesa parece un latido de un corazón que late bajo la superficie.\n\nUn flashback se desborda en su mente: 1952, la compañía minera amenazaba con tomar la tierra. Su padre encontró el cuerno en lo profundo de la mina, lo guardó y juró que si lo tocaban, la tierra se abriría. Se escondió bajo el piso de la cabaña de Joaquín, sin decírselo. —El cuerno era peligroso, y Joaquín lo usó… ¿para qué? —pregunta María Luisa, cerrando los ojos como si pudiera ver la escena.\n\nEl ingeniero sonda el barro con una herramienta. —Hay huellas de pulgar. Joaquín lo sostuvo aquí, en la espiral, justo antes de que la presión explotara. No fue un accidente. Fue una activación —dice, y el eco de la lupa al tocar el barro suena como un susurro bajo la mesa. [SFX:latido]\n\nCésar cierra los ojos y mira el cuerno. —¿Por qué Joaquín activó el colapso? ¿Para vengarse de la deuda? ¿Para salvar a María Luisa del castigo de la montaña? O… ¿para que el llanto nunca se detuviera y cobrara la atención que la verdad de la promesa rota merecía? —la voz se vuelve un murmullo que se pierde en la niebla de la habitación.\n\nEl cuerno permanece intacto, y la espiral en el barro brilla como si el sonido hubiera quedado atrapado en la materia. [SFX:agua_gotea] El agua de la lluvia que cae contra las ventanas se mezcla con el crepitar de la madera y el susurro del viento que entra por la ventana abierta, llevando el eco del tambor de guerra que había estado dormido bajo la tierra.\n\n—Si el llanto es una vibración física, ¿qué pasa si alguien sopla el cuerno ahora, en esta casa, frente al viento que sopla desde la mina? —pregunta, y el silencio se vuelve una pregunta que se queda suspendida en el aire, como si la respuesta estuviera esperando a que el viento lo revele.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "fireplace fire flickering dark room",
+       "trecho": "El fuego de la chimenea se estremece como un corazón que late en la oscuridad de la sala.",
+       "_conferido": true,
+       "_video": {
+        "id": 15287,
+        "url": "https://cdn.pixabay.com/video/2018/03/30/15287-262921829_large.mp4"
+       },
+       "_alvo": "img/p2_5_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up, warm amber candlelight hitting rustic adobe walls: texture of old clay bricks illuminated by soft, flickering light, shadows dancing on the surface, cinematic muted earth tones, 1950s atmosphere, no people.",
+       "busca_en": "",
+       "trecho": "La luz ámbar baila sobre las paredes de adobe, y el crujido de la leña se vuelve el pulso de la historia.",
+       "_alvo": "img/p2_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_16.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, dim interior: A man in a 1950s wool coat with a weathered face and beard sits at a wooden table, holding a curved wooden horn object gently in his hands, looking at it with solemnity, oil lamp light from the side casting long shadows, realistic film grain.",
+       "busca_en": "",
+       "trecho": "César Mendoza, con su abrigo de lana y la barba que aún guarda la señal de una vida de trabajo, sostiene el cuerno de madera sobre la mesa.",
+       "_alvo": "img/p2_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio corto",
+       "prompt_en": "Medium close-up, profile view: A woman with 1950s vintage hairstyle leans forward intently, her eyes fixed on an unseen object, expression tense and curious, face partially lit by warm lamp light, background blurred dark adobe wall.",
+       "busca_en": "",
+       "trecho": "María Luisa González, con la mirada fija en la pieza de barro que el ingeniero examina con una lupa, se inclina hacia delante como si pudiera escuchar el susurro de la tierra.",
+       "_alvo": "img/p2_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_5.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up on hands: An older man's tired hands holding a magnifying glass over a piece of dark clay or pottery, the glass reflecting a faint amber light, focus on the magnification of the clay texture, shallow depth of field.",
+       "busca_en": "",
+       "trecho": "El ingeniero, su rostro marcado por la fatiga de los años, coloca la lupa sobre el barro y su respiración se vuelve una nota grave.",
+       "_alvo": "img/p2_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_19.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "macro",
+       "prompt_en": "Macro shot, high contrast: The surface of the clay potter's piece under magnification, revealing a distinct spiral pattern etched into the material, looking artificial rather than natural erosion, lit by a single focused beam of light, mysterious atmosphere.",
+       "busca_en": "old stone wall shadows",
+       "trecho": "—Esta espiral no la hizo la roca. Ni el agua. Es un patrón de erosión específico. Alguien lo talló aquí, hace años.",
+       "_alvo": "img/p2_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano contrapicado",
+       "prompt_en": "Low angle medium shot: The woman from before, looking up slightly with a rigid, startled expression, her face illuminated from below by the warm light, creating dramatic shadows under her eyes, conveying sudden realization or fear.",
+       "busca_en": "",
+       "trecho": "Antes de que Joaquín llegara —murmura el ingeniero, su voz un eco entre los muros. María Luisa se pone rígida. —¿Tallado? ¿Por quién?",
+       "_alvo": "img/p2_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_5.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up on hands and object: A man's hand holding the curved wooden horn, the wood grain visible, the hand trembling slightly, the lighting is soft and warm, emphasizing the texture of the wood and the tension in the grip.",
+       "busca_en": "",
+       "trecho": "—pregunta, y el silencio se convierte en un suspiro que no llega. César toma el cuerno. Lo lleva a sus labios, pero no sopla. Lo mira fijamente. —Mi padre…",
+       "_alvo": "img/p2_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, side profile: The man holding the horn, his face etched with worry and memory, looking slightly away from the camera, the horn held close to his chest, the background dark and indistinct, cinematic lighting highlighting the contours of his face.",
+       "busca_en": "",
+       "trecho": "mi padre decía que la montaña cantaba cuando el viento cambiaba. Pero no era un canto. Era una advertencia —dice, y su mano tiembla sobre el cuerno.",
+       "_alvo": "img/p2_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "wooden floor creaking close up",
+       "trecho": "[SFX:madera_cruje] El sonido de la madera bajo la mesa parece un latido de un corazón que late bajo la superficie.",
+       "_conferido": true,
+       "_video": {
+        "id": 168104,
+        "url": "https://cdn.pixabay.com/video/2023/06/20/168104-838533643_large.mp4"
+       },
+       "_alvo": "img/p2_5_9.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "foggy mining valley 1950s",
+       "trecho": "Un flashback se desborda en su mente: 1952, la compañía minera amenazaba con tomar la tierra.",
+       "_conferido": true,
+       "_video": {
+        "id": 40034,
+        "url": "https://cdn.pixabay.com/video/2020/05/24/40034-424911925_large.mp4"
+       },
+       "_alvo": "img/p2_5_10.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, dark mining interior: The curved wooden horn lying on rough stone or dirt floor, illuminated by a weak, flickering lantern light, dust particles floating in the air, evoking a sense of ancient discovery and danger.",
+       "busca_en": "",
+       "trecho": "Su padre encontró el cuerno en lo profundo de la mina, lo guardó y juró que si lo tocaban, la tierra se abriría.",
+       "_alvo": "img/p2_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "dark cellar wooden floor shadows, dark eerie cinematic scene matching: Se escondió bajo el piso de la cabaña de Joaquín, sin decírselo. —El cuerno era peligroso, y Joaquín lo usó… ¿para qué?",
+       "busca_en": "storm clouds night",
+       "trecho": "Se escondió bajo el piso de la cabaña de Joaquín, sin decírselo. —El cuerno era peligroso, y Joaquín lo usó… ¿para qué?",
+       "_conferido": true,
+       "_alvo": "img/p2_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: The woman with eyes closed, head tilted slightly back as if listening to an internal voice or memory, her expression pained yet focused, the warm light casting soft shadows on her face, conveying deep emotional introspection.",
+       "busca_en": "",
+       "trecho": "—pregunta María Luisa, cerrando los ojos como si pudiera ver la escena. El ingeniero sonda el barro con una herramienta. —Hay huellas de pulgar.",
+       "_alvo": "img/p2_5_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_5.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up: A tool gently touching the surface of the clay, revealing faint, subtle indentations that look like thumbprints, the lighting is harsh and focused to highlight the texture and the evidence, scientific and forensic mood.",
+       "busca_en": "",
+       "trecho": "Joaquín lo sostuvo aquí, en la espiral, justo antes de que la presión explotara. No fue un accidente.",
+       "_alvo": "img/p2_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_19.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano primer plano",
+       "prompt_en": "Close-up on face: The man's eyes are closed, his face tense, a bead of sweat on his forehead, the wooden horn blurry in the foreground, the light dim and dramatic, capturing a moment of realization or heavy burden.",
+       "busca_en": "",
+       "trecho": "Fue una activación —dice, y el eco de la lupa al tocar el barro suena como un susurro bajo la mesa. [SFX:latido]\n\nCésar cierra los ojos y mira el cuerno.",
+       "_alvo": "img/p2_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, back view: The woman seen from behind, leaning over the table, her posture slumped with worry, the silhouette of her head against the dim light, creating a sense of isolation and doubt.",
+       "busca_en": "",
+       "trecho": "—¿Por qué Joaquín activó el colapso? ¿Para vengarse de la deuda? ¿Para salvar a María Luisa del castigo de la montaña? O…",
+       "_alvo": "img/p2_5_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_15.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "mist swirling in dark room",
+       "trecho": "¿para que el llanto nunca se detuviera y cobrara la atención que la verdad de la promesa rota merecía?",
+       "_conferido": true,
+       "_video": {
+        "id": 73290,
+        "url": "https://cdn.pixabay.com/video/2021/05/06/73290-548173296_large.mp4"
+       },
+       "_alvo": "img/p2_5_17.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "thick fog entering window, dark eerie cinematic scene matching: —la voz se vuelve un murmullo que se pierde en la niebla de la habitación.",
+       "busca_en": "storm clouds night",
+       "trecho": "—la voz se vuelve un murmullo que se pierde en la niebla de la habitación.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, still life: The wooden horn resting on the table, its surface seemingly glowing with a faint, unnatural amber hue, next to the clay piece, the lighting ethereal and mysterious, suggesting the object is holding energy or sound.",
+       "busca_en": "",
+       "trecho": "El cuerno permanece intacto, y la espiral en el barro brilla como si el sonido hubiera quedado atrapado en la materia.",
+       "_alvo": "img/p2_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "rain on window pane night",
+       "trecho": "[SFX:agua_gotea] El agua de la lluvia que cae contra las ventanas se mezcla con el crepitar de la madera y el susurro del viento que entra por la ventana abierta,",
+       "_conferido": true,
+       "_video": {
+        "id": 106980,
+        "url": "https://cdn.pixabay.com/video/2022/02/07/106980-674703577_large.mp4"
+       },
+       "_alvo": "img/p2_5_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "stormy wind blowing old house",
+       "trecho": "llevando el eco del tambor de guerra que había estado dormido bajo la tierra.",
+       "_conferido": true,
+       "_video": {
+        "id": 16135,
+        "url": "https://cdn.pixabay.com/video/2018/05/11/16135-269534699_large.mp4"
+       },
+       "_alvo": "img/p2_5_21.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": null,
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: The man holding the horn up, looking at it with a mix of fear and curiosity, the window behind him showing the stormy night, the contrast between the warm interior light and the cold storm outside, tension high.",
+       "busca_en": "",
+       "trecho": "—Si el llanto es una vibración física, ¿qué pasa si alguien sopla el cuerno ahora, en esta casa, frente al viento que sopla desde la mina?",
+       "_alvo": "img/p2_5_22.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_22.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "silent dark room dust motes",
+       "trecho": "—pregunta, y el silencio se vuelve una pregunta que se queda suspendida en el aire, como si la respuesta estuviera esperando a que el viento lo revele.",
+       "_conferido": true,
+       "_video": {
+        "id": 130878,
+        "url": "https://cdn.pixabay.com/video/2022/09/11/130878-748595919_large.mp4"
+       },
+       "_alvo": "img/p2_5_23.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "El último eco",
@@ -4728,7 +6892,284 @@
       "Pista del misterio del tío: 'Recuerden lo que dijo el cartero en la Parte 1. Que nunca entregó una caja. Que ya estaban en la puerta. Hoy, al abrir la puerta de la casona, no había ninguna caja. Pero había una huella de barro en el umbral. Y en el barro, una espiral idéntica a la que estaba en la muestra de la mina. No es el cuerno. No es el tambor. Algo más pequeño. Algo que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre... no lo he abierto todavía. Porque esta noche, cuando el viento sopló desde la mina, escuché un sonido en la ventana. No era un llanto. Era un pequeño golpe. Tres golpes. Como un tambor diminuto.'",
       "Cierre: 'El eco de la montaña no se detuvo. Solo cambió de tamaño. Y la próxima vez que sientan una vibración en el suelo de su casa, piensen: ¿qué presión hay bajo sus pies? Nos vemos en el próximo archivo. Y sigan mirando... hacia abajo.'"
      ],
-     "texto": "[SFX:puerta_cruje] \n—Bueno, amigos, aquí estoy de nuevo en la casona de mi tío, ese refugio de polvo y recuerdos que parece respirar con cada crujido de sus vigas. El reloj de la sala marcó las tres y trece cuando crucé el umbral; el tictac se cuela entre las sombras como una vieja canción de cuna. \n\n[SFX:reloj] \nEl cuerno de madera, ese pequeño curvo que apareció en el recorte del periódico, ahora reposa en una vitrina de madera, junto a la muestra de barro que recogí la última vez. La luz de la lámpara de aceite titila, dibujando el contorno del cuerno y la espiral que lleva grabada, como un susurro de la mina bajo la mesa. \n\n—¿Se acordaron del sonido que escuchamos al pie del río? —pregunto, mientras la foto en blanco y negro de la mina al atardecer cuelga en la pared, la silueta de la montaña se dibuja contra un cielo de fuego.—Ese llanto, la gente lo llamaba “el lamento de la montaña”, pero ya sabemos que era el eco del tambor de guerra, amplificado por la presión del suelo. \n\n[SFX:madera_cruje] \nJoaquín Ríos, el joven minero que practicaba en secreto con el tambor, lo escuchó antes de que la tierra temblara. “Quiero un futuro”, decía, con la voz temblorosa, mientras golpeaba el tambor bajo la mina. —No quiero que la promesa me atrape—. Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó. \n\n—Y la promesa rota… —hago una pausa, dejando que el silencio se haga pesado— ¿Se pagó con la muerte de Joaquín o la montaña sigue cobrando? \n\n[SFX:susurros] \nMiro la foto del periódico de 1953. El cuerno está girado noventa grados, como indicando una dirección. El viento sopla del norte al sur, el río fluye al revés. El eco viaja contra la corriente, se cuela en el agua y… no se va. \n\n[SFX:agua_gotea] \nEn el umbral de la puerta, una huella de barro con la misma espiral que la muestra de la mina. No es el cuerno, no es el tambor; es algo diminuto, que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre… lo dejo cerrado por ahora. Anoche, cuando el viento llegó desde la mina, escuché tres golpes ligeros en la ventana, como un tambor diminuto. \n\n—El eco de la montaña no se detuvo, solo cambió de tamaño. La próxima vez que sientan una vibración bajo sus pies, pregúntense: ¿qué presión hay bajo sus pasos? \n\n[SFX:puerta_golpe] \nUna nueva caja acaba de llegar, sellada con la misma cera roja. La abriré en el próximo video. Suscríbanse, comenten sus teorías y… sigan mirando hacia abajo."
+     "texto": "[SFX:puerta_cruje] \n—Bueno, amigos, aquí estoy de nuevo en la casona de mi tío, ese refugio de polvo y recuerdos que parece respirar con cada crujido de sus vigas. El reloj de la sala marcó las tres y trece cuando crucé el umbral; el tictac se cuela entre las sombras como una vieja canción de cuna. \n\n[SFX:reloj] \nEl cuerno de madera, ese pequeño curvo que apareció en el recorte del periódico, ahora reposa en una vitrina de madera, junto a la muestra de barro que recogí la última vez. La luz de la lámpara de aceite titila, dibujando el contorno del cuerno y la espiral que lleva grabada, como un susurro de la mina bajo la mesa. \n\n—¿Se acordaron del sonido que escuchamos al pie del río? —pregunto, mientras la foto en blanco y negro de la mina al atardecer cuelga en la pared, la silueta de la montaña se dibuja contra un cielo de fuego.—Ese llanto, la gente lo llamaba “el lamento de la montaña”, pero ya sabemos que era el eco del tambor de guerra, amplificado por la presión del suelo. \n\n[SFX:madera_cruje] \nJoaquín Ríos, el joven minero que practicaba en secreto con el tambor, lo escuchó antes de que la tierra temblara. “Quiero un futuro”, decía, con la voz temblorosa, mientras golpeaba el tambor bajo la mina. —No quiero que la promesa me atrape—. Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó. \n\n—Y la promesa rota… —hago una pausa, dejando que el silencio se haga pesado— ¿Se pagó con la muerte de Joaquín o la montaña sigue cobrando? \n\n[SFX:susurros] \nMiro la foto del periódico de 1953. El cuerno está girado noventa grados, como indicando una dirección. El viento sopla del norte al sur, el río fluye al revés. El eco viaja contra la corriente, se cuela en el agua y… no se va. \n\n[SFX:agua_gotea] \nEn el umbral de la puerta, una huella de barro con la misma espiral que la muestra de la mina. No es el cuerno, no es el tambor; es algo diminuto, que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre… lo dejo cerrado por ahora. Anoche, cuando el viento llegó desde la mina, escuché tres golpes ligeros en la ventana, como un tambor diminuto. \n\n—El eco de la montaña no se detuvo, solo cambió de tamaño. La próxima vez que sientan una vibración bajo sus pies, pregúntense: ¿qué presión hay bajo sus pasos? \n\n[SFX:puerta_golpe] \nUna nueva caja acaba de llegar, sellada con la misma cera roja. La abriré en el próximo video. Suscríbanse, comenten sus teorías y… sigan mirando hacia abajo.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "Wide establishing shot of an old adobe house interior, dust particles in lamplight, wooden beams creaking, night atmosphere, muted earth tones, amber candlelight flickering",
+       "trecho": "[SFX:puerta_cruje] \n—Bueno, amigos, aquí estoy de nuevo en la casona de mi tío, ese refugio de polvo y recuerdos que parece respirar con cada crujido de sus vigas.",
+       "_alvo": "img/p2_6_0.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_1.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of an antique wooden wall clock showing three thirteen, its hands ticking, shadows stretching across the room, soft lantern illumination",
+       "trecho": "El reloj de la sala marcó las tres y trece cuando crucé el umbral; el tictac se cuela entre las sombras como una vieja canción de cuna.",
+       "_alvo": "img/p2_6_1.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_3.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of a curved wooden horn resting in a glass display cabinet, engraved spiral visible, oil lamp flame casting warm light on its surface",
+       "trecho": "[SFX:reloj] \nEl cuerno de madera, ese pequeño curvo que apareció en el recorte del periódico, ahora reposa en una vitrina de madera, junto a la muestra de barro que recogí la última vez.",
+       "_alvo": "img/p2_6_2.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of an oil lamp flickering on a wooden table, its light outlining the wooden horn and a spiraled pattern etched on the table, shadows dancing",
+       "trecho": "La luz de la lámpara de aceite titila, dibujando el contorno del cuerno y la espiral que lleva grabada, como un susurro de la mina bajo la mesa.",
+       "_alvo": "img/p2_6_3.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old wooden door opening",
+       "trecho": "—¿Se acordaron del sonido que escuchamos al pie del río?",
+       "_conferido": true,
+       "_video": {
+        "id": 224483,
+        "url": "https://cdn.pixabay.com/video/2024/08/02/224483_large.mp4"
+       },
+       "_alvo": "img/p2_6_4.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a black‑and‑white newspaper photo hanging on a wall, showing a mining scene at sunset, mountain silhouette against a fiery sky, soft lantern glow",
+       "trecho": "—pregunto, mientras la foto en blanco y negro de la mina al atardecer cuelga en la pared, la silueta de la montaña se dibuja contra un cielo de fuego.—Ese llanto,",
+       "_alvo": "img/p2_6_5.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_10.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle shot",
+       "busca_en": "wind through trees night",
+       "trecho": "la gente lo llamaba “el lamento de la montaña”, pero ya sabemos que era el eco del tambor de guerra, amplificado por la presión del suelo.",
+       "_conferido": true,
+       "prompt_en": "wind through trees night, dark eerie cinematic scene matching: la gente lo llamaba “el lamento de la montaña”, pero ya sabemos que era el eco del tambor de guerra, amplificado por la presión del suelo.",
+       "_alvo": "img/p2_6_6.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Low angle medium shot of a young miner, Joaquin Rios, in a dark mine shaft, holding a small drum, his face partially obscured by a wool hat, dim lantern light",
+       "trecho": "[SFX:madera_cruje] \nJoaquín Ríos, el joven minero que practicaba en secreto con el tambor, lo escuchó antes de que la tierra temblara.",
+       "_alvo": "img/p2_6_7.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of Joaquin's trembling lips as he whispers, drumbeat echoing in the cavern, dust motes illuminated by a faint glow",
+       "trecho": "“Quiero un futuro”, decía, con la voz temblorosa, mientras golpeaba el tambor bajo la mina. —No quiero que la promesa me atrape—.",
+       "_alvo": "img/p2_6_8.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_7.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "rock collapse silhouette",
+       "trecho": "Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó. —Y la promesa rota…",
+       "_conferido": true,
+       "prompt_en": "rock collapse silhouette, dark eerie cinematic scene matching: Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó. —Y la promesa rota…",
+       "_alvo": "img/p2_6_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of a hand pausing over an old 1953 newspaper clipping, the page showing a headline about the mine disaster, candlelight flickering",
+       "trecho": "—hago una pausa, dejando que el silencio se haga pesado— ¿Se pagó con la muerte de Joaquín o la montaña sigue cobrando? [SFX:susurros] \nMiro la foto del periódico de 1953.",
+       "_alvo": "img/p2_6_10.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_3.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail shot of the wooden horn turned ninety degrees on a table, a faint draft indicated by a swirling dust line, soft lantern glow",
+       "trecho": "El cuerno está girado noventa grados, como indicando una dirección. El viento sopla del norte al sur, el río fluye al revés.",
+       "_alvo": "img/p2_6_11.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "river flow reverse night",
+       "trecho": "El eco viaja contra la corriente, se cuela en el agua y… no se va.",
+       "_conferido": true,
+       "_video": {
+        "id": 330898,
+        "url": "https://cdn.pixabay.com/video/2026/01/28/330898_large.mp4"
+       },
+       "_alvo": "img/p2_6_12.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of a muddy footprint on the doorway threshold, the sole bearing a faint spiral imprint, candlelight highlighting the texture",
+       "trecho": "[SFX:agua_gotea] \nEn el umbral de la puerta, una huella de barro con la misma espiral que la muestra de la mina.",
+       "_alvo": "img/p2_6_13.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_2.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of an opened wooden chest labeled 'Caja 11' with dozens of aged cardboard boxes inside, a tiny moving object just out of focus on the floor, dim light",
+       "trecho": "No es el cuerno, no es el tambor; es algo diminuto, que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre… lo dejo cerrado por ahora.",
+       "_alvo": "img/p2_6_14.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "busca_en": "candle flame dark"
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Point of view",
+       "busca_en": "window rain night",
+       "trecho": "Anoche, cuando el viento llegó desde la mina, escuché tres golpes ligeros en la ventana, como un tambor diminuto.",
+       "_conferido": true,
+       "_video": {
+        "id": 185888,
+        "url": "https://cdn.pixabay.com/video/2023/10/20/185888-876579680_large.mp4"
+       },
+       "_alvo": "img/p2_6_15.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle shot",
+       "prompt_en": "Low angle shot of the wooden floorboards subtly vibrating, dust rising, candlelight casting elongated shadows, the feeling of pressure underfoot",
+       "trecho": "—El eco de la montaña no se detuvo, solo cambió de tamaño. La próxima vez que sientan una vibración bajo sus pies, pregúntense: ¿qué presión hay bajo sus pasos?",
+       "_alvo": "img/p2_6_16.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_1.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of a sealed envelope with red wax seal, the label 'Caja 12' barely visible, hands about to lift it, soft lantern glow",
+       "trecho": "[SFX:puerta_golpe] \nUna nueva caja acaba de llegar, sellada con la misma cera roja. La abriré en el próximo video. Suscríbanse, comenten sus teorías y… sigan mirando hacia abajo.",
+       "_alvo": "img/p2_6_17.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_4.jpg"
+      }
+     ]
     }
    ],
    "meta": {
