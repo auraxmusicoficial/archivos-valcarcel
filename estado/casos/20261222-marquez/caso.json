@@ -1,0 +1,654 @@
+{
+ "dossie": {
+  "titulo": "El Caso Márquez: El Heredero de la Sombra",
+  "apellido_caso": "Márquez",
+  "tipo": "thriller_psicologico",
+  "epoca": "2022",
+  "lugar": "Villalba de la Sierra, Castilla y León, España",
+  "premisa": "Tras la muerte del patriarca de los Márquez, la aparición de una hija ilegítima desata una guerra por la herencia. Mientras la familia se despedaza, una antigua leyenda sobre un niño sacrificado parece cobrar vida, eliminando a los herederos uno a uno.",
+  "caja": "Sobre grueso de papel kraft, bordes desgastados, etiqueta escrita con caligrafía rígida: \"Archivo 27 – Caso Márquez – 27‑02‑2022\"; sello de cera roja con el emblema de un cordero degollado. Contenido: informe pericial del accidente de María Luz, 12 fotografías de la finca (incluyendo el sótano tapiado), cartas amenazantes enviadas a Carlos, un recorte de prensa de 1955 sobre la desaparición de un niño en la sierra, una copia del libro \"Tratado de las Sombras Familiares\" (marcado en la página 112), una llave de hierro forjado y una figurilla de cera negra con forma de niño.",
+  "ambientacion": "Villalba de la Sierra es un pueblo de piedra y silencio sepulcral bajo la sombra de la sierra. El aire de 2022 es gélido; la modernidad de los smartphones y las cámaras de seguridad choca con las fachadas de pizarra que parecen absorber la luz. La niebla baja de los picos cada tarde a las seis, cubriendo los campos de heno y las huertas abandonadas. En la taberna, los susurros cesan cuando un Márquez entra, y el repique de la campana de la iglesia suena a advertencia más que a fe.",
+  "subtramas": [
+   "La deuda de Carlos con Alberto Ruiz no es por juego, sino por el silencio de este sobre un cuerpo hallado en las tierras de la finca hace años.",
+   "El romance de Lucía con el hijo del alcalde es una maniobra de ella para obtener información legal sobre las escrituras originales de la propiedad.",
+   "La demencia aparente de Teresa oculta su actividad nocturna: ella es quien fabrica las figurillas de cera y las coloca en los dormitorios de sus hijos."
+  ],
+  "pistas_falsas": [
+   "El desconocido encapuchado en la taberna resulta ser un tasador de arte enviado por Alberto para valorar los cuadros de la casona sin que Carlos lo sepa.",
+   "El falso documento de herencia que Carlos posee fue redactado por María Luz para probar la lealtad de su hermano antes de su muerte."
+  ],
+  "revelacion_media": "Al analizar las fotos del accidente de María Luz, se observa que los frenos no fallaron por desgaste, sino que el cable fue cortado con una herramienta de precisión quirúrgica, y en el asiento del copiloto había una figurilla de cera negra intacta.",
+  "personajes": [
+   {
+    "id": "p1",
+    "nombre": "Carlos Márquez",
+    "edad": 48,
+    "rol": "victim",
+    "funcion_en_trama": "Primogénito y actual administrador de la finca; intenta ocultar la ruina económica de la familia.",
+    "historia_personal": "Ex Guardia Civil con un sentido del deber asfixiante. Teme que el nombre de su padre sea manchado si se descubre que la fortuna se basó en un crimen del pasado.",
+    "secreto": "Él presenció cómo su padre enterraba a un niño en el pozo viejo en 1980 y ha guardado silencio desde entonces.",
+    "destino": "Es encontrado inconsciente en el pozo viejo, con la llave de hierro forjado apretada en su mano y signos de haber intentado cavar con las uñas.",
+    "aspecto_en": "male, 48, Caucasian, oval face, deep brown eyes, short cropped dark hair, clean-shaven, faint scar on left cheek, medium build",
+    "ropa_en": "dark wool coat, 2022, high collar, buttoned; charcoal gray trousers, cotton; leather boots, polished; dark scarf, silk; simple silver watch"
+   },
+   {
+    "id": "p2",
+    "nombre": "María Luz Márquez",
+    "edad": 45,
+    "rol": "victim",
+    "funcion_en_trama": "Administradora meticulosa que descubrió el desvío de fondos hacia las cuentas de Alberto Ruiz.",
+    "historia_personal": "Fría y calculadora, planeaba vender su parte de la finca y mudarse a Valladolid para romper con el peso de la familia.",
+    "secreto": "Estaba chantajeando a Carlos con revelar el secreto del pozo si no le entregaba el sesenta por ciento de la herencia.",
+    "destino": "Muere cuando su coche se sale de la carretera en una curva cerrada; el informe técnico confirma sabotaje.",
+    "aspecto_en": "female, 45, Caucasian, round face, hazel eyes, medium length wavy brown hair, no facial hair, faint mole on right cheek, slender build",
+    "ropa_en": "navy blue wool coat, 2022, tailored; beige cashmere sweater; dark denim jeans; brown leather ankle boots; simple gold necklace"
+   },
+   {
+    "id": "p3",
+    "nombre": "Lucía Márquez",
+    "edad": 22,
+    "rol": "suspect",
+    "funcion_en_trama": "Hija ilegítima que reclama su parte; su llegada actúa como el detonante de la paranoia familiar.",
+    "historia_personal": "Criada por una madre soltera que fue expulsada del pueblo. Ha regresado con un conocimiento profundo de las leyes y de los trapos sucios de los Márquez.",
+    "secreto": "Ella no busca dinero, sino justicia para su madre, y ha estado enviando las figurillas de cera para desestabilizar a Carlos.",
+    "destino": "Es detenida tras ser vista cerca de la finca la noche de la desaparición de Carlos, aunque no hay pruebas directas contra ella.",
+    "aspecto_en": "female, 22, Caucasian, heart-shaped face, green eyes, long straight black hair, no facial hair, small tattoo of a feather on left wrist, athletic build",
+    "ropa_en": "light denim jacket, 2022, distressed; white T‑shirt; black skinny jeans; white sneakers; silver hoop earrings"
+   },
+   {
+    "id": "p4",
+    "nombre": "Alberto Ruiz",
+    "edad": 50,
+    "rol": "testigo",
+    "funcion_en_trama": "Prestamista y dueño de la tienda de suministros; posee información sobre el pasado del patriarca.",
+    "historia_personal": "Un hombre oportunista que ha vivido de los intereses de la familia Márquez durante décadas.",
+    "secreto": "Sabe que el niño desaparecido en 1955 era el hermano mayor de Carlos, Ezequiel, a quien el patriarca eliminó para heredar solo.",
+    "destino": "Huye del pueblo tras recibir una figurilla de cera negra en su mostrador, dejando atrás sus registros contables.",
+    "aspecto_en": "male, 50, Mediterranean, square face, dark brown eyes, short greying hair, slight beard, scar across right eyebrow, robust build",
+    "ropa_en": "brown corduroy jacket, 2022, elbow patches; beige shirt; dark wool trousers; leather work boots; flat cap"
+   },
+   {
+    "id": "p5",
+    "nombre": "Teresa Márquez",
+    "edad": 70,
+    "rol": "culpable",
+    "funcion_en_trama": "Matriarca que aparenta demencia pero controla la narrativa del miedo en la casa.",
+    "historia_personal": "Dedicó su vida a proteger el linaje. Sabe que la sangre de los Márquez está maldita por el asesinato de Ezequiel.",
+    "secreto": "Ella saboteó el coche de María Luz y drogó a Carlos para llevarlo al pozo, creyendo que un nuevo 'sacrificio' de un heredero salvaría la finca de la ruina.",
+    "destino": "Es encontrada en el ático, rodeada de cientos de figurillas de cera, repitiendo el nombre 'Ezequiel' mientras sostiene un bisturí quirúrgico.",
+    "aspecto_en": "female, 70, Caucasian, oval face, pale blue eyes, short white hair, no facial hair, wrinkles around mouth, frail build",
+    "ropa_en": "long wool coat, 2022, dark green; cream cardigan; long skirt, cotton; black Mary Jane shoes; simple silver rosary"
+   }
+  ],
+  "guia_epoca_en": {
+   "permitido": "early 2020s Spain: smartphones, WhatsApp, digital banking apps, GPS, SUV vehicles, digital forensic reports, LED lighting, contemporary regional newspapers, modern police uniforms.",
+   "prohibido": "smart watches, social media trends post-2022, high-tech drones, overly modern architecture in the village, electric cars (too rural for chargers)."
+  },
+  "escenarios": [
+   {
+    "id": "e1",
+    "nombre": "La Casona Márquez",
+    "descripcion_en": "A massive stone estate with thick walls and narrow windows. The interior is a mix of 19th-century furniture and modern appliances. The air is heavy with the smell of old paper and wax."
+   },
+   {
+    "id": "e2",
+    "nombre": "El Pozo Viejo",
+    "descripcion_en": "Located at the edge of the property, hidden by overgrown brambles. It's a stone circle covered by a rotted wooden lid, smelling of damp earth and stagnant water."
+   },
+   {
+    "id": "e3",
+    "nombre": "El Taller de Teresa",
+    "descripcion_en": "A small, windowless room in the attic filled with blocks of black wax, melting pots, and anatomical sketches. A single lightbulb hangs from the ceiling."
+   }
+  ],
+  "objetos": [
+   {
+    "id": "o1",
+    "nombre": "Figurilla de cera negra",
+    "descripcion_en": "A small, detailed wax figure of a child. The wax is cold and slightly tacky, with a faint smell of honey and chemicals."
+   },
+   {
+    "id": "o2",
+    "nombre": "Llave de hierro forjado",
+    "descripcion_en": "A heavy, antique key that opens the hidden latch at the base of the family altar in the cellar."
+   },
+   {
+    "id": "o3",
+    "nombre": "Libro de Cuentas de 1955",
+    "descripcion_en": "A leather ledger with yellowed pages. Between the numbers, there are handwritten notes about 'expenditures for the silence of the woods'."
+   }
+  ],
+  "linea_tiempo": [
+   "1955 – Desaparece Ezequiel Márquez, el hermano mayor del patriarca.",
+   "1980 – Carlos presencia un entierro clandestino en el pozo viejo.",
+   "Enero 2022 – Muere el patriarca; Lucía llega al pueblo reclamando la herencia.",
+   "10-02-2022 – María Luz descubre las deudas de Carlos y comienza el chantaje.",
+   "15-02-2022 – María Luz muere en el accidente de coche sabotado.",
+   "20-02-2022 – Carlos recibe la primera figurilla de cera negra en su almohada.",
+   "27-02-2022 – Carlos desaparece; Teresa es hallada en el ático con el bisturí."
+  ],
+  "pistas": [
+   {
+    "pista": "El informe pericial menciona que el corte en los frenos fue hecho con una herramienta de uso médico.",
+    "parte": 1,
+    "se_paga_en": "Se revela que Teresa era enfermera antes de casarse y conserva su instrumental en el ático."
+   },
+   {
+    "pista": "En la foto de la habitación de Teresa se ve un pequeño altar con una foto de un niño que no es Carlos.",
+    "parte": 1,
+    "se_paga_en": "Se identifica al niño como Ezequiel, el hermano asesinado, cuyo recuerdo obsesiona a Teresa."
+   },
+   {
+    "pista": "Las figurillas de cera tienen huellas dactilares pequeñas y desgastadas, típicas de una persona anciana.",
+    "parte": 2,
+    "se_paga_en": "Confirma que la autoría de los objetos no es de Lucía, sino de alguien dentro de la casa."
+   }
+  ],
+  "verdad": "La fortuna de los Márquez se cimentó sobre el fratricidio. El patriarca mató a su hermano Ezequiel en 1955 para no repartir las tierras. Teresa, al descubrirlo años después, perdió la razón pero decidió proteger el secreto a toda costa. Cuando los herederos actuales (Carlos y María Luz) empezaron a pelear y Lucía (la hija de una relación pecaminosa del patriarca) apareció, Teresa decidió 'limpiar' el linaje. Ella mató a María Luz y llevó a Carlos al pozo para que 'se reuniera' con la verdad, usando la leyenda del niño sacrificado como una cortina de humo para sus crímenes.",
+  "giro": "El nombre 'Ezequiel' no era una invocación sobrenatural, sino el código de seguridad de la caja fuerte donde el patriarca guardaba la confesión de su crimen. Teresa susurraba el nombre no para llamar a un espíritu, sino porque era lo único que quedaba de su cordura.",
+  "direccion_arte": {
+   "paleta_en": "cold greys, deep blacks, and the pale yellow of old wax",
+   "luz_en": "harsh, directional light creating long shadows; the glow of a smartphone screen in a dark room",
+   "motivo_visual": "circles – the mouth of the well, the steering wheel, the rosary beads, the eyes of the wax figures",
+   "motivo_sonoro": "the metallic scrape of a blade being sharpened, heard faintly behind the dialogue"
+  },
+  "final": "abierto",
+  "imagen_final": "The camera lingers on the dark water at the bottom of the well. As the surface ripples, a small black wax figurine floats to the top, followed by the pale, wide-eyed reflection of a boy who shouldn't be there.",
+  "gancho_parte1": "Justo cuando Carlos introduce la llave en el candado del sótano, un susurro gélido sale de la oscuridad: '¿Vienes a jugar, hermano?'. La linterna se apaga.",
+  "municion": [
+   "f0147",
+   "f0079",
+   "f0116"
+  ],
+  "_permitir_lore": false,
+  "pista_lore": "Una de las fotografías de esta caja muestra, al fondo, a un hombre que se parece demasiado al tío Elías de joven. Pero la foto es de 1911.",
+  "numero": 104,
+  "caja_numero": 11,
+  "sobres_en_caja": 5
+ },
+ "partes": {
+  "1": {
+   "secoes": [
+    {
+     "titulo": "Saludo y la primera mirada a la caja",
+     "modo": "conversa",
+     "intensidad": 1,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Ático de la casona Márquez, luz tenue de lámpara de aceite",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“Amigos, hoy les traigo otro sobre del archivo que llegó justo a mi puerta. Vamos a abrirlo juntos, como siempre”.",
+       "pista": "Muestra la etiqueta del sobre: \"Archivo 27 – Caso Márquez – 27‑02‑2022\" y el sello de cera con el cordero degollado.",
+       "sonido": "[SFX: crujido de la madera al abrir el sobre]"
+      },
+      {
+       "lugar": "Mismo sitio",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“El papel kraft está desgastado, como si hubiese pasado por mil manos”.",
+       "pista": "Se percibe el perfume tenue de cera roja en el aire.",
+       "sonido": "[SFX: susurro leve del viento que se cuela por la ventana]"
+      }
+     ],
+     "texto": "“Amigos, hoy les traigo otro sobre del archivo que llegó justo a mi puerta. Vamos a abrirlo juntos, como siempre.” \n \nEl papel kraft está desgastado, como si hubiese pasado por mil manos. \n \nMira, el sello de cera roja con el cordero degollado. Se siente el perfume tenue de la cera en el aire, un perfume que no debería existir. \n \nTomo la caja número once, la misma que siempre lleva cinco sobres gruesos. El sobre número 104 me llama al instante. \n \n“Archivo 27 – Caso Márquez – 27‑02‑2022”. El texto está escrito con la caligrafía rígida de alguien que nunca se rinde. \n \nRompo el lacre con la punta de mi cuchillo de cocina; la cera se derrite lentamente, como si el tiempo se detuviera. \n \nEl primer sobre contiene el informe pericial del accidente de María Luz. En él, el corte de los frenos fue hecho con una herramienta de uso médico. \n \nSiguiente, las doce fotografías de la finca. En la más cercana, se ve el sótano tapiado, y al fondo, una figura que se parece demasiado al tío Elías de joven. Pero la foto es de 1911. \n \nLuego cartas amenazantes enviadas a Carlos, un recorte de prensa de 1955 sobre la desaparición de un niño en la sierra, y una copia del libro “Tratado de las Sombras Familiares”. \n \nFinalmente, una llave de hierro forjado y una figurilla de cera negra con forma de niño. \n \n¿Y qué será que ese niño quiere decirnos? La respuesta, amigos, está justo en el agua del pozo. \n¿Quieres saber qué sucede cuando la llave se inserta en la cerradura del sótano? Vamos a descubrirlo…"
+    },
+    {
+     "titulo": "Cold open: la sombra del pozo",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "bosque_noche",
+     "que_pasa": [
+      {
+       "lugar": "Pozo Viejo, al anochecer, niebla densa",
+       "personajes": [
+        "Carlos Márquez"
+       ],
+       "dialogo": "Carlos susurra al vacío: “¿Quién anda ahí?”.",
+       "pista": "Una silueta de cera negra se refleja en el agua, apenas visible bajo la superficie.",
+       "sonido": "[SFX: chapoteo leve y eco de gotas]"
+      },
+      {
+       "lugar": "Pozo Viejo",
+       "personajes": [
+        "Carlos"
+       ],
+       "dialogo": "“No hay nada, solo el viento”.",
+       "pista": "El eco lleva una leve vibración que suena como un susurro infantil.",
+       "sonido": "[SFX: susurro distante, casi imperceptible]"
+      },
+      {
+       "lugar": "Pozo Viejo",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Se muestra la llave de hierro forjado colgando del cuello de Carlos, sin que él lo note.",
+       "sonido": "[SFX: crujido de la cuerda del pozo]"
+      },
+      {
+       "lugar": "Pozo Viejo",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "El momento termina con la pregunta: “¿Qué oculta la oscuridad bajo la tierra?”.",
+       "sonido": "[SFX: silencio profundo]"
+      }
+     ],
+     "texto": "La niebla se espesaba como un velo de polvo sobre el Pozo Viejo, y el aire estaba cargado de la humedad que brota del suelo. Carlos, con el rostro iluminado por la tenue luz de su linterna, se acercó al borde del pozo y susurró al vacío: “¿Quién anda ahí?” [SFX:susurros] \nEl agua, tranquila, respondió con un leve chapoteo que parecía un eco distante. [SFX:agua_gotea] \n“No hay nada, solo el viento”, replicó, aunque su voz temblaba y su mano temblaba al tocar la piedra fría. [SFX:madera_cruje] \nEl eco del susurro infantil que se colaba entre el viento parecía una voz de otra época, un susurro que le recordaba al niño que había desaparecido en 1955. [SFX:susurros] \nCarlos giró la cabeza, buscando el origen del sonido. Solo había el silencio profundo que se extendía alrededor. [SFX:silencio profundo] \nEn la oscuridad, una silueta de cera negra se reflejó en la superficie del agua, apenas visible, como un fantasma que se había quedado atrapado en el tiempo. [SFX:agua_gotea] \nEl susurro se volvió más claro, casi una palabra: “Ezequiel”. [SFX:susurros] \nEl aire se volvió más denso, y una ligera vibración, como si alguien estuviera tocando un tambor de madera, se propagó por el suelo. [SFX:madera_cruje] \nCarlos, con la llave de hierro forjado colgando del cuello, se detuvo, sin darse cuenta de que la llave se aferraba a su pecho como un recuerdo. [SFX:llave_cerradura] \nEl eco de la llave golpeó la piedra, produciendo un sonido que parecía una campana en la distancia. [SFX:campana] \nEl pozo, con su negro abismo, parecía un ojo que lo miraba, y la pregunta que surgía en el aire era clara: “¿Qué oculta la oscuridad bajo la tierra?”. [SFX:silencio profundo] \nEl agua se agitó, y una figura de cera negra se acercó lentamente al borde, como si estuviera buscando algo. [SFX:agua_gotea] \nCarlos, con el corazón golpeando con fuerza, sintió una mano invisible que le tocaba la espalda, y el susurro se convirtió en un grito lejano. [SFX:grito_lejano] \nEl aire se volvió más frío, y la luz de la linterna parpadeó, como si el viento jugara con el fuego. [SFX:viento] \nLa llave, ahora en la mano de Carlos, parecía vibrar, como si estuviera esperando el momento perfecto para abrir algo que no era solo un objeto. [SFX:llave_cerradura] \nEl pozo, testigo silencioso, guardaba la respuesta en su oscuridad. \nLa pregunta quedó en el aire, tan densa como el agua que se movía lentamente: “¿Qué se esconde más allá del espejo de la piedra?”"
+    },
+    {
+     "titulo": "Los Márquez reunidos en la casona",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Salón principal, Casona Márquez",
+       "personajes": [
+        "Carlos",
+        "María Luz",
+        "Lucía",
+        "Alberto Ruiz",
+        "Teresa"
+       ],
+       "dialogo": "María Luz muestra los documentos de deuda a Carlos, señalando números rojos.",
+       "pista": "En la mesa se ve la figurilla de cera negra bajo el expediente, medio cubierta por papeles.",
+       "sonido": "[SFX: crujido de sillas de madera]"
+      },
+      {
+       "lugar": "Misma sala",
+       "personajes": [
+        "Lucía"
+       ],
+       "dialogo": "“Yo solo quiero lo que me corresponde, pero no a costa de mentiras”.",
+       "pista": "Lucía lleva un pañuelo con el mismo patrón que la tela del libro \"Tratado de las Sombras Familiares\".",
+       "sonido": "[SFX: campanilla tenue de la puerta de la taberna al abrirse]"
+      },
+      {
+       "lugar": "Misma sala",
+       "personajes": [
+        "Teresa"
+       ],
+       "dialogo": "Teresa, con voz temblorosa, murmura: “El niño nunca se fue”.",
+       "pista": "Se percibe el leve aroma a cera fundida que emana del bolso de Teresa.",
+       "sonido": "[SFX: susurro del fuego de la chimenea]"
+      },
+      {
+       "lugar": "Misma sala",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Pregunta final de la sección: “¿Quién está realmente manipulando la herencia?”.",
+       "sonido": "[SFX: reloj de péndulo marcando las 22:00]"
+      }
+     ],
+     "texto": "Esa llave de hierro, fría y pesada en el bolsillo de Carlos, parecía quemar a través de la tela mientras él intentaba mantener el tipo frente a su familia. En el salón principal de la casona, la luz de las lámparas modernas luchaba contra la oscuridad que las paredes de piedra parecían exudar, creando sombras alargadas que se retorcían en las esquinas. [SFX:silla_arrastre] Carlos se sentó a la cabecera de la mesa, sintiendo la mirada inquisidora de su hermana María Luz, quien no estaba dispuesta a perder más tiempo en cortesías.\n\nMaría Luz se acercó con paso firme, haciendo que el suelo de madera protestara bajo su peso. [SFX:pasos] Dejó caer un fajo de documentos sobre la madera centenaria con una violencia contenida que hizo saltar el polvo de los siglos. [SFX:golpe_seco] \"Míralos bien, hermano. Estos no son simples errores contables ni mala suerte, son desvíos directos a las cuentas de Alberto Ruiz. ¿Qué le estás pagando a ese hombre con el patrimonio de todos nosotros?\". Carlos no respondió de inmediato; su [SFX:respiracion] se volvió errática y pesada mientras sus ojos se fijaban en un detalle que le heló la sangre. Bajo el expediente de las deudas, medio oculta por una factura de suministros, asomaba la cabeza redondeada de una figurilla de cera negra. Una pequeña efigie de un niño que parecía observarlo desde el papel, reclamando su espacio en la mesa de los herederos.\n\nEn el rincón más sombrío del salón, Lucía, la hija que nadie quería reconocer, ajustaba su pañuelo de seda con una calma que resultaba insultante para los demás. El patrón de la tela, un laberinto de líneas negras y grises, era una copia exacta de los grabados que ilustraban el libro sobre las sombras familiares que el tío guardaba con tanto celo. \"Yo solo quiero lo que me corresponde\", dijo Lucía, rompiendo el tenso silencio con una voz que sonaba a justicia antigua. \"Pero no a costa de vuestras mentiras. Sé que esta casa guarda mucho más que deudas, guarda secretos que ya no caben en los armarios\". [SFX:madera_cruje]\n\nAlberto Ruiz, apoyado contra el marco de la puerta, jugueteaba con su gorra, sus ojos de prestamista saltando de un Márquez a otro como quien cuenta monedas en un entierro. Afuera, la campana de la iglesia de Villalba dio un toque solitario, un eco gélido que se coló por las rendijas de las ventanas como una advertencia fúnebre. [SFX:campana]\n\nFue entonces cuando la anciana Teresa, que hasta ese momento parecía una estatua de lana y arrugas, inclinó la cabeza hacia adelante. Un aroma denso y empalagoso empezó a flotar desde su bolso abierto: era el olor inconfundible de la cera fundida. Sus labios se movieron en un murmullo que erizó el vello de todos los presentes. [SFX:susurros] \"El niño nunca se fue de aquí. Está en las paredes, está en el aire que respiran... y ahora mismo, está esperando su turno para cobrarse la deuda de sangre\".\n\nEl reloj de péndulo en el pasillo inició su rítmica cuenta hacia la medianoche, marcando las diez con una precisión metálica que resonó en todo el salón. [SFX:reloj] Carlos apretó la llave en su bolsillo hasta que el metal le lastimó la palma. La pregunta quedó flotando entre los vapores de la cera y el frío de la sierra: ¿quién está realmente manipulando la herencia en esta casa de sombras?"
+    },
+    {
+     "titulo": "Descubrimiento del informe pericial",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Estudio de Carlos, escritorio de roble",
+       "personajes": [
+        "Julián (narrando)"
+       ],
+       "dialogo": "“El informe pericial dice que el cable de frenos fue cortado con una herramienta quirúrgica”.",
+       "pista": "Al lado del informe, una pequeña caja de metal contiene la llave de hierro forjado.",
+       "sonido": "[SFX: hoja de papel deslizándose]"
+      },
+      {
+       "lugar": "Mismo estudio",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Se muestra una foto del accidente: la figurilla de cera negra intacta sobre el asiento del copiloto.",
+       "sonido": "[SFX: clic de la cámara al enfocar la foto]"
+      },
+      {
+       "lugar": "Mismo estudio",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "La anotación al margen dice: “¿Quién la puso allí?”.",
+       "sonido": "[SFX: susurro de papel al pasar]"
+      },
+      {
+       "lugar": "Mismo estudio",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Cierre con la pregunta: “¿Qué relación tiene esa figurilla con el culpable?”.",
+       "sonido": "[SFX: tic‑tac lento del reloj]"
+      }
+     ],
+     "texto": "Carlos cruzó el pasillo en penumbra, apretando la mandíbula mientras sus pasos [SFX:pasos] resonaban sobre la tarima antigua. Entró en su despacho, un cuarto austero dominado por un escritorio de roble macizo donde el peso de las deudas y los expedientes parecía haber quebrado el aire. La vieja madera gimió bajo su peso al cerrar la puerta tras de sí [SFX:madera_cruje]. Arrastró la silla con pesadez [SFX:silla_arrastre] y encendió la lámpara de sobremesa, cuya bombilla arrojó un círculo de luz amarillenta y temblorosa sobre los documentos periciales que acababan de llegar de la comandancia.\n\nAllí estaba la carpeta oficial. El informe pericial sobre el accidente de María Luz en aquella curva cerrada de la sierra. Carlos pasó las hojas con dedos rígidos hasta llegar al dictamen mecánico. La conclusión era inapelable, redactada con esa fría burocracia que congela la sangre: el cable de los frenos no había cedido por desgaste ni fatiga del metal. Había sido seccionado deliberadamente con una herramienta de precisión quirúrgica. Un corte limpio, milimétrico, ejecutado por alguien que sabía exactamente qué cercenar para que el coche se volviera ingobernable al alcanzar la primera bajada.\n\nAl lado del informe reposaba una pequeña caja de metal oxidado. Carlos la abrió y el tintineo sordo de la pesada llave de hierro forjado [SFX:llave_cerradura] le devolvió un escalofrío inmediato; era la llave que abría el cierre secreto del sótano, el acceso a las entrañas de la finca que su padre siempre le prohibió tocar.\n\nPero lo peor no era el dictamen del perito. Lo verdaderamente siniestro aguardaba en el anexo fotográfico. Carlos deslizó la primera ampliación a color. En la imagen, el vehículo de María Luz aparecía deformado contra el quitamiedos, con el parabrisas reducido a esquirlas [SFX:vidrio_roto]. Y sin embargo, posada en el centro exacto del asiento del copiloto, intacta entre los restos pulverizados, destacaba una silueta inconfundible: una figurilla de cera negra con forma de niño, idéntica a la que él había encontrado días atrás bajo su propia almohada.\n\nCarlos contuvo la respiración [SFX:respiracion], sintiendo cómo el pulso le martilleaba en las sienes [SFX:latido]. Al pie de la fotografía, garabateada con un lápiz de grafito gastado, alguien había añadido una anotación breve pero asfixiante: «¿Quién la puso allí?».\n\nEn el silencio sepulcral del despacho, el péndulo de la pared mantenía su compás implacable [SFX:reloj]. Los ojos vacíos de la figurilla en la foto parecían devolverle la mirada desde el papel. ¿Qué relación tenía esa cera negra con el culpable, y cómo había podido entrar en el vehículo antes de que María Luz se estrellara en la noche?"
+    },
+    {
+     "titulo": "La noche del primer aviso",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "tormenta",
+     "que_pasa": [
+      {
+       "lugar": "Habitación de Carlos, noche lluviosa",
+       "personajes": [
+        "Carlos"
+       ],
+       "dialogo": "Carlos descubre una figurilla de cera negra bajo su almohada.",
+       "pista": "La cera lleva una pequeña huella de dedo arrugada, como de una mano anciana.",
+       "sonido": "[SFX: lluvia golpeando el techo, trueno distante]"
+      },
+      {
+       "lugar": "Misma habitación",
+       "personajes": [
+        "Carlos"
+       ],
+       "dialogo": "“¿Quién…? ¿Qué quiere decir esto?”.",
+       "pista": "Al tocar la figurilla, suena un leve clic mecánico que proviene del cajón de la mesita.",
+       "sonido": "[SFX: clic metálico]"
+      },
+      {
+       "lugar": "Misma habitación",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "En el cajón, una hoja de papel con la palabra ‘Ezequiel’ escrita a mano.",
+       "sonido": "[SFX: susurro del viento a través de la ventana]"
+      },
+      {
+       "lugar": "Misma habitación",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Pregunta final: “¿Qué secreto esconde ese nombre?”.",
+       "sonido": "[SFX: trueno más cercano]"
+      }
+     ],
+     "texto": "Carlos no pudo dormir esa noche. Tras el entierro de María Luz, la casona de los Márquez se sentía más como un mausoleo que como un hogar. Fuera, la tormenta de febrero castigaba los muros de piedra de Villalba con una furia implacable [SFX:trueno]. Carlos se despojó de su abrigo de lana oscura, sintiendo el peso de la ruina familiar en los hombros, y se sentó en el borde de la cama. El único sonido en la habitación era el rítmico golpear del agua contra los cristales y el crujido profundo de las vigas centenarias sobre su cabeza [SFX:madera_cruje].\n\nAl deslizar la mano bajo la almohada para acomodarse, sus dedos tropezaron con algo sólido y helado. No eran sus llaves ni su teléfono. Retiró la tela con un movimiento brusco, casi instintivo. Allí, sobre la sábana blanca y pulcra, descansaba una figurilla de cera negra con la forma de un niño. El material tenía un brillo aceitoso y un olor penetrante, una mezcla de miel rancia y productos químicos de botica. Carlos la tomó entre sus manos, sintiendo cómo la cera se adhería levemente a su piel con un tacto pegajoso. Al acercarla a la tenue luz amarillenta de la lámpara, el corazón le dio un vuelco. En el costado de la figura, grabada con una presión deliberada, se distinguía una huella dactilar. No era una marca joven ni tersa; era un mapa de surcos profundos y piel apergaminada, la huella característica de una mano muy anciana.\n\n—¿Quién…? ¿Qué quiere decir esto? —murmuró para nadie, y su propia voz le pareció el lamento de un extraño en la penumbra.\n\nEn ese preciso instante, mientras sus dedos presionaban involuntariamente la base de la pequeña figura, un sonido seco y cortante resonó en la habitación [SFX:clic_metálico]. Fue un resorte metálico liberándose dentro de la mesita de noche. Carlos se quedó petrificado, con la respiración contenida. Lentamente, estiró la mano hacia el tirador de bronce y abrió el cajón que él mismo había cerrado bajo llave antes de salir hacia el cementerio.\n\nDentro no estaban sus cuentas ni sus documentos personales. En el fondo del cajón descansaba una hoja de papel amarillenta, arrancada de un libro de contabilidad antiguo. Tenía una sola palabra escrita con una caligrafía rígida, casi violenta, grabada con tanta fuerza que el papel estaba a punto de rasgarse: «Ezequiel». Un susurro gélido pareció recorrer el pasillo exterior, filtrándose por debajo de la puerta como una corriente de aire muerto [SFX:susurros]. Carlos sintió que el aire se volvía denso, irrespirable. Ezequiel. El nombre prohibido. El nombre del hermano mayor de su padre, aquel que desapareció en la sierra en mil novecientos cincuenta y cinco y del que nunca se volvió a hablar en la familia.\n\nUn rayo iluminó la habitación por un segundo, revelando la silueta de Carlos temblando con el papel apretado contra el pecho [SFX:trueno]. ¿Qué secreto esconde ese nombre para que alguien lo rescate del olvido justo ahora, entre accidentes mortales y figuras de cera? ¿Quién en esa casa recordaba todavía el rostro del niño sacrificado?"
+    },
+    {
+     "titulo": "El taller de Teresa y el pasado médico",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Taller de Teresa, ático",
+       "personajes": [
+        "Teresa",
+        "Julián (narrando)"
+       ],
+       "dialogo": "Teresa, con manos temblorosas, muestra un bisturí quirúrgico sobre la mesa.",
+       "pista": "En la pared, un recorte de prensa de 1955 sobre la desaparición del niño.",
+       "sonido": "[SFX: chisporroteo de la lámpara incandescente]"
+      },
+      {
+       "lugar": "Mismo taller",
+       "personajes": [
+        "Teresa"
+       ],
+       "dialogo": "“Ese niño nunca debió morir”.",
+       "pista": "Se revela una caja de cera negra con cientos de pequeñas figurillas, todas con la misma marca de huella anciana.",
+       "sonido": "[SFX: goteo de cera solidificándose]"
+      },
+      {
+       "lugar": "Mismo taller",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Un libro abierto muestra la página 112 del “Tratado de las Sombras Familiares”, subrayada en la palabra ‘sacrificio’.",
+       "sonido": "[SFX: crujido de las páginas]"
+      },
+      {
+       "lugar": "Mismo taller",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Cierre con la pregunta: “¿Qué papel juega la medicina en esta venganza?”.",
+       "sonido": "[SFX: latido bajo y constante]"
+      }
+     ],
+     "texto": "La respuesta no estaba en el papel que Carlos sostenía, sino un piso más arriba, en el lugar donde la casona guardaba su aliento más podrido. Mientras el trueno retumbaba con una fuerza que hacía vibrar los cristales de toda la propiedad [SFX:trueno], en una habitación sin ventanas que olía a miel quemada y a desinfectante, Teresa Márquez movía sus manos con una precisión que no encajaba con su supuesta demencia.\n\n[SFX:madera_cruje] La vieja silla de roble protestó cuando la anciana se inclinó sobre una mesa de trabajo cubierta de manchas oscuras. Bajo la luz amarillenta de una bombilla que oscilaba, creando sombras alargadas que parecían cobrar vida en las esquinas, Teresa dejó caer un objeto metálico sobre la madera. [SFX:golpe_seco]. Era un bisturí quirúrgico, de acero inoxidable, tan afilado que su brillo hería la vista. Sus ojos, de un azul pálido y gélido, se clavaron en el instrumento con una familiaridad aterradora.\n\n\"Ese niño nunca debió morir\", susurró ella para nadie, y su voz no era la de una mujer perdida en la niebla de la edad, sino la de alguien que finalmente ha dictado una sentencia. [SFX:susurros]. En la pared, clavado con un alfiler oxidado, un recorte de prensa de mil novecientos cincuenta y cinco mostraba el rostro borroso de un pequeño de apenas seis años: Ezequiel Márquez. Era el hermano que la historia oficial de la familia había intentado enterrar bajo capas de silencio y olvido, pero que allí, en ese taller clandestino, parecía presidirlo todo.\n\nA un lado de la mesa, una gran caja de madera permanecía abierta, desbordando un contenido macabro. Cientos de figurillas de cera negra, pequeñas, detalladas y deformes, se amontonaban unas sobre otras. [SFX:respiracion]. Teresa tomó una entre sus dedos, todavía tibia por el calor del fogón. Al presionar la cera blanda, dejó grabada la huella dactilar de una piel anciana y desgastada; la misma marca exacta que los peritos encontrarían después en el asiento del copiloto del coche destrozado de María Luz.\n\nCerca del cuenco donde la cera se derretía lentamente, un libro de tapas de cuero descansaba abierto. Era el Tratado de las Sombras Familiares. La página ciento doce estaba marcada con un rastro de hollín, subrayando una única palabra con un trazo rojo que parecía sangre seca: sacrificio. [SFX:latido].\n\nTeresa volvió a empuñar el bisturí. Lo sostuvo con la firmeza implacable de la enfermera que fue hace décadas, antes de que la fortuna de los Márquez la asfixiara. El mismo pulso que, días atrás, se había deslizado bajo el coche de su propia hija para seccionar el cable de los frenos con un solo corte limpio y quirúrgico. [SFX:golpe_seco].\n\n¿Qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad? ¿Es posible que la salvación de un linaje maldito requiera, necesariamente, de una disección final?"
+    },
+    {
+     "titulo": "El desenlace en el pozo",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "bosque_noche",
+     "que_pasa": [
+      {
+       "lugar": "Pozo Viejo, madrugada",
+       "personajes": [
+        "Carlos",
+        "Teresa (sombra)"
+       ],
+       "dialogo": "Carlos, con la llave en mano, intenta abrir la tapa del pozo.",
+       "pista": "La llave encaja y suelta un chirrido metálico que resuena como un lamento.",
+       "sonido": "[SFX: chirrido de metal y eco profundo]"
+      },
+      {
+       "lugar": "Pozo",
+       "personajes": [
+        "Carlos"
+       ],
+       "dialogo": "“¡No…!”.",
+       "pista": "Una mano temblorosa de Teresa empuja a Carlos dentro; la figura de cera flota sobre el agua.",
+       "sonido": "[SFX: chapoteo fuerte, seguida de silencio]"
+      },
+      {
+       "lugar": "Pozo",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Se escucha el susurro: “Ezequiel…”.",
+       "sonido": "[SFX: susurro bajo, casi un suspiro]"
+      },
+      {
+       "lugar": "Pozo",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Corte abrupto con la pregunta: “¿Quién realmente arrastró al hermano al pozo?”.",
+       "sonido": "[SFX: golpe seco de la tapa cerrándose]"
+      }
+     ],
+     "texto": "Carlos se quedó parado frente al Pozo Viejo, la llave de hierro forjado vibrando entre sus dedos como un latido. La tapa, cubierta de musgo y sombras, se movía con un susurro que parecía un eco de un pasado enterrado. \n—¿Vienes a jugar, hermano?—se escuchó, una voz que no era la de la tierra, sino el eco de una madre que había perdido su cordura.\n\n \n\nEl metal chirrió, un lamento que reverberó en las paredes de piedra y se coló hasta el corazón del lugar. Los dos ojos de Carlos, uno de un hombre que había visto el secreto y otro de un hijo que todavía no lo había comprendido, se reflejaron en la superficie húmeda del pozo. \n\n \n\nCon una mano temblorosa, Teresa, cuya figura era apenas una sombra, empujó su cuerpo hacia la entrada. El peso de la llave y el terror del desconocido se mezclaron en un instante donde el tiempo parecía detenerse. \n\n—¡No…!—exclamó Carlos, la voz rasgándose como un grito de un caballo que ha perdido su paso. \n\n \n\nEl agua se agitó, una ola que se lanzó como una ola de espuma sobre la figura de la cera negra que flotaba, sus ojos pálidos como la luna que se ocultaba tras la niebla de la sierra. \n\n \n\nUna voz susurró, casi un suspiro: “Ezequiel…” La palabra se deslizó entre los muros de piedra, como una daga que se desliza entre los huesos. \n\n \n\nEl golpe resonó, el sonido de la tapa cerrándose con un ruido que era tanto un latido de corazón como un golpe de muerte. \n\n \n\nEl silencio que siguió fue más profundo que el silencio de la noche. Carlos, aún temblando, escuchó el eco de su propio respiración, una respiración que se mezclaba con la bruma que se colaba entre los troncos del bosque. \n\n \n\nSe preguntó, en ese instante, quién había arrastrado al hermano al pozo. ¿Fue la mano de Teresa, la que había decidido que la familia debía pagar por un secreto que había sido enterrado en la tierra? ¿O había sido la mano del mismo destino, que, con la misma ferocidad con la que cortó los frenos de María Luz, arrastró a Carlos a la profundidad? \n\n \n\nEl agua se volvió más densa, como si la tierra misma intentara proteger su secreto. La figura de cera, ahora flotando sin rumbo, parecía un testigo silencioso de una historia que había esperado más de sesenta años para mostrarse. \n\n \n\nY ahí, justo cuando el eco de la campana se desvanecía en el aire húmedo, una pregunta se coló entre los muros: ¿qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad? \n\nLa respuesta, como la figura de cera que se hundía lentamente, se perdió en la niebla. ¿Será que la salvación de un linaje maldito requiere, necesariamente, de una disección final? El silencio se hizo más denso, y el pozo, con su agua que se movía como un espejo de la verdad, nos dejó con una pregunta sin respuesta y una sensación de que, tal vez, la historia aún no había terminado."
+    },
+    {
+     "titulo": "Cliffhanger y llamado a la segunda parte",
+     "modo": "cierre",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "lugar": "Ático, luz de lámpara temblorosa",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“Lo que hemos visto hasta ahora solo rasca la superficie. La llave, la cera, el nombre… todo apunta a una verdad que aún se oculta”.",
+       "pista": "Julián muestra la foto del pozo con la figurilla flotando y el reflejo del niño que no debería estar allí.",
+       "sonido": "[SFX: respiración profunda del narrador]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“¿Qué hará Teresa ahora que el secreto está a punto de ser revelado? ¿Y cuál es el papel del misterioso remitente que sigue enviando estos sobres?”.",
+       "pista": "Se ve la caja número 11, con un sobre aún sin abrir, sellado con la misma cera roja.",
+       "sonido": "[SFX: crujido de la madera al mover la caja]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "“Los invito a comentar sus teorías, a repasar cada pista y a acompañarme en la Parte 2, donde desentrañaremos el último sobre”.",
+       "pista": "La cámara se enfoca en la figura de cera negra que ahora está sobre la mesa, mirando directamente al lente.",
+       "sonido": "[SFX: leve zumbido eléctrico del smartphone que registra la escena]"
+      },
+      {
+       "lugar": "Ático",
+       "personajes": [],
+       "dialogo": "",
+       "pista": "Cierre con la frase: “La sombra del pozo todavía susurra, y la próxima caja podría contener la respuesta… o la siguiente pregunta”.",
+       "sonido": "[SFX: silencio que se prolonga, interrumpido por el leve tintineo de una campana de iglesia a lo lejos]"
+      }
+     ],
+     "texto": "Carlos sentía que el aire del sótano le robaba el oxígeno. El olor a cera vieja y humedad era casi sólido, una mezcla rancia que parecía emanar de las mismas paredes de piedra. [SFX:pasos] Avanzó hacia el rincón más oscuro, donde la arquitectura de la casona se volvía más primitiva y fría. Sus dedos, entumecidos por el gélido febrero de Villalba, apretaron con fuerza la pesada llave de hierro forjado que había recuperado. [SFX:respiracion] El haz de su linterna temblaba, revelando el candado oxidado que protegía el acceso al nivel inferior, ese lugar que su padre siempre le prohibió pisar. Al insertar el metal frío en la ranura, el sonido fue un lamento que resonó en todo el hueco de la escalera. [SFX:llave_cerradura] Justo en ese segundo, antes de girar la muñeca, un susurro que no pertenecía al mundo de los vivos le acarició la nuca con un aliento de hielo: “¿Vienes a jugar, hermano?”. [SFX:susurros] Un escalofrío eléctrico le recorrió la columna y, con un chasquido metálico, la linterna murió de golpe, dejándolo sumergido en una negrura absoluta. [SFX:golpe_seco]\n\nVaya momento para quedarse a oscuras, ¿verdad? Lo que hemos visto hasta ahora en este expediente solo rasca la superficie de lo que los Márquez han enterrado durante décadas bajo la sierra. La llave, la cera negra, ese nombre, Ezequiel, que Teresa repite como un mantra de protección o de condena... todo apunta a una verdad que se niega a permanecer oculta en el fondo de ese pozo. [SFX:madera_cruje] Al examinar bajo la lupa la fotografía que cierra esta primera parte, hay un detalle que hiela la sangre. Si miran con atención la superficie del agua estancada, junto a la figurilla de cera que flota, se distingue un reflejo nítido. No es el de Carlos. Es el rostro pálido y los ojos abiertos de un niño que no debería estar allí. [SFX:respiracion]\n\n¿Qué cartas le quedan por jugar a Teresa ahora que el pasado está llamando a la puerta con tanta fuerza? ¿Y qué busca realmente el remitente anónimo al enviarme este archivo precisamente ahora, cuando la casona parece estar cobrándose su última deuda? En esta caja número once todavía queda un sobre grueso por abrir, sellado con ese lacre rojo que parece mirarme desde el escritorio. [SFX:campana] Los invito a que me cuenten sus teorías en los comentarios. Repasen cada pista, cada gesto de los hermanos, porque en la Parte dos vamos a desentrañar el último sobre y descubriremos qué hay realmente bajo el agua del pozo. La sombra de los Márquez todavía susurra, y la respuesta podría ser más aterradora que el propio silencio."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Márquez: El Heredero de la Sombra | Parte 1",
+    "descricao": "Una hija inesperada surge tras la muerte del patriarca, desatando una lucha despiadada por la fortuna familiar. La vieja leyenda del niño sacrificado comienza a resonar entre los herederos, y extrañas muertes los acechan. ¿Quién está detrás de la sombra que los persigue?",
+    "tags": [
+     "CasoMárquez",
+     "MisterioFamiliar",
+     "HerenciaOscura",
+     "LeyendaDelNiño",
+     "Suspenso",
+     "TerrorLatino",
+     "ArchivoValcárcel",
+     "RealDeÁnimas",
+     "MisterioSinResolver",
+     "DramaFamiliar",
+     "SombraMortal",
+     "Paranormal"
+    ],
+    "texto_capa": "SOMBRA MORTAL"
+   }
+  },
+  "2": {
+   "secoes": [
+    {
+     "titulo": "Bienvenida y Recapitulación",
+     "modo": "conversa",
+     "intensidad": 2,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      "Julián abre con una voz cálida, recordando la caja 11 y la pista del sello del cordero",
+      "Menciona brevemente las teorías del público sobre la figura de Elías",
+      "Conecta el tema del guardián con la nueva caja",
+      "Invita a los oyentes a seguir la historia en la Parte 2",
+      "Pregunta: ¿Qué nombre se esconde detrás del sello rojo?"
+     ],
+     "texto": "Hola, qué bueno verlos de nuevo por aquí, en la penumbra de la loma. Sé que muchos se quedaron con el corazón en un hilo tras el final de la primera parte del archivo número ciento cuatro, el Caso Márquez.\n\nSeguimos hurgando en la caja número once, con ese sobre de papel kraft que parece que va a romperse de viejo y el sello de lacre... ese cordero degollado en cera roja que no deja de mirarme desde el escritorio. Es un símbolo fuerte, ¿verdad? Casi tanto como las teorías que me han dejado en los comentarios sobre la fotografía de mil novecientos once que venía en el fondo. Ver a alguien tan parecido al tío Elías en una imagen de hace más de un siglo me puso los pelos de punta a mí también. Algunos de ustedes sugieren que el guardián de estos archivos es más que un simple archivero, que la familia Valcárcel tiene raíces que se hunden en lugares donde el tiempo no corre igual. [SFX:madera_cruje] El ático está especialmente ruidoso esta tarde, parece que quiere que termine de leer esto pronto.\n\nEsa idea de la herencia que pesa como una losa nos devuelve a Villalba de la Sierra. Nos quedamos con Carlos Márquez frente a la puerta del sótano, con una llave de hierro forjado y un susurro gélido que salió de la oscuridad justo cuando se apagó su linterna. ¿Es Lucía buscando una justicia violenta, o es algo que los Márquez enterraron hace décadas y que ahora reclama su lugar? Hoy vamos a ver qué hay dentro de los últimos sobres. Díganme, ¿qué nombre creen que se esconde realmente detrás de ese sello rojo? Vamos a averiguarlo."
+    },
+    {
+     "titulo": "La Noche de la Primera Figurilla",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Cámara muestra la casona con luz tenue, el polvo sobre la alfombra",
+      "Carlos recibe la figurilla en su almohada; la cámara se acerca al objeto",
+      "El sonido de un susurro tenue se mezcla con el crujir de la alfombra",
+      "Elías, en la sombra, observa la escena a través de la ventana",
+      "Pregunta: ¿Quién entregó la figurilla y por qué la deja allí?"
+     ],
+     "texto": "...nos devuelve a Villalba de la Sierra. Nos quedamos con Carlos Márquez frente a la puerta del sótano, con una llave de hierro forjado y un susurro gélido que salió de la oscuridad justo cuando se apagó su linterna. ¿Es Lucía buscando una justicia violenta, o es algo que los Márquez enterraron hace décadas y que ahora reclama su sitio? Hoy vamos a ver qué hay dentro de los últimos sobres. Díganme, ¿qué nombre creen que se esconde realmente detrás de ese sello rojo? Vamos a aver aver… [SFX:madera_cruje] \n\nLa cámara se desliza lentamente por el corredor de la casona. La luz tenue de una lámpara de aceite dibuja sombras alargadas sobre la alfombra de lana, donde el polvo forma remolinos que se levantan con cada paso. [SFX:pasos] Carlos, con la mano temblorosa, abre la puerta de su dormitorio y descubre la figura negra sobre la almohada. La cera parece absorber la poca luz que entra por la ventana, revelando apenas el contorno de un niño que nunca llegó a respirar. \n\n—¿Quién te dejó esto? —murmura, como si el propio aire pudiera responder. Su voz se pierde entre el crujido de la madera del cabecero. [SFX:susurros] \n\nEn el silencio, el reloj de la pared de la sala marca las tres y veinte. Cada tic se vuelve un latido que retumba en el pecho de Carlos. [SFX:reloj] Se inclina, recoge la figurilla y siente el frío que emana del cuerpo de cera, como si una mano invisible lo hubiera apretado. Un leve aroma a miel y a algo químico se cuela en la habitación, recordándole las notas en la página ciento doce del “Tratado de las Sombras Familiares”. \n\n—Esto no es juego, —dice en voz baja, mirando la llave que aún aprieta entre sus dedos. —Es una señal. \n\nEn el pasillo, la puerta del sótano se abre con un chirrido que corta el aire. [SFX:puerta_cruje] La oscuridad del interior parece tragar la luz, y el eco de sus pasos se vuelve más profundo, como el latido de una tierra que guarda secretos. Carlos avanza, la llave tintineando contra la cadena de su cinturón. [SFX:cadena] \n\nAl llegar al umbral, una corriente de aire frío le golpea la cara. La luz de su linterna titila y se apaga de golpe, dejándolo en una penumbra que apenas permite distinguir la forma de una vieja escalera de piedra que desciende al pozo. Un susurro, casi imperceptible, se cuela entre las paredes de piedra: \n\n—¿Vienes a jugar, hermano? \n\nCarlos traga saliva, la garganta seca, y siente cómo la presión en su pecho se vuelve un nudo. En el fondo, el sonido de un cuervo golpea las tejas del tejado, como una señal de aviso. [SFX:cuervo] \n\nDe repente, la puerta del ático se abre de par en par. La sombra de una figura encorvada se desliza por el marco, pero la cámara no muestra su rostro, solo la silueta que se detiene, observa y desaparece tras la cortina de polvo. [SFX:puerta_golpe] \n\nCarlos aprieta la figurilla contra el pecho, como si fuera una brújula que lo guiara hacia la verdad. En el silencio que sigue, el latido de su corazón se vuelve el único sonido que llena la estancia. [SFX:latido] \n\n¿Quién entregó la figurilla y por qué la dejó allí? ¿Es la mano de Lucía, o el eco de un pacto sellado hace tanto tiempo que la propia sombra lo protege? La respuesta está a un paso del pozo, bajo la tierra que aún guarda el nombre que todos temen pronunciar. [SFX:agua_gotea]"
+    },
+    {
+     "titulo": "El Misterio del Pozo Viejo",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "bosque_noche",
+     "que_pasa": [
+      "Cámara se mueve a la noche, la niebla cubre el pozo",
+      "Elías, con linterna, guía a Carlos hacia el pozo",
+      "Se escucha el eco de gotas sobre piedra, un suspiro distante",
+      "La cámara muestra la llave de hierro en la mano de Carlos",
+      "Pregunta: ¿Qué está buscando el guardián en la entrada del pozo?"
+     ],
+     "texto": "Hay una clase de oscuridad que no se puede iluminar con electricidad, ni siquiera con la linterna más moderna de 2022. Es esa oscuridad que se hereda, que corre por la sangre como un veneno lento hasta que, un día, te reclama. [SFX:madera_cruje] Al abrir este sobre y tocar la superficie fría de la llave de hierro, casi puedo sentir la humedad de la sierra calándome los huesos. Carlos Márquez creía que el dinero y el apellido lo protegían, pero en Villalba de la Sierra, el pasado tiene raíces mucho más profundas que los cimientos de su casona.\n\nLa niebla de las seis de la tarde no es una condición climática en este pueblo; es una sentencia. Se arrastra por los campos de heno, trepa por las fachadas de pizarra y borra el mundo hasta dejar solo el esqueleto de piedra de la finca. Carlos camina hacia el límite de la propiedad, donde la maleza ha devorado el sendero hace décadas. [SFX:pasos] El aire es tan denso que cada bocanada le sabe a hierro y olvido. Siente los miembros pesados, la mente envuelta en una gasa espesa, consecuencia de ese extraño letargo que lo invade desde que su madre le sirvió el último té.\n\nDelante de él, una luz mortecina baila entre los árboles. Un guía silencioso sostiene una linterna cuya luz no parece atravesar la bruma, sino ser devorada por ella. La figura avanza sin hacer ruido, llevándolo con una determinación implacable hacia el pozo viejo. Carlos intenta acelerar el paso, pero sus botas se hunden en el barro como si la tierra misma no quisiera dejarlo llegar... o no quisiera dejarlo escapar jamás. [SFX:perro_lejos]\n\nEl pozo aparece como una boca abierta en medio de la negrura. Es un círculo de piedra antigua, rodeado de zarzas que parecen susurrar nombres prohibidos cuando el viento las agita. [SFX:madera_cruje] La tapa de madera, negra por la podredumbre de los años, ha sido retirada a un lado con una fuerza que Carlos no creía posible. Llega al borde, jadeando, y el frío que emana del agujero le golpea el rostro como una mano de hielo. [SFX:respiracion]\n\n—Ya casi estamos, Carlos —dice una voz que parece salir de la niebla misma, una voz que él reconoce pero que suena distorsionada por el eco de la sierra. [SFX:susurros]\n\nÉl aprieta la llave de hierro forjado contra su palma. Sus nudillos están blancos, temblorosos. Se inclina sobre el brocal y el eco de las gotas golpeando el agua estancada, allá abajo, en la profundidad del abismo, le devuelve el sonido de su propio miedo. [SFX:agua_gotea] Es un sonido rítmico, constante, como un reloj que cuenta los segundos que le quedan a la dinastía de los Márquez. [SFX:latido]\n\nCarlos introduce la llave en una hendidura oculta entre las piedras del brocal, justo donde el musgo es más espeso. [SFX:llave_cerradura] Gira la muñeca con un esfuerzo supremo y un chasquido sordo resuena en el interior del cilindro de piedra. [SFX:golpe_seco] Un mecanismo oxidado cede y el aire que escapa de la grieta exhala un olor a tierra removida y a algo que ha estado muerto mucho tiempo.\n\n¿Qué es lo que busca realmente el guardián de este secreto en la boca del pozo? ¿Es una prueba de su inocencia, o es simplemente el lugar donde las sombras familiares finalmente reclaman lo que es suyo? [SFX:agua_gotea]"
+    },
+    {
+     "titulo": "El Informe Pericial Revelado",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián abre el informe y lee el detalle del corte quirúrgico",
+      "Se destaca la herramienta de uso médico en la foto del freno",
+      "El sonido de la respiración de los investigadores se escucha",
+      "Elías se inclina sobre el informe, con la figura de la figurilla en su mano",
+      "Pregunta: ¿Quién tuvo acceso a ese tipo de herramienta?"
+     ],
+     "texto": "—¿Quién tendría una herramienta de precisión quirúrgica en el bolsillo de un mecánico de carretera? —pregunto, mientras la luz de la lámpara de mi escritorio titila sobre el informe pericial, ese papel amarillento que parece absorber el polvo del ático. [SFX:puerta_cruje] La puerta del taller se abre con un crujido que suena a susurro de madera vieja, y el guardia de la finca, con su uniforme de la Guardia Civil, se asoma, la mirada fija en el documento que tengo entre manos.\n\n—Ese corte… no es de una llave inglesa —dice, sin apartar la vista del informe—. Es una incisión limpia, como la de una sierra de mano usada en cirugía. —Su voz se quiebra ligeramente, como si la palabra “cirugía” le recordara algo más que una simple herramienta. [SFX:respiracion] El silencio se vuelve denso, y el único sonido es el leve respiro de los investigadores que se han reunido alrededor de la mesa.\n\nYo levanto la página donde la foto muestra el freno del coche de María Luz, el disco metálico con una muesca perfecta, casi brillante bajo la luz. —Miren bien —añado, señalando con el dedo—. El ángulo del corte coincide con la hoja de un bisturí, no con una lima. La evidencia es tan clara como el cristal de la ventana que da al patio.\n\nUn murmullo se levanta entre los presentes. [SFX:susurros] Uno de ellos, el técnico forense, inclina la cabeza, como quien intenta descifrar un código oculto en la sangre de la imagen. —¿Quién tiene acceso a eso? —pregunta en voz baja, pero el eco de la pregunta rebota en las paredes de piedra, como un cuervo que se posa sobre el alfeizar. [SFX:cuervo]\n\nYo, con una sonrisa que intenta disimular la gravedad, respondo: —En la finca, el único que ha manejado una herramienta así en los últimos años es Teresa. No por accidente, sino porque, antes de casarse, trabajó como enfermera en el hospital de la capital. Tenía un bisturí, una pinza… —mi tono se vuelve más suave, casi conspiratorio—. Y esas mismas manos que ahora moldean cera negra fueron las que, según los testimonios, manipulaban instrumentos quirúrgicos.\n\nUn golpe seco se escucha cuando el guardia golpea la mesa con la palma, como si intentara arrancar la idea de la cabeza del forense. [SFX:golpe_seco] El sonido resuena, corta el aire, y el eco se pierde en el corredor del ático, donde la luz de una vela titila al otro lado de la puerta. \n\n—¿Y la figurilla? —interrumpe de pronto la joven que había sido la administradora, María Luz, antes de su muerte. —¿Por qué estaba en el asiento del copiloto? —Su voz se quiebra, y el temor se dibuja en sus ojos. Yo levanto la figurilla negra, la sostengo entre mis dedos, y el cera frío deja una sensación de humedad, como si el niño que representa aún respirara. [SFX:madera_cruje] \n\n—Eso, querida, es lo que nos lleva al corazón de la leyenda —digo, mientras el silencio vuelve a envolver la habitación, tan pesado como la niebla que cubre Villalba al atardecer. —Una figura de cera, una herramienta quirúrgica, y una llave que abre un pozo que guarda más que agua. Todo apunta a alguien que conoce la historia, que la ha vivido… —una pausa larga, el sonido de una gota cayendo en el pozo resuena a lo lejos—. —¿Será Teresa la guardiana de ese secreto, o hay otra mano más oscura moviendo los hilos? \n\n[SFX:agua_gotea] \n\nLa pregunta queda suspendida, como el eco de una campana que nunca suena, y el aire parece temblar, esperando la respuesta que aún no llega."
+    },
+    {
+     "titulo": "Las Figurillas y el Altar de Teresa",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Cámara entra en el taller de Teresa, mostrando bloques de cera",
+      "Se escucha el zumbido de la bombilla y el crujido de la cera",
+      "Un altar pequeño con una foto de Ezequiel aparece en el fondo",
+      "Teresa sostiene una figurilla, su rostro iluminado por la luz tenue",
+      "Pregunta: ¿Por qué Teresa mantiene tantas figurillas?"
+     ],
+     "texto": "La casona de los Márquez guarda un rincón que no aparece en ninguna escritura oficial. Una puerta disimulada tras el pesado armario de la habitación principal conduce a un taller donde el tiempo parece haberse espesado. [SFX:madera_cruje]. Al entrar, el aire se vuelve denso, cargado de un olor empalagoso a miel y productos químicos que se pega a la garganta. No es un cuarto de costura ni de recuerdos, es un santuario de lo prohibido.\n\nEn el centro de la estancia, una bombilla desnuda cuelga de un cable pelado, oscilando levemente y emitiendo un zumbido eléctrico que suena como un enjambre de insectos enfurecidos atrapados en el cristal. [SFX:estatica]. Bajo esa luz amarillenta y cruda, Teresa Márquez trabaja. Sus dedos, deformados por la artrosis pero increíblemente ágiles, hunden una gubia en un bloque de cera negra. El crujido del material al ceder bajo la presión es el único sonido que compite con su respiración pesada y rítmica. [SFX:respiracion]. A su alrededor, cientos de figurillas de niños, todas idénticas, todas oscuras, la observan desde estantes que parecen a punto de colapsar bajo el peso de tanto silencio.\n\nAl fondo del taller, iluminado por el resplandor mortecino de una vela, se encuentra el altar. No hay crucifijos ni imágenes de santos. En el centro, un marco circular de plata encierra la fotografía de un niño de unos siete años, de mirada profunda, casi acusadora: Ezequiel. [SFX:golpe_seco]. Al lado del retrato, descansa el bisturí quirúrgico de acero inoxidable, limpio y con un filo que brilla como un rayo de luna. Teresa toma la figurilla que acaba de modelar y la acerca a la luz circular de la bombilla. —Míralo, Ezequiel —murmura con una ternura que hiela la sangre—. Ya casi son suficientes. Pronto no quedará nadie que ensucie tu nombre.\n\nTeresa no está perdida en la demencia, al menos no de la forma en que sus hijos creían. Cada uno de sus movimientos es quirúrgico. Toma el bisturí y comienza a raspar la base de la figura, produciendo un chirrido metálico y rítmico que eriza la piel. [SFX:reloj]. El tictac de un cronómetro de mesa marca el compás de su obsesión. Ella no fabrica simples objetos; está construyendo un mausoleo de cera para una culpa que lleva sesenta años pudriéndose en el pozo de la finca.\n\n¿Por qué Teresa necesita este ejército de sombras? ¿Es una protección o una condena para los que aún quedan vivos? Mientras acaricia la cera todavía tibia, un ruido seco resuena en el piso inferior, rompiendo la calma de la noche. [SFX:llave_cerradura]. Alguien ha girado la llave en la entrada principal, pero la anciana no se inmuta. Sabe que, en los archivos de esta familia, el destino ya ha sido moldeado."
+    },
+    {
+     "titulo": "El Susurro del Pozo",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "bosque_noche",
+     "que_pasa": [
+      "Cámara se acerca al pozo, el agua se agita sin causa",
+      "El sonido de una voz apagada dice: \"Ezequiel, vuelve\"",
+      "Carlos, temblando, saca la llave y la inserta en un candado oculto",
+      "Se escucha el clic de la cerradura, seguido de un silencio profundo",
+      "Pregunta: ¿Qué es el candado y a quién pertenece?"
+     ],
+     "texto": "Carlos no se detuvo en el vestíbulo. Empapado por la niebla helada que bajaba de la sierra, cruzó a zancadas el patio trasero hacia el límite donde la maleza devora las piedras. [SFX:pasos] La noche era un pozo de sombra compacta, rota apenas por la pantalla de su teléfono que titilaba en el bolsillo del abrigo. A lo lejos, el aullido apagado de un animal rompía el aislamiento de Villalba. [SFX:perro_lejos] Nadie en el pueblo salía a esas horas, y él sabía perfectamente por qué.\n\nLlegó al brocal de piedra del pozo viejo. El círculo perfecto de cantera musgosa parecía una boca abierta tragándose la tierra. Carlos se detuvo, apoyando una mano enguantada en el borde húmedo, tratando de serenar el aire que le quemaba los pulmones. [SFX:respiracion] La tapa de madera podrida estaba corrida unos centímetros, dejando al descubierto una hendidura oscura que olía a fango acumulado y a algo rancio, químico, semejante a la cera caliente.\n\nDesde el fondo llegó un chasquido líquido. [SFX:agua_gotea] Una gota, y luego otra. Carlos apuntó con la linterna hacia la negrura abismal. La superficie del agua, estancada durante décadas, comenzó a agitarse en ondas concéntricas sin que soplara una sola ráfaga de viento. Eran círculos perfectos que nacían desde el centro, rompiéndose contra las paredes de roca.\n\nY entonces, emergiendo de la misma piedra, una voz pastosa, casi sin aire, subió como una exhalación helada:\n\n—Ezequiel... vuelve. [SFX:susurros]\n\nCarlos retrocedió un paso, trastabillando contra las zarzas. El pecho le retumbaba contra las costillas en un ritmo desbocado. [SFX:latido] La voz no era un eco del viento; conocía ese tono quebrado, esa inflexión que había escuchado durante meses en los pasillos de la casona.\n\nApretó los dientes. Sus dedos, entumecidos por el frío, buscaron en el bolsillo interior del abrigo de lana hasta rozar el metal gélido de la llave de hierro forjado. Se arrodilló sobre la tierra húmeda, junto a la base del brocal, apartando las ramas secas que cubrían un entramado de eslabones oxidados. [SFX:cadenas]\n\nAllí, empotrado entre dos sillares que no figuraban en ningún plano, descansaba un candado macizo, cubierto de herrumbre y grasa vieja. La mano le temblaba tanto que rayó el metal antes de encajar la llave. Respiró hondo, cerró los ojos y giró la muñeca.\n\n[SFX:llave_cerradura]\n\nEl chasquido metálico fue seco, implacable, cortando la noche como un tajo. Al instante, el chapoteo del agua cesó. La sierra entera pareció contener el aliento en un silencio sepulcral, espeso, insoportable.\n\n¿Qué custodiaba ese cerrojo oculto bajo la tierra de los Márquez, y qué manos lo cerraron para que jamás volviera a ver la luz?"
+    },
+    {
+     "titulo": "El Descubrimiento Final del Candado",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián abre el candado con la llave, mostrando una caja fuerte",
+      "Se escucha el golpe del mecanismo, el metal chispeando",
+      "Dentro, un pergamino con la confesión del patriarca y el nombre Ezequiel",
+      "Elías, al fondo, sostiene la llave, su rostro sin luz",
+      "Pregunta: ¿Qué revelación cambió la historia de la familia?"
+     ],
+     "texto": "La mano temblorosa de Carlos se aferró a la llave como si fuera la última tabla de salvación que le quedaba. El metal crujió bajo sus uñas, y el frío de la piedra del pozo le mordía la palma. \n\n[SFX:llave_cerradura]\n\nEl sonido del mecanismo al girar fue seco, casi un susurro de acero que se escabulló entre las paredes húmedas. Un leve temblor recorrió el suelo; la lámpara de aceite en la esquina titiló y proyectó sombras que bailaban como si la propia casa estuviera escuchando. Un suspiro se escapó de sus labios, y por un instante el silencio se volvió tan denso que se podía cortar con un cuchillo.\n\n[SFX:madera_cruje]\n\nCuando el candado cedió, el hierro de la puerta del pozo se deslizó con un chirrido largo, como si la propia piedra exhalara el último aliento que había retenido durante décadas. Carlos empujó la pesada tapa; la cubierta se abrió con un golpe seco que resonó como un latido tardío en la noche.\n\n[SFX:golpe_seco]\n\nDentro, la penumbra reveló una caja fuerte de madera ennegrecida, su superficie marcada por años de polvo y una fina capa de cera negra que recordaba a las figurillas que habían aparecido en los dormitorios. La cerradura, ahora sin llave, parecía una boca abierta, lista para devorar cualquier secreto que se atreviera a salir.\n\nCarlos, con la respiración entrecortada, levantó la tapa. Un soplo de aire frío se escapó, trayendo consigo el olor a papel viejo, a tinta seca y a una ligera fragancia de miel que había quedado impregnada en la cera. Sobre el interior reposaba un pergamino enrollado con una cuerda de sisal, atado con un lazo que parecía haber sido hecho a mano.\n\n[SFX:papel_cruje]\n\nAl desplegarlo, la luz de la lámpara cayó sobre una escritura temblorosa, trazada con una caligrafía rígida que recordaba a los documentos oficiales del patriarca. Las palabras se leían con claridad escalofriante:\n\n«Yo, Don Mateo Márquez, confieso…»\n\nEl nombre de Ezequiel surgió en la línea siguiente, como una sombra que se arrastraba bajo la tinta: «…el sacrificio de mi hermano Ezequiel fue necesario para preservar la tierra…». Cada trazo llevaba el peso de una culpa que había sido enterrada junto al pozo, y ahora, bajo la luz temblorosa, brillaba como una herida abierta.\n\nCarlos sintió que el suelo bajo sus pies temblaba. El eco de su propio nombre, Carlos, resonó en la cámara como un susurro lejano, y una risa infantil, casi imperceptible, pareció deslizarse entre las paredes del pozo.\n\n[SFX:risa_nino]\n\n—¿Qué…? —balbuceó, con la voz quebrada, mientras sus dedos temblorosos rozaban la hoja del pergamino. En ese instante, una corriente de aire helado se coló por la grieta de la puerta, haciendo crujir la madera del pozo una vez más, como si la casa misma protestara.\n\n[SFX:cuervo]\n\nEl pergamino, ahora abierto, mostraba no sólo la confesión, sino también una serie de números y una dirección que apuntaba a una cripta bajo la finca, un lugar que nunca había sido mencionado en los relatos familiares. El silencio volvió a caer, pesado y expectante, como una manta que cubre un secreto recién desenterrado.\n\n¿Y si esa cripta fuera la verdadera raíz de la maldición que ha perseguido a los Márquez durante generaciones?"
+    },
+    {
+     "titulo": "Cierre y Misterio del Tío",
+     "modo": "cierre",
+     "intensidad": 3,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      "Julián repite la pista del sello rojo y el nombre de Elías",
+      "Menciona la llegada de otra caja, número 12, con sello similar",
+      "Invita a los oyentes a especular sobre el remitente y su relación con Elías",
+      "Cierra con la imagen del agua del pozo y la figurilla flotante",
+      "Pregunta: ¿Quién envía las cajas y por qué?"
+     ],
+     "texto": "Es una locura pensar en lo que el silencio puede hacerle a una familia, ¿verdad? Teresa, encerrada en ese ático de Villalba, rodeada de sus figuras de cera, solo quería que el secreto se quedara donde pertenecía: bajo tierra. Pero el pasado siempre encuentra una grieta por donde salir, aunque sea a través del reflejo del agua estancada.\n\n[SFX:cuervo]\n\nEn la última fotografía del expediente, la que tomó la policía científica antes de precintar definitivamente el pozo viejo de los Márquez, hay un detalle que no mencionaron en el informe oficial. Se ve el agua negra, densa, perturbada por una onda circular que parece venir desde lo más profundo. [SFX:agua_gotea]. En el centro, la figurilla de cera negra que Teresa moldeó con tanto cuidado flota como un pequeño náufrago. Pero si uno se acerca, si uno realmente mira el borde de la imagen donde la luz de la linterna rebota, se distingue una silueta imposible. No es el reflejo de un oficial ni de una rama seca. Es el rostro de un niño, con los ojos demasiado grandes y una palidez que corta la respiración, mirando directamente hacia nosotros desde el otro lado de la superficie. [SFX:susurros]. Ezequiel nunca se fue de esa finca; solo estaba esperando a que alguien abriera por fin la tapa de madera. [SFX:respiracion]. El aire en la foto parece pesado, casi sólido, como si el frío de 1955 se hubiera quedado atrapado allí. [SFX:perro_lejos]. Un golpe seco de la carpeta cierra el caso Márquez, pero el misterio apenas comienza a respirar. [SFX:golpe_seco].\n\n[SFX:madera_cruje]\n\nMe pregunto qué habría pensado mi tío Elías de todo esto. He estado revisando sus notas en el margen del libro que venía en la caja y hay una frase a lápiz que me inquieta. Junto al apellido Márquez, Elías escribió: \"La sangre no olvida el camino a casa\". Y luego está esa fotografía de mil novecientos once que encontré entre los papeles... ese hombre en la esquina, con la misma mirada fija de mi tío. Es idéntico a él, pero esa foto se tomó un siglo antes de que yo naciera. \n\nMientras terminaba de organizar estos papeles, escuché ruidos en la entrada. [SFX:golpes_puerta]. Acaba de llegar otra caja, la número doce. El mismo sobre grueso, el mismo sello de cera roja con el cordero degollado. El remitente anónimo sigue enviando estos pedazos de oscuridad a mi nombre, y algo me dice que el próximo archivo es mucho más personal. ¿Quién creen que está detrás de estos envíos? ¿Por qué mi familia guardó estos secretos bajo llave durante generaciones? Suscríbanse y dejen sus teorías en los comentarios, los leo a todos. Mañana mismo rompemos el sello de la caja doce."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Márquez: El Heredero de la Sombra | Parte 2",
+    "descricao": "Una hija inesperada reaparece y la disputa familiar se vuelve mortal. Las sombras de la antigua leyenda del niño sacrificado empiezan a acechar a los herederos. Cada pista revela un nuevo peligro, pero el verdadero culpable sigue oculto.",
+    "tags": [
+     "Márquez",
+     "herencia",
+     "legado",
+     "sombra",
+     "niño sacrificado",
+     "misterio",
+     "suspenso",
+     "familia poderosa",
+     "casa antigua",
+     "archivo valcárcel",
+     "caso sin resolver",
+     "parte2"
+    ],
+    "texto_capa": "SOMBRA MORTAL"
+   }
+  }
+ },
+ "k": 5,
+ "temporada": 1,
+ "id": "20261222-marquez"
+}
