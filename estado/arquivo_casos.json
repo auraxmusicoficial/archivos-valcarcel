@@ -116,5 +116,36 @@
    "r7IFJFirstQ"
   ],
   "ligado": false
+ },
+ {
+  "numero": 91,
+  "titulo": "El Caso Mendoza: El llanto de la montaña",
+  "epoca": "1953",
+  "lugar": "Pueblo de San Lorenzo, Chile",
+  "personajes": [
+   {
+    "nombre": "César Mendoza",
+    "rol": "testigo",
+    "destino": "Sufre una caída en la mina al final del episodio, quedando gravemente herido."
+   },
+   {
+    "nombre": "María Luisa González",
+    "rol": "sospechosa",
+    "destino": "Observa el llanto hasta el final; su papel queda abierto para la Parte 2."
+   },
+   {
+    "nombre": "Joaquín Ríos",
+    "rol": "culpante",
+    "destino": "Muere en la mina al final del episodio, atrapado cuando el eco del tambor provoca un derrumbe."
+   }
+  ],
+  "pruebas": "El sobre grueso presenta un papel de pergamino con una etiqueta escrita a mano en tinta negra, sellado con cera roja. Dentro se encuentran: 1) Informe de la Inspección Sanitaria del 1952, 2) Fotografía en blanco y negro de la mina al atardecer, 3) Carta de 1951 de la viuda del ingeniero, 4) Recorte de periódico de 1953 sobre el caso del “llanto de la montaña”, 5) Diario de un joven minero, 6) Pequeño cuerno de madera de forma curvada, 7) Muestra de barro de la zona de la mina.",
+  "final": "pendiente_parte2",
+  "imagen_final": "Una foto en blanco y negro del valle de San Lorenzo con el río iluminado por una luz tenue, la montaña en el fondo y la silueta de un cuerno de madera flotando sobre el agua, como si el sonido del tambor se hubiera vuelto visible.",
+  "videos": [
+   "CzwCDzhC_uQ",
+   "vF2M2Kq4c2A"
+  ],
+  "ligado": false
  }
 ]

@@ -4869,7 +4869,7 @@
       "El suelo vibra. No es un terremoto, es una presión. Las paredes de piedra emiten un sonido metálico, como si la roca misma estuviera respirando. Joaquín da un paso atrás. El tambor, sin ser golpeado, emite un sonido grave, resonante, que parece venir de todas partes a la vez. [SFX: El primer 'thump' del tambor, eco infinito]",
       "Termina con: 'Joaquín no escuchó un llanto. Escuchó el primer latido de la tierra. Y para él, ese latido acababa de empezar a contar hacia cero.'"
      ],
-     "texto": "El valle de San Lorenzo yace bajo una noche de niebla que se arrastra lenta, como si el propio aire quisiera ocultar algo. Un golpe sordo retumba en la distancia, profundo, el latido de la tierra que apenas se percibe bajo el susurro del viento. [SFX:viento] Ese “thump” no es un llanto, es el primer suspiro de una montaña que guarda un secreto.\n\nDentro de la mina, la escalera de madera cruje bajo los pasos de Joaquín Ríos. [SFX:madera_cruje] Su respiración, corta y temblorosa, se mezcla con el olor a tierra húmeda y metal oxidado. [SFX:respiracion] Los faroles de aceite parpadean, proyectando sombras que bailan sobre la piedra rugosa.\n\nJoaquín llega a la cámara profunda donde el tambor de guerra yace, cubierto de polvo y telarañas. Saca un pañuelo de su bolsillo y lo pasa sobre la superficie de madera, intentando ver más allá del velo grisáceo. [SFX:susurros] Sus dedos, todavía temblorosos, rozan el cuero gastado del tambor.\n\n—Dicen que si lo tocas, la montaña te escucha —murmura para sí, la voz apenas audible entre el eco de la mina. —No quiero que la promesa me atrape. Solo quiero ver qué hay ahí abajo.\n\nApoya su mano sobre el tambor, sin golpearlo. Un silencio absoluto se extiende, como si la propia roca estuviera conteniendo la respiración. Tres segundos pasan, y entonces el suelo vibra. No es un temblor, es una presión que recorre la piedra, un susurro metálico que parece provenir de las entrañas mismas de la montaña. [SFX:latido] El tambor, sin ser golpeado, emite un sonido grave, resonante, que rebota en cada rincón, como si la madera cantara una canción olvidada.\n\nJoaquín da un paso atrás, sus botas de lona crujen sobre la grava suelta. [SFX:pasos] El eco del tambor se expande, llenando la cámara y luego escapando por los túneles, arrastrándose hasta la superficie donde los aldeanos, al otro lado del río, escucharán el mismo latido que ahora llama a la montaña.\n\n—¿Qué será eso? —se pregunta, y su voz se pierde en el murmullo de la piedra. [SFX:agua_gotea] El tambor vibra una vez más, más fuerte, y una corriente de aire helado se cuela por una grieta, haciendo que una pequeña lámpara se balancee y proyecte una sombra alargada sobre la pared. En ese instante, un cuervo distante grazna, como si anunciara el presagio de algo que está por venir. [SFX:cuervo]\n\nEl joven siente que el suelo bajo sus pies empieza a ceder, una presión creciente que parece contar hacia cero. El tambor repite su latido, ahora acompañado por un crujido sordo de rocas que se desprenden. Joaquín mira hacia el tambor, hacia la pared, y por un breve momento todo se detiene: el sonido, el eco, el latido… y luego, el vacío.\n\n¿Qué escuchó realmente el último hombre antes de que la tierra lo abrazara? [SFX:trueno] La respuesta se esconde en la vibración que aún retumba bajo los pies de los que permanecen en la superficie, esperando que la montaña revele su verdad.",
+     "texto": "El valle de San Lorenzo yace bajo una noche de niebla que se arrastra lenta, como si el propio aire quisiera ocultar algo. Un golpe sordo retumba en la distancia, profundo, el latido de la tierra que apenas se percibe bajo el susurro del viento. [SFX:viento]  \n\nDentro de la mina, la escalera de madera cruje bajo los pasos de Joaquín Ríos. [SFX:madera_cruje] Su respiración, corta y temblorosa, se mezcla con el olor a tierra húmeda y metal oxidado. [SFX:respiracion] Los faroles de aceite parpadean, proyectando sombras que bailan sobre la piedra rugosa.\n\nJoaquín llega a la cámara profunda donde el tambor de guerra yace, cubierto de polvo y telarañas. Saca un pañuelo de su bolsillo y lo pasa sobre la superficie de madera, intentando ver más allá del velo grisáceo. [SFX:susurros] Sus dedos, todavía temblorosos, rozan el cuero gastado del tambor.\n\n—Dicen que si lo tocas, la montaña te escucha —murmura para sí, la voz apenas audible entre el eco de la mina. —No quiero que la promesa me atrape. Solo quiero ver qué hay ahí abajo.\n\nApoya su mano sobre el tambor, sin golpearlo. Un silencio absoluto se extiende, como si la propia roca estuviera conteniendo la respiración. Tres segundos pasan, y entonces el suelo vibra. No es un temblor, es una presión que recorre la piedra, un susurro metálico que parece provenir de las entrañas mismas de la montaña. [SFX:latido] El tambor, sin ser golpeado, emite un sonido grave, resonante, que rebota en cada rincón, como si la madera cantara una canción olvidada.\n\nJoaquín da un paso atrás, sus botas de lona crujen sobre la grava suelta. [SFX:pasos] El eco del tambor se expande, llenando la cámara y luego escapando por los túneles, arrastrándose hasta la superficie donde los aldeanos, al otro lado del río, escucharán el mismo latido que ahora llama a la montaña.\n\n—¿Qué será eso? —se pregunta, y su voz se pierde en el murmullo de la piedra. [SFX:agua_gotea] El tambor vibra una vez más, más fuerte, y una corriente de aire helado se cuela por una grieta, haciendo que una pequeña lámpara se balancee y proyecte una sombra alargada sobre la pared. En ese instante, un cuervo distante grazna, como si anunciara el presagio de algo que está por venir. [SFX:cuervo]\n\nEl joven siente que el suelo bajo sus pies empieza a ceder, una presión creciente que parece contar hacia cero. El tambor repite su latido, ahora acompañado por un crujido sordo de rocas que se desprenden. Joaquín mira hacia el tambor, hacia la pared, y por un breve momento todo se detiene: el sonido, el eco, el latido… y luego, el vacío.\n\n¿Qué escuchó realmente el último hombre antes de que la tierra lo abrazara? [SFX:trueno] La respuesta se esconde en la vibración que aún retumba bajo los pies de los que permanecen en la superficie, esperando que la montaña revele su verdad.",
      "planos": [
       {
        "n": 0,
@@ -5254,7 +5254,7 @@
       "María Luisa saca un papel doblado de su bolsillo (la carta de 1951). La mira, pero no la abre. 'Yo hice lo que tenía que hacer para que no nos echaran. Si esto es castigo, que me caiga a mí.' El viento sopla fuerte, casi arrancando el papel de su mano. [SFX: El papel crujiente contra el viento]",
       "Termina con: 'En ese momento, el sonido del tambor llegó a la plaza. No era un grito. Era un ritmo. Lento. Pesado. Y en el río, el agua comenzó a vibrar, forming small waves that defied the wind.'"
      ],
-     "texto": "Bueno, antes de que la montaña nos cuente su último susurro, déjenme recordarles que, a veces, el viento es solo el pretexto que usan los recuerdos para colarse entre las grietas. \n\nLa plaza se había convertido en un escenario de sombras. El viento, como una mano áspera, golpeaba las tablas de los postes de gas, levantando una sinfonía de crujidos que se mezclaban con el susurro de la gente. César Mendoza, encorvado sobre el banco de madera, sostenía su abrigo de lana como si fuera un escudo contra el frío y contra los ecos que ya no eran sólo sonido, sino presagio.\n\n[SFX:pasos] María Luisa González llegó apresurada, el chal de lana arrugándose contra su cuerpo. Cada paso resonaba contra el empedrado, marcando un ritmo que competía con el latido que la montaña había dejado atrás. Se detuvo frente a César, sus ojos brillaban con una mezcla de temor y determinación.\n\n—César, no me digas que es la montaña. No puede ser —murmuró, la voz temblorosa pero firme—. \n—El llanto me recuerda al trueno de la mina, María. Pero hoy… suena distinto. Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo.\n\nEl viento se coló entre los muros de adobe, levantando la falda del chal de María Luisa. Un viejo minero despedido, con la cara surcada por el tiempo, surgió de entre la multitud. Sus ojos, duros como la piedra, se clavaron en ella.\n\n—La compañía quiere cobrar la tierra, doña. Y el llanto… el llanto nos dice que la tierra se la está comiendo —gruñó, mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda.\n\nMaría Luisa sacó de su bolsillo el papel arrugado, la carta de 1951. El viento intentó arrancarla, pero sus dedos, temblorosos, la aferraron con la fuerza de quien guarda un secreto demasiado pesado.\n\n—Yo hice lo que tenía que hacer para que no nos echaran. Si esto es castigo, que me caiga a mí —dijo, sin abrir la carta, como si la tinta pudiera quemar su piel.\n\n[SFX:susurros] El murmullo del pueblo se volvió un susurro colectivo, una corriente que arrastraba historias y miedos. De repente, el ritmo de un tambor, profundo y lento, resonó desde la mina. No era un grito, era un latido que se arrastraba por el valle, marcando el pulso de la tierra misma.\n\n[SFX:latido] El agua del río, que hasta entonces había corrido en silencio, empezó a vibrar. Pequeñas ondas surgieron, desafiando la brisa, como si el propio cauce intentara responder al tambor. Los mineros, al oír ese sonido, se detuvieron, sus miradas se cruzaron, y un escalofrío recorrió la plaza.\n\n  En medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría. ¿Qué buscaba en la oscuridad de la montaña? ¿Una respuesta, o quizá la confirmación de que el eco de la guerra había encontrado un nuevo hogar en el corazón del valle?\n\n[SFX:trueno] Y mientras el tambor marcaba su último compás, la pregunta quedó suspendida en el aire frío: ¿Quién, al fin, controla el ritmo de ese llanto que ahora vibra bajo nuestros pies?",
+     "texto": "Bueno, antes de que la montaña nos cuente su último susurro, déjenme recordarles que, a veces, el viento es solo el pretexto que usan los recuerdos para colarse entre las grietas.\n\nLa plaza se había convertido en un escenario de sombras. El viento, como una mano áspera, golpeaba las tablas de los postes de gas, levantando una sinfonía de crujidos que se mezclaban con el susurro de la gente. César Mendoza, encorvado sobre el banco de madera, sostenía su abrigo de lana como si fuera un escudo contra el frío y contra los ecos que ya no eran sólo sonido, sino presagio.\n\n[SFX:pasos] María Luisa González llegó apresurada, el chal de lana arrugándose contra su cuerpo. Cada paso resonaba contra el empedrado, marcando un ritmo que competía con el latido que la montaña había dejado atrás. Se detuvo frente a César, sus ojos brillaban con una mezcla de temor y determinación.\n\n—César, no me digas que es la montaña. No puede ser —murmuró, la voz temblorosa pero firme—.\n—El llanto me recuerda al trueno de la mina, María. Pero hoy… suena distinto. Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo.\n\nEl viento se coló entre los muros de adobe, levantando la falda del chal de María Luisa. Un viejo minero despedido, con la cara surcada por el tiempo, surgió de entre la multitud. Sus ojos, duros como la piedra, se clavaron en ella.\n\n—La compañía quiere cobrar la tierra, doña. Y el llanto… el llanto nos dice que la tierra se la está comiendo —gruñó, mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda.\n\nMaría Luisa sacó de su bolsillo el papel arrugado, la carta de 1951. El viento intentó arrancarla, pero sus dedos, temblorosos, la aferraron con la fuerza de quien guarda un secreto demasiado pesado.\n\n—Yo hice lo que tenía que hacer para que no nos echaran. Si esto es castigo, que me caiga a mí —dijo, sin abrir la carta, como si la tinta pudiera quemar su piel.\n\n[SFX:susurros] El murmullo del pueblo se volvió un susurro colectivo, una corriente que arrastraba historias y miedos. De repente, el ritmo de un tambor, profundo y lento, resonó desde la mina. No era un grito, era un latido que se arrastraba por el valle, marcando el pulso de la tierra misma.\n\n[SFX:latido] El agua del río, que hasta entonces había corrido en silencio, empezó a vibrar. Pequeñas ondas surgieron, desafiando la brisa, como si el propio cauce intentara responder al tambor. Los mineros, al oír ese sonido, se detuvieron, sus miradas se cruzaron, y un escalofrío recorrió la plaza.\n\nEn medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría. ¿Qué buscaba en la oscuridad de la montaña? ¿Una respuesta, o quizá la confirmación de que el eco de la guerra había encontrado un nuevo hogar en el corazón del valle?\n\n[SFX:trueno] Y mientras el tambor marcaba su último compás, la pregunta quedó suspendida en el aire frío: ¿Quién, al fin, controla el ritmo de ese llanto que ahora vibra bajo nuestros pies?",
      "planos": [
       {
        "n": 0,
@@ -5673,7 +5673,7 @@
       "Corte a negro. El sonido del tambor continúa un segundo más, y luego se detiene de golpe. [SFX: Silencio]",
       "Termina con: 'Nadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto. Y en la mina, el eco había hecho su trabajo.'"
      ],
-     "texto": "El eco del tambor se arrastra como una sombra que no encuentra luz. La lámpara de aceite parpadea una última vez, proyectando en la pared de la mina figuras alargadas que parecen manos que se aferran al techo. [SFX:fosforo] El aire huele a tierra mojada y a hierro oxidado, y el frío se cuela por los pliegues de la chaqueta de Joaquín, haciéndole temblar los dedos mientras aprieta la herramienta de hierro. \n\n—¡Alguien! —grita, la voz quebrada por la desesperación—. ¡Estoy aquí! —el sonido se ahoga en la densidad del polvo, y la lámpara se apaga con un suspiro de cera. [SFX:silencio] Un silencio absoluto que pesa como una losa sobre el pecho del joven minero. \n\nEn la negra inmensidad, el tambor no es ya un eco distante; vibra bajo sus pies como un latido que marca el ritmo de una muerte inminente. Cada golpe de la herramienta contra la viga de hierro resuena como un tambor de guerra que se niega a callar. [SFX:golpes_seco] El metal chirría, pero el ruido se pierde en la resonancia del suelo que tiembla. Joaquín, con la respiración entrecortada, siente cómo la humedad de la tierra se eleva por su ropa, como si la mina misma estuviera exhalando un aliento helado. \n\n—¡El suelo se está moviendo! —exclama, intentando que la palabra atraviese la densa niebla que se forma alrededor de su garganta. Sus palabras se desvanecen en el vacío, y una ráfaga de viento hace crujir la madera de la estructura, como si la mina susurrara un último adiós. [SFX:madera_cruje] \n\nEl tambor, ahora más cercano, vibra en la garganta de la montaña. Cada pulsación parece golpear la piedra con la fuerza de un martillo, levantando una nube de polvo que envuelve la luz moribunda de la lámpara. Joaquín golpea la viga una vez más, con la esperanza de abrir una rendija, pero el hierro se mantiene imperturbable. Un temblor sutil recorre la mina, y la roca bajo sus pies empieza a ceder. \n\n—¡No…! —gime, el sonido se corta abruptamente cuando la lámpara se consume por completo, dejando a la oscuridad como única testigo. Un estruendo sordo, pesado, surge de la profundidad, no como un grito, sino como la boca de la tierra que se cierra. [SFX:estrujo] El polvo se asienta, y la vibración del tambor se vuelve un susurro que se desvanece en el vacío. \n\nEn la superficie, la plaza queda inmóvil, bajo la mirada de un viejo minero que, con los ojos hundidos, parece escuchar el último latido de la montaña. El tambor se detiene, y con él, el llanto que había perseguido al valle durante tantas noches. [SFX:trueno] \n\nNadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto. Y en la mina, el eco había hecho su trabajo. Pero… ¿qué fue lo que realmente movió la piedra, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
+     "texto": "El eco del tambor se arrastra como una sombra que no encuentra luz. La lámpara de aceite parpadea una última vez, proyectando en la pared de la mina figuras alargadas que parecen manos que se aferran al techo. [SFX:fosforo] El aire huele a tierra mojada y a hierro oxidado, y el frío se cuela por los pliegues de la chaqueta de Joaquín, haciéndole temblar los dedos mientras aprieta la herramienta de hierro.\n\n—¡Alguien! —grita, la voz quebrada por la desesperación—. ¡Estoy aquí! —el sonido se ahoga en la densidad del polvo, y la lámpara se apaga con un suspiro de cera. [SFX:silencio] Un silencio absoluto que pesa como una losa sobre el pecho del joven minero.\n\nEn la negra inmensidad, el tambor no es ya un eco distante; vibra bajo sus pies como un latido que marca el ritmo de una muerte inminente. Cada golpe de la herramienta contra la viga de hierro resuena como un tambor de guerra que se niega a callar. [SFX:golpes_seco] El metal chirría, pero el ruido se pierde en la resonancia del suelo que tiembla. Joaquín, con la respiración entrecortada, siente cómo la humedad de la tierra se eleva por su ropa, como si la mina misma estuviera exhalando un aliento helado.\n\n—¡El suelo se está moviendo! —exclama, intentando que la palabra atraviese la densa niebla que se forma alrededor de su garganta. Sus palabras se desvanecen en el vacío, y una ráfaga de viento hace crujir la madera de la estructura, como si la mina susurrara un último adiós. [SFX:madera_cruje]\n\nEl tambor, ahora más cercano, vibra en la garganta de la montaña. Cada pulsación parece golpear la piedra con la fuerza de un martillo, levantando una nube de polvo que envuelve la luz moribunda de la lámpara. Joaquín golpea la viga una vez más, con la esperanza de abrir una rendija, pero el hierro se mantiene imperturbable. Un temblor sutil recorre la mina, y la roca bajo sus pies empieza a ceder.\n\n—¡No…! —gime, el sonido se corta abruptamente cuando la lámpara se consume por completo, dejando a la oscuridad como única testigo. Un estruendo sordo, pesado, surge de la profundidad, no como un grito, sino como la boca de la tierra que se cierra. [SFX:estrujo] El polvo se asienta, y la vibración del tambor se vuelve un susurro que se desvanece en el vacío.\n\nEn la superficie, la plaza queda inmóvil, bajo la mirada de un viejo minero que, con los ojos hundidos, parece escuchar el último latido de la montaña. El tambor se detiene, y con él, el llanto que había perseguido al valle durante tantas noches. [SFX:trueno]\n\nNadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto. Y en la mina, el eco había hecho su trabajo. Pero… ¿qué fue lo que realmente movió la piedra, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
      "planos": [
       {
        "n": 0,
@@ -6051,7 +6051,7 @@
       "El ingeniero señala el punto en el mapa donde Joaquín estaba atrapado. 'Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración. Y el sonido... el sonido salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto.'",
       "Termina con: 'La ciencia explicó el sonido. Pero no explicó por qué Joaquín eligió ese punto. No explicó por qué el cuerno estaba allí, esperando. Y no explicó por qué, al extraer los restos de Joaquín, las botas estaban llenas de barro... y en el barro, había una marca. No de pies. De una espiral.'"
      ],
-     "texto": "[SFX:agua_gotea] La lluvia golpea con fuerza la entrada de la mina, el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas. César Mendoza, con la cara tan pálida que parece reflejar la tormenta, se apoya en una viga de madera, el aliento entrecortado por el vapor que sube de su pecho. \n\n—¿Qué hacemos ahora? —murmura, la voz rasgada por el polvo y el miedo. \n\nUn ingeniero de la compañía, de rostro serio y gafas empañadas, revisa el mapa amarillento de la mina mientras el agua corre por la piedra, creando un ritmo constante, casi un latido. \n\n[SFX:latido] \n\nMaría Luisa González llega empapada, los tacones de su vestido de lino chapotean en el barro. En sus manos lleva el cuerno de madera, la espiral tallada reluce bajo la tenue luz de una lámpara de aceite. \n\n—Esto estaba en la cabaña de Joaquín —dice, entregándolo al ingeniero sin apartar la mirada del suelo. \n\nEl ingeniero lo toma, lo gira, lo observa como si fuera una pieza de otro tiempo. \n\n—No es un cuerno de música —explica—. Es un resonador. Lo usaban para amplificar los sonidos en las galerías más profundas. \n\n[SFX:puerta_cruje] \n\nMientras habla, la lluvia golpea la entrada como un tambor, y el sonido se vuelve más denso, como si la montaña misma estuviera respirando. \n\n—La presión del suelo aquí es inestable —continúa, señalando con el dedo una zona del mapa donde las líneas se cruzan—. Cuando el agua sube, el aire atrapado en las grietas actúa como un tambor. El cuerno capta esa vibración y la proyecta. Joaquín no tocó un tambor mágico; tocó el punto exacto donde la presión era crítica. \n\nCésar interrumpe, la garganta seca, los ojos se le vuelven vidriosos. \n\n—Yo vi a mi hermano caer en una grieta similar. No hubo fantasma. Hubo piedra. Y silencio. \n\n[SFX:golpe_seco] \n\nMaría Luisa baja la cabeza, la lluvia le empapa la melena, y su voz se quiebra. \n\n—Entonces, el llanto… \n\n—Es el aire. El aire que la montaña no puede soltar —responde el ingeniero, con la mirada fija en la espiral del cuerno. \n\nEl ingeniero señala el punto del mapa donde quedó atrapado Joaquín. \n\n—Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración. Y el sonido… salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto. \n\n[SFX:trueno] \n\nUn silencio se extiende, pesado como la niebla que cubre el valle. La lluvia sigue cayendo, el agua golpea la piedra, y en la oscuridad se percibe un leve susurro, como un eco que se aleja. \n\nCésar, con la mirada perdida, se agacha y descubre algo entre la tierra y el barro: una marca en espiral, no de pies, sino tallada en el lodo, como si alguien hubiera dibujado un símbolo antes de desaparecer. \n\n—¿Qué es eso? —pregunta, la voz temblorosa. \n\nEl ingeniero se inclina, sus dedos rozan la espiral, y una sombra parece pasar bajo la luz tenue. \n\n[SFX:madera_cruje] \n\nLa pregunta queda suspendida en el aire, mientras la lluvia sigue su canto y el valle, por primera vez en años, guarda un secreto que aún no ha revelado su voz. \n\n¿Qué intención ocultó esa espiral en el barro, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
+     "texto": "[SFX:agua_gotea] La lluvia golpea con fuerza la entrada de la mina, el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas. César Mendoza, con la cara tan pálida que parece reflejar la tormenta, se apoya en una viga de madera, el aliento entrecortado por el vapor que sube de su pecho.\n\n—¿Qué hacemos ahora? —murmura, la voz rasgada por el polvo y el miedo.\n\nUn ingeniero de la compañía, de rostro serio y gafas empañadas, revisa el mapa amarillento de la mina mientras el agua corre por la piedra, creando un ritmo constante, casi un latido.\n\n[SFX:latido]\n\nMaría Luisa González llega empapada, los tacones de su vestido de lino chapotean en el barro. En sus manos lleva el cuerno de madera, la espiral tallada reluce bajo la tenue luz de una lámpara de aceite.\n\n—Esto estaba en la cabaña de Joaquín —dice, entregándolo al ingeniero sin apartar la mirada del suelo.\n\nEl ingeniero lo toma, lo gira, lo observa como si fuera una pieza de otro tiempo.\n\n—No es un cuerno de música —explica—. Es un resonador. Lo usaban para amplificar los sonidos en las galerías más profundas.\n\n[SFX:puerta_cruje]\n\nMientras habla, la lluvia golpea la entrada como un tambor, y el sonido se vuelve más denso, como si la montaña misma estuviera respirando.\n\n—La presión del suelo aquí es inestable —continúa, señalando con el dedo una zona del mapa donde las líneas se cruzan—. Cuando el agua sube, el aire atrapado en las grietas actúa como un tambor. El cuerno capta esa vibración y la proyecta. Joaquín no tocó un tambor mágico; tocó el punto exacto donde la presión era crítica.\n\nCésar interrumpe, la garganta seca, los ojos se le vuelven vidriosos.\n\n—Yo vi a mi hermano caer en una grieta similar. No hubo fantasma. Hubo piedra. Y silencio.\n\n[SFX:golpe_seco]\n\nMaría Luisa baja la cabeza, la lluvia le empapa la melena, y su voz se quiebra.\n\n—Entonces, el llanto…\n\n—Es el aire. El aire que la montaña no puede soltar —responde el ingeniero, con la mirada fija en la espiral del cuerno.\n\nEl ingeniero señala el punto del mapa donde quedó atrapado Joaquín.\n\n—Cuando la presión llegó al máximo, la roca no se rompió por el golpe. Se rompió por la vibración. Y el sonido… salió por el río, porque el agua conduce la vibración mejor que la piedra. Eso es lo que llamaron el llanto.\n\n[SFX:trueno]\n\nUn silencio se extiende, pesado como la niebla que cubre el valle. La lluvia sigue cayendo, el agua golpea la piedra, y en la oscuridad se percibe un leve susurro, como un eco que se aleja.\n\nCésar, con la mirada perdida, se agacha y descubre algo entre la tierra y el barro: una marca en espiral, no de pies, sino tallada en el lodo, como si alguien hubiera dibujado un símbolo antes de desaparecer.\n\n—¿Qué es eso? —pregunta, la voz temblorosa.\n\nEl ingeniero se inclina, sus dedos rozan la espiral, y una sombra parece pasar bajo la luz tenue.\n\n[SFX:madera_cruje]\n\nLa pregunta queda suspendida en el aire, mientras la lluvia sigue su canto y el valle, por primera vez en años, guarda un secreto que aún no ha revelado su voz.\n\n¿Qué intención ocultó esa espiral en el barro, y quién, en la sombra de la montaña, tomó el ritmo del tambor para siempre?",
      "planos": [
       {
        "n": 0,
@@ -6892,7 +6892,7 @@
       "Pista del misterio del tío: 'Recuerden lo que dijo el cartero en la Parte 1. Que nunca entregó una caja. Que ya estaban en la puerta. Hoy, al abrir la puerta de la casona, no había ninguna caja. Pero había una huella de barro en el umbral. Y en el barro, una espiral idéntica a la que estaba en la muestra de la mina. No es el cuerno. No es el tambor. Algo más pequeño. Algo que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre... no lo he abierto todavía. Porque esta noche, cuando el viento sopló desde la mina, escuché un sonido en la ventana. No era un llanto. Era un pequeño golpe. Tres golpes. Como un tambor diminuto.'",
       "Cierre: 'El eco de la montaña no se detuvo. Solo cambió de tamaño. Y la próxima vez que sientan una vibración en el suelo de su casa, piensen: ¿qué presión hay bajo sus pies? Nos vemos en el próximo archivo. Y sigan mirando... hacia abajo.'"
      ],
-     "texto": "[SFX:puerta_cruje] \n—Bueno, amigos, aquí estoy de nuevo en la casona de mi tío, ese refugio de polvo y recuerdos que parece respirar con cada crujido de sus vigas. El reloj de la sala marcó las tres y trece cuando crucé el umbral; el tictac se cuela entre las sombras como una vieja canción de cuna. \n\n[SFX:reloj] \nEl cuerno de madera, ese pequeño curvo que apareció en el recorte del periódico, ahora reposa en una vitrina de madera, junto a la muestra de barro que recogí la última vez. La luz de la lámpara de aceite titila, dibujando el contorno del cuerno y la espiral que lleva grabada, como un susurro de la mina bajo la mesa. \n\n—¿Se acordaron del sonido que escuchamos al pie del río? —pregunto, mientras la foto en blanco y negro de la mina al atardecer cuelga en la pared, la silueta de la montaña se dibuja contra un cielo de fuego.—Ese llanto, la gente lo llamaba “el lamento de la montaña”, pero ya sabemos que era el eco del tambor de guerra, amplificado por la presión del suelo. \n\n[SFX:madera_cruje] \nJoaquín Ríos, el joven minero que practicaba en secreto con el tambor, lo escuchó antes de que la tierra temblara. “Quiero un futuro”, decía, con la voz temblorosa, mientras golpeaba el tambor bajo la mina. —No quiero que la promesa me atrape—. Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó. \n\n—Y la promesa rota… —hago una pausa, dejando que el silencio se haga pesado— ¿Se pagó con la muerte de Joaquín o la montaña sigue cobrando? \n\n[SFX:susurros] \nMiro la foto del periódico de 1953. El cuerno está girado noventa grados, como indicando una dirección. El viento sopla del norte al sur, el río fluye al revés. El eco viaja contra la corriente, se cuela en el agua y… no se va. \n\n[SFX:agua_gotea] \nEn el umbral de la puerta, una huella de barro con la misma espiral que la muestra de la mina. No es el cuerno, no es el tambor; es algo diminuto, que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre… lo dejo cerrado por ahora. Anoche, cuando el viento llegó desde la mina, escuché tres golpes ligeros en la ventana, como un tambor diminuto. \n\n—El eco de la montaña no se detuvo, solo cambió de tamaño. La próxima vez que sientan una vibración bajo sus pies, pregúntense: ¿qué presión hay bajo sus pasos? \n\n[SFX:puerta_golpe] \nUna nueva caja acaba de llegar, sellada con la misma cera roja. La abriré en el próximo video. Suscríbanse, comenten sus teorías y… sigan mirando hacia abajo.",
+     "texto": "[SFX:puerta_cruje]\n—Bueno, amigos, aquí estoy de nuevo en la casona de mi tío, ese refugio de polvo y recuerdos que parece respirar con cada crujido de sus vigas. El reloj de la sala marcó las tres y trece cuando crucé el umbral; el tictac se cuela entre las sombras como una vieja canción de cuna.\n\n[SFX:reloj]\nEl cuerno de madera, ese pequeño curvo que apareció en el recorte del periódico, ahora reposa en una vitrina de madera, junto a la muestra de barro que recogí la última vez. La luz de la lámpara de aceite titila, dibujando el contorno del cuerno y la espiral que lleva grabada, como un susurro de la mina bajo la mesa.\n\n—¿Se acordaron del sonido que escuchamos al pie del río? —pregunto, mientras la foto en blanco y negro de la mina al atardecer cuelga en la pared, la silueta de la montaña se dibuja contra un cielo de fuego.—Ese llanto, la gente lo llamaba “el lamento de la montaña”, pero ya sabemos que era el eco del tambor de guerra, amplificado por la presión del suelo.\n\n[SFX:madera_cruje]\nJoaquín Ríos, el joven minero que practicaba en secreto con el tambor, lo escuchó antes de que la tierra temblara. “Quiero un futuro”, decía, con la voz temblorosa, mientras golpeaba el tambor bajo la mina. —No quiero que la promesa me atrape—. Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó.\n\n—Y la promesa rota… —hago una pausa, dejando que el silencio se haga pesado— ¿Se pagó con la muerte de Joaquín o la montaña sigue cobrando?\n\n[SFX:susurros]\nMiro la foto del periódico de 1953. El cuerno está girado noventa grados, como indicando una dirección. El viento sopla del norte al sur, el río fluye al revés. El eco viaja contra la corriente, se cuela en el agua y… no se va.\n\n[SFX:agua_gotea]\nEn el umbral de la puerta, una huella de barro con la misma espiral que la muestra de la mina. No es el cuerno, no es el tambor; es algo diminuto, que se mueve solo. La Caja 11 sigue llena, pero el siguiente sobre… lo dejo cerrado por ahora. Anoche, cuando el viento llegó desde la mina, escuché tres golpes ligeros en la ventana, como un tambor diminuto.\n\n—El eco de la montaña no se detuvo, solo cambió de tamaño. La próxima vez que sientan una vibración bajo sus pies, pregúntense: ¿qué presión hay bajo sus pasos?\n\n[SFX:puerta_golpe]\nUna nueva caja acaba de llegar, sellada con la misma cera roja. La abriré en el próximo video. Suscríbanse, comenten sus teorías y… sigan mirando hacia abajo.",
      "planos": [
       {
        "n": 0,
@@ -7173,7 +7173,7 @@
     }
    ],
    "meta": {
-    "titulo": "El Caso Mendoza: El llanto de la montaña | Parte 2",
+    "titulo": "El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · Archivo Nº 091",
     "descripcion": "Una antigua promesa sellada con sangre vuelve a resonar en el valle. Los habitantes descubren que el llanto del río oculta un secreto más oscuro que la propia montaña. ¿Qué precio pagarán por romper el pacto? La respuesta se acerca, pero el eco no cesa.",
     "tags": [
      "Mendoza",
@@ -7191,7 +7191,1400 @@
     ],
     "texto_capa": "ECOS MORTALES",
     "descricao": "Una promesa rota en un lecho de muerte desencadena una serie de eventos que siguen alterando la vida de los habitantes del valle. Los testimonios se entrecruzan con la leyenda de seres diminutos y el eco de un llanto que ronda las noches del río."
-   }
+   },
+   "proximo": "Una nueva caja acaba de llegar",
+   "_legendas": [
+    [
+     0.6,
+     9.280732532239156,
+     "El sonido de mis pasos en la madera vieja es el único ruido que rompe el silencio del ático."
+    ],
+    [
+     9.280732532239156,
+     17.017907180539275,
+     "La puerta se cierra con un chasquido suave, como si estuviera aceptando la visita."
+    ],
+    [
+     17.017907180539275,
+     22.867966060961315,
+     "Me acerco al escritorio del tío y saco el sobre de la Caja 11,"
+    ],
+    [
+     22.867966060961315,
+     30.79385228604924,
+     "colocándolo sobre la mesa con una reverencia casi reverente. “Señores, estamos aquí."
+    ],
+    [
+     30.79385228604924,
+     40.04071954865182,
+     "La Parte 1 nos dejó con el informe sanitario y esa foto del atardecer que no terminaba de encajar."
+    ],
+    [
+     40.04071954865182,
+     46.456913159437285,
+     "Comentaron mucho sobre si el llanto era un fantasma o un truco, ¿no?"
+    ],
+    [
+     46.456913159437285,
+     50.891635213950764,
+     "Yo también lo pensaba.” Miro a los presentes y,"
+    ],
+    [
+     50.891635213950764,
+     55.232001480070345,
+     "con una sonrisa que no llega a los ojos, digo:"
+    ],
+    [
+     55.232001480070345,
+     62.969176128370464,
+     "“Algunos decían que era la viuda, María Luisa, llorando de noche. Pero recordemos:"
+    ],
+    [
+     62.969176128370464,
+     70.42328341148887,
+     "la carta decía que ella pidió la muerte del ingeniero para salvar a la familia,"
+    ],
+    [
+     70.42328341148887,
+     74.76364967760844,
+     "no para maldecirlos.” El aire se vuelve denso,"
+    ],
+    [
+     74.76364967760844,
+     80.42499698124267,
+     "como si las palabras estuvieran cargadas de polvo y pólvora."
+    ],
+    [
+     80.42499698124267,
+     84.29358430539273,
+     "Coloco el cuerno de madera sobre la mesa."
+    ],
+    [
+     84.29358430539273,
+     90.898489492966,
+     "Su superficie rugosa brilla bajo la lámpara de aceite. “Y este objeto…"
+    ],
+    [
+     90.898489492966,
+     97.69210625732707,
+     "curiosamente aparece en el recorte de periódico de 1953 como un símbolo,"
+    ],
+    [
+     97.69210625732707,
+     101.18327042790152,
+     "pero nadie explicó por qué está aquí,"
+    ],
+    [
+     101.18327042790152,
+     109.58093559495896,
+     "en el fondo de una mina olvidada.” Suena como un eco lejano de un tambor que ya no suena."
+    ],
+    [
+     109.58093559495896,
+     116.56326393610784,
+     "Abro el diario de Joaquín. Sus páginas crujen suavemente. “Vamos al grano."
+    ],
+    [
+     116.56326393610784,
+     122.97945754689331,
+     "Si el llanto es un eco, ¿qué lo genera? Y si Joaquín murió atrapado,"
+    ],
+    [
+     122.97945754689331,
+     136.7554026524033,
+     "¿cuál fue el último sonido que escuchó antes del derrumbe?” Sus palabras se mezclan con el susurro del viento que se cuela por la ventana abierta,"
+    ],
+    [
+     136.7554026524033,
+     143.07724047479485,
+     "haciendo que la habitación parezca un escenario de un viejo teatro."
+    ],
+    [
+     143.07724047479485,
+     146.37969306858147,
+     "El silencio se vuelve casi audible,"
+    ],
+    [
+     146.37969306858147,
+     151.19183827667058,
+     "antes de que un leve latido se escuche en la pared,"
+    ],
+    [
+     151.19183827667058,
+     154.3055792936694,
+     "como si la propia casa respirara."
+    ],
+    [
+     154.3055792936694,
+     161.570975,
+     "¿Qué será lo que escuchó el último hombre antes de que la tierra lo abrazara?"
+    ],
+    [
+     162.470975,
+     167.9474738922842,
+     "El valle de San Lorenzo yace bajo una noche de niebla que se arrastra lenta,"
+    ],
+    [
+     167.9474738922842,
+     171.19013771008403,
+     "como si el propio aire quisiera ocultar algo."
+    ],
+    [
+     171.19013771008403,
+     174.72103831168832,
+     "Un golpe sordo retumba en la distancia, profundo,"
+    ],
+    [
+     174.72103831168832,
+     179.90930042016808,
+     "el latido de la tierra que apenas se percibe bajo el susurro del viento."
+    ],
+    [
+     179.90930042016808,
+     185.5299177043545,
+     "Dentro de la mina, la escalera de madera cruje bajo los pasos de Joaquín Ríos."
+    ],
+    [
+     185.5299177043545,
+     192.0152453399542,
+     "Su respiración, corta y temblorosa, se mezcla con el olor a tierra húmeda y metal oxidado."
+    ],
+    [
+     192.0152453399542,
+     198.28439538770056,
+     "Los faroles de aceite parpadean, proyectando sombras que bailan sobre la piedra rugosa."
+    ],
+    [
+     198.28439538770056,
+     205.27413739495802,
+     "Joaquín llega a la cámara profunda donde el tambor de guerra yace, cubierto de polvo y telarañas."
+    ],
+    [
+     205.27413739495802,
+     210.39034030748667,
+     "Saca un pañuelo de su bolsillo y lo pasa sobre la superficie de madera,"
+    ],
+    [
+     210.39034030748667,
+     213.4168265374332,
+     "intentando ver más allá del velo grisáceo."
+    ],
+    [
+     213.4168265374332,
+     218.1727334702063,
+     "Sus dedos, todavía temblorosos, rozan el cuero gastado del tambor."
+    ],
+    [
+     218.1727334702063,
+     222.7124628151261,
+     "—Dicen que si lo tocas, la montaña te escucha —murmura para sí,"
+    ],
+    [
+     222.7124628151261,
+     226.02718582887704,
+     "la voz apenas audible entre el eco de la mina."
+    ],
+    [
+     226.02718582887704,
+     231.1433887414057,
+     "—No quiero que la promesa me atrape. Solo quiero ver qué hay ahí abajo."
+    ],
+    [
+     231.1433887414057,
+     234.38605255920552,
+     "Apoya su mano sobre el tambor, sin golpearlo."
+    ],
+    [
+     234.38605255920552,
+     241.15961697860965,
+     "Un silencio absoluto se extiende, como si la propia roca estuviera conteniendo la respiración."
+    ],
+    [
+     241.15961697860965,
+     244.5463991883117,
+     "Tres segundos pasan, y entonces el suelo vibra."
+    ],
+    [
+     244.5463991883117,
+     248.50965496562264,
+     "No es un temblor, es una presión que recorre la piedra,"
+    ],
+    [
+     248.50965496562264,
+     254.05821305385794,
+     "un susurro metálico que parece provenir de las entrañas mismas de la montaña."
+    ],
+    [
+     254.05821305385794,
+     258.5258832028266,
+     "El tambor, sin ser golpeado, emite un sonido grave, resonante,"
+    ],
+    [
+     258.5258832028266,
+     263.8582637032086,
+     "que rebota en cada rincón, como si la madera cantara una canción olvidada."
+    ],
+    [
+     263.8582637032086,
+     269.11858500763947,
+     "Joaquín da un paso atrás, sus botas de lona crujen sobre la grava suelta."
+    ],
+    [
+     269.11858500763947,
+     271.2083016902216,
+     "El eco del tambor se expande,"
+    ],
+    [
+     271.2083016902216,
+     275.02743907563035,
+     "llenando la cámara y luego escapando por los túneles,"
+    ],
+    [
+     275.02743907563035,
+     280.43187877196345,
+     "arrastrándose hasta la superficie donde los aldeanos, al otro lado del río,"
+    ],
+    [
+     280.43187877196345,
+     285.6201408804432,
+     "escucharán el mismo latido que ahora llama a la montaña. —¿Qué será eso?"
+    ],
+    [
+     285.6201408804432,
+     290.0157518334608,
+     "—se pregunta, y su voz se pierde en el murmullo de la piedra."
+    ],
+    [
+     290.0157518334608,
+     292.8981196715051,
+     "El tambor vibra una vez más, más fuerte,"
+    ],
+    [
+     292.8981196715051,
+     296.86137544881603,
+     "y una corriente de aire helado se cuela por una grieta,"
+    ],
+    [
+     296.86137544881603,
+     303.4187622803668,
+     "haciendo que una pequeña lámpara se balancee y proyecte una sombra alargada sobre la pared."
+    ],
+    [
+     303.4187622803668,
+     310.6967410714287,
+     "En ese instante, un cuervo distante grazna, como si anunciara el presagio de algo que está por venir."
+    ],
+    [
+     310.6967410714287,
+     314.94823363254403,
+     "El joven siente que el suelo bajo sus pies empieza a ceder,"
+    ],
+    [
+     314.94823363254403,
+     318.62325262605054,
+     "una presión creciente que parece contar hacia cero."
+    ],
+    [
+     318.62325262605054,
+     325.32475784950356,
+     "El tambor repite su latido, ahora acompañado por un crujido sordo de rocas que se desprenden."
+    ],
+    [
+     325.32475784950356,
+     328.5674216673034,
+     "Joaquín mira hacia el tambor, hacia la pared,"
+    ],
+    [
+     328.5674216673034,
+     333.5395061879298,
+     "y por un breve momento todo se detiene: el sonido, el eco, el latido…"
+    ],
+    [
+     333.5395061879298,
+     334.83657171504973,
+     "y luego, el vacío."
+    ],
+    [
+     334.83657171504973,
+     340.24101141138283,
+     "¿Qué escuchó realmente el último hombre antes de que la tierra lo abrazara?"
+    ],
+    [
+     340.24101141138283,
+     348.0954637700536,
+     "La respuesta se esconde en la vibración que aún retumba bajo los pies de los que permanecen en la superficie,"
+    ],
+    [
+     348.0954637700536,
+     351.1219500000001,
+     "esperando que la montaña revele su verdad."
+    ],
+    [
+     352.02195,
+     357.6520514110111,
+     "Bueno, antes de que la montaña nos cuente su último susurro, déjenme recordarles que,"
+    ],
+    [
+     357.6520514110111,
+     358.181943308518,
+     "a veces,"
+    ],
+    [
+     358.181943308518,
+     363.7458082323407,
+     "el viento es solo el pretexto que usan los recuerdos para colarse entre las grietas."
+    ],
+    [
+     363.7458082323407,
+     367.4550515148892,
+     "La plaza se había convertido en un escenario de sombras."
+    ],
+    [
+     367.4550515148892,
+     372.3565515668283,
+     "El viento, como una mano áspera, golpeaba las tablas de los postes de gas,"
+    ],
+    [
+     372.3565515668283,
+     377.6554705418975,
+     "levantando una sinfonía de crujidos que se mezclaban con el susurro de la gente."
+    ],
+    [
+     377.6554705418975,
+     380.96729490131577,
+     "César Mendoza, encorvado sobre el banco de madera,"
+    ],
+    [
+     380.96729490131577,
+     388.31954497922436,
+     "sostenía su abrigo de lana como si fuera un escudo contra el frío y contra los ecos que ya no eran sólo sonido,"
+    ],
+    [
+     388.31954497922436,
+     389.24685579986146,
+     "sino presagio."
+    ],
+    [
+     389.24685579986146,
+     394.8107207236842,
+     "María Luisa González llegó apresurada, el chal de lana arrugándose contra su cuerpo."
+    ],
+    [
+     394.8107207236842,
+     397.39394372403046,
+     "Cada paso resonaba contra el empedrado,"
+    ],
+    [
+     397.39394372403046,
+     402.62662621191134,
+     "marcando un ritmo que competía con el latido que la montaña había dejado atrás."
+    ],
+    [
+     402.62662621191134,
+     408.2567276229224,
+     "Se detuvo frente a César, sus ojos brillaban con una mezcla de temor y determinación."
+    ],
+    [
+     408.2567276229224,
+     410.77371413608034,
+     "—César, no me digas que es la montaña."
+    ],
+    [
+     410.77371413608034,
+     414.2842479570637,
+     "No puede ser —murmuró, la voz temblorosa pero firme—."
+    ],
+    [
+     414.2842479570637,
+     419.3844574705679,
+     "—El llanto me recuerda al trueno de la mina, María. Pero hoy… suena distinto."
+    ],
+    [
+     419.3844574705679,
+     425.47821429189753,
+     "Como si algo gritara desde adentro —respondió él, con la garganta raspada por años de polvo."
+    ],
+    [
+     425.47821429189753,
+     431.3070251644737,
+     "El viento se coló entre los muros de adobe, levantando la falda del chal de María Luisa."
+    ],
+    [
+     431.3070251644737,
+     437.2683090114266,
+     "Un viejo minero despedido, con la cara surcada por el tiempo, surgió de entre la multitud."
+    ],
+    [
+     437.2683090114266,
+     440.7126063452216,
+     "Sus ojos, duros como la piedra, se clavaron en ella."
+    ],
+    [
+     440.7126063452216,
+     444.4218496277701,
+     "—La compañía quiere cobrar la tierra, doña. Y el llanto…"
+    ],
+    [
+     444.4218496277701,
+     448.396038859072,
+     "el llanto nos dice que la tierra se la está comiendo —gruñó,"
+    ],
+    [
+     448.396038859072,
+     452.96635647506923,
+     "mientras el aire llevaba consigo el olor a pólvora y a tierra húmeda."
+    ],
+    [
+     452.96635647506923,
+     457.4704376038781,
+     "María Luisa sacó de su bolsillo el papel arrugado, la carta de 1951."
+    ],
+    [
+     457.4704376038781,
+     461.31215386080333,
+     "El viento intentó arrancarla, pero sus dedos, temblorosos,"
+    ],
+    [
+     461.31215386080333,
+     466.0149444511773,
+     "la aferraron con la fuerza de quien guarda un secreto demasiado pesado."
+    ],
+    [
+     466.0149444511773,
+     469.7241877337258,
+     "—Yo hice lo que tenía que hacer para que no nos echaran."
+    ],
+    [
+     469.7241877337258,
+     473.9633229137812,
+     "Si esto es castigo, que me caiga a mí —dijo, sin abrir la carta,"
+    ],
+    [
+     473.9633229137812,
+     476.6127824013158,
+     "como si la tinta pudiera quemar su piel."
+    ],
+    [
+     476.6127824013158,
+     483.43514058171746,
+     "El murmullo del pueblo se volvió un susurro colectivo, una corriente que arrastraba historias y miedos."
+    ],
+    [
+     483.43514058171746,
+     488.33664063365654,
+     "De repente, el ritmo de un tambor, profundo y lento, resonó desde la mina."
+    ],
+    [
+     488.33664063365654,
+     492.4433028393352,
+     "No era un grito, era un latido que se arrastraba por el valle,"
+    ],
+    [
+     492.4433028393352,
+     494.89405286530473,
+     "marcando el pulso de la tierra misma."
+    ],
+    [
+     494.89405286530473,
+     500.1267353531856,
+     "El agua del río, que hasta entonces había corrido en silencio, empezó a vibrar."
+    ],
+    [
+     500.1267353531856,
+     506.81662055921055,
+     "Pequeñas ondas surgieron, desafiando la brisa, como si el propio cauce intentara responder al tambor."
+    ],
+    [
+     506.81662055921055,
+     513.8376882011773,
+     "Los mineros, al oír ese sonido, se detuvieron, sus miradas se cruzaron, y un escalofrío recorrió la plaza."
+    ],
+    [
+     513.8376882011773,
+     520.7925193559557,
+     "En medio de ese instante, el viejo minero levantó la vista, como si esperara ver algo que nunca llegaría."
+    ],
+    [
+     520.7925193559557,
+     524.7004721000693,
+     "¿Qué buscaba en la oscuridad de la montaña? ¿Una respuesta,"
+    ],
+    [
+     524.7004721000693,
+     531.7877762292244,
+     "o quizá la confirmación de que el eco de la guerra había encontrado un nuevo hogar en el corazón del valle?"
+    ],
+    [
+     531.7877762292244,
+     534.8346546398892,
+     "Y mientras el tambor marcaba su último compás,"
+    ],
+    [
+     534.8346546398892,
+     538.8750803583795,
+     "la pregunta quedó suspendida en el aire frío: ¿Quién, al fin,"
+    ],
+    [
+     538.8750803583795,
+     543.312925,
+     "controla el ritmo de ese llanto que ahora vibra bajo nuestros pies?"
+    ],
+    [
+     544.212925,
+     549.0692237764933,
+     "El eco del tambor se arrastra como una sombra que no encuentra luz."
+    ],
+    [
+     549.0692237764933,
+     552.3309169845859,
+     "La lámpara de aceite parpadea una última vez,"
+    ],
+    [
+     552.3309169845859,
+     559.2167137572255,
+     "proyectando en la pared de la mina figuras alargadas que parecen manos que se aferran al techo."
+    ],
+    [
+     559.2167137572255,
+     562.7683352504818,
+     "El aire huele a tierra mojada y a hierro oxidado,"
+    ],
+    [
+     562.7683352504818,
+     567.2622236705203,
+     "y el frío se cuela por los pliegues de la chaqueta de Joaquín,"
+    ],
+    [
+     567.2622236705203,
+     573.2057535163776,
+     "haciéndole temblar los dedos mientras aprieta la herramienta de hierro. —¡Alguien!"
+    ],
+    [
+     573.2057535163776,
+     577.4821957225433,
+     "—grita, la voz quebrada por la desesperación—. ¡Estoy aquí!"
+    ],
+    [
+     577.4821957225433,
+     584.0780642100193,
+     "—el sonido se ahoga en la densidad del polvo, y la lámpara se apaga con un suspiro de cera."
+    ],
+    [
+     584.0780642100193,
+     589.5867016281311,
+     "Un silencio absoluto que pesa como una losa sobre el pecho del joven minero."
+    ],
+    [
+     589.5867016281311,
+     593.8631438342968,
+     "En la negra inmensidad, el tambor no es ya un eco distante;"
+    ],
+    [
+     593.8631438342968,
+     599.5167453949905,
+     "vibra bajo sus pies como un latido que marca el ritmo de una muerte inminente."
+    ],
+    [
+     599.5167453949905,
+     607.4172911657034,
+     "Cada golpe de la herramienta contra la viga de hierro resuena como un tambor de guerra que se niega a callar."
+    ],
+    [
+     607.4172911657034,
+     613.2883389402699,
+     "El metal chirría, pero el ruido se pierde en la resonancia del suelo que tiembla."
+    ],
+    [
+     613.2883389402699,
+     616.2601038631987,
+     "Joaquín, con la respiración entrecortada,"
+    ],
+    [
+     616.2601038631987,
+     620.3915819267825,
+     "siente cómo la humedad de la tierra se eleva por su ropa,"
+    ],
+    [
+     620.3915819267825,
+     624.7405062042391,
+     "como si la mina misma estuviera exhalando un aliento helado."
+    ],
+    [
+     624.7405062042391,
+     626.7700042003855,
+     "—¡El suelo se está moviendo!"
+    ],
+    [
+     626.7700042003855,
+     634.01821132948,
+     "—exclama, intentando que la palabra atraviese la densa niebla que se forma alrededor de su garganta."
+    ],
+    [
+     634.01821132948,
+     636.8450121098268,
+     "Sus palabras se desvanecen en el vacío,"
+    ],
+    [
+     636.8450121098268,
+     641.3389005298653,
+     "y una ráfaga de viento hace crujir la madera de la estructura,"
+    ],
+    [
+     641.3389005298653,
+     644.383147524085,
+     "como si la mina susurrara un último adiós."
+    ],
+    [
+     644.383147524085,
+     649.0944821579964,
+     "El tambor, ahora más cercano, vibra en la garganta de la montaña."
+    ],
+    [
+     649.0944821579964,
+     654.0957450770715,
+     "Cada pulsación parece golpear la piedra con la fuerza de un martillo,"
+    ],
+    [
+     654.0957450770715,
+     659.3869362813103,
+     "levantando una nube de polvo que envuelve la luz moribunda de la lámpara."
+    ],
+    [
+     659.3869362813103,
+     664.7506095568402,
+     "Joaquín golpea la viga una vez más, con la esperanza de abrir una rendija,"
+    ],
+    [
+     664.7506095568402,
+     667.722374479769,
+     "pero el hierro se mantiene imperturbable."
+    ],
+    [
+     667.722374479769,
+     673.0860477552989,
+     "Un temblor sutil recorre la mina, y la roca bajo sus pies empieza a ceder."
+    ],
+    [
+     673.0860477552989,
+     679.4644700289019,
+     "—¡No…! —gime, el sonido se corta abruptamente cuando la lámpara se consume por completo,"
+    ],
+    [
+     679.4644700289019,
+     682.5087170231216,
+     "dejando a la oscuridad como única testigo."
+    ],
+    [
+     682.5087170231216,
+     687.5824620134877,
+     "Un estruendo sordo, pesado, surge de la profundidad, no como un grito,"
+    ],
+    [
+     687.5824620134877,
+     690.8441552215802,
+     "sino como la boca de la tierra que se cierra."
+    ],
+    [
+     690.8441552215802,
+     697.8749161368017,
+     "El polvo se asienta, y la vibración del tambor se vuelve un susurro que se desvanece en el vacío."
+    ],
+    [
+     697.8749161368017,
+     700.8466810597305,
+     "En la superficie, la plaza queda inmóvil,"
+    ],
+    [
+     700.8466810597305,
+     705.2680874084781,
+     "bajo la mirada de un viejo minero que, con los ojos hundidos,"
+    ],
+    [
+     705.2680874084781,
+     708.6747447591524,
+     "parece escuchar el último latido de la montaña."
+    ],
+    [
+     708.6747447591524,
+     715.4880594605012,
+     "El tambor se detiene, y con él, el llanto que había perseguido al valle durante tantas noches."
+    ],
+    [
+     715.4880594605012,
+     720.1993940944126,
+     "Nadie escuchó a Joaquín gritar. El pueblo solo escuchó el llanto."
+    ],
+    [
+     720.1993940944126,
+     723.8234976589598,
+     "Y en la mina, el eco había hecho su trabajo. Pero…"
+    ],
+    [
+     723.8234976589598,
+     727.5200832947979,
+     "¿qué fue lo que realmente movió la piedra, y quién,"
+    ],
+    [
+     727.5200832947979,
+     732.3039000000002,
+     "en la sombra de la montaña, tomó el ritmo del tambor para siempre?"
+    ],
+    [
+     733.2039,
+     736.6313501843781,
+     "La lluvia golpea con fuerza la entrada de la mina,"
+    ],
+    [
+     736.6313501843781,
+     742.5951135051961,
+     "el barro se arremolina como una niebla negra que arrastra los pasos de los socorristas."
+    ],
+    [
+     742.5951135051961,
+     747.3935437633255,
+     "César Mendoza, con la cara tan pálida que parece reflejar la tormenta,"
+    ],
+    [
+     747.3935437633255,
+     749.51856287764,
+     "se apoya en una viga de madera,"
+    ],
+    [
+     749.51856287764,
+     754.9339341689574,
+     "el aliento entrecortado por el vapor que sube de su pecho. —¿Qué hacemos ahora?"
+    ],
+    [
+     754.9339341689574,
+     758.292835349648,
+     "—murmura, la voz rasgada por el polvo y el miedo."
+    ],
+    [
+     758.292835349648,
+     762.6114225819645,
+     "Un ingeniero de la compañía, de rostro serio y gafas empañadas,"
+    ],
+    [
+     762.6114225819645,
+     767.7525978585317,
+     "revisa el mapa amarillento de la mina mientras el agua corre por la piedra,"
+    ],
+    [
+     767.7525978585317,
+     770.7002050170969,
+     "creando un ritmo constante, casi un latido."
+    ],
+    [
+     770.7002050170969,
+     777.0752623600403,
+     "María Luisa González llega empapada, los tacones de su vestido de lino chapotean en el barro."
+    ],
+    [
+     777.0752623600403,
+     779.7486735038552,
+     "En sus manos lleva el cuerno de madera,"
+    ],
+    [
+     779.7486735038552,
+     784.478554758297,
+     "la espiral tallada reluce bajo la tenue luz de una lámpara de aceite."
+    ],
+    [
+     784.478554758297,
+     791.4705531344284,
+     "—Esto estaba en la cabaña de Joaquín —dice, entregándolo al ingeniero sin apartar la mirada del suelo."
+    ],
+    [
+     791.4705531344284,
+     797.023022433121,
+     "El ingeniero lo toma, lo gira, lo observa como si fuera una pieza de otro tiempo."
+    ],
+    [
+     797.023022433121,
+     800.7246686322494,
+     "—No es un cuerno de música —explica—. Es un resonador."
+    ],
+    [
+     800.7246686322494,
+     805.3860008830037,
+     "Lo usaban para amplificar los sonidos en las galerías más profundas."
+    ],
+    [
+     805.3860008830037,
+     809.4303921005699,
+     "Mientras habla, la lluvia golpea la entrada como un tambor,"
+    ],
+    [
+     809.4303921005699,
+     814.8457633918873,
+     "y el sonido se vuelve más denso, como si la montaña misma estuviera respirando."
+    ],
+    [
+     814.8457633918873,
+     818.2732135762654,
+     "—La presión del suelo aquí es inestable —continúa,"
+    ],
+    [
+     818.2732135762654,
+     822.9345458270197,
+     "señalando con el dedo una zona del mapa donde las líneas se cruzan—."
+    ],
+    [
+     822.9345458270197,
+     828.0071720998994,
+     "Cuando el agua sube, el aire atrapado en las grietas actúa como un tambor."
+    ],
+    [
+     828.0071720998994,
+     831.0233282621522,
+     "El cuerno capta esa vibración y la proyecta."
+    ],
+    [
+     831.0233282621522,
+     836.7814445719074,
+     "Joaquín no tocó un tambor mágico; tocó el punto exacto donde la presión era crítica."
+    ],
+    [
+     836.7814445719074,
+     841.5113258263492,
+     "César interrumpe, la garganta seca, los ojos se le vuelven vidriosos."
+    ],
+    [
+     841.5113258263492,
+     845.9670110660408,
+     "—Yo vi a mi hermano caer en una grieta similar. No hubo fantasma."
+    ],
+    [
+     845.9670110660408,
+     847.6121871545423,
+     "Hubo piedra. Y silencio."
+    ],
+    [
+     847.6121871545423,
+     853.0275584458598,
+     "María Luisa baja la cabeza, la lluvia le empapa la melena, y su voz se quiebra."
+    ],
+    [
+     853.0275584458598,
+     855.3582245712369,
+     "—Entonces, el llanto… —Es el aire."
+    ],
+    [
+     855.3582245712369,
+     859.6082627998658,
+     "El aire que la montaña no puede soltar —responde el ingeniero,"
+    ],
+    [
+     859.6082627998658,
+     862.6244189621185,
+     "con la mirada fija en la espiral del cuerno."
+    ],
+    [
+     862.6244189621185,
+     867.2172022091852,
+     "El ingeniero señala el punto del mapa donde quedó atrapado Joaquín."
+    ],
+    [
+     867.2172022091852,
+     872.0156324673146,
+     "—Cuando la presión llegó al máximo, la roca no se rompió por el golpe."
+    ],
+    [
+     872.0156324673146,
+     874.7575926148171,
+     "Se rompió por la vibración. Y el sonido…"
+    ],
+    [
+     874.7575926148171,
+     879.8302188876968,
+     "salió por el río, porque el agua conduce la vibración mejor que la piedra."
+    ],
+    [
+     879.8302188876968,
+     882.0923360093864,
+     "Eso es lo que llamaron el llanto."
+    ],
+    [
+     882.0923360093864,
+     886.6165702527655,
+     "Un silencio se extiende, pesado como la niebla que cubre el valle."
+    ],
+    [
+     886.6165702527655,
+     890.0440204371437,
+     "La lluvia sigue cayendo, el agua golpea la piedra,"
+    ],
+    [
+     890.0440204371437,
+     893.128725603084,
+     "y en la oscuridad se percibe un leve susurro,"
+    ],
+    [
+     893.128725603084,
+     896.8989208059,
+     "como un eco que se aleja. César, con la mirada perdida,"
+    ],
+    [
+     896.8989208059,
+     900.5320180013409,
+     "se agacha y descubre algo entre la tierra y el barro:"
+    ],
+    [
+     900.5320180013409,
+     904.5078602152196,
+     "una marca en espiral, no de pies, sino tallada en el lodo,"
+    ],
+    [
+     904.5078602152196,
+     909.923231506537,
+     "como si alguien hubiera dibujado un símbolo antes de desaparecer. —¿Qué es eso?"
+    ],
+    [
+     909.923231506537,
+     911.9111526134764,
+     "—pregunta, la voz temblorosa."
+    ],
+    [
+     911.9111526134764,
+     918.56040597117,
+     "El ingeniero se inclina, sus dedos rozan la espiral, y una sombra parece pasar bajo la luz tenue."
+    ],
+    [
+     918.56040597117,
+     921.3023661186725,
+     "La pregunta queda suspendida en el aire,"
+    ],
+    [
+     921.3023661186725,
+     926.1007963768019,
+     "mientras la lluvia sigue su canto y el valle, por primera vez en años,"
+    ],
+    [
+     926.1007963768019,
+     929.3911485538049,
+     "guarda un secreto que aún no ha revelado su voz."
+    ],
+    [
+     929.3911485538049,
+     933.1613437566209,
+     "¿Qué intención ocultó esa espiral en el barro, y quién,"
+    ],
+    [
+     933.1613437566209,
+     937.6855780000001,
+     "en la sombra de la montaña, tomó el ritmo del tambor para siempre?"
+    ],
+    [
+     938.5855779999999,
+     944.7796762660455,
+     "El fuego de la chimenea se estremece como un corazón que late en la oscuridad de la sala."
+    ],
+    [
+     944.7796762660455,
+     947.9811203136645,
+     "La luz ámbar baila sobre las paredes de adobe,"
+    ],
+    [
+     947.9811203136645,
+     952.0177236780537,
+     "y el crujido de la leña se vuelve el pulso de la historia."
+    ],
+    [
+     952.0177236780537,
+     952.9920762142856,
+     "César Mendoza,"
+    ],
+    [
+     952.9920762142856,
+     958.5598049927535,
+     "con su abrigo de lana y la barba que aún guarda la señal de una vida de trabajo,"
+    ],
+    [
+     958.5598049927535,
+     963.0835846252586,
+     "sostiene el cuerno de madera sobre la mesa. María Luisa González,"
+    ],
+    [
+     963.0835846252586,
+     968.5121201842649,
+     "con la mirada fija en la pieza de barro que el ingeniero examina con una lupa,"
+    ],
+    [
+     968.5121201842649,
+     973.6622693043477,
+     "se inclina hacia delante como si pudiera escuchar el susurro de la tierra."
+    ],
+    [
+     973.6622693043477,
+     977.6988726687368,
+     "El ingeniero, su rostro marcado por la fatiga de los años,"
+    ],
+    [
+     977.6988726687368,
+     982.7098285693579,
+     "coloca la lupa sobre el barro y su respiración se vuelve una nota grave."
+    ],
+    [
+     982.7098285693579,
+     985.8416760072461,
+     "—Esta espiral no la hizo la roca. Ni el agua."
+    ],
+    [
+     985.8416760072461,
+     990.6438420786747,
+     "Es un patrón de erosión específico. Alguien lo talló aquí, hace años."
+    ],
+    [
+     990.6438420786747,
+     996.3507640766043,
+     "Antes de que Joaquín llegara —murmura el ingeniero, su voz un eco entre los muros."
+    ],
+    [
+     996.3507640766043,
+     999.8305945631467,
+     "María Luisa se pone rígida. —¿Tallado? ¿Por quién?"
+    ],
+    [
+     999.8305945631467,
+     1004.3543741956519,
+     "—pregunta, y el silencio se convierte en un suspiro que no llega."
+    ],
+    [
+     1004.3543741956519,
+     1008.4605741697719,
+     "César toma el cuerno. Lo lleva a sus labios, pero no sopla."
+    ],
+    [
+     1008.4605741697719,
+     1010.4788758519666,
+     "Lo mira fijamente. —Mi padre…"
+    ],
+    [
+     1010.4788758519666,
+     1014.9330588747409,
+     "mi padre decía que la montaña cantaba cuando el viento cambiaba."
+    ],
+    [
+     1014.9330588747409,
+     1016.3945876790888,
+     "Pero no era un canto."
+    ],
+    [
+     1016.3945876790888,
+     1020.6399808726705,
+     "Era una advertencia —dice, y su mano tiembla sobre el cuerno."
+    ],
+    [
+     1020.6399808726705,
+     1027.2516587971013,
+     "El sonido de la madera bajo la mesa parece un latido de un corazón que late bajo la superficie."
+    ],
+    [
+     1027.2516587971013,
+     1033.7241435020703,
+     "Un flashback se desborda en su mente: 1952, la compañía minera amenazaba con tomar la tierra."
+    ],
+    [
+     1033.7241435020703,
+     1037.4823604275362,
+     "Su padre encontró el cuerno en lo profundo de la mina,"
+    ],
+    [
+     1037.4823604275362,
+     1041.4493671821945,
+     "lo guardó y juró que si lo tocaban, la tierra se abriría."
+    ],
+    [
+     1041.4493671821945,
+     1045.9035502049687,
+     "Se escondió bajo el piso de la cabaña de Joaquín, sin decírselo."
+    ],
+    [
+     1045.9035502049687,
+     1049.6617671304346,
+     "—El cuerno era peligroso, y Joaquín lo usó… ¿para qué?"
+    ],
+    [
+     1049.6617671304346,
+     1054.6031264213248,
+     "—pregunta María Luisa, cerrando los ojos como si pudiera ver la escena."
+    ],
+    [
+     1054.6031264213248,
+     1059.614082321946,
+     "El ingeniero sonda el barro con una herramienta. —Hay huellas de pulgar."
+    ],
+    [
+     1059.614082321946,
+     1065.1818111004138,
+     "Joaquín lo sostuvo aquí, en la espiral, justo antes de que la presión explotara."
+    ],
+    [
+     1065.1818111004138,
+     1068.383255148033,
+     "No fue un accidente. Fue una activación —dice,"
+    ],
+    [
+     1068.383255148033,
+     1073.463807658385,
+     "y el eco de la lupa al tocar el barro suena como un susurro bajo la mesa."
+    ],
+    [
+     1073.463807658385,
+     1078.7531499979293,
+     "César cierra los ojos y mira el cuerno. —¿Por qué Joaquín activó el colapso?"
+    ],
+    [
+     1078.7531499979293,
+     1080.6322584606623,
+     "¿Para vengarse de la deuda?"
+    ],
+    [
+     1080.6322584606623,
+     1084.52966860559,
+     "¿Para salvar a María Luisa del castigo de la montaña? O…"
+    ],
+    [
+     1084.52966860559,
+     1091.6285227981366,
+     "¿para que el llanto nunca se detuviera y cobrara la atención que la verdad de la promesa rota merecía?"
+    ],
+    [
+     1091.6285227981366,
+     1096.7786719182195,
+     "—la voz se vuelve un murmullo que se pierde en la niebla de la habitación."
+    ],
+    [
+     1096.7786719182195,
+     1098.7273769906833,
+     "El cuerno permanece intacto,"
+    ],
+    [
+     1098.7273769906833,
+     1104.9214752567289,
+     "y la espiral en el barro brilla como si el sonido hubiera quedado atrapado en la materia."
+    ],
+    [
+     1104.9214752567289,
+     1115.012983667702,
+     "El agua de la lluvia que cae contra las ventanas se mezcla con el crepitar de la madera y el susurro del viento que entra por la ventana abierta,"
+    ],
+    [
+     1115.012983667702,
+     1120.3719226169774,
+     "llevando el eco del tambor de guerra que había estado dormido bajo la tierra."
+    ],
+    [
+     1120.3719226169774,
+     1123.0165937867496,
+     "—Si el llanto es una vibración física,"
+    ],
+    [
+     1123.0165937867496,
+     1126.983600541408,
+     "¿qué pasa si alguien sopla el cuerno ahora, en esta casa,"
+    ],
+    [
+     1126.983600541408,
+     1130.602624247412,
+     "frente al viento que sopla desde la mina? —pregunta,"
+    ],
+    [
+     1130.602624247412,
+     1135.6135801480332,
+     "y el silencio se vuelve una pregunta que se queda suspendida en el aire,"
+    ],
+    [
+     1135.6135801480332,
+     1140.2765530000001,
+     "como si la respuesta estuviera esperando a que el viento lo revele."
+    ],
+    [
+     1141.176553,
+     1144.99980925822,
+     "—Bueno, amigos, aquí estoy de nuevo en la casona de mi tío,"
+    ],
+    [
+     1144.99980925822,
+     1150.3782884011398,
+     "ese refugio de polvo y recuerdos que parece respirar con cada crujido de sus vigas."
+    ],
+    [
+     1150.3782884011398,
+     1154.655151334064,
+     "El reloj de la sala marcó las tres y trece cuando crucé el umbral;"
+    ],
+    [
+     1154.655151334064,
+     1159.0616161740463,
+     "el tictac se cuela entre las sombras como una vieja canción de cuna."
+    ],
+    [
+     1159.0616161740463,
+     1164.2456924563787,
+     "El cuerno de madera, ese pequeño curvo que apareció en el recorte del periódico,"
+    ],
+    [
+     1164.2456924563787,
+     1166.7081286904865,
+     "ahora reposa en una vitrina de madera,"
+    ],
+    [
+     1166.7081286904865,
+     1170.1425792275318,
+     "junto a la muestra de barro que recogí la última vez."
+    ],
+    [
+     1170.1425792275318,
+     1172.6050154616396,
+     "La luz de la lámpara de aceite titila,"
+    ],
+    [
+     1172.6050154616396,
+     1176.7522764875055,
+     "dibujando el contorno del cuerno y la espiral que lleva grabada,"
+    ],
+    [
+     1176.7522764875055,
+     1179.3443146286716,
+     "como un susurro de la mina bajo la mesa."
+    ],
+    [
+     1179.3443146286716,
+     1183.6859785151248,
+     "—¿Se acordaron del sonido que escuchamos al pie del río? —pregunto,"
+    ],
+    [
+     1183.6859785151248,
+     1188.7404528903987,
+     "mientras la foto en blanco y negro de la mina al atardecer cuelga en la pared,"
+    ],
+    [
+     1188.7404528903987,
+     1193.4061215444979,
+     "la silueta de la montaña se dibuja contra un cielo de fuego.—Ese llanto,"
+    ],
+    [
+     1193.4061215444979,
+     1196.451766360368,
+     "la gente lo llamaba “el lamento de la montaña”,"
+    ],
+    [
+     1196.451766360368,
+     1199.8214159438842,
+     "pero ya sabemos que era el eco del tambor de guerra,"
+    ],
+    [
+     1199.8214159438842,
+     1202.2190512244629,
+     "amplificado por la presión del suelo."
+    ],
+    [
+     1202.2190512244629,
+     1206.7551179715038,
+     "Joaquín Ríos, el joven minero que practicaba en secreto con el tambor,"
+    ],
+    [
+     1206.7551179715038,
+     1209.5415589732575,
+     "lo escuchó antes de que la tierra temblara."
+    ],
+    [
+     1209.5415589732575,
+     1215.4384457444105,
+     "“Quiero un futuro”, decía, con la voz temblorosa, mientras golpeaba el tambor bajo la mina."
+    ],
+    [
+     1215.4384457444105,
+     1217.8360810249892,
+     "—No quiero que la promesa me atrape—."
+    ],
+    [
+     1217.8360810249892,
+     1222.37214777203,
+     "Su último susurro quedó atrapado en la piedra, y el derrumbe lo llevó."
+    ],
+    [
+     1222.37214777203,
+     1227.2970202402457,
+     "—Y la promesa rota… —hago una pausa, dejando que el silencio se haga pesado—"
+    ],
+    [
+     1227.2970202402457,
+     1231.3146793590533,
+     "¿Se pagó con la muerte de Joaquín o la montaña sigue cobrando?"
+    ],
+    [
+     1231.3146793590533,
+     1233.5827127325738,
+     "Miro la foto del periódico de 1953."
+    ],
+    [
+     1233.5827127325738,
+     1237.924376619027,
+     "El cuerno está girado noventa grados, como indicando una dirección."
+    ],
+    [
+     1237.924376619027,
+     1241.5532300166597,
+     "El viento sopla del norte al sur, el río fluye al revés."
+    ],
+    [
+     1241.5532300166597,
+     1245.1820834142923,
+     "El eco viaja contra la corriente, se cuela en el agua y…"
+    ],
+    [
+     1245.1820834142923,
+     1247.5149177413418,
+     "no se va. En el umbral de la puerta,"
+    ],
+    [
+     1247.5149177413418,
+     1251.856581627795,
+     "una huella de barro con la misma espiral que la muestra de la mina."
+    ],
+    [
+     1251.856581627795,
+     1256.392648374836,
+     "No es el cuerno, no es el tambor; es algo diminuto, que se mueve solo."
+    ],
+    [
+     1256.392648374836,
+     1261.2527198895225,
+     "La Caja 11 sigue llena, pero el siguiente sobre… lo dejo cerrado por ahora."
+    ],
+    [
+     1261.2527198895225,
+     1268.5752276383168,
+     "Anoche, cuando el viento llegó desde la mina, escuché tres golpes ligeros en la ventana, como un tambor diminuto."
+    ],
+    [
+     1268.5752276383168,
+     1272.3336829430077,
+     "—El eco de la montaña no se detuvo, solo cambió de tamaño."
+    ],
+    [
+     1272.3336829430077,
+     1278.8785792494523,
+     "La próxima vez que sientan una vibración bajo sus pies, pregúntense: ¿qué presión hay bajo sus pasos?"
+    ],
+    [
+     1278.8785792494523,
+     1282.961039321789,
+     "Una nueva caja acaba de llegar, sellada con la misma cera roja."
+    ],
+    [
+     1282.961039321789,
+     1287.3027032082423,
+     "La abriré en el próximo video. Suscríbanse, comenten sus teorías y…"
+    ],
+    [
+     1287.3027032082423,
+     1288.9875280000003,
+     "sigan mirando hacia abajo."
+    ]
+   ]
   }
  },
  "k": 4,
@@ -7202,9 +8595,16 @@
    "video_id": "CzwCDzhC_uQ",
    "publica": "2026-12-26T00:00:00Z",
    "titulo": "El cuerno que resonó el llanto eterno | El Caso Mendoza · Parte 1 · Archivo Nº 091"
+  },
+  "2": {
+   "video_id": "vF2M2Kq4c2A",
+   "publica": "2026-12-28T00:00:00Z",
+   "titulo": "El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · Archivo Nº 091"
   }
  },
  "ganchos_titulo": {
-  "1": "El cuerno que resonó el llanto eterno"
- }
+  "1": "El cuerno que resonó el llanto eterno",
+  "2": "El cuerno que vibra antes del derrumbe"
+ },
+ "finalizado": true
 }
