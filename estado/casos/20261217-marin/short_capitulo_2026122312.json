@@ -1,0 +1,178 @@
+{
+ "titulo": "Ofrendas a la luz lunar | El Caso Marín · Parte 1 · Cap. 3",
+ "texto": "El Caso Marín. Capítulo 3. María Elena Torres tiene sesenta y ocho años y una memoria que asusta. En su declaración, menciona un ritual de 1912 que el barrio nunca abandonó del todo. [SFX:susurros] Dice que para liberar un alma, hay que disparar una flecha al agua justo cuando el reflejo de la luna está en el centro. [SFX:agua_gotea] En la caja encontré una pequeña botella de vidrio con agua turbia y una pluma de ave acuática que María Elena entregó a la policía. [SFX:vidrio_roto] Ella asegura que la noche que Camila desapareció, el arroyo no pidió una flecha, sino algo más. [SFX:latido] Su voz en la grabación suena temblorosa, como si temiera que alguien la estuviera escuchando a través de las paredes de adobe. [SFX:puerta_cruje] ¿Es posible que una creencia centenaria tenga garras en pleno siglo veintiuno? [SFX:susurros] Sígueme para el capítulo 4. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 3,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 4 ➜",
+ "cartela": {
+  "numero": 76,
+  "nome": "El Caso Marín"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of a dimly lit northern warehouse interior, wooden beams, dust motes in amber lantern light, deep midnight blue shadows, carved wave pattern subtly reflected on a cracked wall",
+   "trecho": "El Caso Marín. Capítulo 3.",
+   "_capa": true,
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot from behind",
+   "prompt_en": "Medium shot from behind an elderly woman seated at a wooden kitchen table in a modest San Ángel house, amber lantern casting soft light on her hands, deep midnight blue walls, carved wave pattern visible on a wooden chair",
+   "trecho": "María Elena Torres tiene sesenta y ocho años y una memoria que asusta.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of the woman's aged hands holding a worn notebook, inked notes about a 1912 ritual, lantern light revealing faint amber highlights, shadows forming wave-like patterns on the page",
+   "trecho": "En su declaración, menciona un ritual de 1912 que el barrio nunca abandonó del todo.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "Low angle medium shot of a wooden spear with a carved wave motif, its tip glinting in moonlight reflected on the water of the San Ángel arroyo, mist rising, amber lantern glow from distant balcony",
+   "trecho": "[SFX:susurros] Dice que para liberar un alma,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail shot of a small glass bottle filled with turbid water, placed on a stone ledge beside the arroyo, candlelight flickering on the amber surface, wave pattern shadows dancing on the bottle",
+   "trecho": "hay que disparar una flecha al agua justo cuando el reflejo de la luna está en el centro.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Point of view shot",
+   "prompt_en": "Point of view shot of an old camcorder screen showing a grainy recording of a trembling voice, amber lantern light reflected on the glass, the wave motif visible on the wall behind the camera",
+   "trecho": "[SFX:agua_gotea] En la caja encontré una pequeña botella de vidrio con agua turbia y una pluma de ave acuática que María Elena entregó a la policía.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, profile",
+   "prompt_en": "Medium profile shot of the elderly woman standing at the arroyo edge, listening intently, lantern in hand, mist swirling, distant train whistle audible, wave pattern shadows on the water",
+   "trecho": "[SFX:vidrio_roto] Ella asegura que la noche que Camila desapareció, el arroyo no pidió una flecha, sino algo más.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "old camcorder playback",
+   "trecho": "[SFX:latido] Su voz en la grabación suena temblorosa,",
+   "_conferido": true,
+   "_video": {
+    "id": 202332,
+    "url": "https://cdn.pixabay.com/video/2024/02/28/202332-917776851_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide shot, night",
+   "prompt_en": "Wide night shot of the arroyo under a moonlit sky, distant train whistle and broken branch crack echoing, amber lanterns on nearby balconies, wave pattern shadows rippling across the water surface",
+   "trecho": "como si temiera que alguien la estuviera escuchando a través de las paredes de adobe.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of a weathered wooden crate labeled with a red wax seal, the seal bearing the Valcárcel crest, amber light spilling from a crack in the warehouse wall, wave motif etched faintly on the crate",
+   "trecho": "[SFX:puerta_cruje] ¿Es posible que una creencia centenaria tenga garras en pleno siglo veintiuno?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "hand turning page",
+   "trecho": "[SFX:susurros] Sígueme para el capítulo 4.",
+   "_conferido": true,
+   "_video": {
+    "id": 44571,
+    "url": "https://cdn.pixabay.com/video/2020/07/13/44571-439924966_large.mp4"
+   }
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the northern warehouse interior, rows of stacked boxes, amber lanterns hanging from beams, deep midnight blue shadows, wave pattern repeated in the texture of the floorboards",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2015"
+}
