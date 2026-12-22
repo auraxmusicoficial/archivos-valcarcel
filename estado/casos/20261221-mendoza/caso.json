@@ -206,7 +206,12 @@
        "trecho": "Es inquietante pensar en quién las deja ahí fuera. [SFX:madera_cruje]\n\nEl sobre es de un pergamino grueso, casi rígido.",
        "_alvo": "img/p1_0_3.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 130878,
+        "url": "https://cdn.pixabay.com/video/2022/09/11/130878-748595919_large.mp4"
+       }
       },
       {
        "n": 4,
@@ -247,12 +252,13 @@
        "escenario": "",
        "objetos": [],
        "encuadre": "Medium shot, over-the-shoulder: open ledger page with a pencil note reading 'San Lorenzo, Chile, 1953', the attic lamp casting soft amber shadows",
-       "prompt_en": "Over-the-shoulder view of an old ledger with pencil note 'San Lorenzo, Chile, 1953', attic lighting, muted earth tones, wooden horn leaning nearby",
+       "prompt_en": "dust light beam dark, dark eerie cinematic scene matching: Hay una nota a lápiz en el libro de registro del tío Elías: \"San Lorenzo, Chile, mil novecientos cincuenta y tres\".",
        "busca_en": "dust light beam dark",
        "trecho": "Hay una nota a lápiz en el libro de registro del tío Elías: \"San Lorenzo, Chile, mil novecientos cincuenta y tres\".",
        "_alvo": "img/p1_0_6.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true
       },
       {
        "n": 7,
@@ -276,12 +282,13 @@
        "escenario": "",
        "objetos": [],
        "encuadre": "Medium shot, side lighting: a yellowed 1952 sanitary inspection report lying on a wooden desk, dust motes in the lamplight, horn casting a faint shadow",
-       "prompt_en": "Medium shot of aged 1952 sanitary inspection report on wooden desk, dust in lamplight, muted earth tones, wooden horn shadow on wall",
+       "prompt_en": "candle flame dark, dark eerie cinematic scene matching:  Saco primero un informe de la Inspección Sanitaria de mil novecientos cincuenta y dos, amarillento y con olor a tierra vieja.",
        "busca_en": "candle flame dark",
        "trecho": "[SFX:golpe_seco] Saco primero un informe de la Inspección Sanitaria de mil novecientos cincuenta y dos, amarillento y con olor a tierra vieja.",
        "_alvo": "img/p1_0_8.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true
       },
       {
        "n": 9,
@@ -320,12 +327,13 @@
        "escenario": "",
        "objetos": [],
        "encuadre": "Close-up detail: the corner of the photograph bent, fog rolling down the hillside inside the image, a faint hand‑drawn arrow pointing to the stagnant mist",
-       "prompt_en": "Close-up of photograph corner showing fog descending a hillside, hand‑drawn arrow to stagnant mist, attic lighting, muted earth tones, wooden horn faintly visible behind",
+       "prompt_en": "old wooden stairs dark, dark eerie cinematic scene matching:  La esquina está doblada y la imagen captura el momento justo en que la niebla baja por la ladera. Pero fíjense bien... la bruma no se dispersa hacia el valle.",
        "busca_en": "old wooden stairs dark",
        "trecho": "[SFX:susurros] La esquina está doblada y la imagen captura el momento justo en que la niebla baja por la ladera. Pero fíjense bien... la bruma no se dispersa hacia el valle.",
        "_alvo": "img/p1_0_11.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true
       },
       {
        "n": 12,
@@ -416,7 +424,12 @@
        "trecho": "La caja número once, sobre la que descansaba el pergamino sellado, cruje bajo el peso de los años, y al abrirla el olor a polvo de papel se mezcla con el de la madera vieja del ático.",
        "_alvo": "img/p1_1_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 376482,
+        "url": "https://cdn.pixabay.com/video/2026/09/15/376482_large.mp4"
+       }
       },
       {
        "n": 4,
@@ -1421,7 +1434,12 @@
        "_alvo": "img/p1_3_17.jpg",
        "_modo": "historia",
        "_reuso": true,
-       "busca_en": "storm clouds night"
+       "busca_en": "storm clouds night",
+       "_conferido": true,
+       "_video": {
+        "id": 225775,
+        "url": "https://cdn.pixabay.com/video/2024/08/10/225775_large.mp4"
+       }
       },
       {
        "n": 18,
@@ -1963,7 +1981,12 @@
        "trecho": "No es una carta de amor ni una carta de muerte; es un documento frío, en blanco y negro, fechado en el invierno de mil novecientos cincuenta y dos.",
        "_alvo": "img/p1_5_1.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 2144,
+        "url": "https://cdn.pixabay.com/video/2016/02/13/2144-155246341_large.mp4"
+       }
       },
       {
        "n": 2,
@@ -2041,7 +2064,12 @@
        "trecho": "El funcionario, un hombre de ciencia en un pueblo de superstición, anotó con su letra pequeña y rígida: \"El sonido no es sobrenatural, es acústico.",
        "_alvo": "img/p1_5_6.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 125192,
+        "url": "https://cdn.pixabay.com/video/2022/07/23/125192-732837222_large.mp4"
+       }
       },
       {
        "n": 7,
@@ -2615,7 +2643,12 @@
        "_alvo": "img/p1_6_18.jpg",
        "_modo": "historia",
        "_reuso": true,
-       "busca_en": "rain window night"
+       "busca_en": "rain window night",
+       "_conferido": true,
+       "_video": {
+        "id": 74388,
+        "url": "https://cdn.pixabay.com/video/2021/05/18/74388-552236080_large.mp4"
+       }
       },
       {
        "n": 19,
@@ -2789,7 +2822,12 @@
        "_alvo": "img/p1_7_2.jpg",
        "_modo": "cierre",
        "_reuso": true,
-       "busca_en": "candle flame dark"
+       "busca_en": "candle flame dark",
+       "_conferido": true,
+       "_video": {
+        "id": 107243,
+        "url": "https://cdn.pixabay.com/video/2022/02/09/107243-678130082_large.mp4"
+       }
       },
       {
        "n": 3,
@@ -2817,7 +2855,12 @@
        "_alvo": "img/p1_7_4.jpg",
        "_modo": "cierre",
        "_reuso": true,
-       "busca_en": "rain window night"
+       "busca_en": "rain window night",
+       "_conferido": true,
+       "_video": {
+        "id": 74388,
+        "url": "https://cdn.pixabay.com/video/2021/05/18/74388-552236080_large.mp4"
+       }
       },
       {
        "n": 5,
@@ -2895,7 +2938,12 @@
        "_alvo": "img/p1_7_9.jpg",
        "_modo": "cierre",
        "_reuso": true,
-       "busca_en": "fog night forest"
+       "busca_en": "fog night forest",
+       "_conferido": true,
+       "_video": {
+        "id": 251562,
+        "url": "https://cdn.pixabay.com/video/2025/01/09/251562_large.mp4"
+       }
       },
       {
        "n": 10,
