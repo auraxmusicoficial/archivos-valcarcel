@@ -1,0 +1,186 @@
+{
+ "titulo": "El reloj de Martín Rivas | El Caso Marín · Parte 1 · Cap. 4",
+ "texto": "El Caso Marín. Capítulo 4. Martín Rivas, el mecánico del barrio, no deja de mirar su reloj en cada interrogatorio. [SFX:reloj] Su nombre aparece subrayado en rojo en el informe policial de 2015. Era el novio de Camila, pero sus coartadas tienen grietas por donde se filtra la duda. [SFX:llave_cerradura] El archivo menciona un almacén de ladrillo donde Martín guardaba más que solo herramientas. [SFX:puerta_cruje] Los vecinos lo vieron cerca del arroyo a la hora exacta de la desaparición, pero él jura que solo estaba reparando una filtración. [SFX:golpe_seco] Lo extraño es que en sus manos siempre hay rastros de un aceite que no se usa en motores. [SFX:respiracion] Julián aquí, mirando una foto de Martín frente al almacén; su mirada no es de tristeza, sino de puro terror. [SFX:perro_lejos] ¿Qué escondía bajo el suelo de ese viejo edificio? Sígueme para el capítulo 5. La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+ "capitulo": 4,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 5 ➜",
+ "cartela": {
+  "numero": 76,
+  "nome": "El Caso Marín"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the San Ángel de la Luz cobblestone street at night, gas lanterns flickering, moonlight reflecting on the water of the arroyo, deep midnight blue sky, amber lantern glow, carved wave pattern visible on wooden railing",
+   "trecho": "El Caso Marín. Capítulo 4.",
+   "_capa": true,
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Medium shot, over the shoulder",
+   "prompt_en": "Medium over‑the‑shoulder shot of Martín Rivas in his modest kitchen, glancing anxiously at an old handheld camera on the table, his wristwatch glinting under soft amber lantern light, carved wave shadows on the wall",
+   "trecho": "Martín Rivas, el mecánico del barrio, no deja de mirar su reloj en cada interrogatorio.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Close up",
+   "busca_en": "paper report closeup",
+   "trecho": "[SFX:reloj] Su nombre aparece subrayado en rojo en el informe policial de 2015.",
+   "_conferido": true,
+   "prompt_en": "paper report closeup, dark eerie cinematic scene matching:  Su nombre aparece subrayado en rojo en el informe policial de 2015.",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p2",
+    "p3"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Two‑shot medium",
+   "prompt_en": "Two‑person medium shot in María Elena's living room, Martín Rivas holding Camila Duarte's hand, both looking uneasy, amber lantern casting wavering shadows, a faint smell of wet earth in the air",
+   "trecho": "Era el novio de Camila, pero sus coartadas tienen grietas por donde se filtra la duda.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "Low angle medium shot of Martín Rivas inside the brick warehouse, standing beside a tall wooden spear with carved wave pattern, lantern light catching the grain, dust motes swirling",
+   "trecho": "[SFX:llave_cerradura] El archivo menciona un almacén de ladrillo donde Martín guardaba más que solo herramientas.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Point‑of‑view shot",
+   "prompt_en": "POV shot from the arroyo bank at midnight, Martín Rivas silhouette near the water, distant train whistle echoing, rippling water reflecting amber lanterns, his boots leaving faint tracks",
+   "trecho": "[SFX:puerta_cruje] Los vecinos lo vieron cerca del arroyo a la hora exacta de la desaparición,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, side profile",
+   "prompt_en": "Medium side‑profile of Martín Rivas kneeling by the arroyo, tightening a pipe, oil glistening on his hands, lantern light flickering, wave‑carved shadows on the stone wall",
+   "trecho": "pero él jura que solo estaba reparando una filtración.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close‑up detail",
+   "prompt_en": "Close‑up detail of Martín's hands holding a bottle of arroyo water, droplets of strange dark oil clinging to the glass, amber lantern glow highlighting the liquid",
+   "trecho": "[SFX:golpe_seco] Lo extraño es que en sus manos siempre hay rastros de un aceite que no se usa en motores.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [
+    "elias"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot, framed by photo album",
+   "prompt_en": "Medium shot of an old family photo album opened on a wooden table, a sepia‑toned photograph of Elías Valcárcel standing before the warehouse, his eyes empty, carved wave pattern reflected in the glass frame",
+   "trecho": "[SFX:respiracion] Julián aquí, mirando una foto de Martín frente al almacén;",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [
+    "julián"
+   ],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Close‑up of hands",
+   "prompt_en": "Close‑up of Julián's hands turning the page of the photo album, fingers trembling, amber light catching the edges, shadows forming the wave motif on the wall behind",
+   "trecho": "su mirada no es de tristeza, sino de puro terror.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Tracking shot",
+   "busca_en": "old warehouse interior",
+   "trecho": "[SFX:perro_lejos] ¿Qué escondía bajo el suelo de ese viejo edificio? Sígueme para el capítulo 5.",
+   "_conferido": true,
+   "prompt_en": "old warehouse interior, dark eerie cinematic scene matching:  ¿Qué escondía bajo el suelo de ese viejo edificio? Sígueme para el capítulo 5.",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "hand turning page",
+   "trecho": "La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_conferido": true,
+   "prompt_en": "hand turning page, dark eerie cinematic scene matching: La Parte uno completa ya está en el canal: ahí está todo lo que no te puedo contar aquí.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2015"
+}
