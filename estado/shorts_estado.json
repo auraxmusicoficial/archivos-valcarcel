@@ -24,7 +24,8 @@
   "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4",
   "El agua que nunca calla | El Caso Marín · Parte 1 · Cap. 1",
   "La cámara en la orilla | El Caso Marín · Parte 1 · Cap. 2",
-  "Ofrendas a la luz lunar | El Caso Marín · Parte 1 · Cap. 3"
+  "Ofrendas a la luz lunar | El Caso Marín · Parte 1 · Cap. 3",
+  "El reloj de Martín Rivas | El Caso Marín · Parte 1 · Cap. 4"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -43,14 +44,9 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-23T22:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261217-marin",
-   "arq": "estado/casos/20261217-marin/short_capitulo_2026122319.json"
   }
  },
- "rodizio": 24,
+ "rodizio": 25,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,
