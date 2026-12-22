@@ -1048,5 +1048,20 @@
   "quando": "2026-12-22T00:50",
   "tipo": "texto",
   "msg": "corrigido (historia): IA cortou: Porque el informe de la inspección sanitaria que tengo aquí "
+ },
+ {
+  "quando": "2026-12-22T10:02",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Marín. Capítulo 3."
+ },
+ {
+  "quando": "2026-12-22T10:09",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-22T10:09",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
