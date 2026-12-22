@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 68,
+   "views": 75,
    "likes": 0,
    "coment": 1
   },
@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "coment": 1
   },
@@ -142,7 +142,7 @@
    "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal ·",
    "publicado": "2026-12-21T00:00:21Z",
    "status": "public",
-   "views": 36,
+   "views": 56,
    "likes": 1,
    "coment": 1
   },
@@ -196,7 +196,7 @@
    "titulo": "El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. 8 #shorts",
    "publicado": "2026-12-20T22:00:08Z",
    "status": "public",
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "coment": 0
   },
@@ -205,27 +205,27 @@
    "titulo": "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3 #shorts",
    "publicado": "2026-12-21T15:00:30Z",
    "status": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "AQSQGn1oKTw",
    "titulo": "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4 #shorts",
-   "publicado": "2026-12-20T14:28:13Z",
-   "status": "private",
-   "views": 1,
+   "publicado": "2026-12-21T22:00:11Z",
+   "status": "public",
+   "views": 2,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "YidIEly_T4o",
    "titulo": "La lanza que proyectó una sombra imposible | El Caso Marín · Parte 1 ·",
-   "publicado": "2026-12-20T22:09:38Z",
-   "status": "private",
+   "publicado": "2026-12-22T00:00:31Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
-   "coment": 0
+   "coment": 1
   },
   {
    "id": "r7IFJFirstQ",
@@ -249,6 +249,24 @@
    "id": "WyjvxANfBPM",
    "titulo": "La cámara en la orilla | El Caso Marín · Parte 1 · Cap. 2 #shorts",
    "publicado": "2026-12-21T10:36:48Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "CzwCDzhC_uQ",
+   "titulo": "El cuerno que resonó el llanto eterno | El Caso Mendoza · Parte 1 · Ar",
+   "publicado": "2026-12-21T23:20:15Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "vF2M2Kq4c2A",
+   "titulo": "El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · A",
+   "publicado": "2026-12-22T00:38:55Z",
    "status": "private",
    "views": 0,
    "likes": 0,
