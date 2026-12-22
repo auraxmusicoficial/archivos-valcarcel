@@ -1033,5 +1033,20 @@
   "quando": "2026-12-22T00:38",
   "tipo": "vídeo",
   "msg": "parte2.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-22T00:47",
+  "tipo": "voz",
+  "msg": "conserto: cortei 11.9s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-22T00:47",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Corte a 1953."
+ },
+ {
+  "quando": "2026-12-22T00:50",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Porque el informe de la inspección sanitaria que tengo aquí "
  }
 ]
