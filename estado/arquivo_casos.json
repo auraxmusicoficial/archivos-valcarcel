@@ -147,5 +147,46 @@
    "vF2M2Kq4c2A"
   ],
   "ligado": false
+ },
+ {
+  "numero": 104,
+  "titulo": "El Caso Márquez: El Heredero de la Sombra",
+  "epoca": "2022",
+  "lugar": "Villalba de la Sierra, Castilla y León, España",
+  "personajes": [
+   {
+    "nombre": "Carlos Márquez",
+    "rol": "victim",
+    "destino": "Es encontrado inconsciente en el pozo viejo, con la llave de hierro forjado apretada en su mano y signos de haber intentado cavar con las uñas."
+   },
+   {
+    "nombre": "María Luz Márquez",
+    "rol": "victim",
+    "destino": "Muere cuando su coche se sale de la carretera en una curva cerrada; el informe técnico confirma sabotaje."
+   },
+   {
+    "nombre": "Lucía Márquez",
+    "rol": "suspect",
+    "destino": "Es detenida tras ser vista cerca de la finca la noche de la desaparición de Carlos, aunque no hay pruebas directas contra ella."
+   },
+   {
+    "nombre": "Alberto Ruiz",
+    "rol": "testigo",
+    "destino": "Huye del pueblo tras recibir una figurilla de cera negra en su mostrador, dejando atrás sus registros contables."
+   },
+   {
+    "nombre": "Teresa Márquez",
+    "rol": "culpable",
+    "destino": "Es encontrada en el ático, rodeada de cientos de figurillas de cera, repitiendo el nombre 'Ezequiel' mientras sostiene un bisturí quirúrgico."
+   }
+  ],
+  "pruebas": "Sobre grueso de papel kraft, bordes desgastados, etiqueta escrita con caligrafía rígida: \"Archivo 27 – Caso Márquez – 27‑02‑2022\"; sello de cera roja con el emblema de un cordero degollado. Contenido: informe pericial del accidente de María Luz, 12 fotografías de la finca (incluyendo el sótano tapiado), cartas amenazantes enviadas a Carlos, un recorte de prensa de 1955 sobre la desaparición de un niño en la sierra, una copia del libro \"Tratado de las Sombras Familiares\" (marcado en la página 112), una llave de hierro forjado y una figurilla de cera negra con forma de niño.",
+  "final": "abierto",
+  "imagen_final": "The camera lingers on the dark water at the bottom of the well. As the surface ripples, a small black wax figurine floats to the top, followed by the pale, wide-eyed reflection of a boy who shouldn't be there.",
+  "videos": [
+   "iZyQ5lDO9hQ",
+   "swQ1uvinjqQ"
+  ],
+  "ligado": false
  }
 ]

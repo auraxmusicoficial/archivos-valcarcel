@@ -1108,5 +1108,15 @@
   "quando": "2026-12-23T11:19",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-23T12:46",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-23T12:47",
+  "tipo": "vídeo",
+  "msg": "parte2.mp4: APROVADO"
  }
 ]
