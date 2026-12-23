@@ -1,0 +1,162 @@
+{
+ "titulo": "El río que llora | El Caso Mendoza · Parte 1 · Cap. 1",
+ "texto": "El Caso Mendoza. Capítulo 1. Una noche de 1953, [SFX:reloj] el viento arrastraba la niebla sobre el río de San Lorenzo y, de repente, un llanto desgarrador surgió del agua. [SFX:agua_gotea] Los vecinos se detuvieron, la luz de las farolas tembló y el eco se repitió, como si la montaña misma estuviera herida. [SFX:grito_lejano] César Mendoza, con su mirada cansada, [SFX:latido] murmuró: \"Ese lamento nunca se detiene\". [SFX:pasos] La gente del pueblo empezó a preguntar: ¿qué criatura oculta el valle bajo la espuma? [SFX:cuervo] La respuesta está en el sobre que llegó a la casona. [SFX:puerta_cruje] Sígueme para el capítulo 2. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 91,
+  "nome": "El Caso Mendoza"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "A wide shot of the plaza of San Lorenzo, Chile in 1953, night, fog rolling over the river, cobblestone street, lanterns flickering, people gathered in a circle, the atmosphere of a quiet, tense gathering",
+   "busca_en": "",
+   "trecho": "El Caso Mendoza. Capítulo 1. Una noche de 1953,",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122412_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "medium shot",
+   "prompt_en": "fog rolling over river, lantern flicker, night plaza, dark eerie cinematic scene matching:  el viento arrastraba la niebla sobre el río de San Lorenzo y, de repente,",
+   "busca_en": "fog rolling over river, lantern flicker, night plaza",
+   "trecho": "[SFX:reloj] el viento arrastraba la niebla sobre el río de San Lorenzo y, de repente,",
+   "_conferido": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122412_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "close-up",
+   "prompt_en": "",
+   "busca_en": "woman crying, water splash, night sound",
+   "trecho": "un llanto desgarrador surgió del agua. [SFX:agua_gotea] Los vecinos se detuvieron,",
+   "_conferido": true,
+   "_video": {
+    "id": 73844,
+    "url": "https://cdn.pixabay.com/video/2021/05/11/73844-549547529_large.mp4"
+   }
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "wide angle",
+   "prompt_en": "echo sound, lantern glow, night sky, dark eerie cinematic scene matching: la luz de las farolas tembló y el eco se repitió,",
+   "busca_en": "echo sound, lantern glow, night sky",
+   "trecho": "la luz de las farolas tembló y el eco se repitió,",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "medium shot",
+   "prompt_en": "A medium shot of the plaza with an echo of a distant thunder, the ground trembling, the people looking up, the sense of a wounded mountain, no faces visible",
+   "busca_en": "",
+   "trecho": "como si la montaña misma estuviera herida.",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "close-up",
+   "prompt_en": "A close-up of César Mendoza's profile, his weary eyes looking over the crowd, a faint smudge of soot on his cheek, lantern light reflecting on his face, no facial expression shown, just the mood of tiredness",
+   "busca_en": "",
+   "trecho": "[SFX:grito_lejano] César Mendoza, con su mirada cansada, [SFX:latido] murmuró: \"Ese lamento nunca se detiene\".",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122412_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "wide angle",
+   "prompt_en": "",
+   "busca_en": "murmuring crowd, question marks, night sounds, fog",
+   "trecho": "[SFX:pasos] La gente del pueblo empezó a preguntar: ¿qué criatura oculta el valle bajo la espuma?",
+   "_conferido": true,
+   "_video": {
+    "id": 73290,
+    "url": "https://cdn.pixabay.com/video/2021/05/06/73290-548173296_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "close-up",
+   "prompt_en": "",
+   "busca_en": "old wooden horn, rust, night, lantern light",
+   "trecho": "[SFX:cuervo] La respuesta está en el sobre que llegó a la casona.",
+   "_conferido": true,
+   "_video": {
+    "id": 217981,
+    "url": "https://cdn.pixabay.com/video/2024/06/24/217981_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "medium shot",
+   "prompt_en": "mining shaft, dark tunnel, lantern light, dark eerie cinematic scene matching:  Sígueme para el capítulo 2.",
+   "busca_en": "mining shaft, dark tunnel, lantern light",
+   "trecho": "[SFX:puerta_cruje] Sígueme para el capítulo 2.",
+   "_conferido": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122412_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "wide angle",
+   "prompt_en": "mining shaft, echo, night, dark eerie cinematic scene matching: La Parte uno se estrena este viernes en el canal.",
+   "busca_en": "mining shaft, echo, night",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1953"
+}

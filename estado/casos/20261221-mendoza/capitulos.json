@@ -1,0 +1,50 @@
+[
+ {
+  "gancho": "El río que llora",
+  "elemento": "sonido del llanto al pie del río",
+  "texto": "Una noche de 1953, [SFX:reloj] el viento arrastraba la niebla sobre el río de San Lorenzo y, de repente, un llanto desgarrador surgió del agua. [SFX:agua_gotea] Los vecinos se detuvieron, la luz de las farolas tembló y el eco se repitió, como si la montaña misma estuviera herida. [SFX:grito_lejano] César Mendoza, con su mirada cansada, [SFX:latido] murmuró: \"Ese lamento nunca se detiene\". [SFX:pasos] La gente del pueblo empezó a preguntar: ¿qué criatura oculta el valle bajo la espuma? [SFX:cuervo] La respuesta está en el sobre que llegó a la casona. [SFX:puerta_cruje]",
+  "parte": 1
+ },
+ {
+  "gancho": "El cuerno tallado",
+  "elemento": "cuerno de madera curvado",
+  "texto": "Entre las sombras de la plaza, bajo la luz amarillenta de un farol, un cuerno de madera apareció en la foto del periódico de 1953, dibujado como un símbolo misterioso. [SFX:puerta_golpe] María Luisa González lo sostuvo con manos temblorosas, diciendo que era “un recuerdo de la guerra”. [SFX:pasos] Pero el mismo cuerno estaba en la caja, cubierto de polvo, como si nunca hubiera salido de la mina. [SFX:madera_cruje] ¿Qué secreto guarda ese pequeño instrumento y por qué su forma se repite en cada relato del valle? [SFX:grito]",
+  "parte": 1
+ },
+ {
+  "gancho": "La carta de la viuda",
+  "elemento": "carta de 1951 de la viuda del ingeniero",
+  "texto": "En el sobre de papel amarillento, la letra temblorosa de la viuda del ingeniero revela una petición inesperada: \"Prefiero la muerte del hombre para salvar a mi hija\". [SFX:papel_frotado] Joaquín Ríos la leyó en voz baja[SFX:pasos], sus ojos reflejaban una mezcla de miedo y determinación[SFX:susurros]. [SFX:latido] La frase quedó flotando en el aire de la mina, mientras el eco de un tambor resonaba en la distancia[SFX:golpe_seco]. [SFX:trueno] ¿Qué vínculo oculto une esa carta con el llanto que persiste en el valle?[SFX:cuervo]",
+  "parte": 1
+ },
+ {
+  "gancho": "El informe del 52",
+  "elemento": "Informe de la Inspección Sanitaria 1952",
+  "texto": "El papel amarillento del informe menciona una presión anómala del suelo que coincide con la hora exacta del llanto. [SFX:reloj] Los inspectores anotaron: \"Se escuchan vibraciones que recuerdan a un latido profundo\". [SFX:latido] César Mendoza lo sostuvo entre sus manos rugosas, [SFX:puerta_golpe] murmurando que el suelo temblaba como si algo bajo la montaña despertara [SFX:gruñido]. Un susurro entre los presentes preguntó si la tierra misma estaba llorando. [SFX:susurros] ¿Qué fuerza oculta bajo la piedra podría generar ese temblor y la melodía que asusta al pueblo [SFX:trueno]?",
+  "parte": 1
+ },
+ {
+  "gancho": "El tambor olvidado",
+  "elemento": "diario del joven minero que describe el tambor",
+  "texto": "En una página del diario, [SFX:puerta_cruje] el joven minero [SFX:pasos] describe un tambor de guerra abandonado, oxidado y cubierto de musgo [SFX:agua_gotea] dentro de la mina. [SFX:golpe_seco] \"Cuando lo golpeo, el eco se vuelve un lamento\", escribe, sin saber que sus palabras resonarían en la plaza. [SFX:susurros] Joaquín, [SFX:gruñido] con la mirada perdida, menciona que el tambor vibra al cambiar la presión del suelo. [SFX:latido] La noche, [SFX:trueno] el sonido se mezcla con el llanto del río. [SFX:cuervo] ¿Podría ese tambor ser la clave del misterio que todos escuchan?",
+  "parte": 2
+ },
+ {
+  "gancho": "La foto del atardecer",
+  "elemento": "fotografía en blanco y negro de la mina al atardecer",
+  "texto": "Una foto antigua muestra la mina al crepúsculo, la luz moribunda bañando la entrada [SFX:pasos] mientras una sombra alargada [SFX:grito] parece arrastrarse entre las vigas. [SFX:puerta_cruje] En la esquina, el cuerno de madera sobresale, casi invisible. [SFX:fosforo] César la observa, susurrando que la sombra parece seguir al viento. [SFX:susurros] Los aldeanos la comparan con la silueta del río cuando la niebla se levanta. [SFX:agua_gotea] ¿Qué historia oculta esa sombra y por qué se repite en cada relato del valle?",
+  "parte": 2
+ },
+ {
+  "gancho": "El viejo minero despedido",
+  "elemento": "testimonio del resentido viejo minero",
+  "texto": "En la plaza, un viejo minero, con la espalda encorvada y la mirada de acero, murmura: \"Yo fui expulsado injustamente, y la montaña me lo pagó\". [SFX:latido] [SFX:gritos] Sus palabras se pierden entre el crujido de la madera del banco. [SFX:madera_cruje] Señala al río, donde el llanto nunca cesa, y añade que el tambor suena cuando la tierra se queja. [SFX:trueno] Los niños se acercan, pero el hombre se retira, dejando una cadena oxidada colgando del poste. [SFX:cadenas] ¿Qué busca ese hombre en el eco que persiste? [SFX:susurros]",
+  "parte": 2
+ },
+ {
+  "gancho": "El sello rojo de cera",
+  "elemento": "sello de cera roja en los sobres",
+  "texto": "Cada sobre de la caja lleva un sello de cera roja, aplastado con un símbolo que parece una montaña rasgada. [SFX:llave_cerradura] María Luisa lo observa detenidamente, notando que la marca coincide con la forma del cuerno tallado. [SFX:papel_frotado] El sello vibra ligeramente al contacto, como si guardara una energía latente. [SFX:latido] César, sin decir nada, se lleva el sobre a la ventana, donde el viento lleva el eco del llanto. [SFX:ventana_cruje] ¿Qué misterio selló aquel rojo intenso y qué relación tiene con los susurros del valle?",
+  "parte": 2
+ }
+]
