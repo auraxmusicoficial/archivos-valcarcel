@@ -164,7 +164,12 @@
   "pista_lore": "Una de las fotografías de esta caja muestra, al fondo, a un hombre que se parece demasiado al tío Elías de joven. Pero la foto es de 1911.",
   "numero": 104,
   "caja_numero": 11,
-  "sobres_en_caja": 5
+  "sobres_en_caja": 5,
+  "_cenarios": {
+   "e1": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261222-marquez/cenarios/e1.jpg",
+   "e2": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261222-marquez/cenarios/e2.jpg",
+   "e3": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261222-marquez/cenarios/e3.jpg"
+  }
  },
  "partes": {
   "1": {
@@ -194,7 +199,176 @@
        "sonido": "[SFX: susurro leve del viento que se cuela por la ventana]"
       }
      ],
-     "texto": "“Amigos, hoy les traigo otro sobre del archivo que llegó justo a mi puerta. Vamos a abrirlo juntos, como siempre.” \n \nEl papel kraft está desgastado, como si hubiese pasado por mil manos. \n \nMira, el sello de cera roja con el cordero degollado. Se siente el perfume tenue de la cera en el aire, un perfume que no debería existir. \n \nTomo la caja número once, la misma que siempre lleva cinco sobres gruesos. El sobre número 104 me llama al instante. \n \n“Archivo 27 – Caso Márquez – 27‑02‑2022”. El texto está escrito con la caligrafía rígida de alguien que nunca se rinde. \n \nRompo el lacre con la punta de mi cuchillo de cocina; la cera se derrite lentamente, como si el tiempo se detuviera. \n \nEl primer sobre contiene el informe pericial del accidente de María Luz. En él, el corte de los frenos fue hecho con una herramienta de uso médico. \n \nSiguiente, las doce fotografías de la finca. En la más cercana, se ve el sótano tapiado, y al fondo, una figura que se parece demasiado al tío Elías de joven. Pero la foto es de 1911. \n \nLuego cartas amenazantes enviadas a Carlos, un recorte de prensa de 1955 sobre la desaparición de un niño en la sierra, y una copia del libro “Tratado de las Sombras Familiares”. \n \nFinalmente, una llave de hierro forjado y una figurilla de cera negra con forma de niño. \n \n¿Y qué será que ese niño quiere decirnos? La respuesta, amigos, está justo en el agua del pozo. \n¿Quieres saber qué sucede cuando la llave se inserta en la cerradura del sótano? Vamos a descubrirlo…"
+     "texto": "“Amigos, hoy les traigo otro sobre del archivo que llegó justo a mi puerta. Vamos a abrirlo juntos, como siempre.” \n \nEl papel kraft está desgastado, como si hubiese pasado por mil manos. \n \nMira, el sello de cera roja con el cordero degollado. Se siente el perfume tenue de la cera en el aire, un perfume que no debería existir. \n \nTomo la caja número once, la misma que siempre lleva cinco sobres gruesos. El sobre número 104 me llama al instante. \n \n“Archivo 27 – Caso Márquez – 27‑02‑2022”. El texto está escrito con la caligrafía rígida de alguien que nunca se rinde. \n \nRompo el lacre con la punta de mi cuchillo de cocina; la cera se derrite lentamente, como si el tiempo se detuviera. \n \nEl primer sobre contiene el informe pericial del accidente de María Luz. En él, el corte de los frenos fue hecho con una herramienta de uso médico. \n \nSiguiente, las doce fotografías de la finca. En la más cercana, se ve el sótano tapiado, y al fondo, una figura que se parece demasiado al tío Elías de joven. Pero la foto es de 1911. \n \nLuego cartas amenazantes enviadas a Carlos, un recorte de prensa de 1955 sobre la desaparición de un niño en la sierra, y una copia del libro “Tratado de las Sombras Familiares”. \n \nFinalmente, una llave de hierro forjado y una figurilla de cera negra con forma de niño. \n \n¿Y qué será que ese niño quiere decirnos? La respuesta, amigos, está justo en el agua del pozo. \n¿Quieres saber qué sucede cuando la llave se inserta en la cerradura del sótano? Vamos a descubrirlo…",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot, dim attic light",
+       "prompt_en": "Attic interior, wide shot, dust motes in weak lantern light, old wooden beams, stacks of cardboard boxes, a lone figure seen from behind wearing a dark sweater, hands holding a worn kraft envelope with a red wax seal, cold grey palette",
+       "trecho": "“Amigos, hoy les traigo otro sobre del archivo que llegó justo a mi puerta.",
+       "_alvo": "img/p1_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, over the shoulder",
+       "prompt_en": "Over‑the‑shoulder view of hands opening a heavy cardboard box, the red wax seal of a lamb embossed on the flap, soft glow from a smartphone screen illuminating the scene, cold shadows stretching across the attic floor",
+       "trecho": "Vamos a abrirlo juntos, como siempre.” \n \nEl papel kraft está desgastado, como si hubiese pasado por mil manos. Mira, el sello de cera roja con el cordero degollado.",
+       "_alvo": "img/p1_0_1.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_8.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up detail, low angle",
+       "prompt_en": "Close‑up of a hand inhaling near the opened envelope, faint perfume of melted wax visible as a vapor, old wooden table with a single candle flickering, deep black background, pale yellow wax glow",
+       "trecho": "Se siente el perfume tenue de la cera en el aire, un perfume que no debería existir. Tomo la caja número once, la misma que siempre lleva cinco sobres gruesos.",
+       "_alvo": "img/p1_0_2.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_9.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side view",
+       "prompt_en": "Side view of hands extracting a thick, numbered envelope labeled '104' from a stack, the number barely visible, ambient attic light casting long shadows, a faint circle of light from a smartphone screen on the envelope",
+       "trecho": "El sobre número 104 me llama al instante. “Archivo 27 – Caso Márquez – 27‑02‑2022”. El texto está escrito con la caligrafía rígida de alguien que nunca se rinde.",
+       "_alvo": "img/p1_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_5.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close‑up detail, top‑down",
+       "prompt_en": "Top‑down view of a kitchen knife tip breaking the red wax seal, wax melting slowly, a black wax figurine (child shape) placed nearby on the table, cold grey tones, soft candlelight",
+       "trecho": "Rompo el lacre con la punta de mi cuchillo de cocina; la cera se derrite lentamente, como si el tiempo se detuviera.",
+       "_alvo": "img/p1_0_4.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot, over the shoulder",
+       "prompt_en": "Hands spreading a forensic report on the attic floor, the page shows a note about brake cuts made with a medical tool, a forged iron key lies partially hidden under the paper, dim lantern light emphasizing the texture of the paper",
+       "trecho": "El primer sobre contiene el informe pericial del accidente de María Luz. En él, el corte de los frenos fue hecho con una herramienta de uso médico.",
+       "_alvo": "img/p1_0_5.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up, POV through photograph",
+       "prompt_en": "Photograph laid on a wooden table, showing a dimly lit cellar with a boarded‑up entrance, a shadowy figure resembling a young man in the background, the photo edges yellowed, cold greys and pale yellow tones",
+       "trecho": "Siguiente, las doce fotografías de la finca. En la más cercana, se ve el sótano tapiado, y al fondo, una figura que se parece demasiado al tío Elías de joven.",
+       "_alvo": "img/p1_0_6.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old wooden stairs dark",
+       "trecho": "Pero la foto es de 1911.",
+       "_conferido": true,
+       "prompt_en": "old newspaper clipping, dark eerie cinematic scene matching: Pero la foto es de 1911.",
+       "_alvo": "img/p1_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Medium shot, side lighting",
+       "prompt_en": "Open ledger titled 'Libro de Cuentas 1955' on an attic desk, pages fanned, a handwritten threatening letter beside it, a newspaper clipping from 1955 visible, soft lamp glow creating circular highlights on the paper",
+       "trecho": "Luego cartas amenazantes enviadas a Carlos, un recorte de prensa de 1955 sobre la desaparición de un niño en la sierra, y una copia del libro “Tratado de las Sombras Familiares”.",
+       "_alvo": "img/p1_0_8.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2",
+        "o1"
+       ],
+       "encuadre": "Close‑up detail, low angle",
+       "prompt_en": "Iron forged key and black wax figurine of a child placed together on a rough wooden surface, candlelight casting deep shadows, the key's teeth catching a faint glint, cold grey background",
+       "trecho": "Finalmente, una llave de hierro forjado y una figurilla de cera negra con forma de niño. ¿Y qué será que ese niño quiere decirnos?",
+       "_alvo": "img/p1_0_9.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "misty well water",
+       "trecho": "La respuesta, amigos, está justo en el agua del pozo. ¿Quieres saber qué sucede cuando la llave se inserta en la cerradura del sótano? Vamos a descubrirlo…",
+       "_conferido": true,
+       "_video": {
+        "id": 76367,
+        "url": "https://cdn.pixabay.com/video/2021/06/03/76367-559136154_large.mp4"
+       },
+       "_alvo": "img/p1_0_10.jpg",
+       "_modo": "conversa"
+      }
+     ]
     },
     {
      "titulo": "Cold open: la sombra del pozo",
@@ -235,7 +409,289 @@
        "sonido": "[SFX: silencio profundo]"
       }
      ],
-     "texto": "La niebla se espesaba como un velo de polvo sobre el Pozo Viejo, y el aire estaba cargado de la humedad que brota del suelo. Carlos, con el rostro iluminado por la tenue luz de su linterna, se acercó al borde del pozo y susurró al vacío: “¿Quién anda ahí?” [SFX:susurros] \nEl agua, tranquila, respondió con un leve chapoteo que parecía un eco distante. [SFX:agua_gotea] \n“No hay nada, solo el viento”, replicó, aunque su voz temblaba y su mano temblaba al tocar la piedra fría. [SFX:madera_cruje] \nEl eco del susurro infantil que se colaba entre el viento parecía una voz de otra época, un susurro que le recordaba al niño que había desaparecido en 1955. [SFX:susurros] \nCarlos giró la cabeza, buscando el origen del sonido. Solo había el silencio profundo que se extendía alrededor. [SFX:silencio profundo] \nEn la oscuridad, una silueta de cera negra se reflejó en la superficie del agua, apenas visible, como un fantasma que se había quedado atrapado en el tiempo. [SFX:agua_gotea] \nEl susurro se volvió más claro, casi una palabra: “Ezequiel”. [SFX:susurros] \nEl aire se volvió más denso, y una ligera vibración, como si alguien estuviera tocando un tambor de madera, se propagó por el suelo. [SFX:madera_cruje] \nCarlos, con la llave de hierro forjado colgando del cuello, se detuvo, sin darse cuenta de que la llave se aferraba a su pecho como un recuerdo. [SFX:llave_cerradura] \nEl eco de la llave golpeó la piedra, produciendo un sonido que parecía una campana en la distancia. [SFX:campana] \nEl pozo, con su negro abismo, parecía un ojo que lo miraba, y la pregunta que surgía en el aire era clara: “¿Qué oculta la oscuridad bajo la tierra?”. [SFX:silencio profundo] \nEl agua se agitó, y una figura de cera negra se acercó lentamente al borde, como si estuviera buscando algo. [SFX:agua_gotea] \nCarlos, con el corazón golpeando con fuerza, sintió una mano invisible que le tocaba la espalda, y el susurro se convirtió en un grito lejano. [SFX:grito_lejano] \nEl aire se volvió más frío, y la luz de la linterna parpadeó, como si el viento jugara con el fuego. [SFX:viento] \nLa llave, ahora en la mano de Carlos, parecía vibrar, como si estuviera esperando el momento perfecto para abrir algo que no era solo un objeto. [SFX:llave_cerradura] \nEl pozo, testigo silencioso, guardaba la respuesta en su oscuridad. \nLa pregunta quedó en el aire, tan densa como el agua que se movía lentamente: “¿Qué se esconde más allá del espejo de la piedra?”"
+     "texto": "La niebla se espesaba como un velo de polvo sobre el Pozo Viejo, y el aire estaba cargado de la humedad que brota del suelo. Carlos, con el rostro iluminado por la tenue luz de su linterna, se acercó al borde del pozo y susurró al vacío: “¿Quién anda ahí?” [SFX:susurros] \nEl agua, tranquila, respondió con un leve chapoteo que parecía un eco distante. [SFX:agua_gotea] \n“No hay nada, solo el viento”, replicó, aunque su voz temblaba y su mano temblaba al tocar la piedra fría. [SFX:madera_cruje] \nEl eco del susurro infantil que se colaba entre el viento parecía una voz de otra época, un susurro que le recordaba al niño que había desaparecido en 1955. [SFX:susurros] \nCarlos giró la cabeza, buscando el origen del sonido. Solo había el silencio profundo que se extendía alrededor. [SFX:silencio profundo] \nEn la oscuridad, una silueta de cera negra se reflejó en la superficie del agua, apenas visible, como un fantasma que se había quedado atrapado en el tiempo. [SFX:agua_gotea] \nEl susurro se volvió más claro, casi una palabra: “Ezequiel”. [SFX:susurros] \nEl aire se volvió más denso, y una ligera vibración, como si alguien estuviera tocando un tambor de madera, se propagó por el suelo. [SFX:madera_cruje] \nCarlos, con la llave de hierro forjado colgando del cuello, se detuvo, sin darse cuenta de que la llave se aferraba a su pecho como un recuerdo. [SFX:llave_cerradura] \nEl eco de la llave golpeó la piedra, produciendo un sonido que parecía una campana en la distancia. [SFX:campana] \nEl pozo, con su negro abismo, parecía un ojo que lo miraba, y la pregunta que surgía en el aire era clara: “¿Qué oculta la oscuridad bajo la tierra?”. [SFX:silencio profundo] \nEl agua se agitó, y una figura de cera negra se acercó lentamente al borde, como si estuviera buscando algo. [SFX:agua_gotea] \nCarlos, con el corazón golpeando con fuerza, sintió una mano invisible que le tocaba la espalda, y el susurro se convirtió en un grito lejano. [SFX:grito_lejano] \nEl aire se volvió más frío, y la luz de la linterna parpadeó, como si el viento jugara con el fuego. [SFX:viento] \nLa llave, ahora en la mano de Carlos, parecía vibrar, como si estuviera esperando el momento perfecto para abrir algo que no era solo un objeto. [SFX:llave_cerradura] \nEl pozo, testigo silencioso, guardaba la respuesta en su oscuridad. \nLa pregunta quedó en el aire, tan densa como el agua que se movía lentamente: “¿Qué se esconde más allá del espejo de la piedra?”",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "fog envelops the old stone well, mist rising from the earth, wide shot of the well with surrounding stone walls and a faint light source from a distant lantern",
+       "trecho": "La niebla se espesaba como un velo de polvo sobre el Pozo Viejo, y el aire estaba cargado de la humedad que brota del suelo.",
+       "_alvo": "img/p1_1_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_10.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "primer plano medio",
+       "prompt_en": "handheld flashlight held by a figure, the beam illuminating a dark stone edge, the figure's backlit silhouette, subtle shadows of the well",
+       "trecho": "Carlos, con el rostro iluminado por la tenue luz de su linterna, se acercó al borde del pozo y susurró al vacío: “¿Quién anda ahí?” [SFX:susurros] \nEl agua, tranquila, respondió con un leve chapoteo que parecía un eco distante.",
+       "_alvo": "img/p1_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_0.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "none",
+       "busca_en": "distant echo water sound",
+       "trecho": "[SFX:agua_gotea] \n“No hay nada, solo el viento”, replicó, aunque su voz temblaba y su mano temblaba al tocar la piedra fría.",
+       "_conferido": true,
+       "_video": {
+        "id": 108302,
+        "url": "https://cdn.pixabay.com/video/2022/02/20/108302-680195135_large.mp4"
+       },
+       "_alvo": "img/p1_1_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "silence stretches over the stone, the figure's back turning, a faint breeze moving the stone surface",
+       "trecho": "[SFX:madera_cruje] \nEl eco del susurro infantil que se colaba entre el viento parecía una voz de otra época, un susurro que le recordaba al niño que había desaparecido en 1955.",
+       "_alvo": "img/p1_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_5.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "none",
+       "busca_en": "wind through stone walls",
+       "trecho": "[SFX:susurros] \nCarlos giró la cabeza, buscando el origen del sonido. Solo había el silencio profundo que se extendía alrededor.",
+       "_conferido": true,
+       "_video": {
+        "id": 90447,
+        "url": "https://cdn.pixabay.com/video/2021/10/01/90447-626004877_large.mp4"
+       },
+       "_alvo": "img/p1_1_4.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "dark wax figurine reflected in water, its silhouette barely visible, the wet stone surface, a cold glow from the lantern",
+       "trecho": "[SFX:silencio profundo] \nEn la oscuridad, una silueta de cera negra se reflejó en la superficie del agua, apenas visible, como un fantasma que se había quedado atrapado en el tiempo.",
+       "_alvo": "img/p1_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "none",
+       "busca_en": "whisper echo water",
+       "trecho": "[SFX:agua_gotea] \nEl susurro se volvió más claro, casi una palabra: “Ezequiel”.",
+       "_conferido": true,
+       "_video": {
+        "id": 174033,
+        "url": "https://cdn.pixabay.com/video/2023/07/31/174033-850286651_large.mp4"
+       },
+       "_alvo": "img/p1_1_6.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "none",
+       "busca_en": "low vibration stone floor",
+       "trecho": "[SFX:susurros] \nEl aire se volvió más denso, y una ligera vibración, como si alguien estuviera tocando un tambor de madera, se propagó por el suelo.",
+       "_conferido": true,
+       "_video": {
+        "id": 266428,
+        "url": "https://cdn.pixabay.com/video/2025/03/21/266428_large.mp4"
+       },
+       "_alvo": "img/p1_1_7.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "iron key hanging on a neck, the key's worn surface catching the lantern light, the figure's hand resting on the key",
+       "trecho": "[SFX:madera_cruje] \nCarlos, con la llave de hierro forjado colgando del cuello, se detuvo, sin darse cuenta de que la llave se aferraba a su pecho como un recuerdo.",
+       "_alvo": "img/p1_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "key hitting stone echo, dark eerie cinematic scene matching:  \nEl eco de la llave golpeó la piedra, produciendo un sonido que parecía una campana en la distancia.",
+       "busca_en": "key hitting stone echo",
+       "trecho": "[SFX:llave_cerradura] \nEl eco de la llave golpeó la piedra, produciendo un sonido que parecía una campana en la distancia.",
+       "_conferido": true,
+       "_alvo": "img/p1_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_6.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "the dark well as a black eye, the surrounding stones, a faint lantern glow",
+       "trecho": "[SFX:campana] \nEl pozo, con su negro abismo, parecía un ojo que lo miraba, y la pregunta que surgía en el aire era clara: “¿Qué oculta la oscuridad bajo la tierra?”.",
+       "_alvo": "img/p1_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_17.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "wax figurine slowly approaching the water's edge, its outline, the wet stone, the lantern light casting a pale halo",
+       "trecho": "[SFX:silencio profundo] \nEl agua se agitó, y una figura de cera negra se acercó lentamente al borde, como si estuviera buscando algo.",
+       "_alvo": "img/p1_1_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "faint hand on back sound, dark eerie cinematic scene matching:  \nCarlos, con el corazón golpeando con fuerza, sintió una mano invisible que le tocaba la espalda, y el susurro se convirtió en un grito lejano.",
+       "busca_en": "faint hand on back sound",
+       "trecho": "[SFX:agua_gotea] \nCarlos, con el corazón golpeando con fuerza, sintió una mano invisible que le tocaba la espalda, y el susurro se convirtió en un grito lejano.",
+       "_conferido": true,
+       "_alvo": "img/p1_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_6.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "flashlight flicker, dark eerie cinematic scene matching:  \nEl aire se volvió más frío, y la luz de la linterna parpadeó, como si el viento jugara con el fuego.",
+       "busca_en": "flashlight flicker",
+       "trecho": "[SFX:grito_lejano] \nEl aire se volvió más frío, y la luz de la linterna parpadeó, como si el viento jugara con el fuego.",
+       "_conferido": true,
+       "_alvo": "img/p1_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_11.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "none",
+       "busca_en": "key vibrating stone",
+       "trecho": "[SFX:viento] \nLa llave, ahora en la mano de Carlos, parecía vibrar, como si estuviera esperando el momento perfecto para abrir algo que no era solo un objeto.",
+       "_conferido": true,
+       "_video": {
+        "id": 228847,
+        "url": "https://cdn.pixabay.com/video/2024/08/30/228847_large.mp4"
+       },
+       "_alvo": "img/p1_1_14.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "well silent echo, dark eerie cinematic scene matching:  \nEl pozo, testigo silencioso, guardaba la respuesta en su oscuridad.",
+       "busca_en": "well silent echo",
+       "trecho": "[SFX:llave_cerradura] \nEl pozo, testigo silencioso, guardaba la respuesta en su oscuridad.",
+       "_conferido": true,
+       "_alvo": "img/p1_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "water moving slow, dark eerie cinematic scene matching: La pregunta quedó en el aire, tan densa como el agua que se movía lentamente: “¿Qué se esconde más allá del espejo de la piedra?”",
+       "busca_en": "water moving slow",
+       "trecho": "La pregunta quedó en el aire, tan densa como el agua que se movía lentamente: “¿Qué se esconde más allá del espejo de la piedra?”",
+       "_conferido": true,
+       "_alvo": "img/p1_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      }
+     ]
     },
     {
      "titulo": "Los Márquez reunidos en la casona",
@@ -282,7 +738,380 @@
        "sonido": "[SFX: reloj de péndulo marcando las 22:00]"
       }
      ],
-     "texto": "Esa llave de hierro, fría y pesada en el bolsillo de Carlos, parecía quemar a través de la tela mientras él intentaba mantener el tipo frente a su familia. En el salón principal de la casona, la luz de las lámparas modernas luchaba contra la oscuridad que las paredes de piedra parecían exudar, creando sombras alargadas que se retorcían en las esquinas. [SFX:silla_arrastre] Carlos se sentó a la cabecera de la mesa, sintiendo la mirada inquisidora de su hermana María Luz, quien no estaba dispuesta a perder más tiempo en cortesías.\n\nMaría Luz se acercó con paso firme, haciendo que el suelo de madera protestara bajo su peso. [SFX:pasos] Dejó caer un fajo de documentos sobre la madera centenaria con una violencia contenida que hizo saltar el polvo de los siglos. [SFX:golpe_seco] \"Míralos bien, hermano. Estos no son simples errores contables ni mala suerte, son desvíos directos a las cuentas de Alberto Ruiz. ¿Qué le estás pagando a ese hombre con el patrimonio de todos nosotros?\". Carlos no respondió de inmediato; su [SFX:respiracion] se volvió errática y pesada mientras sus ojos se fijaban en un detalle que le heló la sangre. Bajo el expediente de las deudas, medio oculta por una factura de suministros, asomaba la cabeza redondeada de una figurilla de cera negra. Una pequeña efigie de un niño que parecía observarlo desde el papel, reclamando su espacio en la mesa de los herederos.\n\nEn el rincón más sombrío del salón, Lucía, la hija que nadie quería reconocer, ajustaba su pañuelo de seda con una calma que resultaba insultante para los demás. El patrón de la tela, un laberinto de líneas negras y grises, era una copia exacta de los grabados que ilustraban el libro sobre las sombras familiares que el tío guardaba con tanto celo. \"Yo solo quiero lo que me corresponde\", dijo Lucía, rompiendo el tenso silencio con una voz que sonaba a justicia antigua. \"Pero no a costa de vuestras mentiras. Sé que esta casa guarda mucho más que deudas, guarda secretos que ya no caben en los armarios\". [SFX:madera_cruje]\n\nAlberto Ruiz, apoyado contra el marco de la puerta, jugueteaba con su gorra, sus ojos de prestamista saltando de un Márquez a otro como quien cuenta monedas en un entierro. Afuera, la campana de la iglesia de Villalba dio un toque solitario, un eco gélido que se coló por las rendijas de las ventanas como una advertencia fúnebre. [SFX:campana]\n\nFue entonces cuando la anciana Teresa, que hasta ese momento parecía una estatua de lana y arrugas, inclinó la cabeza hacia adelante. Un aroma denso y empalagoso empezó a flotar desde su bolso abierto: era el olor inconfundible de la cera fundida. Sus labios se movieron en un murmullo que erizó el vello de todos los presentes. [SFX:susurros] \"El niño nunca se fue de aquí. Está en las paredes, está en el aire que respiran... y ahora mismo, está esperando su turno para cobrarse la deuda de sangre\".\n\nEl reloj de péndulo en el pasillo inició su rítmica cuenta hacia la medianoche, marcando las diez con una precisión metálica que resonó en todo el salón. [SFX:reloj] Carlos apretó la llave en su bolsillo hasta que el metal le lastimó la palma. La pregunta quedó flotando entre los vapores de la cera y el frío de la sierra: ¿quién está realmente manipulando la herencia en esta casa de sombras?"
+     "texto": "Esa llave de hierro, fría y pesada en el bolsillo de Carlos, parecía quemar a través de la tela mientras él intentaba mantener el tipo frente a su familia. En el salón principal de la casona, la luz de las lámparas modernas luchaba contra la oscuridad que las paredes de piedra parecían exudar, creando sombras alargadas que se retorcían en las esquinas. [SFX:silla_arrastre] Carlos se sentó a la cabecera de la mesa, sintiendo la mirada inquisidora de su hermana María Luz, quien no estaba dispuesta a perder más tiempo en cortesías.\n\nMaría Luz se acercó con paso firme, haciendo que el suelo de madera protestara bajo su peso. [SFX:pasos] Dejó caer un fajo de documentos sobre la madera centenaria con una violencia contenida que hizo saltar el polvo de los siglos. [SFX:golpe_seco] \"Míralos bien, hermano. Estos no son simples errores contables ni mala suerte, son desvíos directos a las cuentas de Alberto Ruiz. ¿Qué le estás pagando a ese hombre con el patrimonio de todos nosotros?\". Carlos no respondió de inmediato; su [SFX:respiracion] se volvió errática y pesada mientras sus ojos se fijaban en un detalle que le heló la sangre. Bajo el expediente de las deudas, medio oculta por una factura de suministros, asomaba la cabeza redondeada de una figurilla de cera negra. Una pequeña efigie de un niño que parecía observarlo desde el papel, reclamando su espacio en la mesa de los herederos.\n\nEn el rincón más sombrío del salón, Lucía, la hija que nadie quería reconocer, ajustaba su pañuelo de seda con una calma que resultaba insultante para los demás. El patrón de la tela, un laberinto de líneas negras y grises, era una copia exacta de los grabados que ilustraban el libro sobre las sombras familiares que el tío guardaba con tanto celo. \"Yo solo quiero lo que me corresponde\", dijo Lucía, rompiendo el tenso silencio con una voz que sonaba a justicia antigua. \"Pero no a costa de vuestras mentiras. Sé que esta casa guarda mucho más que deudas, guarda secretos que ya no caben en los armarios\". [SFX:madera_cruje]\n\nAlberto Ruiz, apoyado contra el marco de la puerta, jugueteaba con su gorra, sus ojos de prestamista saltando de un Márquez a otro como quien cuenta monedas en un entierro. Afuera, la campana de la iglesia de Villalba dio un toque solitario, un eco gélido que se coló por las rendijas de las ventanas como una advertencia fúnebre. [SFX:campana]\n\nFue entonces cuando la anciana Teresa, que hasta ese momento parecía una estatua de lana y arrugas, inclinó la cabeza hacia adelante. Un aroma denso y empalagoso empezó a flotar desde su bolso abierto: era el olor inconfundible de la cera fundida. Sus labios se movieron en un murmullo que erizó el vello de todos los presentes. [SFX:susurros] \"El niño nunca se fue de aquí. Está en las paredes, está en el aire que respiran... y ahora mismo, está esperando su turno para cobrarse la deuda de sangre\".\n\nEl reloj de péndulo en el pasillo inició su rítmica cuenta hacia la medianoche, marcando las diez con una precisión metálica que resonó en todo el salón. [SFX:reloj] Carlos apretó la llave en su bolsillo hasta que el metal le lastimó la palma. La pregunta quedó flotando entre los vapores de la cera y el frío de la sierra: ¿quién está realmente manipulando la herencia en esta casa de sombras?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up medium shot",
+       "prompt_en": "Close-up of a man's hand pulling a heavy iron key from his coat pocket, the metal glinting coldly under the dim chandelier of an old stone manor, his fingers trembling",
+       "trecho": "Esa llave de hierro, fría y pesada en el bolsillo de Carlos, parecía quemar a través de la tela mientras él intentaba mantener el tipo frente a su familia.",
+       "_alvo": "img/p1_2_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "Wide shot of the main hall of a stone manor, modern lamps casting harsh pools of light that clash with deep shadows on ancient walls, long silhouettes stretching across the floor",
+       "trecho": "En el salón principal de la casona, la luz de las lámparas modernas luchaba contra la oscuridad que las paredes de piedra parecían exudar, creando sombras alargadas que se retorcían en las esquinas.",
+       "_alvo": "img/p1_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_22.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium two-shot",
+       "prompt_en": "Medium shot of a man sitting at the head of a long wooden table, a stern woman standing opposite him, both illuminated by a single lamp, the woman's gaze fixed and unforgiving",
+       "trecho": "[SFX:silla_arrastre] Carlos se sentó a la cabecera de la mesa, sintiendo la mirada inquisidora de su hermana María Luz, quien no estaba dispuesta a perder más tiempo en cortesías.",
+       "_alvo": "img/p1_2_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle full shot",
+       "prompt_en": "Low angle view of a woman walking purposefully across creaking floorboards, the wood splintering slightly under her weight, candlelight flickering on the walls",
+       "trecho": "María Luz se acercó con paso firme, haciendo que el suelo de madera protestara bajo su peso.",
+       "_alvo": "img/p1_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_16.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Close-up of a stack of aged documents being dropped onto a centuries‑old table, dust puffing up in the beam of a lamp, the papers fanning out dramatically",
+       "trecho": "[SFX:pasos] Dejó caer un fajo de documentos sobre la madera centenaria con una violencia contenida que hizo saltar el polvo de los siglos. [SFX:golpe_seco] \"Míralos bien, hermano.",
+       "_alvo": "img/p1_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_2.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a man listening, his expression tense, as a woman points to the documents, the lamplight highlighting the tension in the room",
+       "trecho": "Estos no son simples errores contables ni mala suerte, son desvíos directos a las cuentas de Alberto Ruiz.",
+       "_alvo": "img/p1_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_9.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up medium shot",
+       "prompt_en": "Close-up of a woman's mouth opening sharply, words about payments and heritage echoing, her face half‑shadowed by the lamp",
+       "trecho": "¿Qué le estás pagando a ese hombre con el patrimonio de todos nosotros?\".",
+       "_alvo": "img/p1_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of a man's eyes widening, his hand shaking as he clutches the iron key, the cold light catching the sheen of sweat on his brow",
+       "trecho": "Carlos no respondió de inmediato; su [SFX:respiracion] se volvió errática y pesada mientras sus ojos se fijaban en un detalle que le heló la sangre.",
+       "_alvo": "img/p1_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail shot of a black wax figurine half‑covered by a ledger, its rounded head peeking out from beneath a faded invoice, illuminated by a narrow shaft of light",
+       "trecho": "Bajo el expediente de las deudas, medio oculta por una factura de suministros, asomaba la cabeza redondeada de una figurilla de cera negra.",
+       "_alvo": "img/p1_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a tiny wax child figure perched on the edge of a document, its eyes glazed, casting a faint shadow on the paper",
+       "trecho": "Una pequeña efigie de un niño que parecía observarlo desde el papel, reclamando su espacio en la mesa de los herederos.",
+       "_alvo": "img/p1_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot from behind",
+       "prompt_en": "Medium shot from behind a woman adjusting a silk scarf, the dim light catching the folds of fabric, her posture calm yet defiant",
+       "trecho": "En el rincón más sombrío del salón, Lucía, la hija que nadie quería reconocer, ajustaba su pañuelo de seda con una calma que resultaba insultante para los demás.",
+       "_alvo": "img/p1_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Close-up of an open 1955 ledger, its pages filled with intricate black‑gray line patterns matching the design of a nearby tapestry, candlelight glinting on the ink",
+       "trecho": "El patrón de la tela, un laberinto de líneas negras y grises, era una copia exacta de los grabados que ilustraban el libro sobre las sombras familiares que el tío guardaba con tanto celo.",
+       "_alvo": "img/p1_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium two-shot",
+       "prompt_en": "Medium shot of a woman speaking passionately, one hand gripping the edge of the table, the other gesturing toward a shadowed corner, her face partially illuminated",
+       "trecho": "\"Yo solo quiero lo que me corresponde\", dijo Lucía, rompiendo el tenso silencio con una voz que sonaba a justicia antigua. \"Pero no a costa de vuestras mentiras.",
+       "_alvo": "img/p1_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_9.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "Wide shot of the manor's dim hall, dust motes swirling in the lamplight as the tension hangs heavy, the camera lingering on empty chairs and dark corners",
+       "trecho": "Sé que esta casa guarda mucho más que deudas, guarda secretos que ya no caben en los armarios\".",
+       "_alvo": "img/p1_2_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Low angle of a man leaning against a doorway frame, twirling his cap, his eyes darting between the Márquez siblings, the lamp casting long shadows behind him",
+       "trecho": "[SFX:madera_cruje]\n\nAlberto Ruiz, apoyado contra el marco de la puerta, jugueteaba con su gorra, sus ojos de prestamista saltando de un Márquez a otro como quien cuenta monedas en un entierro.",
+       "_alvo": "img/p1_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_11.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "busca_en": "church bell dusk",
+       "trecho": "Afuera, la campana de la iglesia de Villalba dio un toque solitario, un eco gélido que se coló por las rendijas de las ventanas como una advertencia fúnebre.",
+       "_conferido": true,
+       "_video": {
+        "id": 98983,
+        "url": "https://cdn.pixabay.com/video/2021/11/26/98983-650523442_large.mp4"
+       },
+       "_alvo": "img/p1_2_15.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of an elderly woman standing in a cluttered workshop, her back slightly hunched, arms folded, the dim light catching the texture of her worn shawl",
+       "trecho": "[SFX:campana]\n\nFue entonces cuando la anciana Teresa, que hasta ese momento parecía una estatua de lana y arrugas, inclinó la cabeza hacia adelante.",
+       "_alvo": "img/p1_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of an open leather bag spilling a thick, amber‑colored wax melt, the scent implied by a faint steam rising, the wax dripping onto a wooden table",
+       "trecho": "Un aroma denso y empalagoso empezó a flotar desde su bolso abierto: era el olor inconfundible de la cera fundida.",
+       "_alvo": "img/p1_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of the woman's lips moving in a low murmur, her eyes narrowed, the candlelight flickering across her wrinkled face",
+       "trecho": "Sus labios se movieron en un murmullo que erizó el vello de todos los presentes. [SFX:susurros] \"El niño nunca se fue de aquí.",
+       "_alvo": "img/p1_2_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_16.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail of a wax figurine positioned near a cracked wall, the faint outline of a child's silhouette seeming to emerge from the plaster, illuminated by a single wavering flame",
+       "trecho": "Está en las paredes, está en el aire que respiran... y ahora mismo, está esperando su turno para cobrarse la deuda de sangre\".",
+       "_alvo": "img/p1_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "busca_en": "candle flame dark",
+       "trecho": "El reloj de péndulo en el pasillo inició su rítmica cuenta hacia la medianoche, marcando las diez con una precisión metálica que resonó en todo el salón.",
+       "_conferido": true,
+       "prompt_en": "pendulum clock ticking night, dark eerie cinematic scene matching: El reloj de péndulo en el pasillo inició su rítmica cuenta hacia la medianoche, marcando las diez con una precisión metálica que resonó en todo el salón.",
+       "_alvo": "img/p1_2_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a man's clenched fist pressing the iron key into his palm until the metal cuts his skin, a thin line of blood barely visible under the lamplight",
+       "trecho": "[SFX:reloj] Carlos apretó la llave en su bolsillo hasta que el metal le lastimó la palma.",
+       "_alvo": "img/p1_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_21.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Wide atmospheric shot",
+       "prompt_en": "Wide shot of the manor's main hall bathed in cold grey light, the wax figurine perched on a shelf, a faint vapor curling around it, the atmosphere heavy with unanswered questions",
+       "trecho": "La pregunta quedó flotando entre los vapores de la cera y el frío de la sierra: ¿quién está realmente manipulando la herencia en esta casa de sombras?",
+       "_alvo": "img/p1_2_22.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_22.jpg"
+      }
+     ]
     },
     {
      "titulo": "Descubrimiento del informe pericial",
@@ -321,7 +1150,339 @@
        "sonido": "[SFX: tic‑tac lento del reloj]"
       }
      ],
-     "texto": "Carlos cruzó el pasillo en penumbra, apretando la mandíbula mientras sus pasos [SFX:pasos] resonaban sobre la tarima antigua. Entró en su despacho, un cuarto austero dominado por un escritorio de roble macizo donde el peso de las deudas y los expedientes parecía haber quebrado el aire. La vieja madera gimió bajo su peso al cerrar la puerta tras de sí [SFX:madera_cruje]. Arrastró la silla con pesadez [SFX:silla_arrastre] y encendió la lámpara de sobremesa, cuya bombilla arrojó un círculo de luz amarillenta y temblorosa sobre los documentos periciales que acababan de llegar de la comandancia.\n\nAllí estaba la carpeta oficial. El informe pericial sobre el accidente de María Luz en aquella curva cerrada de la sierra. Carlos pasó las hojas con dedos rígidos hasta llegar al dictamen mecánico. La conclusión era inapelable, redactada con esa fría burocracia que congela la sangre: el cable de los frenos no había cedido por desgaste ni fatiga del metal. Había sido seccionado deliberadamente con una herramienta de precisión quirúrgica. Un corte limpio, milimétrico, ejecutado por alguien que sabía exactamente qué cercenar para que el coche se volviera ingobernable al alcanzar la primera bajada.\n\nAl lado del informe reposaba una pequeña caja de metal oxidado. Carlos la abrió y el tintineo sordo de la pesada llave de hierro forjado [SFX:llave_cerradura] le devolvió un escalofrío inmediato; era la llave que abría el cierre secreto del sótano, el acceso a las entrañas de la finca que su padre siempre le prohibió tocar.\n\nPero lo peor no era el dictamen del perito. Lo verdaderamente siniestro aguardaba en el anexo fotográfico. Carlos deslizó la primera ampliación a color. En la imagen, el vehículo de María Luz aparecía deformado contra el quitamiedos, con el parabrisas reducido a esquirlas [SFX:vidrio_roto]. Y sin embargo, posada en el centro exacto del asiento del copiloto, intacta entre los restos pulverizados, destacaba una silueta inconfundible: una figurilla de cera negra con forma de niño, idéntica a la que él había encontrado días atrás bajo su propia almohada.\n\nCarlos contuvo la respiración [SFX:respiracion], sintiendo cómo el pulso le martilleaba en las sienes [SFX:latido]. Al pie de la fotografía, garabateada con un lápiz de grafito gastado, alguien había añadido una anotación breve pero asfixiante: «¿Quién la puso allí?».\n\nEn el silencio sepulcral del despacho, el péndulo de la pared mantenía su compás implacable [SFX:reloj]. Los ojos vacíos de la figurilla en la foto parecían devolverle la mirada desde el papel. ¿Qué relación tenía esa cera negra con el culpable, y cómo había podido entrar en el vehículo antes de que María Luz se estrellara en la noche?"
+     "texto": "Carlos cruzó el pasillo en penumbra, apretando la mandíbula mientras sus pasos [SFX:pasos] resonaban sobre la tarima antigua. Entró en su despacho, un cuarto austero dominado por un escritorio de roble macizo donde el peso de las deudas y los expedientes parecía haber quebrado el aire. La vieja madera gimió bajo su peso al cerrar la puerta tras de sí [SFX:madera_cruje]. Arrastró la silla con pesadez [SFX:silla_arrastre] y encendió la lámpara de sobremesa, cuya bombilla arrojó un círculo de luz amarillenta y temblorosa sobre los documentos periciales que acababan de llegar de la comandancia.\n\nAllí estaba la carpeta oficial. El informe pericial sobre el accidente de María Luz en aquella curva cerrada de la sierra. Carlos pasó las hojas con dedos rígidos hasta llegar al dictamen mecánico. La conclusión era inapelable, redactada con esa fría burocracia que congela la sangre: el cable de los frenos no había cedido por desgaste ni fatiga del metal. Había sido seccionado deliberadamente con una herramienta de precisión quirúrgica. Un corte limpio, milimétrico, ejecutado por alguien que sabía exactamente qué cercenar para que el coche se volviera ingobernable al alcanzar la primera bajada.\n\nAl lado del informe reposaba una pequeña caja de metal oxidado. Carlos la abrió y el tintineo sordo de la pesada llave de hierro forjado [SFX:llave_cerradura] le devolvió un escalofrío inmediato; era la llave que abría el cierre secreto del sótano, el acceso a las entrañas de la finca que su padre siempre le prohibió tocar.\n\nPero lo peor no era el dictamen del perito. Lo verdaderamente siniestro aguardaba en el anexo fotográfico. Carlos deslizó la primera ampliación a color. En la imagen, el vehículo de María Luz aparecía deformado contra el quitamiedos, con el parabrisas reducido a esquirlas [SFX:vidrio_roto]. Y sin embargo, posada en el centro exacto del asiento del copiloto, intacta entre los restos pulverizados, destacaba una silueta inconfundible: una figurilla de cera negra con forma de niño, idéntica a la que él había encontrado días atrás bajo su propia almohada.\n\nCarlos contuvo la respiración [SFX:respiracion], sintiendo cómo el pulso le martilleaba en las sienes [SFX:latido]. Al pie de la fotografía, garabateada con un lápiz de grafito gastado, alguien había añadido una anotación breve pero asfixiante: «¿Quién la puso allí?».\n\nEn el silencio sepulcral del despacho, el péndulo de la pared mantenía su compás implacable [SFX:reloj]. Los ojos vacíos de la figurilla en la foto parecían devolverle la mirada desde el papel. ¿Qué relación tenía esa cera negra con el culpable, y cómo había podido entrar en el vehículo antes de que María Luz se estrellara en la noche?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "A dim corridor of the Marquez manor, Carlos Márquez walking alone, shoulders hunched, his footsteps echoing on ancient floorboards, light from a single wall lantern casting long shadows",
+       "trecho": "Carlos cruzó el pasillo en penumbra, apretando la mandíbula mientras sus pasos [SFX:pasos] resonaban sobre la tarima antigua.",
+       "_alvo": "img/p1_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos enters a austere office, a massive oak desk dominates the room, papers and ledgers stacked like mountains, the air feels heavy with debt and history",
+       "trecho": "Entró en su despacho, un cuarto austero dominado por un escritorio de roble macizo donde el peso de las deudas y los expedientes parecía haber quebrado el aire.",
+       "_alvo": "img/p1_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_9.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos closes the heavy door, the old wood groans as it shuts, a low creak reverberating through the manor’s walls",
+       "trecho": "La vieja madera gimió bajo su peso al cerrar la puerta tras de sí [SFX:madera_cruje].",
+       "_alvo": "img/p1_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of hands",
+       "prompt_en": "Carlos pulls the heavy chair, sets it back, flips on a desk lamp, amber glow spilling over scattered documents, the light flickers slightly",
+       "trecho": "Arrastró la silla con pesadez [SFX:silla_arrastre] y encendió la lámpara de sobremesa, cuya bombilla arrojó un círculo de luz amarillenta y temblorosa sobre los documentos periciales que acababan de llegar de la comandancia.",
+       "_alvo": "img/p1_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_18.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos lifts a thick folder, the official case file on the accident of María Luz, its cover stiff with age, the paper crisp under his fingertips",
+       "trecho": "Allí estaba la carpeta oficial. El informe pericial sobre el accidente de María Luz en aquella curva cerrada de la sierra.",
+       "_alvo": "img/p1_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_5.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos flips through pages, his fingers stiff, eyes scanning the pages of the mechanical report, the room quiet except for a faint ticking of a wall clock",
+       "trecho": "Carlos pasó las hojas con dedos rígidos hasta llegar al dictamen mecánico.",
+       "_alvo": "img/p1_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_14.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of paper",
+       "prompt_en": "A section of the report, the conclusion written in cold bureaucratic language, the sentence about the brake cable, the tone chilling in the stillness of the room",
+       "trecho": "La conclusión era inapelable, redactada con esa fría burocracia que congela la sangre: el cable de los frenos no había cedido por desgaste ni fatiga del metal.",
+       "_alvo": "img/p1_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_8.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos reads the phrase about a deliberate, surgical cut, the words echoing in his mind, the atmosphere thick with dread",
+       "trecho": "Había sido seccionado deliberadamente con una herramienta de precisión quirúrgica.",
+       "_alvo": "img/p1_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_10.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "The description of a precise, milimetric severing, the implication of a skilled hand, Carlos’s face tightening as he absorbs the implication",
+       "trecho": "Un corte limpio, milimétrico, ejecutado por alguien que sabía exactamente qué cercenar para que el coche se volviera ingobernable al alcanzar la primera bajada.",
+       "_alvo": "img/p1_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_21.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up of hands",
+       "prompt_en": "Beside the report, a small rusted metal box sits, Carlos lifts it, the heavy iron key inside glints in the lamp’s amber light",
+       "trecho": "Al lado del informe reposaba una pequeña caja de metal oxidado.",
+       "_alvo": "img/p1_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos inserts the iron key into the lock of a hidden cellar door, the key turns, a metallic click echoes, the lock creaks open to reveal darkness below",
+       "trecho": "Carlos la abrió y el tintineo sordo de la pesada llave de hierro forjado [SFX:llave_cerradura] le devolvió un escalofrío inmediato; era la llave que abría el cierre secreto del sótano,",
+       "_alvo": "img/p1_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos’s expression shifts from relief to unease as he realizes the cellar’s forbidden nature, the air colder, the silence deeper",
+       "trecho": "el acceso a las entrañas de la finca que su padre siempre le prohibió tocar. Pero lo peor no era el dictamen del perito.",
+       "_alvo": "img/p1_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos pulls a photo from the annex, a color enlargement of the car accident, the image framed by the desk lamp’s glow",
+       "trecho": "Lo verdaderamente siniestro aguardaba en el anexo fotográfico. Carlos deslizó la primera ampliación a color.",
+       "_alvo": "img/p1_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_9.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of photo",
+       "prompt_en": "The vehicle of María Luz, crushed against a roadside fence, the windshield shattered into shards, the photo’s edges blurred by dust",
+       "trecho": "En la imagen, el vehículo de María Luz aparecía deformado contra el quitamiedos, con el parabrisas reducido a esquirlas [SFX:vidrio_roto].",
+       "_alvo": "img/p1_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up of photo",
+       "prompt_en": "In the center of the car’s interior, a black wax figurine of a child stands, its eyes empty, the figure identical to one Carlos had found on his pillow days before",
+       "trecho": "Y sin embargo, posada en el centro exacto del asiento del copiloto, intacta entre los restos pulverizados, destacaba una silueta inconfundible: una figurilla de cera negra con forma de niño,",
+       "_alvo": "img/p1_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos’s breath hitches, his pulse racing, the room feels colder, the lamp’s amber light flickers as he watches the figurine",
+       "trecho": "idéntica a la que él había encontrado días atrás bajo su propia almohada. Carlos contuvo la respiración [SFX:respiracion], sintiendo cómo el pulso le martilleaba en las sienes [SFX:latido].",
+       "_alvo": "img/p1_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_5.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of photo edge",
+       "prompt_en": "A smudged graphite note on the photo’s corner reads, in shaky handwriting, “Who put it there?” The question hangs in the air",
+       "trecho": "Al pie de la fotografía, garabateada con un lápiz de grafito gastado, alguien había añadido una anotación breve pero asfixiante: «¿Quién la puso allí?».",
+       "_alvo": "img/p1_3_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_8.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "A pendulum swings on the wall clock, its rhythm steady, the sound echoing in the quiet office",
+       "trecho": "En el silencio sepulcral del despacho, el péndulo de la pared mantenía su compás implacable [SFX:reloj].",
+       "_alvo": "img/p1_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_21.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up of figurine",
+       "prompt_en": "The empty eyes of the wax child seem to stare back, the figure’s gaze fixed, the lamp’s light casting a pale yellow halo over its features",
+       "trecho": "Los ojos vacíos de la figurilla en la foto parecían devolverle la mirada desde el papel.",
+       "_alvo": "img/p1_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Carlos looks from the photo to the figurine, pondering the connection, the manor’s silence pressing around him, the mystery deepening",
+       "trecho": "¿Qué relación tenía esa cera negra con el culpable, y cómo había podido entrar en el vehículo antes de que María Luz se estrellara en la noche?",
+       "_alvo": "img/p1_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_19.jpg"
+      }
+     ]
     },
     {
      "titulo": "La noche del primer aviso",
@@ -362,7 +1523,373 @@
        "sonido": "[SFX: trueno más cercano]"
       }
      ],
-     "texto": "Carlos no pudo dormir esa noche. Tras el entierro de María Luz, la casona de los Márquez se sentía más como un mausoleo que como un hogar. Fuera, la tormenta de febrero castigaba los muros de piedra de Villalba con una furia implacable [SFX:trueno]. Carlos se despojó de su abrigo de lana oscura, sintiendo el peso de la ruina familiar en los hombros, y se sentó en el borde de la cama. El único sonido en la habitación era el rítmico golpear del agua contra los cristales y el crujido profundo de las vigas centenarias sobre su cabeza [SFX:madera_cruje].\n\nAl deslizar la mano bajo la almohada para acomodarse, sus dedos tropezaron con algo sólido y helado. No eran sus llaves ni su teléfono. Retiró la tela con un movimiento brusco, casi instintivo. Allí, sobre la sábana blanca y pulcra, descansaba una figurilla de cera negra con la forma de un niño. El material tenía un brillo aceitoso y un olor penetrante, una mezcla de miel rancia y productos químicos de botica. Carlos la tomó entre sus manos, sintiendo cómo la cera se adhería levemente a su piel con un tacto pegajoso. Al acercarla a la tenue luz amarillenta de la lámpara, el corazón le dio un vuelco. En el costado de la figura, grabada con una presión deliberada, se distinguía una huella dactilar. No era una marca joven ni tersa; era un mapa de surcos profundos y piel apergaminada, la huella característica de una mano muy anciana.\n\n—¿Quién…? ¿Qué quiere decir esto? —murmuró para nadie, y su propia voz le pareció el lamento de un extraño en la penumbra.\n\nEn ese preciso instante, mientras sus dedos presionaban involuntariamente la base de la pequeña figura, un sonido seco y cortante resonó en la habitación [SFX:clic_metálico]. Fue un resorte metálico liberándose dentro de la mesita de noche. Carlos se quedó petrificado, con la respiración contenida. Lentamente, estiró la mano hacia el tirador de bronce y abrió el cajón que él mismo había cerrado bajo llave antes de salir hacia el cementerio.\n\nDentro no estaban sus cuentas ni sus documentos personales. En el fondo del cajón descansaba una hoja de papel amarillenta, arrancada de un libro de contabilidad antiguo. Tenía una sola palabra escrita con una caligrafía rígida, casi violenta, grabada con tanta fuerza que el papel estaba a punto de rasgarse: «Ezequiel». Un susurro gélido pareció recorrer el pasillo exterior, filtrándose por debajo de la puerta como una corriente de aire muerto [SFX:susurros]. Carlos sintió que el aire se volvía denso, irrespirable. Ezequiel. El nombre prohibido. El nombre del hermano mayor de su padre, aquel que desapareció en la sierra en mil novecientos cincuenta y cinco y del que nunca se volvió a hablar en la familia.\n\nUn rayo iluminó la habitación por un segundo, revelando la silueta de Carlos temblando con el papel apretado contra el pecho [SFX:trueno]. ¿Qué secreto esconde ese nombre para que alguien lo rescate del olvido justo ahora, entre accidentes mortales y figuras de cera? ¿Quién en esa casa recordaba todavía el rostro del niño sacrificado?"
+     "texto": "Carlos no pudo dormir esa noche. Tras el entierro de María Luz, la casona de los Márquez se sentía más como un mausoleo que como un hogar. Fuera, la tormenta de febrero castigaba los muros de piedra de Villalba con una furia implacable [SFX:trueno]. Carlos se despojó de su abrigo de lana oscura, sintiendo el peso de la ruina familiar en los hombros, y se sentó en el borde de la cama. El único sonido en la habitación era el rítmico golpear del agua contra los cristales y el crujido profundo de las vigas centenarias sobre su cabeza [SFX:madera_cruje].\n\nAl deslizar la mano bajo la almohada para acomodarse, sus dedos tropezaron con algo sólido y helado. No eran sus llaves ni su teléfono. Retiró la tela con un movimiento brusco, casi instintivo. Allí, sobre la sábana blanca y pulcra, descansaba una figurilla de cera negra con la forma de un niño. El material tenía un brillo aceitoso y un olor penetrante, una mezcla de miel rancia y productos químicos de botica. Carlos la tomó entre sus manos, sintiendo cómo la cera se adhería levemente a su piel con un tacto pegajoso. Al acercarla a la tenue luz amarillenta de la lámpara, el corazón le dio un vuelco. En el costado de la figura, grabada con una presión deliberada, se distinguía una huella dactilar. No era una marca joven ni tersa; era un mapa de surcos profundos y piel apergaminada, la huella característica de una mano muy anciana.\n\n—¿Quién…? ¿Qué quiere decir esto? —murmuró para nadie, y su propia voz le pareció el lamento de un extraño en la penumbra.\n\nEn ese preciso instante, mientras sus dedos presionaban involuntariamente la base de la pequeña figura, un sonido seco y cortante resonó en la habitación [SFX:clic_metálico]. Fue un resorte metálico liberándose dentro de la mesita de noche. Carlos se quedó petrificado, con la respiración contenida. Lentamente, estiró la mano hacia el tirador de bronce y abrió el cajón que él mismo había cerrado bajo llave antes de salir hacia el cementerio.\n\nDentro no estaban sus cuentas ni sus documentos personales. En el fondo del cajón descansaba una hoja de papel amarillenta, arrancada de un libro de contabilidad antiguo. Tenía una sola palabra escrita con una caligrafía rígida, casi violenta, grabada con tanta fuerza que el papel estaba a punto de rasgarse: «Ezequiel». Un susurro gélido pareció recorrer el pasillo exterior, filtrándose por debajo de la puerta como una corriente de aire muerto [SFX:susurros]. Carlos sintió que el aire se volvía denso, irrespirable. Ezequiel. El nombre prohibido. El nombre del hermano mayor de su padre, aquel que desapareció en la sierra en mil novecientos cincuenta y cinco y del que nunca se volvió a hablar en la familia.\n\nUn rayo iluminó la habitación por un segundo, revelando la silueta de Carlos temblando con el papel apretado contra el pecho [SFX:trueno]. ¿Qué secreto esconde ese nombre para que alguien lo rescate del olvido justo ahora, entre accidentes mortales y figuras de cera? ¿Quién en esa casa recordaba todavía el rostro del niño sacrificado?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low key lighting from a single oil lamp",
+       "prompt_en": "Medium shot of a weary man sitting on the edge of a bed in a dimly lit stone bedroom, oil lamp casting long shadows, cold grey walls, faint yellow wax glow",
+       "trecho": "Carlos no pudo dormir esa noche. Tras el entierro de María Luz, la casona de los Márquez se sentía más como un mausoleo que como un hogar.",
+       "_alvo": "img/p1_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_18.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Establishing wide shot",
+       "busca_en": "candle flame dark",
+       "trecho": "Fuera, la tormenta de febrero castigaba los muros de piedra de Villalba con una furia implacable [SFX:trueno].",
+       "_conferido": true,
+       "prompt_en": "stormy stone village night, dark eerie cinematic scene matching: Fuera, la tormenta de febrero castigaba los muros de piedra de Villalba con una furia implacable .",
+       "_alvo": "img/p1_4_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Full body shot, side view, harsh directional light from a window",
+       "prompt_en": "Full body side view of a man removing a dark wool coat, stone walls, cold grey palette, wind rattling shutters",
+       "trecho": "Carlos se despojó de su abrigo de lana oscura, sintiendo el peso de la ruina familiar en los hombros, y se sentó en el borde de la cama.",
+       "_alvo": "img/p1_4_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_10.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of window with rain, interior wooden beams",
+       "prompt_en": "Close-up of rain hitting stained glass window, wooden beams creaking, dim candlelight, cold greys",
+       "trecho": "El único sonido en la habitación era el rítmico golpear del agua contra los cristales y el crujido profundo de las vigas centenarias sobre su cabeza [SFX:madera_cruje].",
+       "_alvo": "img/p1_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_15.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point of view, hand reaching under pillow",
+       "prompt_en": "POV of a hand sliding under a white pillow, discovering a cold solid object, low light, yellow wax glow",
+       "trecho": "Al deslizar la mano bajo la almohada para acomodarse, sus dedos tropezaron con algo sólido y helado. No eran sus llaves ni su teléfono.",
+       "_alvo": "img/p1_4_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_7.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, top-down, soft rim light",
+       "prompt_en": "Top-down detail of a black wax figurine of a child on a crisp white sheet, oil lamp halo, oil sheen on wax",
+       "trecho": "Retiró la tela con un movimiento brusco, casi instintivo. Allí, sobre la sábana blanca y pulcra, descansaba una figurilla de cera negra con la forma de un niño.",
+       "_alvo": "img/p1_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Extreme close-up, texture",
+       "prompt_en": "Extreme close-up of black wax surface, oily sheen, faint scent implied, cold yellow light",
+       "trecho": "El material tenía un brillo aceitoso y un olor penetrante, una mezcla de miel rancia y productos químicos de botica.",
+       "_alvo": "img/p1_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium close-up, hand holding figurine",
+       "prompt_en": "Medium close-up of a man's hand gripping the black wax figurine, wax slightly sticking to skin, candlelight",
+       "trecho": "Carlos la tomó entre sus manos, sintiendo cómo la cera se adhería levemente a su piel con un tacto pegajoso.",
+       "_alvo": "img/p1_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, lamp illumination",
+       "prompt_en": "Close-up of the wax figurine illuminated by a dim yellow lamp, shadows accentuating its eerie shape",
+       "trecho": "Al acercarla a la tenue luz amarillenta de la lámpara, el corazón le dio un vuelco.",
+       "_alvo": "img/p1_4_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Extreme close-up, fingerprint detail",
+       "prompt_en": "Extreme close-up of an engraved fingerprint on the side of the wax figurine, deep furrowed lines, cold light",
+       "trecho": "En el costado de la figura, grabada con una presión deliberada, se distinguía una huella dactilar.",
+       "_alvo": "img/p1_4_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, profile, anguished expression",
+       "prompt_en": "Medium profile shot of a man whispering to himself, eyes wide, candle flickering, cold grey walls",
+       "trecho": "No era una marca joven ni tersa; era un mapa de surcos profundos y piel apergaminada, la huella característica de una mano muy anciana. —¿Quién…? ¿Qué quiere decir esto?",
+       "_alvo": "img/p1_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_14.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, mouth partially lit",
+       "prompt_en": "Close-up of a man's mouth murmuring, breath visible in cold air, dim lamp glow",
+       "trecho": "—murmuró para nadie, y su propia voz le pareció el lamento de un extraño en la penumbra.",
+       "_alvo": "img/p1_4_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot, sound emphasis",
+       "busca_en": "moon clouds night",
+       "trecho": "En ese preciso instante, mientras sus dedos presionaban involuntariamente la base de la pequeña figura, un sonido seco y cortante resonó en la habitación [SFX:clic_metálico].",
+       "_conferido": true,
+       "prompt_en": "metal spring release, dark eerie cinematic scene matching: En ese preciso instante, mientras sus dedos presionaban involuntariamente la base de la pequeña figura, un sonido seco y cortante resonó en la habitación .",
+       "_alvo": "img/p1_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, frozen posture",
+       "prompt_en": "Medium shot of a man frozen in place, eyes wide, hand hovering near a nightstand, candlelight casting long shadows",
+       "trecho": "Fue un resorte metálico liberándose dentro de la mesita de noche. Carlos se quedó petrificado, con la respiración contenida.",
+       "_alvo": "img/p1_4_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_2.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point of view, hand pulling drawer pull",
+       "prompt_en": "POV of a hand grasping a bronze drawer pull, old wood, dim light, dust motes floating",
+       "trecho": "Lentamente, estiró la mano hacia el tirador de bronce y abrió el cajón que él mismo había cerrado bajo llave antes de salir hacia el cementerio.",
+       "_alvo": "img/p1_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_8.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Detail shot, paper on wood",
+       "prompt_en": "Detail of a yellowed paper sheet lying in an old wooden drawer, torn from an ancient ledger, faint ink",
+       "trecho": "Dentro no estaban sus cuentas ni sus documentos personales. En el fondo del cajón descansaba una hoja de papel amarillenta, arrancada de un libro de contabilidad antiguo.",
+       "_alvo": "img/p1_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up, word highlighted",
+       "prompt_en": "Close-up of a single word 'Ezequiel' written in rigid, forceful hand on the aged paper, candlelight emphasizing the ink",
+       "trecho": "Tenía una sola palabra escrita con una caligrafía rígida, casi violenta, grabada con tanta fuerza que el papel estaba a punto de rasgarse: «Ezequiel».",
+       "_alvo": "img/p1_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Establishing atmospheric shot",
+       "busca_en": "storm clouds night",
+       "trecho": "Un susurro gélido pareció recorrer el pasillo exterior, filtrándose por debajo de la puerta como una corriente de aire muerto [SFX:susurros]. Carlos sintió que el aire se volvía denso, irrespirable.",
+       "_conferido": true,
+       "prompt_en": "cold hallway wind, dark eerie cinematic scene matching: Un susurro gélido pareció recorrer el pasillo exterior, filtrándose por debajo de la puerta como una corriente de aire muerto . Carlos sintió que el aire se volvía denso, irrespirable.",
+       "_alvo": "img/p1_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, silhouette against doorway",
+       "prompt_en": "Medium silhouette of a man standing in a doorway, clutching the paper, cold yellow light behind him, shadows swallowing the room",
+       "trecho": "Ezequiel. El nombre prohibido.",
+       "_alvo": "img/p1_4_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, old family portrait blurred",
+       "prompt_en": "Close-up of a faded family portrait on the wall, only the outline of a stern older man visible, cold greys",
+       "trecho": "El nombre del hermano mayor de su padre, aquel que desapareció en la sierra en mil novecientos cincuenta y cinco y del que nunca se volvió a hablar en la familia.",
+       "_alvo": "img/p1_4_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Quick flash shot",
+       "busca_en": "light flash interior",
+       "trecho": "Un rayo iluminó la habitación por un segundo, revelando la silueta de Carlos temblando con el papel apretado contra el pecho [SFX:trueno].",
+       "_conferido": true,
+       "_video": {
+        "id": 90447,
+        "url": "https://cdn.pixabay.com/video/2021/10/01/90447-626004877_large.mp4"
+       },
+       "_alvo": "img/p1_4_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, trembling hands",
+       "prompt_en": "Close-up of a man's trembling hands clutching the yellowed paper to his chest, candlelight flickering, cold atmosphere",
+       "trecho": "¿Qué secreto esconde ese nombre para que alguien lo rescate del olvido justo ahora, entre accidentes mortales y figuras de cera?",
+       "_alvo": "img/p1_4_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_16.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, figurine in shadow",
+       "prompt_en": "Detail of the black wax figurine placed in deep shadow, only its outline visible, faint glow from candle, circles of light around it",
+       "trecho": "¿Quién en esa casa recordaba todavía el rostro del niño sacrificado?",
+       "_alvo": "img/p1_4_22.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_22.jpg"
+      }
+     ]
     },
     {
      "titulo": "El taller de Teresa y el pasado médico",
@@ -404,7 +1931,330 @@
        "sonido": "[SFX: latido bajo y constante]"
       }
      ],
-     "texto": "La respuesta no estaba en el papel que Carlos sostenía, sino un piso más arriba, en el lugar donde la casona guardaba su aliento más podrido. Mientras el trueno retumbaba con una fuerza que hacía vibrar los cristales de toda la propiedad [SFX:trueno], en una habitación sin ventanas que olía a miel quemada y a desinfectante, Teresa Márquez movía sus manos con una precisión que no encajaba con su supuesta demencia.\n\n[SFX:madera_cruje] La vieja silla de roble protestó cuando la anciana se inclinó sobre una mesa de trabajo cubierta de manchas oscuras. Bajo la luz amarillenta de una bombilla que oscilaba, creando sombras alargadas que parecían cobrar vida en las esquinas, Teresa dejó caer un objeto metálico sobre la madera. [SFX:golpe_seco]. Era un bisturí quirúrgico, de acero inoxidable, tan afilado que su brillo hería la vista. Sus ojos, de un azul pálido y gélido, se clavaron en el instrumento con una familiaridad aterradora.\n\n\"Ese niño nunca debió morir\", susurró ella para nadie, y su voz no era la de una mujer perdida en la niebla de la edad, sino la de alguien que finalmente ha dictado una sentencia. [SFX:susurros]. En la pared, clavado con un alfiler oxidado, un recorte de prensa de mil novecientos cincuenta y cinco mostraba el rostro borroso de un pequeño de apenas seis años: Ezequiel Márquez. Era el hermano que la historia oficial de la familia había intentado enterrar bajo capas de silencio y olvido, pero que allí, en ese taller clandestino, parecía presidirlo todo.\n\nA un lado de la mesa, una gran caja de madera permanecía abierta, desbordando un contenido macabro. Cientos de figurillas de cera negra, pequeñas, detalladas y deformes, se amontonaban unas sobre otras. [SFX:respiracion]. Teresa tomó una entre sus dedos, todavía tibia por el calor del fogón. Al presionar la cera blanda, dejó grabada la huella dactilar de una piel anciana y desgastada; la misma marca exacta que los peritos encontrarían después en el asiento del copiloto del coche destrozado de María Luz.\n\nCerca del cuenco donde la cera se derretía lentamente, un libro de tapas de cuero descansaba abierto. Era el Tratado de las Sombras Familiares. La página ciento doce estaba marcada con un rastro de hollín, subrayando una única palabra con un trazo rojo que parecía sangre seca: sacrificio. [SFX:latido].\n\nTeresa volvió a empuñar el bisturí. Lo sostuvo con la firmeza implacable de la enfermera que fue hace décadas, antes de que la fortuna de los Márquez la asfixiara. El mismo pulso que, días atrás, se había deslizado bajo el coche de su propia hija para seccionar el cable de los frenos con un solo corte limpio y quirúrgico. [SFX:golpe_seco].\n\n¿Qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad? ¿Es posible que la salvación de un linaje maldito requiera, necesariamente, de una disección final?"
+     "texto": "La respuesta no estaba en el papel que Carlos sostenía, sino un piso más arriba, en el lugar donde la casona guardaba su aliento más podrido. Mientras el trueno retumbaba con una fuerza que hacía vibrar los cristales de toda la propiedad [SFX:trueno], en una habitación sin ventanas que olía a miel quemada y a desinfectante, Teresa Márquez movía sus manos con una precisión que no encajaba con su supuesta demencia.\n\n[SFX:madera_cruje] La vieja silla de roble protestó cuando la anciana se inclinó sobre una mesa de trabajo cubierta de manchas oscuras. Bajo la luz amarillenta de una bombilla que oscilaba, creando sombras alargadas que parecían cobrar vida en las esquinas, Teresa dejó caer un objeto metálico sobre la madera. [SFX:golpe_seco]. Era un bisturí quirúrgico, de acero inoxidable, tan afilado que su brillo hería la vista. Sus ojos, de un azul pálido y gélido, se clavaron en el instrumento con una familiaridad aterradora.\n\n\"Ese niño nunca debió morir\", susurró ella para nadie, y su voz no era la de una mujer perdida en la niebla de la edad, sino la de alguien que finalmente ha dictado una sentencia. [SFX:susurros]. En la pared, clavado con un alfiler oxidado, un recorte de prensa de mil novecientos cincuenta y cinco mostraba el rostro borroso de un pequeño de apenas seis años: Ezequiel Márquez. Era el hermano que la historia oficial de la familia había intentado enterrar bajo capas de silencio y olvido, pero que allí, en ese taller clandestino, parecía presidirlo todo.\n\nA un lado de la mesa, una gran caja de madera permanecía abierta, desbordando un contenido macabro. Cientos de figurillas de cera negra, pequeñas, detalladas y deformes, se amontonaban unas sobre otras. [SFX:respiracion]. Teresa tomó una entre sus dedos, todavía tibia por el calor del fogón. Al presionar la cera blanda, dejó grabada la huella dactilar de una piel anciana y desgastada; la misma marca exacta que los peritos encontrarían después en el asiento del copiloto del coche destrozado de María Luz.\n\nCerca del cuenco donde la cera se derretía lentamente, un libro de tapas de cuero descansaba abierto. Era el Tratado de las Sombras Familiares. La página ciento doce estaba marcada con un rastro de hollín, subrayando una única palabra con un trazo rojo que parecía sangre seca: sacrificio. [SFX:latido].\n\nTeresa volvió a empuñar el bisturí. Lo sostuvo con la firmeza implacable de la enfermera que fue hace décadas, antes de que la fortuna de los Márquez la asfixiara. El mismo pulso que, días atrás, se había deslizado bajo el coche de su propia hija para seccionar el cable de los frenos con un solo corte limpio y quirúrgico. [SFX:golpe_seco].\n\n¿Qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad? ¿Es posible que la salvación de un linaje maldito requiera, necesariamente, de una disección final?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, interior of a dim attic room in a stone house, shadows dominating the space, a dusty floor, cold grey lighting, creating an atmosphere of decay and hidden secrets, cinematic realism.",
+       "trecho": "La respuesta no estaba en el papel que Carlos sostenía, sino un piso más arriba, en el lugar donde la casona guardaba su aliento más podrido.",
+       "_alvo": "img/p1_5_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_22.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "thunderstorm rain window glass",
+       "trecho": "Mientras el trueno retumbaba con una fuerza que hacía vibrar los cristales de toda la propiedad [SFX:trueno], en una habitación sin ventanas que olía a miel quemada y a desinfectante,",
+       "_conferido": true,
+       "_video": {
+        "id": 305,
+        "url": "https://cdn.pixabay.com/video/2015/08/11/305-135918495_large.mp4"
+       },
+       "_alvo": "img/p1_5_1.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, elderly woman with pale blue eyes standing in a dark workshop, moving her hands with precise, clinical gestures, harsh directional light casting long shadows, cold grey palette, cinematic.",
+       "trecho": "Teresa Márquez movía sus manos con una precisión que no encajaba con su supuesta demencia.",
+       "_alvo": "img/p1_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "plano medio de espaldas",
+       "prompt_en": "Medium shot from behind, elderly woman leaning over a wooden workbench stained with dark spots, an old oak chair creaking under her weight, dim lighting, focus on her posture and the table.",
+       "trecho": "[SFX:madera_cruje] La vieja silla de roble protestó cuando la anciana se inclinó sobre una mesa de trabajo cubierta de manchas oscuras.",
+       "_alvo": "img/p1_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano de manos",
+       "prompt_en": "Close-up of hands dropping a small object onto a wooden table, a single light bulb swinging above creating distorted shadows, dark atmospheric background, focus on the motion.",
+       "trecho": "Bajo la luz amarillenta de una bombilla que oscilaba, creando sombras alargadas que parecían cobrar vida en las esquinas, Teresa dejó caer un objeto metálico sobre la madera. [SFX:golpe_seco].",
+       "_alvo": "img/p1_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "primer plano extremo",
+       "prompt_en": "Extreme close-up of a surgical scalpel made of stainless steel resting on dark wood, sharp reflection of light on the blade, high contrast, cold sterile lighting, cinematic macro.",
+       "trecho": "Era un bisturí quirúrgico, de acero inoxidable, tan afilado que su brillo hería la vista.",
+       "_alvo": "img/p1_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_15.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "primer plano de ojos",
+       "prompt_en": "Close-up of pale blue eyes staring intently at a metallic object below, intense focus, harsh light hitting the face creating deep shadows, expression of terrifying familiarity, cinematic.",
+       "trecho": "Sus ojos, de un azul pálido y gélido, se clavaron en el instrumento con una familiaridad aterradora.",
+       "_alvo": "img/p1_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "plano medio lateral",
+       "prompt_en": "Medium shot from the side, elderly woman whispering in the darkness, mouth slightly open, expression severe and judgmental, dim yellow light from a bulb, cold grey tones.",
+       "trecho": "\"Ese niño nunca debió morir\", susurró ella para nadie, y su voz no era la de una mujer perdida en la niebla de la edad, sino la de alguien que finalmente ha dictado una sentencia.",
+       "_alvo": "img/p1_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_4.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "dust particles dark light beam, dark eerie cinematic scene matching: .",
+       "busca_en": "candle flame dark",
+       "trecho": "[SFX:susurros].",
+       "_conferido": true,
+       "_alvo": "img/p1_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of an old newspaper clipping pinned to a stone wall with a rusty pin, blurry photo of a young child, aged paper texture, harsh directional light, no readable text.",
+       "trecho": "En la pared, clavado con un alfiler oxidado, un recorte de prensa de mil novecientos cincuenta y cinco mostraba el rostro borroso de un pequeño de apenas seis años: Ezequiel Márquez.",
+       "_alvo": "img/p1_5_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_14.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Detail shot of the newspaper clipping on the wall, emphasizing the worn texture and the shadow of the wall, implying a forgotten family secret, cold lighting.",
+       "trecho": "Era el hermano que la historia oficial de la familia había intentado enterrar bajo capas de silencio y olvido, pero que allí, en ese taller clandestino, parecía presidirlo todo.",
+       "_alvo": "img/p1_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_19.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of a large open wooden box on a table, overflowing with small black wax figures, chaotic arrangement, dim lighting, focus on the quantity and texture.",
+       "trecho": "A un lado de la mesa, una gran caja de madera permanecía abierta, desbordando un contenido macabro.",
+       "_alvo": "img/p1_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano de manos",
+       "prompt_en": "Close-up of elderly wrinkled hands picking up a small, warm black wax figure from a pile, delicate and precise movement, shallow depth of field, warm glow from a nearby source.",
+       "trecho": "Cientos de figurillas de cera negra, pequeñas, detalladas y deformes, se amontonaban unas sobre otras. [SFX:respiracion]. Teresa tomó una entre sus dedos, todavía tibia por el calor del fogón.",
+       "_alvo": "img/p1_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano extremo",
+       "prompt_en": "Extreme close-up of fingers pressing a fingerprint into soft black wax, detailed skin texture of an old person, cold lighting, focus on the imprint being formed.",
+       "trecho": "Al presionar la cera blanda, dejó grabada la huella dactilar de una piel anciana y desgastada; la misma marca exacta que los peritos encontrarían después en el asiento del copiloto del coche destrozado de María Luz.",
+       "_alvo": "img/p1_5_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of an old leather-bound book lying open on a table next to a melting wax container, worn pages, dim yellow light, no readable text, focus on the object's age.",
+       "trecho": "Cerca del cuenco donde la cera se derretía lentamente, un libro de tapas de cuero descansaba abierto. Era el Tratado de las Sombras Familiares.",
+       "_alvo": "img/p1_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of a page in an old book, one word underlined in red that looks like dried blood, smudge of soot on the page, harsh lighting, focusing on the mark.",
+       "trecho": "La página ciento doce estaba marcada con un rastro de hollín, subrayando una única palabra con un trazo rojo que parecía sangre seca: sacrificio. [SFX:latido].",
+       "_alvo": "img/p1_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "plano medio contrapicado",
+       "prompt_en": "Low angle medium shot, elderly woman holding a scalpel with firm, unstoppable strength, looking down with determination, dramatic lighting from above, cold grey tones.",
+       "trecho": "Teresa volvió a empuñar el bisturí. Lo sostuvo con la firmeza implacable de la enfermera que fue hace décadas, antes de que la fortuna de los Márquez la asfixiara.",
+       "_alvo": "img/p1_5_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "plano detalle de manos",
+       "prompt_en": "Close-up of hands gripping a tool with clinical precision, implying a past medical profession, tense atmosphere, focus on the steady, expert movement.",
+       "trecho": "El mismo pulso que, días atrás, se había deslizado bajo el coche de su propia hija para seccionar el cable de los frenos con un solo corte limpio y quirúrgico.",
+       "_alvo": "img/p1_5_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "dark foggy forest night",
+       "trecho": "[SFX:golpe_seco]. ¿Qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad?",
+       "_conferido": true,
+       "_video": {
+        "id": 81674,
+        "url": "https://cdn.pixabay.com/video/2021/07/16/81674-576083173_large.mp4"
+       },
+       "_alvo": "img/p1_5_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of the empty workshop, the box of wax figures and the scalpel on the table, a single light bulb swinging, creating a sense of impending finality, cold and silent.",
+       "trecho": "¿Es posible que la salvación de un linaje maldito requiera, necesariamente, de una disección final?",
+       "_alvo": "img/p1_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_19.jpg"
+      }
+     ]
     },
     {
      "titulo": "El desenlace en el pozo",
@@ -446,7 +2296,343 @@
        "sonido": "[SFX: golpe seco de la tapa cerrándose]"
       }
      ],
-     "texto": "Carlos se quedó parado frente al Pozo Viejo, la llave de hierro forjado vibrando entre sus dedos como un latido. La tapa, cubierta de musgo y sombras, se movía con un susurro que parecía un eco de un pasado enterrado. \n—¿Vienes a jugar, hermano?—se escuchó, una voz que no era la de la tierra, sino el eco de una madre que había perdido su cordura.\n\n \n\nEl metal chirrió, un lamento que reverberó en las paredes de piedra y se coló hasta el corazón del lugar. Los dos ojos de Carlos, uno de un hombre que había visto el secreto y otro de un hijo que todavía no lo había comprendido, se reflejaron en la superficie húmeda del pozo. \n\n \n\nCon una mano temblorosa, Teresa, cuya figura era apenas una sombra, empujó su cuerpo hacia la entrada. El peso de la llave y el terror del desconocido se mezclaron en un instante donde el tiempo parecía detenerse. \n\n—¡No…!—exclamó Carlos, la voz rasgándose como un grito de un caballo que ha perdido su paso. \n\n \n\nEl agua se agitó, una ola que se lanzó como una ola de espuma sobre la figura de la cera negra que flotaba, sus ojos pálidos como la luna que se ocultaba tras la niebla de la sierra. \n\n \n\nUna voz susurró, casi un suspiro: “Ezequiel…” La palabra se deslizó entre los muros de piedra, como una daga que se desliza entre los huesos. \n\n \n\nEl golpe resonó, el sonido de la tapa cerrándose con un ruido que era tanto un latido de corazón como un golpe de muerte. \n\n \n\nEl silencio que siguió fue más profundo que el silencio de la noche. Carlos, aún temblando, escuchó el eco de su propio respiración, una respiración que se mezclaba con la bruma que se colaba entre los troncos del bosque. \n\n \n\nSe preguntó, en ese instante, quién había arrastrado al hermano al pozo. ¿Fue la mano de Teresa, la que había decidido que la familia debía pagar por un secreto que había sido enterrado en la tierra? ¿O había sido la mano del mismo destino, que, con la misma ferocidad con la que cortó los frenos de María Luz, arrastró a Carlos a la profundidad? \n\n \n\nEl agua se volvió más densa, como si la tierra misma intentara proteger su secreto. La figura de cera, ahora flotando sin rumbo, parecía un testigo silencioso de una historia que había esperado más de sesenta años para mostrarse. \n\n \n\nY ahí, justo cuando el eco de la campana se desvanecía en el aire húmedo, una pregunta se coló entre los muros: ¿qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad? \n\nLa respuesta, como la figura de cera que se hundía lentamente, se perdió en la niebla. ¿Será que la salvación de un linaje maldito requiere, necesariamente, de una disección final? El silencio se hizo más denso, y el pozo, con su agua que se movía como un espejo de la verdad, nos dejó con una pregunta sin respuesta y una sensación de que, tal vez, la historia aún no había terminado."
+     "texto": "Carlos se quedó parado frente al Pozo Viejo, la llave de hierro forjado vibrando entre sus dedos como un latido. La tapa, cubierta de musgo y sombras, se movía con un susurro que parecía un eco de un pasado enterrado. \n—¿Vienes a jugar, hermano?—se escuchó, una voz que no era la de la tierra, sino el eco de una madre que había perdido su cordura.\n\n \n\nEl metal chirrió, un lamento que reverberó en las paredes de piedra y se coló hasta el corazón del lugar. Los dos ojos de Carlos, uno de un hombre que había visto el secreto y otro de un hijo que todavía no lo había comprendido, se reflejaron en la superficie húmeda del pozo. \n\n \n\nCon una mano temblorosa, Teresa, cuya figura era apenas una sombra, empujó su cuerpo hacia la entrada. El peso de la llave y el terror del desconocido se mezclaron en un instante donde el tiempo parecía detenerse. \n\n—¡No…!—exclamó Carlos, la voz rasgándose como un grito de un caballo que ha perdido su paso. \n\n \n\nEl agua se agitó, una ola que se lanzó como una ola de espuma sobre la figura de la cera negra que flotaba, sus ojos pálidos como la luna que se ocultaba tras la niebla de la sierra. \n\n \n\nUna voz susurró, casi un suspiro: “Ezequiel…” La palabra se deslizó entre los muros de piedra, como una daga que se desliza entre los huesos. \n\n \n\nEl golpe resonó, el sonido de la tapa cerrándose con un ruido que era tanto un latido de corazón como un golpe de muerte. \n\n \n\nEl silencio que siguió fue más profundo que el silencio de la noche. Carlos, aún temblando, escuchó el eco de su propio respiración, una respiración que se mezclaba con la bruma que se colaba entre los troncos del bosque. \n\n \n\nSe preguntó, en ese instante, quién había arrastrado al hermano al pozo. ¿Fue la mano de Teresa, la que había decidido que la familia debía pagar por un secreto que había sido enterrado en la tierra? ¿O había sido la mano del mismo destino, que, con la misma ferocidad con la que cortó los frenos de María Luz, arrastró a Carlos a la profundidad? \n\n \n\nEl agua se volvió más densa, como si la tierra misma intentara proteger su secreto. La figura de cera, ahora flotando sin rumbo, parecía un testigo silencioso de una historia que había esperado más de sesenta años para mostrarse. \n\n \n\nY ahí, justo cuando el eco de la campana se desvanecía en el aire húmedo, una pregunta se coló entre los muros: ¿qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad? \n\nLa respuesta, como la figura de cera que se hundía lentamente, se perdió en la niebla. ¿Será que la salvación de un linaje maldito requiere, necesariamente, de una disección final? El silencio se hizo más denso, y el pozo, con su agua que se movía como un espejo de la verdad, nos dejó con una pregunta sin respuesta y una sensación de que, tal vez, la historia aún no había terminado.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Close-up detail shot, dim lantern light: Carlos Márquez's hand gripping the forged iron key, the key trembling like a heartbeat, stone walls of the Old Well covered in moss, cold grey palette",
+       "trecho": "Carlos se quedó parado frente al Pozo Viejo, la llave de hierro forjado vibrando entre sus dedos como un latido.",
+       "_alvo": "img/p1_6_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old stone lid opening",
+       "trecho": "La tapa, cubierta de musgo y sombras, se movía con un susurro que parecía un eco de un pasado enterrado.",
+       "_conferido": true,
+       "prompt_en": "old stone lid opening, dark eerie cinematic scene matching: La tapa, cubierta de musgo y sombras, se movía con un susurro que parecía un eco de un pasado enterrado.",
+       "_alvo": "img/p1_6_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_5.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot from behind the well",
+       "prompt_en": "Medium shot, low light: misty well opening, faint echoing voice whispering \"¿Vienes a jugar, hermano?\", shadows dancing on stone, pale yellow wax glow from a distant candle",
+       "trecho": "—¿Vienes a jugar, hermano?—se escuchó, una voz que no era la de la tierra, sino el eco de una madre que había perdido su cordura.",
+       "_alvo": "img/p1_6_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_17.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "metal creaking echo",
+       "trecho": "El metal chirrió, un lamento que reverberó en las paredes de piedra y se coló hasta el corazón del lugar.",
+       "_conferido": true,
+       "prompt_en": "metal creaking echo, dark eerie cinematic scene matching: El metal chirrió, un lamento que reverberó en las paredes de piedra y se coló hasta el corazón del lugar.",
+       "_alvo": "img/p1_6_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_10.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, over the shoulder",
+       "prompt_en": "Medium over‑the‑shoulder shot, candlelight flickering: Carlos' eyes reflected in the wet surface of the well, one eye hardened, the other wide with fear, stone texture emphasized",
+       "trecho": "Los dos ojos de Carlos, uno de un hombre que había visto el secreto y otro de un hijo que todavía no lo había comprendido, se reflejaron en la superficie húmeda del pozo.",
+       "_alvo": "img/p1_6_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_0.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle full shot",
+       "prompt_en": "Low angle full shot, harsh directional light: Teresa Márquez as a shadowy silhouette pushing her body toward the dark entrance of the Márquez Mansion, long shadows stretching across stone floor",
+       "trecho": "Con una mano temblorosa, Teresa, cuya figura era apenas una sombra, empujó su cuerpo hacia la entrada.",
+       "_alvo": "img/p1_6_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up",
+       "busca_en": "hand holding key trembling",
+       "trecho": "El peso de la llave y el terror del desconocido se mezclaron en un instante donde el tiempo parecía detenerse.",
+       "_conferido": true,
+       "prompt_en": "hand holding key trembling, dark eerie cinematic scene matching: El peso de la llave y el terror del desconocido se mezclaron en un instante donde el tiempo parecía detenerse.",
+       "_alvo": "img/p1_6_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up tight shot",
+       "prompt_en": "Tight close-up, harsh light: Carlos shouting, mouth open, voice cracking like a horse's whinny, mist curling around his face",
+       "trecho": "—¡No…!—exclamó Carlos, la voz rasgándose como un grito de un caballo que ha perdido su paso.",
+       "_alvo": "img/p1_6_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_8.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot, cold grey lighting: water rippling, a black wax figurine bobbing on the surface, its pale eyes glinting like the moon behind the mountain mist",
+       "trecho": "El agua se agitó, una ola que se lanzó como una ola de espuma sobre la figura de la cera negra que flotaba, sus ojos pálidos como la luna que se ocultaba tras la niebla de la sierra.",
+       "_alvo": "img/p1_6_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "whispering voice echo",
+       "trecho": "Una voz susurró, casi un suspiro: “Ezequiel…” La palabra se deslizó entre los muros de piedra, como una daga que se desliza entre los huesos.",
+       "_conferido": true,
+       "prompt_en": "whispering voice echo, dark eerie cinematic scene matching: Una voz susurró, casi un suspiro: “Ezequiel…” La palabra se deslizó entre los muros de piedra, como una daga que se desliza entre los huesos.",
+       "_alvo": "img/p1_6_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_11.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Close-up detail, dim lantern: the iron key slamming against the well lid, metal clang resonating like a heartbeat and a death knell, shadows flickering on stone",
+       "trecho": "El golpe resonó, el sonido de la tapa cerrándose con un ruido que era tanto un latido de corazón como un golpe de muerte.",
+       "_alvo": "img/p1_6_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "deep silence night",
+       "trecho": "El silencio que siguió fue más profundo que el silencio de la noche.",
+       "_conferido": true,
+       "_video": {
+        "id": 130513,
+        "url": "https://cdn.pixabay.com/video/2022/09/07/130513-747472688_large.mp4"
+       },
+       "_alvo": "img/p1_6_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up, low light: Carlos breathing heavily, visible mist from his exhale mixing with the surrounding fog, stone walls damp",
+       "trecho": "Carlos, aún temblando, escuchó el eco de su propio respiración, una respiración que se mezclaba con la bruma que se colaba entre los troncos del bosque.",
+       "_alvo": "img/p1_6_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, point of view",
+       "prompt_en": "Point‑of‑view medium shot from inside the well, darkness pulling upward, faint silhouette of a hand reaching down, atmosphere heavy with unanswered questions",
+       "trecho": "Se preguntó, en ese instante, quién había arrastrado al hermano al pozo.",
+       "_alvo": "img/p1_6_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Low angle medium shot, harsh shadows: Teresa standing in the dim hallway of the Márquez Mansion, her form barely illuminated, hinting at a hidden motive",
+       "trecho": "¿Fue la mano de Teresa, la que había decidido que la familia debía pagar por un secreto que había sido enterrado en la tierra?",
+       "_alvo": "img/p1_6_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old kitchen knife sharpening",
+       "trecho": "¿O había sido la mano del mismo destino, que, con la misma ferocidad con la que cortó los frenos de María Luz, arrastró a Carlos a la profundidad?",
+       "_conferido": true,
+       "prompt_en": "old kitchen knife sharpening, dark eerie cinematic scene matching: ¿O había sido la mano del mismo destino, que, con la misma ferocidad con la que cortó los frenos de María Luz, arrastró a Carlos a la profundidad?",
+       "_alvo": "img/p1_6_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_11.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up detail shot",
+       "prompt_en": "Close-up detail, cold grey: water becoming thick, swirling as if earth itself is trying to protect a secret, faint light reflecting off the surface",
+       "trecho": "El agua se volvió más densa, como si la tierra misma intentara proteger su secreto.",
+       "_alvo": "img/p1_6_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot, dim candlelight: black wax figurine drifting aimlessly, its pale eyes watching silently, the well's stone walls echoing a sixty‑year‑old story",
+       "trecho": "La figura de cera, ahora flotando sin rumbo, parecía un testigo silencioso de una historia que había esperado más de sesenta años para mostrarse.",
+       "_alvo": "img/p1_6_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "church bell fading night",
+       "trecho": "Y ahí, justo cuando el eco de la campana se desvanecía en el aire húmedo, una pregunta se coló entre los muros: ¿qué papel juega realmente la medicina en esta venganza que ha esperado más de sesenta años en la oscuridad?",
+       "_conferido": true,
+       "_video": {
+        "id": 98983,
+        "url": "https://cdn.pixabay.com/video/2021/11/26/98983-650523442_large.mp4"
+       },
+       "_alvo": "img/p1_6_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up, pale yellow wax glow: the wax figurine slowly sinking, its face disappearing into the dark water, symbolizing a lost salvation",
+       "trecho": "La respuesta, como la figura de cera que se hundía lentamente, se perdió en la niebla. ¿Será que la salvación de un linaje maldito requiere, necesariamente, de una disección final?",
+       "_alvo": "img/p1_6_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, low angle",
+       "prompt_en": "Wide low‑angle shot, foggy night: the well mouth reflecting a mirror‑like surface, silence thickening, the scene ending with an unanswered question lingering in the cold air",
+       "trecho": "El silencio se hizo más denso, y el pozo, con su agua que se movía como un espejo de la verdad, nos dejó con una pregunta sin respuesta y una sensación de que, tal vez, la historia aún no había terminado.",
+       "_alvo": "img/p1_6_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "busca_en": "rain window night"
+      }
+     ]
     },
     {
      "titulo": "Cliffhanger y llamado a la segunda parte",
@@ -489,7 +2675,309 @@
        "sonido": "[SFX: silencio que se prolonga, interrumpido por el leve tintineo de una campana de iglesia a lo lejos]"
       }
      ],
-     "texto": "Carlos sentía que el aire del sótano le robaba el oxígeno. El olor a cera vieja y humedad era casi sólido, una mezcla rancia que parecía emanar de las mismas paredes de piedra. [SFX:pasos] Avanzó hacia el rincón más oscuro, donde la arquitectura de la casona se volvía más primitiva y fría. Sus dedos, entumecidos por el gélido febrero de Villalba, apretaron con fuerza la pesada llave de hierro forjado que había recuperado. [SFX:respiracion] El haz de su linterna temblaba, revelando el candado oxidado que protegía el acceso al nivel inferior, ese lugar que su padre siempre le prohibió pisar. Al insertar el metal frío en la ranura, el sonido fue un lamento que resonó en todo el hueco de la escalera. [SFX:llave_cerradura] Justo en ese segundo, antes de girar la muñeca, un susurro que no pertenecía al mundo de los vivos le acarició la nuca con un aliento de hielo: “¿Vienes a jugar, hermano?”. [SFX:susurros] Un escalofrío eléctrico le recorrió la columna y, con un chasquido metálico, la linterna murió de golpe, dejándolo sumergido en una negrura absoluta. [SFX:golpe_seco]\n\nVaya momento para quedarse a oscuras, ¿verdad? Lo que hemos visto hasta ahora en este expediente solo rasca la superficie de lo que los Márquez han enterrado durante décadas bajo la sierra. La llave, la cera negra, ese nombre, Ezequiel, que Teresa repite como un mantra de protección o de condena... todo apunta a una verdad que se niega a permanecer oculta en el fondo de ese pozo. [SFX:madera_cruje] Al examinar bajo la lupa la fotografía que cierra esta primera parte, hay un detalle que hiela la sangre. Si miran con atención la superficie del agua estancada, junto a la figurilla de cera que flota, se distingue un reflejo nítido. No es el de Carlos. Es el rostro pálido y los ojos abiertos de un niño que no debería estar allí. [SFX:respiracion]\n\n¿Qué cartas le quedan por jugar a Teresa ahora que el pasado está llamando a la puerta con tanta fuerza? ¿Y qué busca realmente el remitente anónimo al enviarme este archivo precisamente ahora, cuando la casona parece estar cobrándose su última deuda? En esta caja número once todavía queda un sobre grueso por abrir, sellado con ese lacre rojo que parece mirarme desde el escritorio. [SFX:campana] Los invito a que me cuenten sus teorías en los comentarios. Repasen cada pista, cada gesto de los hermanos, porque en la Parte dos vamos a desentrañar el último sobre y descubriremos qué hay realmente bajo el agua del pozo. La sombra de los Márquez todavía susurra, y la respuesta podría ser más aterradora que el propio silencio."
+     "texto": "Carlos sentía que el aire del sótano le robaba el oxígeno. El olor a cera vieja y humedad era casi sólido, una mezcla rancia que parecía emanar de las mismas paredes de piedra. [SFX:pasos] Avanzó hacia el rincón más oscuro, donde la arquitectura de la casona se volvía más primitiva y fría. Sus dedos, entumecidos por el gélido febrero de Villalba, apretaron con fuerza la pesada llave de hierro forjado que había recuperado. [SFX:respiracion] El haz de su linterna temblaba, revelando el candado oxidado que protegía el acceso al nivel inferior, ese lugar que su padre siempre le prohibió pisar. Al insertar el metal frío en la ranura, el sonido fue un lamento que resonó en todo el hueco de la escalera. [SFX:llave_cerradura] Justo en ese segundo, antes de girar la muñeca, un susurro que no pertenecía al mundo de los vivos le acarició la nuca con un aliento de hielo: “¿Vienes a jugar, hermano?”. [SFX:susurros] Un escalofrío eléctrico le recorrió la columna y, con un chasquido metálico, la linterna murió de golpe, dejándolo sumergido en una negrura absoluta. [SFX:golpe_seco]\n\nVaya momento para quedarse a oscuras, ¿verdad? Lo que hemos visto hasta ahora en este expediente solo rasca la superficie de lo que los Márquez han enterrado durante décadas bajo la sierra. La llave, la cera negra, ese nombre, Ezequiel, que Teresa repite como un mantra de protección o de condena... todo apunta a una verdad que se niega a permanecer oculta en el fondo de ese pozo. [SFX:madera_cruje] Al examinar bajo la lupa la fotografía que cierra esta primera parte, hay un detalle que hiela la sangre. Si miran con atención la superficie del agua estancada, junto a la figurilla de cera que flota, se distingue un reflejo nítido. No es el de Carlos. Es el rostro pálido y los ojos abiertos de un niño que no debería estar allí. [SFX:respiracion]\n\n¿Qué cartas le quedan por jugar a Teresa ahora que el pasado está llamando a la puerta con tanta fuerza? ¿Y qué busca realmente el remitente anónimo al enviarme este archivo precisamente ahora, cuando la casona parece estar cobrándose su última deuda? En esta caja número once todavía queda un sobre grueso por abrir, sellado con ese lacre rojo que parece mirarme desde el escritorio. [SFX:campana] Los invito a que me cuenten sus teorías en los comentarios. Repasen cada pista, cada gesto de los hermanos, porque en la Parte dos vamos a desentrañar el último sobre y descubriremos qué hay realmente bajo el agua del pozo. La sombra de los Márquez todavía susurra, y la respuesta podría ser más aterradora que el propio silencio.",
+     "planos": [
+      {
+       "n": 0,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio contrapicado",
+       "prompt_en": "Medium low angle shot of Carlos Márquez in a dark, cold stone basement, holding his breath, shoulders tense, harsh single light source creating deep shadows, cold grey and black palette, cinematic lighting, photorealistic",
+       "busca_en": "",
+       "trecho": "Carlos sentía que el aire del sótano le robaba el oxígeno.",
+       "_alvo": "img/p1_7_0.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 1,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up of damp, ancient stone walls in a basement, thick mist or moisture rising from the floor, texture of rough hewn rock, dark and gloomy atmosphere, cold grey tones, photorealistic texture",
+       "busca_en": "",
+       "trecho": "El olor a cera vieja y humedad era casi sólido, una mezcla rancia que parecía emanar de las mismas paredes de piedra.",
+       "_alvo": "img/p1_7_1.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 2,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of Carlos walking deeper into a primitive, crumbling stone cellar, holding a flashlight that casts a weak beam, long shadows stretching behind him, setting of a historic Spanish stone house, dark and ominous, photorealistic",
+       "busca_en": "",
+       "trecho": "[SFX:pasos] Avanzó hacia el rincón más oscuro, donde la arquitectura de la casona se volvía más primitiva y fría.",
+       "_alvo": "img/p1_7_2.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 3,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of Carlos's gloved or bare hands tightly gripping a heavy, rusted iron forged key, fingers pale from cold, focus on the texture of the metal and the skin, cold blue lighting, photorealistic",
+       "busca_en": "",
+       "trecho": "Sus dedos, entumecidos por el gélido febrero de Villalba, apretaron con fuerza la pesada llave de hierro forjado que había recuperado.",
+       "_alvo": "img/p1_7_3.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 4,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of Carlos standing before a heavy iron-secured door in the darkness, flashlight beam trembling, illuminating the rusty padlock and the key in his hand, high contrast, cold atmosphere, photorealistic",
+       "busca_en": "",
+       "trecho": "[SFX:respiracion] El haz de su linterna temblaba, revelando el candado oxidado que protegía el acceso al nivel inferior, ese lugar que su padre siempre le prohibió pisar.",
+       "_alvo": "img/p1_7_4.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 5,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up of the iron key turning in the rusted lock mechanism, sparks or dust maybe flying, metallic tension, shallow depth of field, dramatic lighting highlighting the metal, photorealistic",
+       "busca_en": "",
+       "trecho": "Al insertar el metal frío en la ranura, el sonido fue un lamento que resonó en todo el hueco de la escalera.",
+       "_alvo": "img/p1_7_5.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 6,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "punto de vista subjetivo",
+       "prompt_en": "POV shot from Carlos's perspective, absolute darkness broken only by a faint, icy breath visible in the air near the camera lens, a subtle shadow moving in the periphery, chilling atmosphere, photorealistic",
+       "busca_en": "",
+       "trecho": "[SFX:llave_cerradura] Justo en ese segundo, antes de girar la muñeca, un susurro que no pertenecía al mundo de los vivos le acarició la nuca con un aliento de hielo: “¿Vienes a jugar, hermano?”.",
+       "_alvo": "img/p1_7_6.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 7,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of Carlos in total darkness, silhouette only visible, flashlight dead, a sudden flash of light or just the deep black with his outline, sense of isolation and fear, cold color grading, photorealistic",
+       "busca_en": "",
+       "trecho": "[SFX:susurros] Un escalofrío eléctrico le recorrió la columna y, con un chasquido metálico, la linterna murió de golpe, dejándolo sumergido en una negrura absoluta. [SFX:golpe_seco]\n\nVaya momento para quedarse a oscuras, ¿verdad?",
+       "_alvo": "img/p1_7_7.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 8,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of the interior of the Márquez stone house, empty and dusty, light coming from a high window, showing the vastness and decay of the place, cold and sepulchral silence, photorealistic",
+       "busca_en": "",
+       "trecho": "Lo que hemos visto hasta ahora en este expediente solo rasca la superficie de lo que los Márquez han enterrado durante décadas bajo la sierra.",
+       "_alvo": "img/p1_7_8.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 9,
+       "type": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of Teresa Márquez in her workshop, working with black wax, focused expression, hands shaping or cleaning a small black wax figure, workshop cluttered with tools, dim lighting, photorealistic",
+       "busca_en": "",
+       "trecho": "La llave, la cera negra, ese nombre, Ezequiel, que Teresa repite como un mantra de protección o de condena...",
+       "_alvo": "img/p1_7_9.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 10,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of the jagged stone rim of the old well, dark water surface below, mist rising from the depths, ominous and mysterious, cold grey and black palette, photorealistic",
+       "busca_en": "",
+       "trecho": "todo apunta a una verdad que se niega a permanecer oculta en el fondo de ese pozo.",
+       "_alvo": "img/p1_7_10.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 11,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of Carlos holding a magnifying glass over an old photograph on a desk, his hand steady, the light reflecting off the glass, investigative mood, photorealistic",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje] Al examinar bajo la lupa la fotografía que cierra esta primera parte, hay un detalle que hiela la sangre.",
+       "_alvo": "img/p1_7_11.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 12,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up of the still water in the well, a black wax figure floating on the surface, ripples disturbing the reflection, dark and eerie, photorealistic",
+       "busca_en": "",
+       "trecho": "Si miran con atención la superficie del agua estancada, junto a la figurilla de cera que flota, se distingue un reflejo nítido. No es el de Carlos.",
+       "_alvo": "img/p1_7_12.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 13,
+       "type": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of the reflection in the well water, showing a pale, wide-eyed child face submerged just below the surface, looking up, terrifying and clear, photorealistic",
+       "busca_en": "",
+       "trecho": "Es el rostro pálido y los ojos abiertos de un niño que no debería estar allí.",
+       "_alvo": "img/p1_7_13.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 14,
+       "type": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio perfil",
+       "prompt_en": "Medium profile shot of Teresa in her workshop, looking away from the camera, holding a black wax figure, tense posture, shadows on her face, implying a secret, photorealistic",
+       "busca_en": "",
+       "trecho": "[SFX:respiracion]\n\n¿Qué cartas le quedan por jugar a Teresa ahora que el pasado está llamando a la puerta con tanta fuerza?",
+       "_alvo": "img/p1_7_14.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 15,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of Julián Valcárcel (the narrator, face not visible or back to camera) standing in the attic surrounded by boxes, looking at a sealed envelope, mysterious and inquisitive, photorealistic",
+       "busca_en": "",
+       "trecho": "¿Y qué busca realmente el remitente anónimo al enviarme este archivo precisamente ahora, cuando la casona parece estar cobrándose su última deuda?",
+       "_alvo": "img/p1_7_15.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 16,
+       "type": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up of a hand holding a thick envelope sealed with red wax, the wax seal glowing slightly in the dim light, texture of the paper and wax, photorealistic",
+       "busca_en": "",
+       "trecho": "En esta caja número once todavía queda un sobre grueso por abrir, sellado con ese lacre rojo que parece mirarme desde el escritorio.",
+       "_alvo": "img/p1_7_16.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 17,
+       "type": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "old stone house exterior fog night",
+       "trecho": "[SFX:campana] Los invito a que me cuenten sus teorías en los comentarios.",
+       "_alvo": "img/p1_7_17.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 18,
+       "type": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of Teresa standing near the well in the dark, her silhouette against the stone wall, looking down into the darkness, suspenseful, photorealistic",
+       "busca_en": "",
+       "trecho": "Repasen cada pista, cada gesto de los hermanos, porque en la Parte dos vamos a desentrañar el último sobre y descubriremos qué hay realmente bajo el agua del pozo.",
+       "_alvo": "img/p1_7_18.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 19,
+       "type": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "faint silhouette shadow moving in dark window",
+       "trecho": "La sombra de los Márquez todavía susurra, y la respuesta podría ser más aterradora que el propio silencio.",
+       "_alvo": "img/p1_7_19.jpg",
+       "_modo": "cierre"
+      }
+     ]
     }
    ],
    "meta": {
