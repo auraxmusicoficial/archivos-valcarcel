@@ -1,0 +1,139 @@
+{
+ "titulo": "El cuerno tallado | El Caso Mendoza · Parte 1 · Cap. 2",
+ "texto": "El Caso Mendoza. Capítulo 2. Entre las sombras de la plaza, bajo la luz amarillenta de un farol, un cuerno de madera apareció en la foto del periódico de 1953, dibujado como un símbolo misterioso. [SFX:puerta_golpe] María Luisa González lo sostuvo con manos temblorosas, diciendo que era “un recuerdo de la guerra”. [SFX:pasos] Pero el mismo cuerno estaba en la caja, cubierto de polvo, como si nunca hubiera salido de la mina. [SFX:madera_cruje] ¿Qué secreto guarda ese pequeño instrumento y por qué su forma se repite en cada relato del valle? [SFX:grito] Sígueme para el capítulo 3. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 91,
+  "nome": "El Caso Mendoza"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of a 1950s Chilean mining village at dusk, mist over the river, adobe houses with dim lantern light, muted earth tones, amber candlelight glow, low, resonant thud of a drum echoing faintly in the background",
+   "trecho": "El Caso Mendoza. Capítulo 2.",
+   "_capa": true,
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "old plaza night fog, dark eerie cinematic scene matching: Entre las sombras de la plaza, bajo la luz amarillenta de un farol,",
+   "busca_en": "old plaza night fog",
+   "trecho": "Entre las sombras de la plaza, bajo la luz amarillenta de un farol,",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail shot",
+   "prompt_en": "Close-up of a wooden horn lying on a newspaper page dated 1953, the paper aged, the horn illuminated by a soft lantern flame, muted earth tones, amber highlights, the drum echo motif faintly suggested",
+   "trecho": "un cuerno de madera apareció en la foto del periódico de 1953,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of the same wooden horn drawn as a mysterious symbol in a sketchbook, ink lines over the horn, oil lamp light casting gentle shadows, muted earth palette",
+   "trecho": "dibujado como un símbolo misterioso.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "Low angle medium shot of a woman with trembling hands holding the wooden horn in the plaza, lantern light from a nearby street lamp flickering, her face partially in shadow, muted earth tones, amber candlelight",
+   "trecho": "[SFX:puerta_golpe] María Luisa González lo sostuvo con manos temblorosas, diciendo que era “un recuerdo de la guerra”.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Wide shot",
+   "prompt_en": "Wide shot inside the dimly lit San Lorenzo mine, dust swirling, a wooden horn covered in dust on a wooden crate, oil lanterns hanging from the ceiling, muted earth tones, low thud of a drum echoing through the tunnels",
+   "trecho": "[SFX:pasos] Pero el mismo cuerno estaba en la caja, cubierto de polvo, como si nunca hubiera salido de la mina.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Extreme close-up",
+   "prompt_en": "Extreme close-up of the carved surface of the wooden horn, intricate patterns repeating, candlelight catching the grain, muted earth tones, subtle amber glow, the drum echo motif reflected in the wood grain",
+   "trecho": "[SFX:madera_cruje] ¿Qué secreto guarda ese pequeño instrumento y por qué su forma se repite en cada relato del valle?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "hand gesture invitation, dark eerie cinematic scene matching:  Sígueme para el capítulo 3.",
+   "busca_en": "hand gesture invitation",
+   "trecho": "[SFX:grito] Sígueme para el capítulo 3.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "prompt_en": "old newspaper headline fade, dark eerie cinematic scene matching: La Parte uno se estrena este viernes en el canal.",
+   "busca_en": "old newspaper headline fade",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1953"
+}
