@@ -1093,5 +1093,20 @@
   "quando": "2026-12-23T09:56",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-23T10:09",
+  "tipo": "texto",
+  "msg": "corrigido (historia): marca SFX sem fechar"
+ },
+ {
+  "quando": "2026-12-23T11:18",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-23T11:19",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
