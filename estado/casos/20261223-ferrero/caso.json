@@ -1,0 +1,473 @@
+{
+ "dossie": {
+  "titulo": "El Caso Ferrero: El eco de la pampa oscura",
+  "apellido_caso": "Ferrero",
+  "tipo": "drama_familiar",
+  "epoca": "1874",
+  "lugar": "Estancia La Voz, pampa bonaerense, Argentina",
+  "premisa": "Dos hermanos, criados en familias rivales y separados por la vergüenza de una muerte en el parto, se encuentran en la herencia de su padre y descubren quién mantuvo vivo el secreto. El horror no es un fantasma, sino la voluntad inquebrantable de un hombre que sacrificó todo por el silencio.",
+  "caja": "Sobre grueso de papel kraft amarillento, sellado con lacre rojo oscuro. Etiqueta a mano: 'EXP. 402 – LOS HIERROS FERRERO'. Contenido: 1) Testamento notarial de 1874 con tachaduras, 2) Dos fotografías en blanco y negro de dos hombres jóvenes idénticos (una con sombrero de fieltro, otra con gorra de trabajo), 3) Libro de cuentas de la estancia con entradas borrosas, 4) Carta de una comadrona con tinta corrida por el agua, 5) Recorte del 'Diario de la Pampa' sobre la desaparición de la hija mayor, 6) Un cuchillo de cocina con mango de madera gastado, 7) Una partitura de música de iglesia con una nota tachada.",
+  "ambientacion": "Estancia La Voz en el otoño de 1874. El viento norte trae el olor a tierra húmeda y resaco. Las casas de adobe con tejas de barro, los patios de tierra apisonada donde el viento levanta polvo fino. De noche, solo la luz de las lámparas de queroseno y las velas de sebo. El sonido dominante es el aullido del viento entre las cañas de los juncales y el crujido de las maderas viejas. El miedo nace de la soledad absoluta: si gritas, nadie llega. Se cree que las sombras de las nobles muertas caminan al anochecer por los caminos de tierra, por lo que todas las ventanas se cierran con llave y tablones.",
+  "subtramas": [
+   "La rivalidad entre los aparceros de la estancia por el puesto de mayordomo, que se intensifica cuando llega el nuevo administrador.",
+   "El romance prohibido entre la sobrina del estanciero y el hijo del peón principal, oculto tras las tareas de campo.",
+   "La obsesión del padre por la música: coleccionaba partituras pero nunca tocaba, guardaba silencio en las veladas donde otros cantaban."
+  ],
+  "pistas_falsas": [
+   "Pista falsa 1: El mayordomo viejo, Don Cipriano, es visto rondando la casa de la viuda la noche de la 'sombra'. Se desmonta al descubrir que él era el encargado de revisar las ventanas por tradición, no por malicia.",
+   "Pista falsa 2: La comadrona, Doña Juana, parece encubrir la muerte de María Ferrero al mentir sobre la hora. Se desmonta al ver que solo protegía a los gemelos de ser entregados como 'ilegítimos' al convento, actuando por piedad, no por maldad."
+  ],
+  "revelacion_media": "Facundo y Eliseo descubren que no son hermanos biológicos en el sentido tradicional, sino gemelos separados. Facundo fue criado por la familia noble (los Ferrero) y Eliseo por la familia de los peones (los Morales), tras la muerte de su madre en el parto. La 'sombra' que los persigue no es un espíritu, sino a Eliseo, que ha estado viviendo en la pampa obsesionado con recuperar a su hermano del 'mundo decente' que lo rechazó.",
+  "personajes": [
+   {
+    "id": "p1",
+    "nombre": "Don Esteban Ferrero",
+    "edad": 58,
+    "rol": "antiguo patrón",
+    "funcion_en_trama": "El padre que, tras la muerte de su esposa, decide ocultar la doble paternidad para evitar la división de la herencia.",
+    "historia_personal": "Hombre rígido, de barba canosa y manos duras. Cree que el honor está por encima de la vida. Habla en frases cortas, imperativas. 'El silencio es oro.' 'La sangre no se lava.'",
+    "secreto": "Murió en 1874, pero su plan continuó a través de su mayordomo y su testamento traicionero.",
+    "destino": "Su cuerpo es encontrado en la cisterna, clavado con el cuchillo de cocina, en una posición que parece una reverencia.",
+    "aspecto_en": "Male, 58 years old, Hispanic, square jaw, deep‑set tired eyes, short grey beard, thinning brown hair, sturdy build, weathered skin",
+    "ropa_en": "1874 Argentina rural: dark wool frock coat, white linen shirt with high stiff collar, black leather belt, high‑top leather boots with spurs, wide‑brimmed felt hat, silver pocket watch chain"
+   },
+   {
+    "id": "p2",
+    "nombre": "Facundo Ferrero",
+    "edad": 24,
+    "rol": "heredero",
+    "funcion_en_trama": "El hermano criado en la nobleza, que cree ser el único heredero legítimo.",
+    "historia_personal": "Elegante, inseguro en el campo, obsesionado con las reglas. Habla con amabilidad forzada. 'Es la ley de la casa.' 'No me mires así.'",
+    "secreto": "No sabía que su hermano gemelo estaba vivo ni que su padre lo había apartado por ser 'el otro'.",
+    "destino": "Se convierte en el nuevo dueño de la estancia, pero vive aterrorizado por la presencia de Eliseo.",
+    "aspecto_en": "Male, 24 years old, Hispanic, oval face, bright blue eyes, wavy light brown hair, clean‑shaven, slender build, pale skin",
+    "ropa_en": "1874 Argentina upper class: light grey wool suit, white silk cravat, polished leather oxford shoes, fedora‑style hat, silver cufflinks"
+   },
+   {
+    "id": "p3",
+    "nombre": "Eliseo Morales",
+    "edad": 24,
+    "rol": "buscador de identidad",
+    "funcion_en_trama": "El hermano criado en la pobreza, que se presenta como la 'sombra' o el espectro vengativo.",
+    "historia_personal": "Silencioso, físico rudo, ojos penetrantes. Habla poco, pero con intensidad. 'La tierra me conoce.' 'Eres mi reflejo roto.'",
+    "secreto": "No quería matar, quería que Facundo lo reconociera. La separación de Esteban los mantuvo en la sombra.",
+    "destino": "Es visto huyendo hacia los juncales cuando los perros atacan, pero se sabe que sigue vivo en la pampa.",
+    "aspecto_en": "Male, 24 years old, Hispanic, angular face, dark brown eyes, straight black hair, stubble, muscular build, tanned skin",
+    "ropa_en": "1874 Argentina rural laborer: rough brown wool trousers, white undershirt stained with dirt, canvas work boots, no hat (hair loose), leather work gloves"
+   },
+   {
+    "id": "p4",
+    "nombre": "Doña Juana Cruz",
+    "edad": 65,
+    "rol": "testigo",
+    "funcion_en_trama": "La comadrona que asistió al parto y guardó el secreto durante 24 años.",
+    "historia_personal": "Mujer pequeña, de manos enormes y ojos amables. Habla en susurros. 'El agua lo limpia todo.' 'No mires de frente.'",
+    "secreto": "Le dio a luz a los gemelos y entregó a Eliseo a la familia Morales para salvarlo de la ira de Esteban.",
+    "destino": "Muere de fiebre poco después de confesar, dejando la carta que revela la verdad.",
+    "aspecto_en": "Female, 65 years old, Hispanic, round face, kind but weary eyes, grey hair pulled back in a low bun, wrinkles around mouth, slight hunch, small stature",
+    "ropa_en": "1874 Argentina rural: long dark blue cotton dress with white apron, simple white blouse with lace collar, black flat shoes, wool shawl wrapped around shoulders"
+   },
+   {
+    "id": "p5",
+    "nombre": "Don Cipriano Vega",
+    "edad": 50,
+    "rol": "mayordomo",
+    "funcion_en_trama": "El mayordomo que ejecutó la voluntad del padre después de su muerte.",
+    "historia_personal": "Leal ciego, de postura militar. Habla con voz grave y monótona. 'El patrón ordenó.' 'El silencio se mantiene.'",
+    "secreto": "Odia a ambos hermanos porque entiende que son las mismas personas maltratadas por el mismo monstruo.",
+    "destino": "Es confrontado por Facundo y revela la existencia de Eliseo antes de ser apartado de la escena.",
+    "aspecto_en": "Male, 50 years old, Hispanic, long face, stern eyes, short black hair with grey streaks, goatee, lean and tall, rigid posture",
+    "ropa_en": "1874 Argentina ranch foreman: dark green wool tunic, high leather boots, wide‑brimmed hat, belt with silver buckle, leather satchel"
+   }
+  ],
+  "guia_epoca_en": {
+   "permitido": "Wool, linen, cotton, leather, wood, adobe, clay tiles, kerosene lamps, candles, quills, ink, handwritten letters, horse‑drawn carriages, spurs, ponchos, traditional hats, silver jewelry, mechanical clocks, oil paintings, gas lighting (limited in cities, rare in rural), manual tools, animal hides.",
+   "prohibido": "Electric lights, plastic, zippers, buttons (metal/plastic modern), synthetic fabrics (nylon, polyester), modern cars, bicycles, telephones, radio, film cameras, instant photography, modern medical instruments, antibiotics, concrete, steel frames, modern furniture (masonite, plywood), sneakers, jeans, T‑shirts, modern hairstyles (short cuts for men without hats, women with hair down in public), modern architecture (skyscrapers, flat roofs)."
+  },
+  "escenarios": [
+   {
+    "id": "e1",
+    "nombre": "La Casa Maina de Estancia La Voz",
+    "descripcion_en": "Two‑story adobe house with a tiled roof, wooden balconies with intricate carvings, large arched windows with wooden shutters. Interior: dark wood floors, heavy wooden furniture, oil paintings of ancestors, candelabras, thick curtains. Lighting: warm amber from kerosene lamps and candles. Atmosphere: dusty, quiet, oppressive."
+   },
+   {
+    "id": "e2",
+    "nombre": "El Junco (Bosque de Juncos)",
+    "descripcion_en": "Dense reed beds with tall, thin stalks. Water reflects the moon. Shadows are long and distorted. Atmosphere: eerie, silent, wet. Visibility is low. Sounds: rustling reeds, distant bird calls (none at night), water lapping."
+   },
+   {
+    "id": "e3",
+    "nombre": "La Cisterna Subterránea",
+    "descripcion_en": "Brick‑lined underground cistern, filled with dark water. Wooden beams supporting the ceiling. A single rope ladder. Lighting: dim, from a lantern held by a character. Atmosphere: cold, damp, claustrophobic. Smell: stagnant water, old brick."
+   }
+  ],
+  "objetos": [
+   {
+    "id": "o1",
+    "nombre": "El Cuchillo de Cocina",
+    "descripcion_en": "Heavy kitchen knife with a worn wooden handle, dull blade with nicks. Symbol of the father's violent will."
+   },
+   {
+    "id": "o2",
+    "nombre": "La Partitura Tachada",
+    "descripcion_en": "Aged sheet music with ink smudges and one note crossed out heavily. Represents the silenced voice of the family."
+   },
+   {
+    "id": "o3",
+    "nombre": "El Lacre Rojo",
+    "descripcion_en": "Dark red wax seal with an embossed 'F' (for Ferrero). Symbol of the legacy and the trap."
+   }
+  ],
+  "linea_tiempo": [
+   "1850: Nacen los gemelos Facundo y Eliseo. Su madre muere en el parto.",
+   "1850: Esteban Ferrero ordena que Eliseo sea entregado a la familia Morales para ocultar la 'vergüenza'.",
+   "1874: Esteban muere. Facundo hereda la estancia.",
+   "1874: Eliseo aparece en la pampa, buscando a su hermano.",
+   "1874: La 'sombra' es vista cerca de la casa. Ventanas cerradas.",
+   "1874: Facundo descubre la verdad y confronta a Cipriano.",
+   "1874: El cuerpo de Esteban es encontrado en la cisterna.",
+   "1874: Eliseo escapa al junco. Facundo queda solo en la herencia."
+  ],
+  "pistas": [
+   {
+    "pista": "La comadrona Doña Juana niega haber atendido más de un parto en 1850.",
+    "parte": 1,
+    "se_paga_en": "En la Parte 2, la carta de Juana revela que atendió a dos bebés idénticos."
+   },
+   {
+    "pista": "Facundo tiene un lunar en la mejilla que nadie más menciona.",
+    "parte": 1,
+    "se_paga_en": "Eliseo tiene el mismo lunar, confirmando la gemelaridad."
+   },
+   {
+    "pista": "El mayordomo Cipriano cierra las ventanas a las 8 en punto, sin falta.",
+    "parte": 1,
+    "se_paga_en": "Era la hora en que Esteban creía que la 'sombra' (Eliseo) podía entrar. No era superstición, era vigilancia."
+   }
+  ],
+  "verdad": "Esteban Ferrero no murió de natural. Fue asesinado por su propio plan de control. Había ordenado a Doña Juana y a Cipriano mantener el secreto de los gemelos. Cuando Eliseo apareció, Esteban intentó 'eliminar' la amenaza percibida, no sabiendo que Eliseo era su hijo. El cuerpo de Esteban fue colocado en la cisternae por Cipriano, quien, tras la muerte del patrón, cumplió la última voluntad: mantener el silencio hasta que Facundo asumiera. Eliseo no era un fantasma, era un hombre real, obsesionado, que vivía en la pampa. La 'sombra' era él, espiando.",
+  "giro": "El giro no es sobrenatural, sino humano: la 'sombra de la noble' era en realidad el hermano gemelo criado en la pobreza, Eliseo, que había vuelto para reclamar su identidad. El horror reside en que el padre, Esteban, sabía la verdad y la mantuvo sepultada para proteger su herencia, y su muerte no fue accidental, sino el resultado de su propia paranoia y control. Eliseo no mató a Esteban directamente, pero su presencia desestabilizó el orden que mantenía al padre vivo en la memoria. La revelación es que Facundo y Eliseo son la misma persona dividida por la clase social, y que el 'fantasma' era la verdad reprimida.",
+  "direccion_arte": {
+   "paleta_en": "Muted earth tones: ochre, dark brown, slate grey, with stark white for the linen and bone. Accents of dark red (wax, blood implied) and amber (candlelight).",
+   "luz_en": "Kerosene lamp glow (warm, flickering, limited range), moonlight (cold, blue‑grey, high contrast), candlelight (intimate, shadowy).",
+   "motivo_visual": "Reflections in dark water (cistern, puddles, eyes). The duality of the twins is mirrored in the visuals.",
+   "motivo_sonoro": "The wind whistling through the reeds (a constant, low hum that rises in pitch during tension), and the sound of a clock ticking (symbolizing the deadline of the secret)."
+  },
+  "final": "resuelto",
+  "imagen_final": "Facundo de pie en el umbral de la puerta, mirando hacia el junco oscuro. En el agua estancada frente a sus pies, se ve el reflejo de dos hombres idénticos, uno con sombrero y uno sin él, mirándolo a la vez. El viento silba entre los juncos, y las ventanas de la casa están cerradas con llave.",
+  "gancho_parte1": "Facundo encuentra la carta de Doña Juana. Mira su propio reflejo en el espejo del vestíbulo. Por un instante, cree ver a otro hombre detrás de él, sin sombrero, con la mano en la puerta. Se gira. No hay nadie. Pero la puerta, que estaba cerrada, está entreabierta.",
+  "conexion": "En la lista de pruebas de la caja, el 'cuchillo de cocina' tiene un mango con una marca tallada: una pequeña montaña con un río. Esta marca es idéntica a la del 'pequeño cuerno de madera' del Archivo 91 (El Caso Mendoza). La conexión es que ambos objetos pertenecieron a la misma línea de abuelos paternales de los protagonistas, uniendo las familias Ferrero y Mendoza en una rama común olvidada, sugiriendo que la 'sombra' de la pampa tiene raíces en el 'llanto de la montaña' chilena, transmitido a través de generaciones de secretos familiares.",
+  "municion": [
+   "f0103",
+   "f0015",
+   "f0036",
+   "f0092"
+  ],
+  "_permitir_lore": false,
+  "ligacao": {
+   "numero": 91,
+   "titulo": "El Caso Mendoza: El llanto de la montaña",
+   "videos": [
+    "CzwCDzhC_uQ",
+    "vF2M2Kq4c2A"
+   ],
+   "como": "En la lista de pruebas de la caja, el 'cuchillo de cocina' tiene un mango con una marca tallada: una pequeña montaña con un río. Esta marca es idéntica a la del 'pequeño cuerno de madera' del Archivo 91 (El Caso Mendoza). La conexión es que ambos objetos pertenecieron a la misma línea de abuelos paternales de los protagonistas, uniendo las familias Ferrero y Mendoza en una rama común olvidada, sugiriendo que la 'sombra' de la pampa tiene raíces en el 'llanto de la montaña' chilena, transmitido a través de generaciones de secretos familiares."
+  },
+  "pista_lore": "El tío dejó un cuaderno con una lista de apellidos tachados. Algunos aparecen en casos ya contados.",
+  "numero": 112,
+  "caja_numero": 11,
+  "sobres_en_caja": 5
+ },
+ "partes": {
+  "1": {
+   "secoes": [
+    {
+     "titulo": "El polvo de la pampa",
+     "modo": "conversa",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián nos recibe en el ático; se escucha el roce de una caja de madera siendo arrastrada sobre el suelo de piedra.",
+      "Muestra el sobre 402, manchado de humedad y con el lacre rojo intacto; bromea con que el aroma a tierra seca parece haber viajado desde 1874.",
+      "Menciona que el tío Elías dejó un cuaderno con apellidos tachados, y 'Ferrero' es uno de los que tiene un círculo rojo.",
+      "Saca las dos fotografías de los hombres idénticos; comenta lo inquietante que es ver dos rostros iguales en épocas donde no había trucos digitales.",
+      "Presenta el caso como una historia de herencias malditas y silencios que pesan más que la propia tierra.",
+      "Abre el sobre y saca el cuchillo de cocina, notando la extraña marca grabada en el mango de madera."
+     ],
+     "texto": "¿Qué tal? Pasen, pónganse cómodos. Estaba terminando de mover esta caja de la esquina... pesa como si trajera la sierra potosina entera aquí metida. [SFX:madera_cruje] Es la número once, y todavía nos quedan varios secretos ahí abajo. Pero hoy vamos a abrir este: el Archivo número ciento doce. La etiqueta, escrita con esa caligrafía de notario antiguo, dice: El Caso Ferrero: El eco de la pampa oscura, mil ochocientos setenta y cuatro. Huele a tierra seca, a humedad... es increíble cómo el aroma de la pampa argentina parece haber viajado más de un siglo atrapado en este papel kraft amarillento. Miren el lacre rojo, está duro como una piedra. [SFX:golpe_seco] Antes de romperlo, encontré algo en el escritorio del tío Elías. Dejó un cuaderno viejo con una lista de apellidos tachados; algunos ya los hemos contado aquí, pero Ferrero tiene un círculo rojo muy marcado, casi como una advertencia. Al abrir el sobre, lo primero que me encuentro son estas dos fotografías. Mírenlos bien. Dos hombres jóvenes, idénticos. Uno con sombrero de fieltro, el otro con gorra de trabajo. En mil ochocientos setenta y cuatro no había trucos digitales; estos rostros son un reflejo imposible. Y aquí está el objeto que más me inquieta: un cuchillo de cocina con el mango de madera muy gastado. Si lo miran de cerca, tiene grabada una marca: una pequeña montaña con un río. Es un símbolo que ya he visto antes, una huella que une este caso con otros archivos del tío. Dicen que en la estancia La Voz, el silencio pesaba más que la propia tierra. Una herencia maldita, un padre que prefirió enterrar la verdad antes que dividir su fortuna. ¿Qué clase de secreto hace que un hombre borre a su propio hermano de la existencia?"
+    },
+    {
+     "titulo": "La llegada a La Voz",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Cold Open: Una silueta oscura observa desde los juncos mientras un carruaje se acerca a la estancia bajo un cielo color ceniza.",
+      "Facundo Ferrero desciende del carruaje; el viento norte le vuela el sombrero y revela un lunar distintivo en su mejilla derecha.",
+      "Don Cipriano lo recibe con una rigidez militar, informándole que su padre, Don Esteban, ha muerto y la casa 'lo espera'.",
+      "Facundo nota que todas las ventanas de la planta baja tienen tablones de madera recién clavados, como si esperaran un asedio.",
+      "SFX: El silbido constante del viento filtrándose por las rendijas de las ventanas tapiadas.",
+      "Cipriano le entrega las llaves y le advierte: 'A las ocho se cierran los cerrojos, no importa quién llame'."
+     ],
+     "texto": "La pampa es un desierto de pasto donde el horizonte parece no terminar nunca. Bajo un cielo color ceniza que presagia una tormenta que se niega a romper, un carruaje avanza solitario levantando una estela de polvo fino sobre el camino de tierra. [SFX:caballo] [SFX:madera_cruje]. A lo lejos, donde los juncales se doblan por la fuerza del aire, una silueta oscura permanece inmóvil. No es un arbusto, ni un animal de campo. Es alguien que observa, alguien que respira con la paciencia de quien ha esperado décadas para ver ese coche acercarse finalmente a la propiedad.\n\nEl carruaje se detiene frente a la casona de la Estancia La Voz, una construcción de adobe que parece hundirse bajo el peso de su propia historia. Facundo Ferrero desciende con la elegancia de quien no conoce el barro. Apenas pone un pie en la tierra, una ráfaga violenta del norte lo recibe con un zarpazo. [SFX:madera_cruje]. Su sombrero de fieltro sale volando, perdiéndose en la inmensidad grisácea. Facundo se queda ahí, expuesto, y la luz mortecina de la tarde revela un detalle pequeño pero preciso: un lunar oscuro marcado en su mejilla derecha, justo debajo del pómulo.\n\nEn el porche de la casa, tan rígido como un poste de alambrado, lo espera Don Cipriano Vega. El mayordomo viste una túnica de lana oscura y tiene la mirada fija en algún punto detrás del hombro de Facundo. [SFX:pasos]. No hay bienvenida, ni un gesto de consuelo. \"Don Facundo\", dice Cipriano con una voz monótona que parece arrastrar piedras. \"Llega tarde. Su padre, Don Esteban, ha muerto hace dos días. La casa lo espera\". Facundo levanta la vista hacia la fachada y siente un escalofrío que no tiene que ver con el clima. Todas las ventanas de la planta baja han sido tapiadas con tablones de madera recién clavados. No hay luz que entre, ni mirada que salga. La estancia no parece un hogar, sino una caja mortuoria preparada para un asedio.\n\n[SFX:susurros]. El viento se filtra por las grietas de la madera, produciendo un silbido constante, un lamento agudo que recorre los pasillos vacíos. Cipriano saca un pesado manojo de llaves de hierro y se las extiende con una mano ruda que no tiembla. [SFX:llave_cerradura]. \"Aquí tiene su herencia, patrón. Pero hay una regla que el difunto no permitía romper: a las ocho en punto se cierran todos los cerrojos. [SFX:golpe_seco]. No importa quién golpee la madera, no importa si escucha una voz conocida pidiendo auxilio en la oscuridad. Si el sol se oculta, en esta casa nadie entra y nadie sale\". Facundo aprieta las llaves hasta que el metal le lastima la palma. ¿De qué se protegía su padre en una tierra donde, supuestamente, no hay nadie a leguas a la redonda?"
+    },
+    {
+     "titulo": "El testamento de las sombras",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Facundo entra en el despacho de su padre; el aire huele a queroseno quemado y a papel viejo.",
+      "Encuentra el testamento sobre el escritorio; nota que hay párrafos enteros tachados con una violencia que rompió el papel.",
+      "Encuentra la partitura de música sacra donde una sola nota ha sido tachada repetidamente con tinta negra espesa.",
+      "Escucha un rasguño rítmico proveniente de la pared exterior, justo detrás de los tablones de la ventana.",
+      "Al mirar por una grieta en la madera, Facundo cree ver un par de ojos oscuros mirándolo desde la negrura del patio.",
+      "Cipriano entra sin llamar para encender la lámpara, y los ojos desaparecen instantáneamente."
+     ],
+     "texto": "Facundo camina por el pasillo, y el eco de sus propios pasos sobre la madera parece perseguirlo como un recordatorio de su nueva y solitaria autoridad. [SFX:pasos]. El despacho de su padre es una habitación detenida en el tiempo, un espacio donde el aire pesa, saturado por el olor rancio del queroseno quemado y el polvo de décadas acumulado en los estantes de contabilidad. Al entrar, la oscuridad es casi total, apenas rota por los hilos de luz de luna que se filtran por las rendijas de los tablones que sellan las ventanas. [SFX:madera_cruje]. El silencio aquí no es paz, es una advertencia.\n\nSobre el escritorio de roble, el testamento lo espera como una sentencia abierta. Facundo acerca una vela y lo que descubre le hiela la sangre. No son simples correcciones de un hombre precavido. Párrafos enteros han sido tachados con una violencia física, con una presión tal en la pluma que el metal del plumín rompió el papel en varios puntos. Hay nombres que han desaparecido bajo tachaduras que parecen cicatrices de tinta negra. ¿Qué parte de su historia intentaba sepultar Esteban Ferrero antes de que la muerte se lo llevara? \n\nA un lado del documento, reposa una partitura de música sacra, amarillenta y doblada. El viejo patrón era un hombre de silencios profundos, pero su obsesión por coleccionar estas notas era casi religiosa. Facundo observa la hoja y nota un detalle perturbador: una sola nota, un \"la\" persistente en el pentagrama, ha sido tachada repetidamente con una tinta espesa, ocultándola como si ese sonido específico estuviera prohibido en la estancia La Voz. [SFX:madera_cruje]. \n\nDe pronto, un sonido interrumpe el análisis. Un rasguño rítmico, seco, que proviene del otro lado de la pared exterior, justo detrás de los tablones que protegen la ventana. [SFX:madera_cruje]. Es el sonido de algo buscando una entrada, una uña o un metal insistente contra la madera vieja. Facundo se queda inmóvil, conteniendo el aire. [SFX:respiracion]. Con el corazón martilleando contra sus costillas, se acerca a la ventana y pega el ojo a una pequeña grieta entre las maderas.\n\nAfuera, la pampa es un mar de sombras agitado por un viento que huele a tierra muerta. Pero allí, a pocos centímetros de su rostro, Facundo ve algo que lo paraliza. Un par de ojos oscuros, cargados de una intensidad eléctrica y un odio antiguo, lo observan fijamente desde la negrura del patio. No es la mirada de un animal. Es una mirada humana que lo reconoce, que lo reclama. [SFX:latido].\n\nAntes de que pueda gritar, la puerta del despacho se abre de golpe. [SFX:puerta_cruje]. Don Cipriano entra sin anunciar su presencia, sosteniendo un fósforo que ilumina su rostro severo. [SFX:fosforo]. Al encender la lámpara de mesa, la luz inunda la estancia y, al volver la vista a la grieta, el patio está vacío. Solo queda el silbido del viento entre los juncos. Cipriano lo mira con esa expresión de piedra, la llama del fósforo muriendo entre sus dedos. [SFX:golpe_seco].\n\n—Le dije que no se acercara a las ventanas, patrón —susurra el mayordomo con una voz que parece venir de la misma tierra—. Hay cosas en esta estancia que no quieren ser vistas, pero que nunca dejan de mirar. \n\nFacundo baja la vista al testamento roto y luego a la oscuridad tras los tablones. ¿Quién es ese hombre que lo observa desde las sombras con sus propios ojos?"
+    },
+    {
+     "titulo": "La comadrona y el secreto de 1850",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Facundo visita a Doña Juana en su pequeña choza de adobe cerca de los límites de la propiedad.",
+      "La anciana tiembla al verlo y se persigna, murmurando que 'el pasado no debería tener dos caras'.",
+      "Facundo le pregunta por su nacimiento; Juana jura por la Virgen que solo ayudó a nacer a un niño aquella noche de 1850.",
+      "SFX: El crujido de la paja del techo mientras algo parece caminar por encima de la choza.",
+      "Juana le entrega una carta vieja, diciendo que 'el agua lo limpia todo', pero sus manos tiemblan tanto que casi la tira al fuego.",
+      "Facundo se marcha, pero al girarse, ve una marca de mano de barro fresco en la puerta de la choza, a la altura de su propio hombro."
+     ],
+     "texto": "A veces el silencio no es una ausencia de sonido, sino un muro que alguien construyó piedra por piedra para que no miremos al otro lado. Facundo siente que ese muro se está agrietando, y lo que hay detrás tiene su misma cara. Es esa sensación de que, por más que corras en la pampa abierta, siempre hay algo que corre a la misma velocidad que tú, justo fuera de tu campo de visión.\n\nLa curiosidad es un motor peligroso, y Facundo ya no puede detenerse. El aire de la pampa, a esa hora en que el sol se esconde, tiene un color cobrizo que lo ensucia todo, como si el polvo mismo estuviera oxidado por los años de secretos. Monta su caballo [SFX:caballo] y cabalga hacia los límites de la estancia, donde la tierra se vuelve más brava, más huraña, y los juncos parecen susurrar nombres que nadie en La Voz quiere recordar. Allí, en una choza de adobe que parece sostenerse solo por la voluntad de Dios, vive Doña Juana Cruz.\n\nAl ver a Facundo bajarse del animal, la anciana se detiene en seco frente a su puerta. Sus manos, nudosas como raíces de ombú, dejan caer un manojo de hierbas secas que estaba limpiando. Se persigna con una rapidez febril, casi violenta, mientras sus labios se mueven sin emitir voz. [SFX:susurros].\n\n—El pasado no debería tener dos caras, patrón —murmura ella, sin dejar de mirarle el lunar de la mejilla, ese pequeño punto oscuro que Facundo siempre consideró una marca de nacimiento solitaria—. No debería volver así, como si el tiempo no hubiera pasado por los muertos.\n\nFacundo entra en la penumbra de la choza, sorteando los manojos de plantas que cuelgan del techo. El olor a sebo, a ruda y a tierra húmeda es asfixiante, atrapado entre las paredes gruesas que sudan salitre. Él va directo al grano: quiere saber qué pasó exactamente esa noche de mil ochocientos cincuenta, cuando su madre exhaló el último suspiro. Juana aprieta los labios hasta que se le ponen blancos. Jura por la Virgen María, con una voz que tiembla como una cuerda a punto de romperse, que solo un niño nació aquella noche. Solo uno, repite, como si quisiera convencerse a sí misma.\n\nPero entonces, el silencio de la choza se quiebra. [SFX:madera_cruje]. Algo se mueve arriba, justo encima de ellos, en la paja reseca del techo. No es el viento norte. Son pasos lentos, deliberados, que parecen seguir el ritmo del corazón acelerado de Facundo. [SFX:latido]. Juana palidece, su rostro se vuelve una máscara de cera bajo la luz de una vela que agoniza. [SFX:fosforo]. Sus ojos se clavan en las vigas del techo y luego vuelven a Facundo con una súplica que no se atreve a pronunciar.\n\nCon dedos torpes, la comadrona saca de entre sus ropas una carta vieja, con la tinta corrida por el tiempo o por el agua. Sus manos tiemblan tanto que el papel cruje y casi cae directo al fuego del brasero que entibia el ambiente. [SFX:madera_cruje].\n\n—Tómela —dice ella en un susurro que apenas compite con el silbido del viento que se cuela por las rendijas—. El agua lo limpia todo, pero el fuego solo lo esconde. Váyase, por lo que más quiera, antes de que la sombra se canse de esperar afuera.\n\nFacundo sale de la choza, sintiendo que el aire frío de la noche le quema los pulmones como si fuera humo. Se siente observado desde cada rincón del juncal, desde cada sombra que proyectan los árboles secos. Pero al girarse para cerrar la puerta de madera gastada [SFX:puerta_cruje], se queda paralizado. En la madera grisácea, a la altura exacta de su propio hombro, hay una marca de mano. Es barro fresco, oscuro, todavía goteando sobre el suelo de tierra apisonada. [SFX:agua_gotea]. Una mano de hombre, exactamente del mismo tamaño que la suya, grabada ahí mismo hace apenas unos segundos.\n\n¿Quién estuvo escuchando la conversación desde el otro lado de la pared de adobe? ¿Y por qué esa carta que ahora aprieta contra su pecho parece pesar más que toda la herencia de los Ferrero?"
+    },
+    {
+     "titulo": "El cuchillo del abuelo",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "De regreso en la estancia, Facundo inspecciona la cocina buscando algo de comer; encuentra el cuchillo de mango gastado.",
+      "Al limpiar la suciedad del mango, descubre la marca: una montaña pequeña con un río tallada con precisión quirúrgica.",
+      "Recuerda una historia de su infancia sobre un 'pariente de las montañas' que huyó de un gran dolor, pero la memoria es borrosa.",
+      "Cipriano aparece en la sombra del pasillo y le dice que ese cuchillo perteneció a Don Esteban y que 'servía para cortar lo que sobraba'.",
+      "Facundo siente un frío repentino al notar que el mayordomo lleva un arma al cinto, algo inusual para un administrador.",
+      "Se oye un golpe seco en el piso de arriba, en la habitación sellada del padre muerto."
+     ],
+     "texto": "Facundo entró en la cocina de la estancia buscando algo que calmara el hueco en su estómago, pero el aire allí era más denso que en el resto de la casa. El olor a grasa fría y ceniza vieja lo envolvía como una mortaja. [SFX:madera_cruje]. Al mover un trapo sucio sobre el tablón de la mesa, su mano tropezó con un objeto pesado. Era un cuchillo de cocina, de hoja ancha y mango de madera oscurecida por décadas de uso.\n\nLo levantó. El metal estaba opaco, pero lo que llamó su atención fue el relieve bajo su pulgar. Con la punta de la uña, Facundo raspó la costra de suciedad del mango. [SFX:agua_gotea]. Allí, tallada con una precisión que no parecía propia de un carnicero de la pampa, apareció una marca: una pequeña montaña con un río a sus pies.\n\nUn escalofrío le recorrió la nuca. De pronto, un recuerdo fragmentado, como un espejo roto, volvió a su mente. Su tía le hablaba de niño, en susurros, sobre un pariente lejano de las montañas, alguien que había cruzado la cordillera huyendo de un dolor tan grande que no tenía nombre. Pero la historia siempre terminaba ahí, cortada en seco por la mirada de piedra de su padre. [SFX:reloj].\n\n—Ese cuchillo perteneció a Don Esteban, patrón —la voz de Cipriano brotó de la penumbra del pasillo, tan súbita que Facundo casi deja caer la hoja. [SFX:pasos].\n\nEl mayordomo estaba apoyado contra el marco de la puerta, con la mitad del rostro devorada por la sombra de la lámpara de aceite. Sus ojos fijos no se apartaban del arma en manos del joven heredero.\n\n—Servía para cortar lo que sobraba —añadió Cipriano con una monotonía que helaba la sangre.\n\nFacundo bajó la vista y notó algo que lo hizo retroceder un paso. Cipriano, el administrador que siempre vestía con pulcritud servil, llevaba un arma de fuego al cinto, un revólver pesado que brillaba bajo el cuero del tahalí. Jamás lo había visto armado dentro de la casa. [SFX:respiracion].\n\n—¿Qué es lo que sobraba, Cipriano? —preguntó Facundo con la voz temblorosa.\n\nEl mayordomo no respondió. Se limitó a inclinar la cabeza, escuchando algo que Facundo aún no percibía. El silencio en La Voz se volvió absoluto, un vacío que dolía en los oídos. Y entonces, justo encima de ellos, en la habitación que había permanecido sellada con tablones y clavos desde la muerte del viejo Ferrero, algo se movió.\n\n[SFX:golpe_seco].\n\nUn impacto sordo, como si un fardo pesado hubiera caído sobre las maderas del piso superior. Facundo alzó la vista al techo, donde el polvo comenzó a filtrarse por las grietas. [SFX:madera_cruje]. ¿Quién podía estar en una habitación cuya única llave colgaba ahora del cuello de un cadáver? ¿Acaso la muerte no era suficiente para mantener al viejo Esteban en su sitio?"
+    },
+    {
+     "titulo": "La sombra en el cristal",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Son casi las ocho de la noche; Cipriano comienza el ritual de cerrar los cerrojos con una parsimonia aterradora.",
+      "Facundo sube al rellano de la escalera y se detiene frente al retrato al óleo de su padre, Don Esteban.",
+      "El reflejo de Facundo en el cristal del cuadro se distorsiona; por un segundo, ve a un hombre rudo, sin traje, parado justo a su lado.",
+      "SFX: Un susurro gutural que parece decir 'hermano' se mezcla con el aullido del viento exterior.",
+      "Facundo se gira violentamente, pero solo ve las sombras alargadas de los muebles bajo la luz de la vela.",
+      "Corre hacia su habitación y se encierra, dándose cuenta de que el olor a juncos húmedos ahora impregna todo el pasillo."
+     ],
+     "texto": "Faltaban pocos minutos para las ocho de la noche. En la planta baja, el mayordomo Cipriano comenzó su ronda con una puntualidad que helaba la sangre. No era el paso de un empleado cumpliendo su deber, sino el de un carcelero asegurando una celda. [SFX:llave_cerradura]. El sonido del metal girando en los pesados cerrojos de las puertas principales retumbó en el vacío de la estancia como un disparo. Cipriano no hablaba, simplemente sellaba la casa contra la pampa, contra el viento y contra lo que sea que aguardara en la inmensidad de los juncales. [SFX:llave_cerradura].\n\nFacundo, con los nervios destrozados por el estrépito que aún vibraba en el techo de la habitación sellada, buscó refugio en el rellano de la escalera. Sus botas resonaban con un eco hueco sobre la madera vieja. [SFX:madera_cruje]. Se detuvo, jadeante, justo frente al retrato al óleo de Don Esteban Ferrero. La mirada del viejo patrón, capturada en pinceladas severas de ocre y negro, parecía juzgar su debilidad desde el más allá. Facundo alzó la lámpara de queroseno; la llama vacilante hizo que la barba canosa del cuadro pareciera cobrar vida bajo el barniz amarillento.\n\nFue entonces cuando el aire se volvió pesado. El cristal que protegía la pintura, debido al ángulo de la luz, devolvió un reflejo que no coincidía con la habitación. Al lado de la figura elegante de Facundo, con su traje de lana fina y su cravat de seda, apareció una silueta ruda, de hombros anchos y camisa de trabajo manchada de barro. Era su propio rostro, pero endurecido por el sol y la intemperie. Un rostro sin sombrero, con el cabello negro revuelto y una mirada cargada de un odio ancestral.\n\n[SFX:susurros].\n\n—Hermano…\n\nLa palabra no vino del pasillo, sino que pareció brotar de las mismas fibras del lienzo, un eco gutural que se mezcló con el aullido del viento que castigaba los muros de adobe. [SFX:respiracion]. Facundo soltó un gemido ahogado y se giró violentamente, proyectando la luz de la lámpara hacia la oscuridad. [SFX:golpe_seco].\n\nNada. Solo las sombras alargadas de los muebles de caoba y el polvo suspendido en el aire estancado. Pero el ambiente se había transformado. Un olor denso, orgánico y perturbador comenzó a inundar el pasillo: el hedor de los juncos podridos y el agua estancada de la pampa húmeda. [SFX:pasos]. Facundo corrió hacia su habitación, sintiendo que el frío le trepaba por la columna. Entró y cerró la puerta de un golpe, girando la llave con dedos espasmódicos. [SFX:llave_cerradura].\n\nSe quedó allí, de espaldas a la madera, escuchando el galope de su propio corazón. [SFX:latido]. Fue entonces cuando bajó la vista y el horror lo dejó mudo. Bajo la puerta, por la rendija del umbral, comenzó a filtrarse un hilo de agua oscura, trayendo consigo una pequeña hoja de junco, fresca y verde, como si alguien acabara de entrar caminando directamente desde el pantano. Si Cipriano había cerrado cada cerrojo de la casa, ¿quién acababa de cruzar el pasillo dejando un rastro de agua muerta tras de sí?"
+    },
+    {
+     "titulo": "El espejo roto",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Facundo abre la carta de Doña Juana bajo la luz de un quinqué; la tinta está corrida, pero las palabras 'gemelos' y 'vergüenza' son legibles.",
+      "Se mira al espejo del vestidor para calmarse; nota que tiene el mismo lunar en la mejilla que el hombre de la segunda foto.",
+      "Escucha un clic metálico: la puerta de su habitación, que él mismo cerró con llave, se abre lentamente por sí sola.",
+      "En el umbral no hay nadie, pero hay huellas de pies descalzos y húmedos que entran desde el pasillo oscuro.",
+      "Facundo levanta la vela y ve a un hombre idéntico a él, pero con ropas de peón y ojos llenos de una furia antigua, parado en el rincón.",
+      "Cliffhanger: La vela se apaga de un soplido y se escucha el sonido del cuchillo de cocina siendo desenvainado en la oscuridad absoluta."
+     ],
+     "texto": "No sé si a ustedes les pasa, pero siempre he sentido que los espejos son testigos peligrosos. Guardan lo que somos, sí, pero también lo que preferimos olvidar. Y en esa habitación de la estancia La Voz, el espejo estaba a punto de hablar. Facundo se apartó de la puerta como si la madera quemara. Con las manos temblorosas, buscó el quinqué sobre la mesa de noche, frotando un fósforo con desesperación. [SFX:fosforo]. La luz vacilante apenas lograba empujar las sombras del dormitorio, pero fue suficiente para que Facundo desdoblara el papel amarillento de la comadrona, ese mensaje que olía a humedad y a un tiempo que se negaba a morir. La tinta estaba corrida, como si las palabras hubieran llorado durante veinticuatro años, pero los trazos eran claros y crueles: \"gemelos\" y \"la vergüenza de la sangre\".\n\nSintió un mareo súbito, un vacío en el estómago que lo obligó a buscar apoyo. Se acercó al gran espejo de marco tallado que dominaba el vestidor. Quería reconocerse, confirmar que seguía siendo Facundo Ferrero, el heredero, el hombre que las leyes amparaban. Pero al levantar la vela, su reflejo le devolvió una verdad que le heló los pulmones. Allí, en su mejilla derecha, resaltaba un pequeño lunar oscuro, exacto al que aparecía en la segunda fotografía del expediente, la del hombre con gorra de trabajo. No era un parecido familiar; era un mapa de identidad idéntico.\n\n[SFX:madera_cruje].\n\nEl sonido vino de la puerta. Facundo recordó haber girado la llave dos veces, pero de pronto se escuchó un clic metálico, seco, imposible. [SFX:llave_cerradura]. La puerta comenzó a ceder, abriéndose con una lentitud agónica que parecía burlarse de él. [SFX:puerta_cruje]. Facundo retrocedió hasta chocar con el borde de la cama, conteniendo el aliento mientras el corazón le golpeaba las costillas. En el umbral no había nadie. Solo el pasillo oscuro, como una boca abierta. Sin embargo, sobre el piso de madera encerada, comenzaron a marcarse unas huellas. Eran pies descalzos, grandes, que dejaban un rastro de agua estancada y barro negro. [SFX:agua_gotea]. [SFX:pasos].\n\nLas pisadas no se detuvieron ante él, sino que giraron hacia el rincón más oscuro de la habitación, donde la luz del quinqué no llegaba. Facundo, impulsado por un terror que ya no tenía nombre, levantó la vela hacia esa esquina. Allí, de pie, estaba un hombre. Tenía su mismo rostro, su misma estatura, pero su piel estaba curtida por el sol de la pampa y sus ropas rústicas estaban empapadas. Sus ojos, negros y cargados de una furia antigua, lo miraban sin parpadear. Era Eliseo. El hermano que su padre había enterrado en vida para salvar un apellido.\n\n[SFX:respiracion].\n\nUn soplido helado recorrió la habitación y la llama se extinguió de golpe. En la negrura total, se escuchó el roce metálico de un acero saliendo de su funda de cuero. [SFX:golpe_seco]. ¿Qué busca un hombre que ha sido borrado de su propia historia cuando por fin tiene a su reflejo frente a él?"
+    },
+    {
+     "titulo": "La herencia del silencio",
+     "modo": "cierre",
+     "intensidad": 3,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      "Julián reaparece, visiblemente afectado, dejando la carta de Juana sobre la mesa del ático.",
+      "Muestra de nuevo las fotos: '¿Cómo puede alguien ocultar a un hijo entero para salvar una herencia?'",
+      "Señala la marca de la montaña en el cuchillo y menciona que esa misma marca aparece en el Archivo 91, conectando a los Ferrero con los Mendoza.",
+      "Plantea la duda: ¿Es Eliseo un hombre de carne y hueso o algo que la pampa moldeó con el resentimiento de Esteban?",
+      "Invita al público a teorizar: ¿Por qué Cipriano protegía la casa si el 'monstruo' era el propio hijo del patrón?",
+      "Cierra el video mirando hacia la oscuridad del ático: 'La Parte 2 está en la siguiente caja. No dejen que la luz se apague'."
+     ],
+     "texto": "Es difícil de procesar, ¿verdad? Estoy aquí, bajo la luz de esta lámpara, mirando estas dos fotografías y me pregunto cómo puede un hombre ocultar a un hijo entero, borrarlo del mapa y entregarlo a la miseria solo para salvar una herencia y un apellido. [SFX:madera_cruje]. Miren bien la imagen de Eliseo. Es el mismo rostro de Facundo, pero con la mirada cargada de un invierno que nunca termina. Y luego está este cuchillo de cocina. Si se fijan en el mango gastado, hay una pequeña montaña tallada junto a un río. ¿Se acuerdan del archivo noventa y uno? El Caso Mendoza. Es exactamente la misma marca. No puede ser casualidad. Parece que los secretos de los Ferrero tienen raíces mucho más profundas de lo que imaginamos, conectadas con aquel llanto en la montaña chilena.\n\nPero, ¿qué era realmente Eliseo? ¿Un hombre de carne y hueso buscando justicia o una criatura moldeada por el resentimiento de su padre? Y Cipriano... ¿por qué protegía la casa con tanta saña si el supuesto monstruo era, después de todo, sangre del patrón? Déjenme sus teorías aquí abajo, necesito leer qué piensan de este nudo de sangre.\n\nFacundo caminaba por el vestíbulo de la estancia, con la carta de Doña Juana apretada en el puño. El papel estaba húmedo, como si las palabras todavía lloraran. [SFX:pasos]. Se detuvo frente al gran espejo de caoba del recibidor, buscando en su propio rostro alguna señal de ese hermano perdido. [SFX:reloj]. Ajustó su cuello de seda, pero sus manos se congelaron. En el reflejo, justo detrás de su hombro izquierdo, apareció una silueta. Un hombre idéntico a él, pero con la ropa sucia de tierra y los ojos inyectados en una furia antigua. [SFX:susurros]. Sintió una presencia pesada, casi podía oler el aroma de los juncos mojados. [SFX:respiracion]. Facundo se giró con el corazón golpeando contra las costillas. [SFX:latido]. No había nadie. El pasillo estaba vacío y en silencio. Pero la puerta principal, la que Cipriano había cerrado con doble cerrojo apenas una hora antes, ahora estaba entreabierta, invitando a la oscuridad a pasar. [SFX:puerta_cruje]. La Parte dos está en la siguiente caja. No dejen que la luz se apague."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Ferrero: El eco de la pampa oscura | Parte 1",
+    "descripcion": "Dos hermanos, criados en familias enemistadas, se ven obligados a enfrentarse al legado de su padre. Entre documentos antiguos y susurros del pasado, una muerte en el parto revela un secreto que nadie debía conocer. La verdad se oculta bajo la sombra de un sacrificio inquebrantable…",
+    "tags": [
+     "Ferrero",
+     "herencia familiar",
+     "misterio argentino",
+     "secretos de familia",
+     "pampa oscura",
+     "sacrificio silencioso",
+     "caso sin resolver",
+     "archivo Valcárcel",
+     "horror psicológico",
+     "hermanos rivales",
+     "legado paterno",
+     "paranormal sin fantasmas"
+    ],
+    "texto_capa": "SILENCIO MORTAL",
+    "descricao": "Dos hermanos, criados en familias rivales y separados por la vergüenza de una muerte en el parto, se encuentran en la herencia de su padre y descubren quién mantuvo vivo el secreto. El horror no es un fantasma, sino la voluntad inquebrantable de un hombre que sacrificó todo por el silencio."
+   }
+  },
+  "2": {
+   "secoes": [
+    {
+     "titulo": "El eco de los comentarios",
+     "modo": "conversa",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián saluda a la audiencia desde la penumbra de la casona, agradeciendo las teorías sobre la 'sombra' de la pampa.",
+      "Comenta que muchos espectadores creyeron que se trataba de un espíritu vengativo de la esposa muerta.",
+      "Muestra el cuchillo de cocina de la caja y señala la marca de la montaña y el río en el mango.",
+      "Menciona la conexión con el Archivo noventa y uno, sugiriendo que los Ferrero y los Mendoza comparten una herencia de sangre y secretos.",
+      "Advierte que lo que sigue en el expediente no es una historia de fantasmas, sino algo mucho más humano y cruel.",
+      "Se prepara para leer la confesión final de la comadrona Juana Cruz."
+     ],
+     "texto": "Buenas noches. Qué bueno que volvieron a este rincón de la casona para continuar con la segunda parte del archivo número ciento doce, El Caso Ferrero. Estuve leyendo sus teorías sobre lo que está pasando en la estancia y me llamó mucho la atención que muchos de ustedes están convencidos de que la sombra de la pampa es el espíritu vengativo de la esposa muerta. [SFX:madera_cruje] Es una teoría lógica, pero en estos archivos, la realidad suele ser más fría que el mármol de una tumba.\n\nMiren este objeto que saqué de la caja. Es el cuchillo de cocina de mango gastado que mencionaba el inventario. Si observan con cuidado la madera del mango, verán una marca tallada: una pequeña montaña con un río. Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca. Los Ferrero y los Mendoza están unidos por una herencia de sangre y secretos que no conoce fronteras. [SFX:golpe_seco]\n\nPero volvamos a la pampa de mil ochocientos setenta y cuatro. Lo que estoy por leerles no es una historia de fantasmas, sino algo mucho más humano y, por lo tanto, mucho más cruel. Aquí tengo la carta de la comadrona, Doña Juana Cruz. La tinta está corrida por el agua, o quizás por las lágrimas de una mujer que cargó con una verdad insoportable durante veinticuatro años. Ella estuvo ahí cuando el silencio de la estancia se rompió por primera vez. El testamento de Esteban Ferrero tiene tachaduras violentas, pero la confesión de Juana no deja lugar a dudas. Prepárense para entrar de nuevo en la oscuridad de La Voz, porque la sombra está a punto de cobrar nombre y rostro. ¿Están realmente listos para saber qué fue lo que nació en aquel parto maldito?"
+    },
+    {
+     "titulo": "Dos llantos en la noche",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Cold Open: Facundo Ferrero lee la carta de Juana bajo la luz de un quinqué; la tinta revela que en mil ochocientos cincuenta no nació un niño, sino dos.",
+      "Facundo corre al espejo del vestíbulo y se toca el lunar de la mejilla, recordando la silueta que vio en la puerta.",
+      "Cipriano Vega entra en la sala y, sin decir palabra, comienza a clavar tablones en las ventanas mientras el viento norte arrecia.",
+      "Facundo lo confronta con la carta; Cipriano solo responde: 'El patrón decía que el honor no se divide, se hereda'.",
+      "Se escucha un golpe seco contra la madera de la puerta principal, pero no hay nadie del otro lado.",
+      "¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación?"
+     ],
+     "texto": "Es increíble cómo una simple hoja de papel puede hacer que todo lo que creías saber sobre tu vida se desmorone en un segundo. A veces, la curiosidad es una trampa de la que no se puede salir. [SFX:madera_cruje] Imaginen la escena: el silencio absoluto de la pampa bonaerense, el olor a queroseno quemado y esa carta que parece quemar en las manos. Facundo está ahí, en medio de esa estancia inmensa, sintiendo que las paredes de adobe se le vienen encima.\n\nLa luz del quinqué vacila, como si el aire mismo quisiera apagar la verdad que acaba de emerger del sobre. [SFX:fosforo] El papel cruje bajo sus dedos. Sus ojos recorren las líneas temblorosas de Juana, la comadrona. Mil ochocientos cincuenta. Una noche de tormenta seca. Juana escribe que no hubo un solo milagro, sino dos. Dos niños idénticos, con el mismo lunar marcado en la mejilla izquierda, como una moneda partida a la mitad. El corazón de Facundo golpea contra sus costillas con una fuerza nueva. [SFX:latido] Su padre, Don Esteban, siempre le habló de la pureza de la sangre, de la importancia de ser el único heredero. Pero la confesión de la mujer dice otra cosa: a uno lo envolvieron en lino fino; al otro, lo entregaron a la oscuridad del campo para proteger el apellido de una supuesta vergüenza.\n\nFacundo camina hacia el espejo del vestíbulo, sus botas resuenan con un eco hueco en la madera vieja. [SFX:pasos] Se mira. Toca con la yema del dedo ese lunar, esa pequeña mancha oscura que ahora se siente como una marca de Caín. La silueta que creyó ver en la puerta no era un fantasma de las leyendas rurales, ni una mala jugada de la luz. Era un reflejo vivo. De pronto, el silencio se rompe con un estruendo metálico. [SFX:madera_cruje] Cipriano Vega, el mayordomo, entra en la sala cargando tablones y un martillo. No saluda. Sus ojos están fijos en las ventanas, con un terror que ya no intenta ocultar tras su máscara de mando.\n\nComienza a clavar las maderas con una violencia metódica. [SFX:golpe_seco] El viento ruge afuera, colándose por las rendijas de la casa. Facundo lo encara, mostrándole la carta con la mano temblorosa. \"¿Quién es, Cipriano? ¿Quién es el que camina por los juncos?\". El mayordomo se detiene un segundo, el martillo en alto. Su voz es una grava arrastrada por el suelo: \"El patrón decía que el honor no se divide, se hereda. Y usted es el único que debe quedar en esta casa\". [SFX:golpe_seco] Otro clavo atraviesa el marco. Cipriano está sellando La Voz, convirtiendo la estancia en un ataúd de lujo. De repente, un impacto sacude la puerta principal. [SFX:golpes_puerta] Son tres golpes lentos, pesados, que hacen vibrar los cimientos. Cipriano retrocede, palideciendo bajo la luz ámbar. \"No abra\", susurra. \"Él no viene a pedir lo suyo. Viene a cobrar el tiempo que pasó en la sombra\".\n\n¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación? ¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?"
+    },
+    {
+     "titulo": "El secreto de la comadrona",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "lluvia",
+     "que_pasa": [
+      "Flashback narrado: Doña Juana en su lecho de muerte recibe a un Facundo desesperado que ha cabalgado bajo la tormenta.",
+      "Juana confiesa que Esteban Ferrero le pagó para que se llevara al segundo gemelo, el 'reflejo débil', y lo entregara a los Morales.",
+      "Ella revela que Eliseo, el hermano olvidado, creció viendo las luces de la estancia desde los ranchos de barro.",
+      "Juana entrega el libro de cuentas donde Esteban anotaba los pagos mensuales para mantener a Eliseo lejos de la herencia.",
+      "La anciana muere susurrando: 'El agua lo limpia todo, pero la tierra siempre devuelve lo que se entierra'.",
+      "Facundo comprende que la sombra no es un espectro, sino su propia sangre reclamando su lugar."
+     ],
+     "texto": "No sé a ustedes, pero a mí me tiemblan un poco las manos al imaginar a Facundo ahí parado, frente a esa puerta que retumba. Cipriano tiene miedo, y un hombre como Cipriano no le teme a los fantasmas; le teme a lo que él mismo ayudó a sepultar. Pero para entender por qué el mayordomo está palideciendo, tenemos que retroceder unas semanas en este expediente, a una noche donde la pampa decidió escupir su primer secreto. [SFX:madera_cruje]\n\nLa lluvia de aquel otoño no era agua, era un sudor frío y espeso que caía del cielo. Facundo Ferrero cabalgaba con la desesperación mordiéndole los talones, buscando respuestas que la casa principal le negaba. [SFX:trueno] [SFX:caballo] Llegó al rancho de Doña Juana Cruz justo cuando la vida de la anciana se apagaba en un rincón. El aire olía a sebo quemado y a ese aroma metálico que precede a la muerte. [SFX:agua_gotea] Juana lo miró con ojos nublados y, por un segundo, su expresión fue de puro espanto. \"Pensé que eras el otro\", susurró ella con una voz que parecía el roce de dos piedras. Facundo se acercó al lecho, con la ropa pegada al cuerpo. \"Dígame la verdad, Juana. ¿A quién vio mi padre en el juncal antes de morir?\".\n\nLa comadrona soltó una risa seca que se convirtió en un silbido asmático. [SFX:susurros] Confesó que en mil ochocientos cincuenta no nació un solo heredero. Nacieron dos. Idénticos, gemelos, pero en la mente de Don Esteban Ferrero solo había lugar para un apellido limpio. El patrón no podía permitir que su linaje se \"partiera a la mitad\" ni que la herencia fluyera hacia dos cabezas. Le pagó a Juana para que se llevara al \"reflejo débil\", al segundo niño, y lo entregara a los Morales, una familia de peones que vivía en los ranchos de barro, al otro lado de la laguna.\n\n\"Eliseo creció mirándote, Facundo\", dijo la mujer, extendiendo una mano temblorosa hacia un libro de cuentas oculto bajo su almohada. [SFX:madera_cruje] Al abrirlo, Facundo encontró la caligrafía rígida de su padre. Entradas mensuales, frías, metódicas: \"Pago por el silencio del segundo\". \"Manutención del sobrante\". No eran actos de caridad; eran los recibos de una existencia borrada.\n\nJuana le apretó la muñeca con una fuerza final, desesperada. [SFX:latido] \"El agua lo limpia todo, muchacho, pero la tierra siempre devuelve lo que se entierra\", alcanzó a decir antes de que su pecho se hundiera para siempre. [SFX:respiracion] Murió dejando a Facundo con el peso de ese libro y una certeza que le heló la sangre: la sombra que rondaba la estancia no era un espíritu. Era su propio rostro, curtido por el sol y el rencor, que venía a cobrar veinticuatro años de oscuridad.\n\nImaginen el silencio en ese rancho mientras la tormenta sigue afuera. Facundo comprende ahora que cada vez que Cipriano cerraba las ventanas a las ocho en punto, no lo hacía por superstición. Lo hacía para que los hermanos no se miraran a los ojos a través del vidrio. Pero ahora la puerta de la estancia vuelve a sonar. [SFX:golpes_puerta] ¿Qué pasa por la mente de un hombre que descubre que su vida entera fue un privilegio pagado con la miseria de su propio reflejo?"
+    },
+    {
+     "titulo": "La sombra en el juncal",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "bosque_noche",
+     "que_pasa": [
+      "Facundo regresa a la estancia y ve una figura de pie en medio de los juncos, iluminada por un relámpago.",
+      "Es un hombre idéntico a él, pero con ropas de peón gastadas y una mirada de odio absoluto que atraviesa la oscuridad.",
+      "Facundo intenta gritar, pero la voz se le corta al ver que el hombre sostiene una partitura de música: la misma que su padre tachó.",
+      "Los perros de la estancia, en lugar de atacar, se acercan al extraño y le lamen las manos en señal de reconocimiento.",
+      "El extraño desaparece entre las cañas cuando Cipriano dispara una escopeta al aire desde el balcón.",
+      "¿Por qué los animales reconocen a un extraño mejor que a su propio dueño?"
+     ],
+     "texto": "Facundo camina por el sendero de tierra apisonada, sintiendo cómo el barro se aferra a sus botas de cuero pulido. El viento norte trae un silbido agudo, casi humano, que nace en el corazón del juncal. [SFX:trueno] Un relámpago parte el cielo de la pampa y ahí lo ve. A menos de diez pasos, de pie sobre el agua estancada, hay una figura que desafía toda lógica.\n\nNo es un fantasma, aunque la palidez de su rostro bajo la tormenta lo sugiera. Es un hombre de carne y hueso, con los mismos hombros anchos de Facundo, pero cubierto por una camisa de peón gastada por el sudor y los años. [SFX:respiracion] Facundo se detiene en seco, sintiendo que el suelo se desvanece bajo sus pies. Es como mirar un espejo deformado por la rabia y la miseria. El hombre entre las cañas tiene su misma cara, su mismo lunar en la mejilla izquierda, pero sus ojos... sus ojos no tienen la duda del heredero, sino el filo de un rencor que ha madurado en la sombra.\n\nEn su mano derecha, el extraño sostiene algo que Facundo reconoce con un escalofrío: la partitura de música que su padre guardaba bajo llave, aquella donde una sola nota fue tachada con una saña que perforó el papel. [SFX:trueno] El hombre la levanta frente a él, y por un segundo, el papel parece un estandarte de guerra bajo la luz blanca de la tormenta. Es una acusación que no necesita palabras.\n\nFacundo intenta gritar, llamar a los peones, pero la voz se le queda seca en la garganta. Entonces ocurre lo que termina por quebrarlo. Los perros de la estancia, esos mastines feroces criados para despedazar a cualquier intruso, aparecen rompiendo la oscuridad. [SFX:perro_lejos] Facundo espera el ataque, pero solo escucha el jadeo rítmico de los animales. [SFX:pasos] Al mirar, ve a los perros rodeando al extraño. No hay colmillos afuera. Los animales le lamen las manos con una familiaridad aterradora, reconociendo un rastro, una esencia de sangre que el apellido Ferrero no puede ocultar. [SFX:gruñido]\n\nEl extraño clava su mirada de odio absoluto en Facundo, una mirada que atraviesa la lluvia y el tiempo. [SFX:madera_cruje] Arriba, en el balcón de la casona, la silueta de Cipriano se recorta contra el quinqué con el cañón de la escopeta en alto. [SFX:golpe_seco] El disparo desgarra la noche y el eco rebota contra las paredes de adobe.\n\nCuando el humo se disipa, el juncal vuelve a ser solo viento y cañas. [SFX:agua_gotea] Solo queda el sonido de la lluvia. Facundo queda temblando, solo en la oscuridad. Si los perros, que no saben de leyes ni de testamentos, lo reconocieron como al amo... ¿quién es el verdadero extraño en la Estancia La Voz?"
+    },
+    {
+     "titulo": "El fondo de la cisterna",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Facundo nota un rastro de humedad que sale de la cisterna subterránea y llega hasta el despacho de su padre.",
+      "Baja por la escalera de cuerda con una lámpara; el olor a agua estancada y hierro es insoportable.",
+      "En el fondo, sumergido a medias, encuentra el cuerpo de Don Esteban Ferrero, clavado en la pared de ladrillos con el cuchillo de cocina.",
+      "El cuerpo está en una posición de reverencia forzada, como si estuviera pidiendo perdón a alguien frente a él.",
+      "Cipriano aparece arriba, en el brocal, y confiesa: 'Él intentó matar a Eliseo ayer, pero el muchacho fue más rápido... yo solo oculté el desorden'.",
+      "El mayordomo deja caer la tapa de la cisterna, dejando a Facundo a oscuras con el cadáver de su padre."
+     ],
+     "texto": "Facundo se refugia en el despacho de su padre, buscando un orden que ya no existe entre los libros de cuentas y las partituras mudas. El silencio en La Voz es tan pesado que se siente en los oídos, una presión constante que solo el viento norte se atreve a desafiar. Al bajar la lámpara para revisar los papeles, nota algo extraño en el suelo de madera. [SFX:madera_cruje] Una línea oscura, un rastro de humedad que brilla bajo el quinqué, como si un animal herido hubiera sido arrastrado desde el patio hacia el interior de la casa. Sigue el rastro con el corazón martilleando contra las costillas, cruzando el umbral hasta la entrada de la cisterna subterránea, oculta bajo el piso del corredor. La tapa de madera está entreabierta, dejando escapar un aliento gélido que huele a moho, a tierra vieja y a un rancio aroma metálico que le revuelve el estómago. [SFX:puerta_cruje]\n\nFacundo toma la lámpara con fuerza y empieza a bajar por la escalera de cuerda. Sus botas resbalan en los peldaños húmedos, y cada movimiento parece amplificarse en el vacío del pozo. [SFX:pasos] El eco de sus movimientos suena como si alguien más estuviera descendiendo con él, un segundo después de cada paso. Al llegar al fondo, el agua estancada le cubre los tobillos, fría como el hielo de un invierno eterno. Levanta la luz y el horror cobra forma frente a sus ojos, revelando lo que el testamento no decía. [SFX:agua_gotea]\n\nDon Esteban Ferrero está ahí. Pero no murió de forma natural en su cama. El cuerpo del antiguo patrón está clavado contra la pared de ladrillos, sostenido por el pesado cuchillo de cocina que atraviesa su pecho hasta el mango de madera gastada. [SFX:golpe_seco] Su postura es lo más inquietante: está inclinado hacia adelante en una reverencia forzada, con el rostro oculto en las sombras y las manos abiertas, como un suplicante que ha sido congelado en un gesto de perdón eterno ante un altar de barro y olvido.\n\n\"No lo mire tanto, niño Facundo\", resuena una voz desde arriba, filtrándose por el brocal de la cisterna. [SFX:susurros] Es Cipriano. Su silueta bloquea la poca luz de luna que bajaba del techo. \"El patrón intentó terminar lo que empezó hace veinticuatro años. Quiso matar a Eliseo ayer por la tarde, en el patio de las mulas. No soportaba ver su propio pecado caminando por su tierra. Pero el muchacho fue más rápido... mucho más rápido de lo que un viejo puede prever.\"\n\nFacundo intenta subir, pero sus manos no encuentran la cuerda, que ha sido retirada. \"¡Cipriano, ayúdame a sacarlo!\", grita con la voz quebrada por el pánico. [SFX:grito_lejano] El mayordomo no se mueve. \"Yo solo oculté el desorden, niño. La voluntad del patrón era el silencio, y el silencio es lo que vamos a tener de ahora en adelante.\" [SFX:madera_cruje] La pesada tapa de la cisterna cae de golpe, sellando el pozo. [SFX:golpe_seco] Facundo se queda en una negrura total, atrapado en el vientre de la estancia. A su lado, el cadáver de su padre parece observar su pánico en el vacío absoluto. [SFX:respiracion] [SFX:agua_gotea] ¿Cuánto tiempo puede un hombre conservar la cordura cuando el único que sabe dónde está es el mismo que lo ha enterrado vivo con sus secretos?"
+    },
+    {
+     "titulo": "El reflejo roto",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Facundo logra salir por un respiradero y entra en la casa, encontrando a Eliseo sentado en el sillón del patrón.",
+      "Eliseo tiene el mismo lunar, la misma voz, pero sus manos están llenas de cicatrices de trabajo duro en la pampa.",
+      "No hay pelea física; Eliseo solo le muestra la partitura: 'Él nos quitó la voz a ambos, Facundo. A ti te dio el oro, a mí el barro'.",
+      "Cipriano entra y se arrodilla ante Eliseo, reconociendo finalmente al hijo que el patrón no pudo quebrar.",
+      "Se oye el crujido de la madera; la casa parece quejarse bajo el peso de la verdad revelada.",
+      "Eliseo se levanta y camina hacia la salida, dejando el cuchillo ensangrentado sobre la mesa del testamento."
+     ],
+     "texto": "Facundo rasguña las paredes de ladrillo frío mientras el agua estancada le llega a las rodillas. Siente que el cadáver de su padre, flotando a pocos centímetros, lo juzga en la negrura absoluta. [SFX:respiracion] [SFX:agua_gotea] A tientas, sus dedos encuentran un hueco: un respiradero de hierro oxidado que da al jardín trasero. Con la fuerza que solo da el puro instinto de supervivencia, empuja hasta que el metal cede con un quejido sordo. [SFX:golpe_seco] Se arrastra por el túnel estrecho, sintiendo el peso de la estancia sobre su espalda, hasta que finalmente sale a la superficie, tosiendo barro y aire frío, bajo la luna indiferente de la pampa.\n\nNo huye. Entra en la casona por la puerta de la servidumbre, empapado y temblando. [SFX:puerta_cruje] El silencio de la casa es distinto ahora; ya no es el silencio del respeto, sino el de una tumba que ha sido profanada. Camina por el pasillo de madera hacia el despacho del patrón. [SFX:pasos] Al abrir la puerta, el aire se le escapa de los pulmones. Sentado en el gran sillón de cuero, justo debajo del retrato al óleo de Don Esteban, hay un hombre.\n\nLa luz de una sola lámpara de queroseno ilumina su rostro y Facundo siente que la cordura se le escapa por las grietas del suelo. Es él. Es su propia mandíbula, sus mismos ojos azules, el lunar exacto en la mejilla izquierda. Pero el hombre del sillón tiene la piel curtida por el sol y las manos apoyadas en el escritorio están llenas de cicatrices, nudosas y oscuras por el trabajo rudo. Es Eliseo.\n\n—Te estaba esperando, hermano —dice Eliseo. Su voz es la de Facundo, pero cargada de una amargura que el dinero no puede comprar.\n\nEliseo no se mueve para atacar. Desliza sobre la madera la vieja partitura de música, esa donde la nota fue tachada con furia hace décadas. [SFX:madera_cruje]\n\n—Él nos quitó la voz a ambos —susurra Eliseo con una calma que hiela la sangre—. A ti te dio el oro y las paredes; a mí me dio el barro y el viento. Pero la sangre siempre encuentra el camino de vuelta a casa.\n\nEn ese momento, la puerta se abre de par en par. [SFX:puerta_cruje] Don Cipriano entra en la habitación. El mayordomo ignora a Facundo por completo. Camina hacia Eliseo y, con un movimiento lento y solemne, se arrodilla ante él. [SFX:pasos] La casa parece quejarse bajo el peso de la traición, un crujido largo que recorre las vigas del techo. [SFX:madera_cruje] Eliseo se levanta, deja el cuchillo de cocina manchado de lodo y muerte sobre el testamento y camina hacia la salida sin mirar atrás. [SFX:golpe_seco]\n\nImaginen por un segundo encontrarse de frente con el reflejo de todo lo que pudieron ser y no fueron. Facundo se queda ahí, solo, en medio de una herencia que ahora se siente como una condena, dándose cuenta de que el verdadero fantasma siempre fue la voluntad de un padre que prefirió el silencio a la verdad. Pero Eliseo no se ha ido del todo. Se dirige a los juncales, donde la oscuridad todavía tiene algo que revelar. [SFX:madera_cruje] ¿Qué creen que buscaba Eliseo al dejar ese cuchillo precisamente sobre el nombre de su padre?"
+    },
+    {
+     "titulo": "El eco de la pampa",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "viento",
+     "que_pasa": [
+      "Amanecer de mil ochocientos setenta y cuatro: Eliseo es visto por última vez huyendo hacia los juncales infinitos.",
+      "Facundo queda como dueño absoluto de La Voz, pero ordena que todas las ventanas permanezcan tapiadas para siempre.",
+      "Imagen final: Facundo se mira en el agua de la cisterna; el reflejo muestra a dos hombres idénticos mirándolo de vuelta.",
+      "El viento silba entre los juncos una melodía que suena como la nota tachada de la partitura de su padre.",
+      "La estancia ahora es una cárcel de lujo donde el heredero espera, noche tras noche, el regreso de su otra mitad.",
+      "El silencio de la pampa se vuelve absoluto, roto solo por el tic‑tac del reloj de plata de Esteban."
+     ],
+     "texto": "Eliseo no corría, se desvanecía. Bajo la primera luz de un sol que no lograba calentar la pampa, Facundo lo vio desde el porche: una silueta ruda que se fundía con el gris de los pastizales. [SFX:caballo] A lo lejos, un animal relinchó, pero Eliseo seguía a pie, hundiéndose en los juncales infinitos como si la tierra misma lo estuviera reclamando para siempre. No hubo despedidas, solo el rastro de sus pisadas hundiéndose en el barro fresco hacia la oscuridad de la vegetación. Facundo, ahora el dueño absoluto de La Voz, sintió un frío que no venía del viento norte, sino de sus propios huesos. Entró a la casona y su voz, antes vacilante, sonó con una autoridad desesperada. Ordenó a los peones traer maderas gruesas y clavos largos. [SFX:golpe_seco] El martilleo resonó en toda la estancia, rompiendo la paz del amanecer. Una a una, las ventanas fueron tapiadas desde adentro. Facundo no quería ver el horizonte, no quería que nada de afuera se filtrara por las rendijas, ni siquiera la luz. [SFX:madera_cruje] La mansión de adobe se convirtió en una cárcel de lujo, un mausoleo iluminado apenas por la llama temblorosa de las lámparas de queroseno. [SFX:fosforo] Facundo caminaba por los pasillos evitando los espejos, pero la curiosidad es una forma de veneno que siempre termina por beberse. Bajó a la cisterna subterránea, donde el aire es denso y el olor a piedra mojada se vuelve asfixiante. [SFX:agua_gotea] Se asomó al borde del pozo. El agua, estancada y negra, le devolvió su imagen. Pero no estaba solo. En el reflejo, emergiendo de la sombra justo a su lado, vio el rostro de Eliseo. [SFX:latido] Eran idénticos, dos versiones de una misma tragedia mirándose desde el abismo de la herencia. Facundo se apartó de un salto, pero el eco de esa imagen quedó sellado en sus ojos. Afuera, el viento comenzó a silbar entre los juncos. [SFX:susurros] No era un ruido cualquiera; la ráfaga encontraba los huecos de la madera y producía una nota larga, discordante, exactamente la misma nota que su padre había tachado con furia en aquella partitura. Era el sonido de lo que se quiso borrar y, sin embargo, persiste. La estancia se sumió en un silencio absoluto, roto únicamente por un recordatorio constante en el bolsillo de su chaleco. [SFX:reloj] El tic-tac del reloj de plata de Esteban Ferrero marcaba los segundos de una condena que Facundo aceptó sin decir palabra.\n\nEs curioso cómo un hombre puede construir su propia celda con tal de no aceptar que su sangre está manchada. ¿Ustedes creen que Facundo realmente quería protegerse de Eliseo, o simplemente no soportaba ver en su hermano el reflejo de todo lo que el padre despreciaba? Hay un detalle en las pruebas que me tiene dando vueltas. Ese cuchillo de cocina, el del mango gastado... si miran de cerca la fotografía, tiene tallada una pequeña montaña con un río. Es la misma marca que vimos en aquel objeto del Caso Mendoza, en la montaña chilena. Parece que los hilos de estas cajas se enredan mucho más atrás de lo que imaginamos. Mañana sacaremos el último sobre de esta caja para ver cómo termina el eco de la pampa. ¿Qué creen que pasará cuando el reloj de Esteban se detenga?"
+    },
+    {
+     "titulo": "El registro de los olvidados",
+     "modo": "cierre",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      "Julián cierra el sobre con el lacre rojo y suspira, mirando hacia la escalera del ático.",
+      "Menciona que el tío Elías tenía una lista de apellidos en su cuaderno, y 'Ferrero' está subrayado con tinta roja.",
+      "Encuentra una nota a lápiz en el margen del expediente: 'La sangre siempre encuentra su cauce, incluso en el desierto'.",
+      "Insinúa que la conexión con el Caso Mendoza no es casualidad, sino parte de un árbol genealógico que el remitente está reconstruyendo.",
+      "Se escucha el motor de un camión de correo alejándose en la distancia, dejando una nueva caja en el porche.",
+      "Julián invita a la audiencia a teorizar sobre quién envía estos sobres antes de que la neblina cubra Real de Ánimas."
+     ],
+     "texto": "Y así, con el susurro de los juncos todavía dándome vueltas en la cabeza, guardo los papeles del expediente cuatrocientos dos. [SFX:madera_cruje] El lacre rojo vuelve a sellar el secreto de los Ferrero, pero me deja una sensación de frío en las manos que no se quita. Fue una historia de espejos rotos, ¿no creen? Al final, el mayor horror de la pampa no fue un espectro, sino ese silencio que el viejo Esteban cultivó con la misma dureza con la que manejaba su estancia. Suspiro y miro hacia la escalera que baja del ático, preguntándome cuántos secretos más aguantarán estos estantes antes de ceder.\n\nMe puse a revisar el escritorio del tío Elías mientras terminaba de leer y encontré su cuaderno de notas, ese que tiene las tapas de cuero ya casi lisas por el uso. El apellido Ferrero aparece en la lista de los olvidados, subrayado con una tinta roja tan vibrante que parece puesta ayer mismo. [SFX:susurros] Justo al margen, Elías escribió con su letra pequeña y temblorosa una frase que me tiene pensando: \"La sangre siempre encuentra su cauce, incluso en el desierto\". Me pregunto si mi tío ya sabía que Eliseo volvería de la oscuridad para reclamar su propio reflejo frente a Facundo.\n\nLo que más me inquieta es esa marca en el mango del cuchillo de cocina. Esa pequeña montaña tallada con un río... es una firma, una conexión directa con el Caso Mendoza que vimos hace tiempo en la sierra chilena. No es una coincidencia. Es como si el remitente anónimo estuviera reconstruyendo un árbol genealógico inmenso, uniendo tragedias separadas por miles de kilómetros y décadas de mentiras. ¿Quién se toma el trabajo de rastrear estos hilos invisibles que nos unen a todos de forma tan macabra?\n\n[SFX:perro_lejos] ¿Escuchan eso? Es el motor del camión del correo alejándose por el camino de piedra. En Real de Ánimas no recibimos paquetes a esta hora, a menos que traigan algo para esta loma. [SFX:golpe_seco] Ahí está. Una nueva caja acaba de aterrizar en el porche, esperando que alguien rompa el sello. \n\nDíganme en los comentarios, ¿quién creen que nos envía estos sobres? ¿Es un castigo o una advertencia? Suscríbanse para que estemos juntos cuando abra la caja once. La neblina ya está cubriendo la iglesia y el frío empieza a entrar por las rendijas del ático. [SFX:campana] Mañana veremos qué nuevo nombre nos reclama desde el fondo de un sobre. [SFX:llave_cerradura]"
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Ferrero: El eco de la pampa oscura | Parte 2",
+    "descricao": "Los hermanos Ferrero se reencuentran tras la muerte del patriarca, pero un secreto enterrado amenaza con destruirlos. Cada pista los acerca a la verdad que su padre ocultó con sangre. ¿Hasta dónde llegarán para mantener el silencio?",
+    "tags": [
+     "Ferrero",
+     "pampa oscura",
+     "herencia familiar",
+     "misterio",
+     "sangre y silencio",
+     "caso sin resolver",
+     "horror psicológico",
+     "archivo Valcárcel",
+     "paranormal",
+     "saga Valcárcel",
+     "secretos familiares",
+     "parte 2"
+    ],
+    "texto_capa": "SILENCIO MORTAL"
+   }
+  }
+ },
+ "k": 6,
+ "temporada": 1,
+ "id": "20261223-ferrero"
+}
