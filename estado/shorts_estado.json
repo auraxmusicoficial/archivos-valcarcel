@@ -47,6 +47,11 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
+  },
+  "2026-12-25T22:00:00Z": {
+   "tipo": "capitulo",
+   "caso": "20261221-mendoza",
+   "arq": "estado/casos/20261221-mendoza/short_capitulo_2026122519.json"
   }
  },
  "rodizio": 28,
@@ -54,5 +59,5 @@
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,
  "20261217-marin:cap": 4,
- "20261221-mendoza:cap": 3
+ "20261221-mendoza:cap": 4
 }

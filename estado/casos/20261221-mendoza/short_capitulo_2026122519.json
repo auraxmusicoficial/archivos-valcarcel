@@ -1,0 +1,139 @@
+{
+ "titulo": "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4",
+ "texto": "El Caso Mendoza. Capítulo 4. El papel amarillento del informe menciona una presión anómala del suelo que coincide con la hora exacta del llanto. [SFX:reloj] Los inspectores anotaron: \"Se escuchan vibraciones que recuerdan a un latido profundo\". [SFX:latido] César Mendoza lo sostuvo entre sus manos rugosas, [SFX:puerta_golpe] murmurando que el suelo temblaba como si algo bajo la montaña despertara [SFX:gruñido]. Un susurro entre los presentes preguntó si la tierra misma estaba llorando. [SFX:susurros] ¿Qué fuerza oculta bajo la piedra podría generar ese temblor y la melodía que asusta al pueblo [SFX:trueno]? Sígueme para el capítulo 5. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 4,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 5 ➜",
+ "cartela": {
+  "numero": 91,
+  "nome": "El Caso Mendoza"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the stone plaza of San Lorenzo at dusk, muted earth tones, soft lantern light casting long shadows, the curved wooden horn rests on a bench, fog drifting over cobblestones",
+   "busca_en": "",
+   "trecho": "El Caso Mendoza. Capítulo 4.",
+   "_capa": true,
+   "_reuso": true
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, hands holding paper",
+   "prompt_en": "Medium shot of rough hands of a miner holding a yellowed report, oil lamp light flickering, the paper's edges curled, background shows the plaza's stone walls",
+   "busca_en": "",
+   "trecho": "El papel amarillento del informe menciona una presión anómala del suelo que coincide con la hora exacta del llanto.",
+   "_reuso": true
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric footage",
+   "prompt_en": "misty valley night, dark eerie cinematic scene matching:  Los inspectores anotaron: \"Se escuchan vibraciones que recuerdan a un latido profundo\".",
+   "busca_en": "misty valley night",
+   "trecho": "[SFX:reloj] Los inspectores anotaron: \"Se escuchan vibraciones que recuerdan a un latido profundo\".",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up of hands",
+   "prompt_en": "Close-up of weathered hands gripping a small stone, candlelight glinting on the texture, the wooden horn faintly reflected in the background",
+   "busca_en": "",
+   "trecho": "[SFX:latido] César Mendoza lo sostuvo entre sus manos rugosas,",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle wide shot",
+   "prompt_en": "Low angle wide shot of the San Lorenzo mine entrance, earth cracked, faint tremor lines visible, lanterns hanging from wooden beams, muted amber glow",
+   "busca_en": "",
+   "trecho": "[SFX:puerta_golpe] murmurando que el suelo temblaba como si algo bajo la montaña despertara [SFX:gruñido].",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, profile",
+   "prompt_en": "Medium profile shot of a woman in a wool hat whispering to a neighbor, the curved wooden horn placed on a table beside them, soft lantern light, fog swirling around their feet",
+   "busca_en": "",
+   "trecho": "Un susurro entre los presentes preguntó si la tierra misma estaba llorando.",
+   "_reuso": true
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric footage",
+   "prompt_en": "",
+   "busca_en": "dark mountain tunnel echo",
+   "trecho": "[SFX:susurros] ¿Qué fuerza oculta bajo la piedra podría generar ese temblor y la melodía que asusta al pueblo [SFX:trueno]?",
+   "_conferido": true,
+   "_video": {
+    "id": 45341,
+    "url": "https://cdn.pixabay.com/video/2020/07/23/45341-443057020_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail shot of the curved wooden horn illuminated by a single oil lamp, amber light catching the grain of the wood, background blurred plaza stones",
+   "busca_en": "",
+   "trecho": "Sígueme para el capítulo 5.",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up of lantern",
+   "prompt_en": "Close-up of a brass lantern burning low, amber flame flickering, the glow reflecting on a wet stone wall, mist curling around the base",
+   "busca_en": "",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1953"
+}
