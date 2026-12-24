@@ -302,5 +302,16 @@
   "publica": "2026-12-25T22:00:00Z",
   "titulo": "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4 #shorts",
   "redes": {}
+ },
+ {
+  "tipo": "longo",
+  "caso": "20261223-ferrero",
+  "parte": 1,
+  "video_id": "wdBXasbTTFU",
+  "publica": "2027-01-02T00:00:00Z",
+  "titulo": "La sombra que obligaba a atrancar las ventanas | El Caso Ferrero · Parte 1 · Archivo Nº 112",
+  "redes": {
+   "facebook": "6b2d60d8bc1a406ff0b52328"
+  }
  }
 ]
