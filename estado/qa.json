@@ -1133,5 +1133,25 @@
   "quando": "2026-12-23T16:41",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-24T10:07",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Mendoza. Capítulo 3.; IA cortou: Sígueme para el capítulo 4. La Parte uno se estrena este vie"
+ },
+ {
+  "quando": "2026-12-24T10:07",
+  "tipo": "texto",
+  "msg": "a IA cortaria demais; uso só as correções automáticas"
+ },
+ {
+  "quando": "2026-12-24T10:11",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-24T10:12",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]
