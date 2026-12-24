@@ -515,7 +515,9 @@ def fazer_short(teste=False, alvo=None):
     aprovar(video, True, tit, False, 15, 185)
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
-    redes_ids = redes_short(video, tit, alvo)
+    p1 = (c.get("status") or {}).get("1")
+    # no Facebook o caso só entra se a Parte 1 também estiver lá (ou ainda for sair): nada de capítulos de um caso sem a Parte 1 na página
+    redes_ids = redes_short(video, tit, alvo) if (not p1 or (p1.get("redes") or {}).get("facebook")) else {}
     pub.append({"tipo": "short", "subtipo": tipo, "caso": c["id"], "video_id": vid, "publica": iso(alvo), "titulo": tit, "redes": redes_ids})
     salvar(EST / "publicados.json", pub)
     if tipo == "julian":
@@ -859,14 +861,14 @@ def produzir_parte(c, parte):
         raise RuntimeError("REVISOR: a voz reserva entrou numa seção (narrador mudaria de voz); refaço na próxima rodada")
     aprovar(video, False, m["titulo"][:100], True, 480, 3600)
     vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
-    redes_longo(video, m["titulo"][:100], m.get("descricao", ""), slot)
+    fb_ids = redes_longo(video, m["titulo"][:100], m.get("descricao", ""), slot)
     subir_legenda(vid, c["partes"][str(parte)].get("_legendas"))
     if cp:
         try:
             enviar_capa(vid, cp)
         except Exception as e:
             print("AVISO capa (precisa do canal verificado):", e)
-    st[str(parte)] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"]}
+    st[str(parte)] = {"video_id": vid, "publica": iso(slot), "titulo": m["titulo"], "redes": fb_ids or {}}
     colocar_em_playlists(vid, cid, f"Archivo Nº {int(d.get('numero') or 0):03d} · {d.get('titulo', '')}", c.get("temporada", 1))
     pub = ler(EST / "publicados.json", []); pub.append({"tipo": "longo", "caso": cid, "parte": parte, **st[str(parte)]})
     salvar(EST / "publicados.json", pub)
