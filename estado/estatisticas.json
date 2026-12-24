@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1225",
+ "views_total": "1282",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 111,
+   "views": 113,
    "likes": 0,
    "coment": 1
   },
@@ -106,7 +106,7 @@
    "titulo": "El Caso Monteverde · Parte 1 · Cap. 1: Las campanas mudas de 1924 #sho",
    "publicado": "2026-12-16T15:00:14Z",
    "status": "public",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "coment": 0
   },
@@ -142,7 +142,7 @@
    "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal ·",
    "publicado": "2026-12-21T00:00:21Z",
    "status": "public",
-   "views": 323,
+   "views": 351,
    "likes": 1,
    "coment": 1
   },
@@ -286,7 +286,7 @@
    "titulo": "El reloj de Martín Rivas | El Caso Marín · Parte 1 · Cap. 4 #shorts",
    "publicado": "2026-12-23T22:00:15Z",
    "status": "public",
-   "views": 11,
+   "views": 14,
    "likes": 1,
    "coment": 0
   },
@@ -321,6 +321,24 @@
    "id": "FY8xA9EJpuQ",
    "titulo": "El cuerno tallado | El Caso Mendoza · Parte 1 · Cap. 2 #shorts",
    "publicado": "2026-12-23T16:41:44Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "7VkaSK1tUSo",
+   "titulo": "La carta de la viuda | El Caso Mendoza · Parte 1 · Cap. 3 #shorts",
+   "publicado": "2026-12-24T10:12:02Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "TTmzh4I3dsE",
+   "titulo": "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4 #shorts",
+   "publicado": "2026-12-24T10:17:22Z",
    "status": "private",
    "views": 0,
    "likes": 0,
