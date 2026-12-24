@@ -72,6 +72,10 @@ def agendar_short(arquivo, titulo, texto, quando_utc):
     """Short → Reel no Facebook (e no Instagram/TikTok se conectados)."""
     if not ativo():
         return {}
+    try:
+        limpar_releases()   # apaga os vídeos de mais de 4 dias (o Buffer já baixou)
+    except Exception:
+        pass
     url = hospedar(arquivo, f"short_{quando_utc:%Y%m%d%H%M}.mp4")
     q = quando_utc.strftime("%Y-%m-%dT%H:%M:%S.000Z"); ids = {}
     for rede, meta in (("facebook", {"facebook": {"type": "reel"}}),
