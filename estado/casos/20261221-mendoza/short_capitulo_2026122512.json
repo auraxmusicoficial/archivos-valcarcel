@@ -1,0 +1,125 @@
+{
+ "titulo": "La carta de la viuda | El Caso Mendoza · Parte 1 · Cap. 3",
+ "texto": "El Caso Mendoza. Capítulo 3. En el sobre de papel amarillento, la letra temblorosa de la viuda del ingeniero revela una petición inesperada: \"Prefiero la muerte del hombre para salvar a mi hija\". [SFX:papel_frotado] Joaquín Ríos la leyó en voz baja[SFX:pasos], sus ojos reflejaban una mezcla de miedo y determinación[SFX:susurros]. [SFX:latido] La frase quedó flotando en el aire de la mina, mientras el eco de un tambor resonaba en la distancia[SFX:golpe_seco]. [SFX:trueno] ¿Qué vínculo oculto une esa carta con el llanto que persiste en el valle?[SFX:cuervo] Sígueme para el capítulo 4. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 3,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 4 ➜",
+ "cartela": {
+  "numero": 91,
+  "nome": "El Caso Mendoza"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, misty evening: a cobblestone plaza of San Lorenzo under a gray sky, lanterns flickering, César Mendoza standing near a wooden bench, holding a yellowed envelope",
+   "prompt_en": "Wide establishing shot of a 1950s Chilean stone plaza at dusk, mist swirling, lantern light, César Mendoza holding a yellowed paper envelope, muted earth tones, soft lantern illumination",
+   "trecho": "El Caso Mendoza. Capítulo 3. En el sobre de papel amarillento,",
+   "_capa": true,
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, side view: María Luisa González seated on a wooden crate, her hand trembling as she reads a letter, the candlelight casting shadows on her face",
+   "prompt_en": "Medium side view of a 1950s Chilean woman in wool hat reading a trembling hand letter by candlelight on a wooden crate in a misty plaza, muted earth tones, amber candlelight",
+   "trecho": "la letra temblorosa de la viuda del ingeniero revela una petición inesperada:",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up of the letter page, ink shaking, the quoted sentence visible, sealed with a dark red wax seal, candle flame reflected on the paper",
+   "prompt_en": "Close-up of a 1950s handwritten letter page with shaking ink, dark red wax seal, candle flame reflection, muted earth tones, soft lantern illumination",
+   "trecho": "\"Prefiero la muerte del hombre para salvar a mi hija\".",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle medium shot, candlelit: Joaquín Ríos leaning over María Luisa, whispering, his eyes glinting with fear and resolve",
+   "prompt_en": "Low angle medium shot of a 1950s Chilean man whispering to a woman in a dimly lit plaza, candlelight, his eyes reflecting fear and determination, muted earth tones",
+   "trecho": "[SFX:papel_frotado] Joaquín Ríos la leyó en voz baja[SFX:pasos], sus ojos reflejaban una mezcla de miedo y determinación[SFX:susurros].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Wide shot, dim tunnel light: the interior of the San Lorenzo mine, shafts of lantern light, the wooden horn propped against a rock, the quoted sentence hovering as faint mist",
+   "prompt_en": "Wide shot of a 1950s Chilean mine tunnel, lantern light, wooden horn leaning against rock, faint mist forming the quoted sentence in the air, muted earth tones, soft lantern illumination",
+   "trecho": "[SFX:latido] La frase quedó flotando en el aire de la mina,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, ambient: distant low resonant thud of a drum echoing through the mine shaft",
+   "busca_en": "drum echo underground",
+   "trecho": "mientras el eco de un tambor resonaba en la distancia[SFX:golpe_seco].",
+   "_conferido": true,
+   "_video": {
+    "id": 169981,
+    "url": "https://cdn.pixabay.com/video/2023/07/04/169981-842348755_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail, low light: the wooden horn vibrates slightly, a tear-shaped droplet of condensation glistening, the echo of the drum reflected in the metal tip",
+   "prompt_en": "Close-up of a wooden horn vibrating in a dim mine, condensation droplet, echo of a drum reflected in the tip, muted earth tones, soft lantern illumination",
+   "trecho": "[SFX:trueno] ¿Qué vínculo oculto une esa carta con el llanto que persiste en el valle?[SFX:cuervo] Sígueme para el capítulo 4.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, night: a handwritten invitation on a wooden board in the plaza reading \"Chapter 4\" in cursive, lanterns flickering, the crowd's silhouettes watching",
+   "prompt_en": "Medium shot of a 1950s Chilean plaza at night, handwritten invitation for Chapter 4 on a wooden board, lanterns flickering, crowd silhouettes, muted earth tones, soft lantern illumination",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1953"
+}
