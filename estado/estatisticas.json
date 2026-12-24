@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1282",
+ "views_total": "1335",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 113,
+   "views": 114,
    "likes": 0,
    "coment": 1
   },
@@ -34,7 +34,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 1",
    "publicado": "2026-12-12T00:00:25Z",
    "status": "public",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "coment": 1
   },
@@ -205,7 +205,7 @@
    "titulo": "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3 #shorts",
    "publicado": "2026-12-21T15:00:30Z",
    "status": "public",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "coment": 0
   },
@@ -286,15 +286,15 @@
    "titulo": "El reloj de Martín Rivas | El Caso Marín · Parte 1 · Cap. 4 #shorts",
    "publicado": "2026-12-23T22:00:15Z",
    "status": "public",
-   "views": 14,
+   "views": 23,
    "likes": 1,
    "coment": 0
   },
   {
    "id": "WqsqNMw1Qno",
    "titulo": "El río que llora | El Caso Mendoza · Parte 1 · Cap. 1 #shorts",
-   "publicado": "2026-12-23T09:56:18Z",
-   "status": "private",
+   "publicado": "2026-12-24T15:00:05Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
    "coment": 0
@@ -339,6 +339,15 @@
    "id": "TTmzh4I3dsE",
    "titulo": "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4 #shorts",
    "publicado": "2026-12-24T10:17:22Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "wdBXasbTTFU",
+   "titulo": "La sombra que obligaba a atrancar las ventanas | El Caso Ferrero · Par",
+   "publicado": "2026-12-24T18:13:10Z",
    "status": "private",
    "views": 0,
    "likes": 0,
