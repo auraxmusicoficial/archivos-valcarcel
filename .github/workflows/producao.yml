@@ -38,6 +38,7 @@ jobs:
       - name: Produzir
         env:
           SEGREDOS: ${{ secrets.SEGREDOS }}
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           SO: ${{ github.event.inputs.so }}
           GH_TOKEN: ${{ github.token }}
         run: |

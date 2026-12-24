@@ -515,7 +515,8 @@ def fazer_short(teste=False, alvo=None):
     aprovar(video, True, tit, False, 15, 185)
     from youtube import enviar
     vid = enviar(video, tit, desc, ["historias de terror", "terror", "misterio", "relatos de terror", "casos sin resolver", "shorts"], iso(alvo))
-    pub.append({"tipo": "short", "subtipo": tipo, "caso": c["id"], "video_id": vid, "publica": iso(alvo), "titulo": tit})
+    redes_ids = redes_short(video, tit, alvo)
+    pub.append({"tipo": "short", "subtipo": tipo, "caso": c["id"], "video_id": vid, "publica": iso(alvo), "titulo": tit, "redes": redes_ids})
     salvar(EST / "publicados.json", pub)
     if tipo == "julian":
         sh_est["julian"] = True
@@ -574,6 +575,7 @@ def fazer_piloto(c1):
     aprovar(video, False, m["titulo"][:100], False, 360, 3600)
     from youtube import enviar, capa as enviar_capa
     vid = enviar(video, m["titulo"][:100], desc, m["tags"], iso(slot))
+    redes_longo(video, m["titulo"][:100], m.get("descricao", ""), slot)
     subir_legenda(vid, p["partes"]["1"].get("_legendas"))
     if cp:
         try:
@@ -857,6 +859,7 @@ def produzir_parte(c, parte):
         raise RuntimeError("REVISOR: a voz reserva entrou numa seção (narrador mudaria de voz); refaço na próxima rodada")
     aprovar(video, False, m["titulo"][:100], True, 480, 3600)
     vid = enviar(video, m["titulo"][:100], desc, (m.get("tags") or [])[:12] + ["los archivos valcárcel"], iso(slot))
+    redes_longo(video, m["titulo"][:100], m.get("descricao", ""), slot)
     subir_legenda(vid, c["partes"][str(parte)].get("_legendas"))
     if cp:
         try:
@@ -1042,7 +1045,39 @@ def renomear_capitulos():
     git_salvar("valcarcel: títulos com o mistério primeiro")
 
 
+def redes_short(video, tit, alvo):
+    """Mesmo Short no Facebook (Reel) — e no Instagram/TikTok quando conectados — pelo Buffer (24/12/2026). Nunca derruba o YouTube."""
+    try:
+        import redes
+        if not redes.ativo():
+            return {}
+        t = tit.replace(" #shorts", "")
+        texto = (f"{t}\n\n🗝️ Cada semana abro un nuevo archivo de mi familia. Sigue la página para no perderte el siguiente capítulo.\n"
+                 f"▶️ El caso completo está en YouTube: {lore.ARROBA}\n\n{AVISO}\n\n#terror #misterio #historiasdeterror")
+        return redes.agendar_short(video, t, texto, alvo.astimezone(timezone.utc))
+    except Exception as e:
+        print("AVISO Buffer (Short):", str(e)[:200]); return {}
+
+
+def redes_longo(video, titulo, descricao, slot):
+    """Parte do caso como vídeo longo na página do Facebook pelo Buffer (24/12/2026). Nunca derruba o YouTube."""
+    try:
+        import redes
+        if not redes.ativo():
+            return {}
+        texto = f"{titulo}\n\n{descricao}\n\n🔔 Sigue la página: cada semana abro un nuevo archivo.\n\n{AVISO}\n\n#terror #misterio #historiasdeterror"
+        return redes.agendar_longo(video, texto, slot.astimezone(timezone.utc))
+    except Exception as e:
+        print("AVISO Buffer (vídeo longo):", str(e)[:200]); return {}
+
+
 def main():
+    if "testebuffer" in sys.argv:   # só confere a chave e as redes conectadas (não posta nada)
+        import redes
+        print("chave do Buffer presente:", redes.ativo())
+        if redes.ativo():
+            print("redes:", sorted(redes.canais()))
+        return
     if "renomear" in sys.argv:
         return renomear_capitulos()
     if "refazer1" in sys.argv:   # reescreve a Parte 1 do próximo caso que ainda não saiu (ex.: roteiro curto demais) e já produz
