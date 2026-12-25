@@ -4613,7 +4613,8 @@
        "trecho": "Buenas noches. Qué bueno que volvieron a este rincón de la casona para continuar con la segunda parte del archivo número ciento doce, El Caso Ferrero.",
        "_alvo": "img/p2_0_0.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_0.jpg"
       },
       {
        "n": 1,
@@ -4643,7 +4644,8 @@
        "trecho": "[SFX:madera_cruje] Es una teoría lógica, pero en estos archivos, la realidad suele ser más fría que el mármol de una tumba. Miren este objeto que saqué de la caja.",
        "_alvo": "img/p2_0_2.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_2.jpg"
       },
       {
        "n": 3,
@@ -4658,16 +4660,17 @@
        "trecho": "Es el cuchillo de cocina de mango gastado que mencionaba el inventario. Si observan con cuidado la madera del mango, verán una marca tallada: una pequeña montaña con un río.",
        "_alvo": "img/p2_0_3.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_8.jpg"
       },
       {
        "n": 4,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "Medium shot",
-       "busca_en": "old dusty archive",
+       "busca_en": "candle flame dark",
        "trecho": "Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca.",
        "_conferido": true,
        "prompt_en": "old dusty archive, dark eerie cinematic scene matching: Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca.",
@@ -4686,7 +4689,8 @@
        "trecho": "Los Ferrero y los Mendoza están unidos por una herencia de sangre y secretos que no conoce fronteras. [SFX:golpe_seco]\n\nPero volvamos a la pampa de mil ochocientos setenta y cuatro.",
        "_alvo": "img/p2_0_5.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_7_1.jpg"
       },
       {
        "n": 6,
@@ -4718,7 +4722,8 @@
        "trecho": "Aquí tengo la carta de la comadrona, Doña Juana Cruz.",
        "_alvo": "img/p2_0_7.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_2.jpg"
       },
       {
        "n": 8,
@@ -4731,7 +4736,8 @@
        "trecho": "La tinta está corrida por el agua, o quizás por las lágrimas de una mujer que cargó con una verdad insoportable durante veinticuatro años.",
        "_alvo": "img/p2_0_8.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_0.jpg"
       },
       {
        "n": 9,
@@ -4763,7 +4769,8 @@
        "trecho": "El testamento de Esteban Ferrero tiene tachaduras violentas, pero la confesión de Juana no deja lugar a dudas.",
        "_alvo": "img/p2_0_10.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_0_9.jpg"
       },
       {
        "n": 11,
@@ -4793,7 +4800,8 @@
        "trecho": "¿Están realmente listos para saber qué fue lo que nació en aquel parto maldito?",
        "_alvo": "img/p2_0_12.jpg",
        "_modo": "conversa",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_7_1.jpg"
       }
      ]
     },
@@ -4826,7 +4834,8 @@
        "trecho": "Es increíble cómo una simple hoja de papel puede hacer que todo lo que creías saber sobre tu vida se desmorone en un segundo.",
        "_alvo": "img/p2_1_0.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_23.jpg"
       },
       {
        "n": 1,
@@ -4860,7 +4869,8 @@
        "trecho": "[SFX:madera_cruje] Imaginen la escena: el silencio absoluto de la pampa bonaerense, el olor a queroseno quemado y esa carta que parece quemar en las manos.",
        "_alvo": "img/p2_1_2.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_10.jpg"
       },
       {
        "n": 3,
@@ -4876,7 +4886,8 @@
        "trecho": "Facundo está ahí, en medio de esa estancia inmensa, sintiendo que las paredes de adobe se le vienen encima.",
        "_alvo": "img/p2_1_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_19.jpg"
       },
       {
        "n": 4,
@@ -4892,7 +4903,8 @@
        "trecho": "La luz del quinqué vacila, como si el aire mismo quisiera apagar la verdad que acaba de emerger del sobre. [SFX:fosforo] El papel cruje bajo sus dedos.",
        "_alvo": "img/p2_1_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_18.jpg"
       },
       {
        "n": 5,
@@ -4906,7 +4918,8 @@
        "trecho": "Sus ojos recorren las líneas temblorosas de Juana, la comadrona. Mil ochocientos cincuenta. Una noche de tormenta seca. Juana escribe que no hubo un solo milagro, sino dos.",
        "_alvo": "img/p2_1_5.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_6_4.jpg"
       },
       {
        "n": 6,
@@ -4940,7 +4953,8 @@
        "trecho": "El corazón de Facundo golpea contra sus costillas con una fuerza nueva.",
        "_alvo": "img/p2_1_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_7.jpg"
       },
       {
        "n": 8,
@@ -4972,7 +4986,8 @@
        "trecho": "Pero la confesión de la mujer dice otra cosa: a uno lo envolvieron en lino fino; al otro, lo entregaron a la oscuridad del campo para proteger el apellido de una supuesta vergüenza.",
        "_alvo": "img/p2_1_9.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_2.jpg"
       },
       {
        "n": 10,
@@ -5005,7 +5020,8 @@
        "trecho": "Toca con la yema del dedo ese lunar, esa pequeña mancha oscura que ahora se siente como una marca de Caín.",
        "_alvo": "img/p2_1_11.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_11.jpg"
       },
       {
        "n": 12,
@@ -5021,7 +5037,8 @@
        "trecho": "La silueta que creyó ver en la puerta no era un fantasma de las leyendas rurales, ni una mala jugada de la luz. Era un reflejo vivo.",
        "_alvo": "img/p2_1_12.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_5.jpg"
       },
       {
        "n": 13,
@@ -5037,7 +5054,8 @@
        "trecho": "De pronto, el silencio se rompe con un estruendo metálico. [SFX:madera_cruje] Cipriano Vega, el mayordomo, entra en la sala cargando tablones y un martillo. No saluda.",
        "_alvo": "img/p2_1_13.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_16.jpg"
       },
       {
        "n": 14,
@@ -5053,7 +5071,8 @@
        "trecho": "Sus ojos están fijos en las ventanas, con un terror que ya no intenta ocultar tras su máscara de mando. Comienza a clavar las maderas con una violencia metódica.",
        "_alvo": "img/p2_1_14.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_8.jpg"
       },
       {
        "n": 15,
@@ -5087,7 +5106,8 @@
        "trecho": "¿Quién es el que camina por los juncos?\". El mayordomo se detiene un segundo, el martillo en alto.",
        "_alvo": "img/p2_1_16.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_9.jpg"
       },
       {
        "n": 17,
@@ -5121,7 +5141,8 @@
        "trecho": "Y usted es el único que debe quedar en esta casa\". [SFX:golpe_seco] Otro clavo atraviesa el marco. Cipriano está sellando La Voz, convirtiendo la estancia en un ataúd de lujo.",
        "_alvo": "img/p2_1_18.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_15.jpg"
       },
       {
        "n": 19,
@@ -5137,7 +5158,8 @@
        "trecho": "De repente, un impacto sacude la puerta principal. [SFX:golpes_puerta] Son tres golpes lentos, pesados, que hacen vibrar los cimientos. Cipriano retrocede, palideciendo bajo la luz ámbar. \"No abra\", susurra.",
        "_alvo": "img/p2_1_19.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_6.jpg"
       },
       {
        "n": 20,
@@ -5153,17 +5175,18 @@
        "trecho": "\"Él no viene a pedir lo suyo. Viene a cobrar el tiempo que pasó en la sombra\". ¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación?",
        "_alvo": "img/p2_1_20.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_9.jpg"
       },
       {
        "n": 21,
-       "tipo": "img",
+       "tipo": "vid",
        "personajes": [],
        "escenario": "",
        "objetos": [],
        "encuadre": "plano general",
        "prompt_en": "silhouette walking in tall grass night moon, dark eerie cinematic scene matching: ¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?",
-       "busca_en": "silhouette walking in tall grass night moon",
+       "busca_en": "storm clouds night",
        "trecho": "¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?",
        "_conferido": true,
        "_alvo": "img/p2_1_21.jpg",
@@ -5200,7 +5223,8 @@
        "trecho": "No sé a ustedes, pero a mí me tiemblan un poco las manos al imaginar a Facundo ahí parado, frente a esa puerta que retumba.",
        "_alvo": "img/p2_2_0.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
       },
       {
        "n": 1,
@@ -5215,7 +5239,8 @@
        "trecho": "Cipriano tiene miedo, y un hombre como Cipriano no le teme a los fantasmas; le teme a lo que él mismo ayudó a sepultar.",
        "_alvo": "img/p2_2_1.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_10.jpg"
       },
       {
        "n": 2,
@@ -5247,7 +5272,8 @@
        "prompt_en": "rain on adobe walls, dark eerie cinematic scene matching: \n\nLa lluvia de aquel otoño no era agua, era un sudor frío y espeso que caía del cielo.",
        "_alvo": "img/p2_2_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_4.jpg"
       },
       {
        "n": 4,
@@ -5262,7 +5288,8 @@
        "trecho": "Facundo Ferrero cabalgaba con la desesperación mordiéndole los talones, buscando respuestas que la casa principal le negaba.",
        "_alvo": "img/p2_2_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_1.jpg"
       },
       {
        "n": 5,
@@ -5277,7 +5304,8 @@
        "trecho": "[SFX:trueno] [SFX:caballo] Llegó al rancho de Doña Juana Cruz justo cuando la vida de la anciana se apagaba en un rincón.",
        "_alvo": "img/p2_2_5.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_10.jpg"
       },
       {
        "n": 6,
@@ -5309,7 +5337,8 @@
        "trecho": "[SFX:agua_gotea] Juana lo miró con ojos nublados y, por un segundo, su expresión fue de puro espanto.",
        "_alvo": "img/p2_2_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_13.jpg"
       },
       {
        "n": 8,
@@ -5376,7 +5405,8 @@
        "trecho": "El patrón no podía permitir que su linaje se \"partiera a la mitad\" ni que la herencia fluyera hacia dos cabezas.",
        "_alvo": "img/p2_2_11.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_1_8.jpg"
       },
       {
        "n": 12,
@@ -5445,7 +5475,8 @@
        "trecho": "Juana le apretó la muñeca con una fuerza final, desesperada.",
        "_alvo": "img/p2_2_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_13.jpg"
       },
       {
        "n": 16,
@@ -5460,7 +5491,8 @@
        "trecho": "[SFX:latido] \"El agua lo limpia todo, muchacho, pero la tierra siempre devuelve lo que se entierra\", alcanzó a decir antes de que su pecho se hundiera para siempre.",
        "_alvo": "img/p2_2_16.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_8.jpg"
       },
       {
        "n": 17,
@@ -5475,7 +5507,8 @@
        "trecho": "[SFX:respiracion] Murió dejando a Facundo con el peso de ese libro y una certeza que le heló la sangre: la sombra que rondaba la estancia no era un espíritu.",
        "_alvo": "img/p2_2_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_21.jpg"
       },
       {
        "n": 18,
@@ -5507,7 +5540,8 @@
        "trecho": "Facundo comprende ahora que cada vez que Cipriano cerraba las ventanas a las ocho en punto, no lo hacía por superstición.",
        "_alvo": "img/p2_2_19.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_15.jpg"
       },
       {
        "n": 20,
@@ -5539,7 +5573,8 @@
        "trecho": "[SFX:golpes_puerta] ¿Qué pasa por la mente de un hombre que descubre que su vida entera fue un privilegio pagado con la miseria de su propio reflejo?",
        "_alvo": "img/p2_2_21.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_10.jpg"
       }
      ]
     },
@@ -5571,7 +5606,8 @@
        "trecho": "Facundo camina por el sendero de tierra apisonada, sintiendo cómo el barro se aferra a sus botas de cuero pulido.",
        "_alvo": "img/p2_3_0.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_5.jpg"
       },
       {
        "n": 1,
@@ -5586,7 +5622,8 @@
        "_conferido": true,
        "_alvo": "img/p2_3_1.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
       },
       {
        "n": 2,
@@ -5601,7 +5638,8 @@
        "trecho": "A menos de diez pasos, de pie sobre el agua estancada, hay una figura que desafía toda lógica.",
        "_alvo": "img/p2_3_2.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_12.jpg"
       },
       {
        "n": 3,
@@ -5616,7 +5654,8 @@
        "trecho": "No es un fantasma, aunque la palidez de su rostro bajo la tormenta lo sugiera.",
        "_alvo": "img/p2_3_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_22.jpg"
       },
       {
        "n": 4,
@@ -5631,7 +5670,8 @@
        "trecho": "Es un hombre de carne y hueso, con los mismos hombros anchos de Facundo, pero cubierto por una camisa de peón gastada por el sudor y los años.",
        "_alvo": "img/p2_3_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_8.jpg"
       },
       {
        "n": 5,
@@ -5678,7 +5718,8 @@
        "trecho": "sus ojos no tienen la duda del heredero, sino el filo de un rencor que ha madurado en la sombra.",
        "_alvo": "img/p2_3_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_3.jpg"
       },
       {
        "n": 8,
@@ -5743,7 +5784,8 @@
        "trecho": "Entonces ocurre lo que termina por quebrarlo. Los perros de la estancia, esos mastines feroces criados para despedazar a cualquier intruso, aparecen rompiendo la oscuridad.",
        "_alvo": "img/p2_3_11.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
       },
       {
        "n": 12,
@@ -5774,7 +5816,8 @@
        "trecho": "Los animales le lamen las manos con una familiaridad aterradora, reconociendo un rastro, una esencia de sangre que el apellido Ferrero no puede ocultar.",
        "_alvo": "img/p2_3_13.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_6.jpg"
       },
       {
        "n": 14,
@@ -5789,7 +5832,8 @@
        "trecho": "[SFX:gruñido]\n\nEl extraño clava su mirada de odio absoluto en Facundo, una mirada que atraviesa la lluvia y el tiempo.",
        "_alvo": "img/p2_3_14.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_3_9.jpg"
       },
       {
        "n": 15,
@@ -5838,7 +5882,8 @@
        "trecho": "[SFX:agua_gotea] Solo queda el sonido de la lluvia. Facundo queda temblando, solo en la oscuridad. Si los perros, que no saben de leyes ni de testamentos, lo reconocieron como al amo...",
        "_alvo": "img/p2_3_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_4.jpg"
       },
       {
        "n": 18,
@@ -5851,7 +5896,8 @@
        "trecho": "¿quién es el verdadero extraño en la Estancia La Voz?",
        "_alvo": "img/p2_3_18.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_2.jpg"
       }
      ]
     },
@@ -5899,7 +5945,8 @@
        "prompt_en": "wind through adobe walls, dark eerie cinematic scene matching: El silencio en La Voz es tan pesado que se siente en los oídos, una presión constante que solo el viento norte se atreve a desafiar.",
        "_alvo": "img/p2_4_1.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_3.jpg"
       },
       {
        "n": 2,
@@ -5914,7 +5961,8 @@
        "trecho": "Al bajar la lámpara para revisar los papeles, nota algo extraño en el suelo de madera.",
        "_alvo": "img/p2_4_2.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_23.jpg"
       },
       {
        "n": 3,
@@ -5927,7 +5975,8 @@
        "trecho": "[SFX:madera_cruje] Una línea oscura, un rastro de humedad que brilla bajo el quinqué, como si un animal herido hubiera sido arrastrado desde el patio hacia el interior de la casa.",
        "_alvo": "img/p2_4_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_3.jpg"
       },
       {
        "n": 4,
@@ -5942,7 +5991,8 @@
        "trecho": "Sigue el rastro con el corazón martilleando contra las costillas, cruzando el umbral hasta la entrada de la cisterna subterránea, oculta bajo el piso del corredor.",
        "_alvo": "img/p2_4_4.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_5.jpg"
       },
       {
        "n": 5,
@@ -5955,7 +6005,8 @@
        "trecho": "La tapa de madera está entreabierta, dejando escapar un aliento gélido que huele a moho, a tierra vieja y a un rancio aroma metálico que le revuelve el estómago.",
        "_alvo": "img/p2_4_5.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_15.jpg"
       },
       {
        "n": 6,
@@ -5970,7 +6021,8 @@
        "prompt_en": "hand gripping rope, dark eerie cinematic scene matching: \n\nFacundo toma la lámpara con fuerza y empieza a bajar por la escalera de cuerda.",
        "_alvo": "img/p2_4_6.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_13.jpg"
       },
       {
        "n": 7,
@@ -6018,7 +6070,8 @@
        "trecho": "Al llegar al fondo, el agua estancada le cubre los tobillos, fría como el hielo de un invierno eterno.",
        "_alvo": "img/p2_4_9.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_10.jpg"
       },
       {
        "n": 10,
@@ -6086,7 +6139,8 @@
        "trecho": "[SFX:golpe_seco] Su postura es lo más inquietante: está inclinado hacia adelante en una reverencia forzada, con el rostro oculto en las sombras y las manos abiertas,",
        "_alvo": "img/p2_4_13.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_10.jpg"
       },
       {
        "n": 14,
@@ -6101,7 +6155,8 @@
        "trecho": "como un suplicante que ha sido congelado en un gesto de perdón eterno ante un altar de barro y olvido.",
        "_alvo": "img/p2_4_14.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_12.jpg"
       },
       {
        "n": 15,
@@ -6116,7 +6171,8 @@
        "trecho": "\"No lo mire tanto, niño Facundo\", resuena una voz desde arriba, filtrándose por el brocal de la cisterna. [SFX:susurros] Es Cipriano.",
        "_alvo": "img/p2_4_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_19.jpg"
       },
       {
        "n": 16,
@@ -6131,7 +6187,8 @@
        "trecho": "Su silueta bloquea la poca luz de luna que bajaba del techo. \"El patrón intentó terminar lo que empezó hace veinticuatro años.",
        "_alvo": "img/p2_4_16.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e3.jpg"
       },
       {
        "n": 17,
@@ -6146,7 +6203,8 @@
        "prompt_en": "reed marsh dusk, dark eerie cinematic scene matching: Quiso matar a Eliseo ayer por la tarde, en el patio de las mulas. No soportaba ver su propio pecado caminando por su tierra. Pero el muchacho fue más rápido...",
        "_alvo": "img/p2_4_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
       },
       {
        "n": 18,
@@ -6192,7 +6250,8 @@
        "trecho": "La voluntad del patrón era el silencio, y el silencio es lo que vamos a tener de ahora en adelante.\" [SFX:madera_cruje] La pesada tapa de la cisterna cae de golpe, sellando el pozo.",
        "_alvo": "img/p2_4_20.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e3.jpg"
       },
       {
        "n": 21,
@@ -6224,7 +6283,8 @@
        "prompt_en": "heartbeat echo underground, dark eerie cinematic scene matching:   ¿Cuánto tiempo puede un hombre conservar la cordura cuando el único que sabe dónde está es el mismo que lo ha enterrado vivo con sus secretos?",
        "_alvo": "img/p2_4_22.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_7.jpg"
       }
      ]
     },
@@ -6256,7 +6316,8 @@
        "trecho": "Facundo rasguña las paredes de ladrillo frío mientras el agua estancada le llega a las rodillas.",
        "_alvo": "img/p2_5_0.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_18.jpg"
       },
       {
        "n": 1,
@@ -6271,7 +6332,8 @@
        "trecho": "Siente que el cadáver de su padre, flotando a pocos centímetros, lo juzga en la negrura absoluta.",
        "_alvo": "img/p2_5_1.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_7.jpg"
       },
       {
        "n": 2,
@@ -6286,7 +6348,8 @@
        "trecho": "[SFX:respiracion] [SFX:agua_gotea] A tientas, sus dedos encuentran un hueco: un respiradero de hierro oxidado que da al jardín trasero.",
        "_alvo": "img/p2_5_2.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_18.jpg"
       },
       {
        "n": 3,
@@ -6301,7 +6364,8 @@
        "trecho": "Con la fuerza que solo da el puro instinto de supervivencia, empuja hasta que el metal cede con un quejido sordo.",
        "_alvo": "img/p2_5_3.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_10.jpg"
       },
       {
        "n": 4,
@@ -6348,7 +6412,8 @@
        "_conferido": true,
        "_alvo": "img/p2_5_6.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_23.jpg"
       },
       {
        "n": 7,
@@ -6363,7 +6428,8 @@
        "trecho": "Camina por el pasillo de madera hacia el despacho del patrón. [SFX:pasos] Al abrir la puerta, el aire se le escapa de los pulmones.",
        "_alvo": "img/p2_5_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
       },
       {
        "n": 8,
@@ -6395,7 +6461,8 @@
        "trecho": "La luz de una sola lámpara de queroseno ilumina su rostro y Facundo siente que la cordura se le escapa por las grietas del suelo. Es él.",
        "_alvo": "img/p2_5_9.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_14.jpg"
       },
       {
        "n": 10,
@@ -6410,7 +6477,8 @@
        "trecho": "Es su propia mandíbula, sus mismos ojos azules, el lunar exacto en la mejilla izquierda.",
        "_alvo": "img/p2_5_10.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_14.jpg"
       },
       {
        "n": 11,
@@ -6425,7 +6493,8 @@
        "trecho": "Pero el hombre del sillón tiene la piel curtida por el sol y las manos apoyadas en el escritorio están llenas de cicatrices, nudosas y oscuras por el trabajo rudo.",
        "_alvo": "img/p2_5_11.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_19.jpg"
       },
       {
        "n": 12,
@@ -6440,7 +6509,8 @@
        "trecho": "Es Eliseo. —Te estaba esperando, hermano —dice Eliseo. Su voz es la de Facundo, pero cargada de una amargura que el dinero no puede comprar.",
        "_alvo": "img/p2_5_12.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_8.jpg"
       },
       {
        "n": 13,
@@ -6491,7 +6561,8 @@
        "_conferido": true,
        "_alvo": "img/p2_5_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_4.jpg"
       },
       {
        "n": 16,
@@ -6522,7 +6593,8 @@
        "trecho": "Camina hacia Eliseo y, con un movimiento lento y solemne, se arrodilla ante él.",
        "_alvo": "img/p2_5_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_13.jpg"
       },
       {
        "n": 18,
@@ -6573,7 +6645,8 @@
        "_conferido": true,
        "_alvo": "img/p2_5_20.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_4_10.jpg"
       },
       {
        "n": 21,
@@ -6751,7 +6824,8 @@
        "prompt_en": "hammer pounding wood, dark eerie cinematic scene matching:  El martilleo resonó en toda la estancia, rompiendo la paz del amanecer. Una a una, las ventanas fueron tapiadas desde adentro.",
        "_alvo": "img/p2_6_6.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_1_4.jpg"
       },
       {
        "n": 7,
@@ -6766,7 +6840,8 @@
        "trecho": "Facundo no quería ver el horizonte, no quería que nada de afuera se filtrara por las rendijas, ni siquiera la luz.",
        "_alvo": "img/p2_6_7.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_9.jpg"
       },
       {
        "n": 8,
@@ -6779,7 +6854,8 @@
        "trecho": "[SFX:madera_cruje] La mansión de adobe se convirtió en una cárcel de lujo, un mausoleo iluminado apenas por la llama temblorosa de las lámparas de queroseno.",
        "_alvo": "img/p2_6_8.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
       },
       {
        "n": 9,
@@ -6794,7 +6870,8 @@
        "trecho": "[SFX:fosforo] Facundo caminaba por los pasillos evitando los espejos, pero la curiosidad es una forma de veneno que siempre termina por beberse.",
        "_alvo": "img/p2_6_9.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_0.jpg"
       },
       {
        "n": 10,
@@ -6892,7 +6969,8 @@
        "trecho": "Era el sonido de lo que se quiso borrar y, sin embargo, persiste.",
        "_alvo": "img/p2_6_15.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_20.jpg"
       },
       {
        "n": 16,
@@ -6907,7 +6985,8 @@
        "trecho": "La estancia se sumió en un silencio absoluto, roto únicamente por un recordatorio constante en el bolsillo de su chaleco.",
        "_alvo": "img/p2_6_16.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_5.jpg"
       },
       {
        "n": 17,
@@ -6922,7 +7001,8 @@
        "trecho": "[SFX:reloj] El tic-tac del reloj de plata de Esteban Ferrero marcaba los segundos de una condena que Facundo aceptó sin decir palabra.",
        "_alvo": "img/p2_6_17.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_5_9.jpg"
       },
       {
        "n": 18,
@@ -6937,7 +7017,8 @@
        "trecho": "Es curioso cómo un hombre puede construir su propia celda con tal de no aceptar que su sangre está manchada.",
        "_alvo": "img/p2_6_18.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_16.jpg"
       },
       {
        "n": 19,
@@ -6952,7 +7033,8 @@
        "prompt_en": "slow wind gust interior, dark eerie cinematic scene matching: ¿Ustedes creen que Facundo realmente quería protegerse de Eliseo, o simplemente no soportaba ver en su hermano el reflejo de todo lo que el padre despreciaba?",
        "_alvo": "img/p2_6_19.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_3.jpg"
       },
       {
        "n": 20,
@@ -6969,7 +7051,8 @@
        "trecho": "Hay un detalle en las pruebas que me tiene dando vueltas. Ese cuchillo de cocina, el del mango gastado...",
        "_alvo": "img/p2_6_20.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_20.jpg"
       },
       {
        "n": 21,
@@ -6982,7 +7065,8 @@
        "trecho": "si miran de cerca la fotografía, tiene tallada una pequeña montaña con un río. Es la misma marca que vimos en aquel objeto del Caso Mendoza, en la montaña chilena.",
        "_alvo": "img/p2_6_21.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_5.jpg"
       },
       {
        "n": 22,
@@ -6997,7 +7081,8 @@
        "prompt_en": "old wooden door creaking, dark eerie cinematic scene matching: Parece que los hilos de estas cajas se enredan mucho más atrás de lo que imaginamos.",
        "_alvo": "img/p2_6_22.jpg",
        "_modo": "historia",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_3_28.jpg"
       },
       {
        "n": 23,
@@ -7014,7 +7099,8 @@
        "trecho": "Mañana sacaremos el último sobre de esta caja para ver cómo termina el eco de la pampa. ¿Qué creen que pasará cuando el reloj de Esteban se detenga?",
        "_alvo": "img/p2_6_23.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_23.jpg"
       }
      ]
     },
@@ -7044,7 +7130,8 @@
        "trecho": "Y así, con el susurro de los juncos todavía dándome vueltas en la cabeza, guardo los papeles del expediente cuatrocientos dos.",
        "_alvo": "img/p2_7_0.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_0.jpg"
       },
       {
        "n": 1,
@@ -7059,7 +7146,8 @@
        "trecho": "[SFX:madera_cruje] El lacre rojo vuelve a sellar el secreto de los Ferrero, pero me deja una sensación de frío en las manos que no se quita.",
        "_alvo": "img/p2_7_1.jpg",
        "_modo": "cierre",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_7_1.jpg"
       },
       {
        "n": 2,
@@ -7089,7 +7177,8 @@
        "trecho": "Al final, el mayor horror de la pampa no fue un espectro, sino ese silencio que el viejo Esteban cultivó con la misma dureza con la que manejaba su estancia.",
        "_alvo": "img/p2_7_3.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_15.jpg"
       },
       {
        "n": 4,
@@ -7102,7 +7191,8 @@
        "trecho": "Suspiro y miro hacia la escalera que baja del ático, preguntándome cuántos secretos más aguantarán estos estantes antes de ceder.",
        "_alvo": "img/p2_7_4.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_6_4.jpg"
       },
       {
        "n": 5,
@@ -7115,7 +7205,8 @@
        "trecho": "Me puse a revisar el escritorio del tío Elías mientras terminaba de leer y encontré su cuaderno de notas, ese que tiene las tapas de cuero ya casi lisas por el uso.",
        "_alvo": "img/p2_7_5.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_4.jpg"
       },
       {
        "n": 6,
@@ -7128,7 +7219,8 @@
        "trecho": "El apellido Ferrero aparece en la lista de los olvidados, subrayado con una tinta roja tan vibrante que parece puesta ayer mismo.",
        "_alvo": "img/p2_7_6.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_9.jpg"
       },
       {
        "n": 7,
@@ -7177,7 +7269,8 @@
        "trecho": "Lo que más me inquieta es esa marca en el mango del cuchillo de cocina. Esa pequeña montaña tallada con un río...",
        "_alvo": "img/p2_7_9.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_4_3.jpg"
       },
       {
        "n": 10,
@@ -7192,7 +7285,8 @@
        "trecho": "es una firma, una conexión directa con el Caso Mendoza que vimos hace tiempo en la sierra chilena. No es una coincidencia.",
        "_alvo": "img/p2_7_10.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_20.jpg"
       },
       {
        "n": 11,
@@ -7207,7 +7301,8 @@
        "prompt_en": "old map, hushed wind, dark eerie cinematic scene matching: Es como si el remitente anónimo estuviera reconstruyendo un árbol genealógico inmenso, uniendo tragedias separadas por miles de kilómetros y décadas de mentiras.",
        "_alvo": "img/p2_7_11.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_5_16.jpg"
       },
       {
        "n": 12,
@@ -7239,7 +7334,8 @@
        "prompt_en": "trailer moving, dusty road, dark eerie cinematic scene matching: Es el motor del camión del correo alejándose por el camino de piedra.",
        "_alvo": "img/p2_7_13.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_2_14.jpg"
       },
       {
        "n": 14,
@@ -7254,7 +7350,8 @@
        "prompt_en": "mail truck, dusty road, dark eerie cinematic scene matching: En Real de Ánimas no recibimos paquetes a esta hora, a menos que traigan algo para esta loma.  Ahí está.",
        "_alvo": "img/p2_7_14.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_2_22.jpg"
       },
       {
        "n": 15,
@@ -7269,7 +7366,8 @@
        "trecho": "Una nueva caja acaba de aterrizar en el porche, esperando que alguien rompa el sello. Díganme en los comentarios, ¿quién creen que nos envía estos sobres?",
        "_alvo": "img/p2_7_15.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_7_9.jpg"
       },
       {
        "n": 16,
@@ -7284,7 +7382,8 @@
        "prompt_en": "wind in reeds, distant hum, dark eerie cinematic scene matching: ¿Es un castigo o una advertencia? Suscríbanse para que estemos juntos cuando abra la caja once.",
        "_alvo": "img/p2_7_16.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p1_3_31.jpg"
       },
       {
        "n": 17,
@@ -7299,7 +7398,8 @@
        "prompt_en": "cisterne, dark water, moonlight, dark eerie cinematic scene matching: La neblina ya está cubriendo la iglesia y el frío empieza a entrar por las rendijas del ático.",
        "_alvo": "img/p2_7_17.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_arquivo": "img/p2_6_12.jpg"
       },
       {
        "n": 18,
