@@ -4600,7 +4600,202 @@
       "Advierte que lo que sigue en el expediente no es una historia de fantasmas, sino algo mucho más humano y cruel.",
       "Se prepara para leer la confesión final de la comadrona Juana Cruz."
      ],
-     "texto": "Buenas noches. Qué bueno que volvieron a este rincón de la casona para continuar con la segunda parte del archivo número ciento doce, El Caso Ferrero. Estuve leyendo sus teorías sobre lo que está pasando en la estancia y me llamó mucho la atención que muchos de ustedes están convencidos de que la sombra de la pampa es el espíritu vengativo de la esposa muerta. [SFX:madera_cruje] Es una teoría lógica, pero en estos archivos, la realidad suele ser más fría que el mármol de una tumba.\n\nMiren este objeto que saqué de la caja. Es el cuchillo de cocina de mango gastado que mencionaba el inventario. Si observan con cuidado la madera del mango, verán una marca tallada: una pequeña montaña con un río. Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca. Los Ferrero y los Mendoza están unidos por una herencia de sangre y secretos que no conoce fronteras. [SFX:golpe_seco]\n\nPero volvamos a la pampa de mil ochocientos setenta y cuatro. Lo que estoy por leerles no es una historia de fantasmas, sino algo mucho más humano y, por lo tanto, mucho más cruel. Aquí tengo la carta de la comadrona, Doña Juana Cruz. La tinta está corrida por el agua, o quizás por las lágrimas de una mujer que cargó con una verdad insoportable durante veinticuatro años. Ella estuvo ahí cuando el silencio de la estancia se rompió por primera vez. El testamento de Esteban Ferrero tiene tachaduras violentas, pero la confesión de Juana no deja lugar a dudas. Prepárense para entrar de nuevo en la oscuridad de La Voz, porque la sombra está a punto de cobrar nombre y rostro. ¿Están realmente listos para saber qué fue lo que nació en aquel parto maldito?"
+     "texto": "Buenas noches. Qué bueno que volvieron a este rincón de la casona para continuar con la segunda parte del archivo número ciento doce, El Caso Ferrero. Estuve leyendo sus teorías sobre lo que está pasando en la estancia y me llamó mucho la atención que muchos de ustedes están convencidos de que la sombra de la pampa es el espíritu vengativo de la esposa muerta. [SFX:madera_cruje] Es una teoría lógica, pero en estos archivos, la realidad suele ser más fría que el mármol de una tumba.\n\nMiren este objeto que saqué de la caja. Es el cuchillo de cocina de mango gastado que mencionaba el inventario. Si observan con cuidado la madera del mango, verán una marca tallada: una pequeña montaña con un río. Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca. Los Ferrero y los Mendoza están unidos por una herencia de sangre y secretos que no conoce fronteras. [SFX:golpe_seco]\n\nPero volvamos a la pampa de mil ochocientos setenta y cuatro. Lo que estoy por leerles no es una historia de fantasmas, sino algo mucho más humano y, por lo tanto, mucho más cruel. Aquí tengo la carta de la comadrona, Doña Juana Cruz. La tinta está corrida por el agua, o quizás por las lágrimas de una mujer que cargó con una verdad insoportable durante veinticuatro años. Ella estuvo ahí cuando el silencio de la estancia se rompió por primera vez. El testamento de Esteban Ferrero tiene tachaduras violentas, pero la confesión de Juana no deja lugar a dudas. Prepárense para entrar de nuevo en la oscuridad de La Voz, porque la sombra está a punto de cobrar nombre y rostro. ¿Están realmente listos para saber qué fue lo que nació en aquel parto maldito?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot, dim kerosene lamp light: attic filled with wooden crates, a narrow staircase leading up, dust motes floating in the faint glow",
+       "prompt_en": "wide shot of a historic attic with wooden crates stacked to the ceiling, a narrow wooden staircase, dim kerosene lamp illumination, dust particles in the air, muted earth tones, night atmosphere",
+       "trecho": "Buenas noches. Qué bueno que volvieron a este rincón de la casona para continuar con la segunda parte del archivo número ciento doce, El Caso Ferrero.",
+       "_alvo": "img/p2_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old hand turning pages",
+       "trecho": "Estuve leyendo sus teorías sobre lo que está pasando en la estancia y me llamó mucho la atención que muchos de ustedes están convencidos de que la sombra de la pampa es el espíritu vengativo de la esposa muerta.",
+       "_conferido": true,
+       "_video": {
+        "id": 106885,
+        "url": "https://cdn.pixabay.com/video/2022/02/06/106885-674268702_large.mp4"
+       },
+       "_alvo": "img/p2_0_1.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up medium shot, candlelight: a pair of hands (mid‑30s, dark sweater) pulling a thick, sealed envelope from a wooden box, the red wax seal glinting",
+       "prompt_en": "close‑up of hands in a dark sweater opening a thick envelope from a wooden box, red wax seal visible, candlelight flickering, muted earth tones",
+       "trecho": "[SFX:madera_cruje] Es una teoría lógica, pero en estos archivos, la realidad suele ser más fría que el mármol de una tumba. Miren este objeto que saqué de la caja.",
+       "_alvo": "img/p2_0_2.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, low angle: the kitchen knife lying on a wooden table, its worn wooden handle showing a carved mountain with a river motif, soft lamp glow",
+       "prompt_en": "detail shot of an old kitchen knife on a wooden table, worn wooden handle with carved mountain and river design, warm lamp light, muted earth tones",
+       "trecho": "Es el cuchillo de cocina de mango gastado que mencionaba el inventario. Si observan con cuidado la madera del mango, verán una marca tallada: una pequeña montaña con un río.",
+       "_alvo": "img/p2_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old dusty archive",
+       "trecho": "Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca.",
+       "_conferido": true,
+       "prompt_en": "old dusty archive, dark eerie cinematic scene matching: Los que llevan tiempo en el canal recordarán el Archivo noventa y uno, el Caso Mendoza. Es exactamente la misma marca.",
+       "_alvo": "img/p2_0_4.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: hands placing the opened envelope onto a wooden desk, a faint outline of a faded family portrait (Don Rodrigo) on the wall behind, amber lamp light",
+       "prompt_en": "medium shot of hands putting an opened envelope on a wooden desk, faded oil portrait of a 17th‑century noble on the wall, amber lamp illumination, muted earth tones",
+       "trecho": "Los Ferrero y los Mendoza están unidos por una herencia de sangre y secretos que no conoce fronteras. [SFX:golpe_seco]\n\nPero volvamos a la pampa de mil ochocientos setenta y cuatro.",
+       "_alvo": "img/p2_0_5.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "stormy wind prairie night",
+       "trecho": "Lo que estoy por leerles no es una historia de fantasmas, sino algo mucho más humano y, por lo tanto, mucho más cruel.",
+       "_conferido": true,
+       "_video": {
+        "id": 15250,
+        "url": "https://cdn.pixabay.com/video/2018/03/29/15250-262569986_large.mp4"
+       },
+       "_alvo": "img/p2_0_6.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close‑up, POV: a red wax seal broken, the paper underneath wet with water stains, the faint imprint of a seal stamp, candlelight highlighting the texture",
+       "prompt_en": "close‑up of a broken red wax seal on a paper, water‑stained ink, candlelight casting soft shadows, muted earth tones",
+       "trecho": "Aquí tengo la carta de la comadrona, Doña Juana Cruz.",
+       "_alvo": "img/p2_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, over‑the‑shoulder: the attic’s single small window showing a dark, wind‑blown horizon, rain streaks on the glass, faint moonlight seeping in",
+       "prompt_en": "over‑the‑shoulder view of a small attic window with rain streaks, dark prairie night outside, moonlight faint, muted earth tones",
+       "trecho": "La tinta está corrida por el agua, o quizás por las lágrimas de una mujer que cargó con una verdad insoportable durante veinticuatro años.",
+       "_alvo": "img/p2_0_8.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close shot",
+       "busca_en": "old wooden floor creak",
+       "trecho": "Ella estuvo ahí cuando el silencio de la estancia se rompió por primera vez.",
+       "_conferido": true,
+       "_video": {
+        "id": 174590,
+        "url": "https://cdn.pixabay.com/video/2023/08/04/174590-851804342_large.mp4"
+       },
+       "_alvo": "img/p2_0_9.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Detail shot, side lighting: a partially torn, heavily crossed‑out manuscript (the testamento) laid on the desk, red wax seal beside it, candle flame flickering",
+       "prompt_en": "detail of a torn, heavily crossed‑out manuscript on a wooden desk, red wax seal next to it, candle flame illumination, muted earth tones",
+       "trecho": "El testamento de Esteban Ferrero tiene tachaduras violentas, pero la confesión de Juana no deja lugar a dudas.",
+       "_alvo": "img/p2_0_10.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "wind through reeds night",
+       "trecho": "Prepárense para entrar de nuevo en la oscuridad de La Voz, porque la sombra está a punto de cobrar nombre y rostro.",
+       "_conferido": true,
+       "_video": {
+        "id": 136544,
+        "url": "https://cdn.pixabay.com/video/2022/10/26/136544-764417374_large.mp4"
+       },
+       "_alvo": "img/p2_0_11.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up, low angle: the narrator’s gloved hand reaching for a hidden door behind an old wardrobe, the faint outline of a dark passage visible, lamp light casting long shadows",
+       "prompt_en": "close‑up of a gloved hand pulling open a hidden door behind an old wardrobe in a dusty attic, dark passage hinted, warm lamp light, muted earth tones",
+       "trecho": "¿Están realmente listos para saber qué fue lo que nació en aquel parto maldito?",
+       "_alvo": "img/p2_0_12.jpg",
+       "_modo": "conversa",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "Dos llantos en la noche",
@@ -4615,7 +4810,367 @@
       "Se escucha un golpe seco contra la madera de la puerta principal, pero no hay nadie del otro lado.",
       "¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación?"
      ],
-     "texto": "Es increíble cómo una simple hoja de papel puede hacer que todo lo que creías saber sobre tu vida se desmorone en un segundo. A veces, la curiosidad es una trampa de la que no se puede salir. [SFX:madera_cruje] Imaginen la escena: el silencio absoluto de la pampa bonaerense, el olor a queroseno quemado y esa carta que parece quemar en las manos. Facundo está ahí, en medio de esa estancia inmensa, sintiendo que las paredes de adobe se le vienen encima.\n\nLa luz del quinqué vacila, como si el aire mismo quisiera apagar la verdad que acaba de emerger del sobre. [SFX:fosforo] El papel cruje bajo sus dedos. Sus ojos recorren las líneas temblorosas de Juana, la comadrona. Mil ochocientos cincuenta. Una noche de tormenta seca. Juana escribe que no hubo un solo milagro, sino dos. Dos niños idénticos, con el mismo lunar marcado en la mejilla izquierda, como una moneda partida a la mitad. El corazón de Facundo golpea contra sus costillas con una fuerza nueva. [SFX:latido] Su padre, Don Esteban, siempre le habló de la pureza de la sangre, de la importancia de ser el único heredero. Pero la confesión de la mujer dice otra cosa: a uno lo envolvieron en lino fino; al otro, lo entregaron a la oscuridad del campo para proteger el apellido de una supuesta vergüenza.\n\nFacundo camina hacia el espejo del vestíbulo, sus botas resuenan con un eco hueco en la madera vieja. [SFX:pasos] Se mira. Toca con la yema del dedo ese lunar, esa pequeña mancha oscura que ahora se siente como una marca de Caín. La silueta que creyó ver en la puerta no era un fantasma de las leyendas rurales, ni una mala jugada de la luz. Era un reflejo vivo. De pronto, el silencio se rompe con un estruendo metálico. [SFX:madera_cruje] Cipriano Vega, el mayordomo, entra en la sala cargando tablones y un martillo. No saluda. Sus ojos están fijos en las ventanas, con un terror que ya no intenta ocultar tras su máscara de mando.\n\nComienza a clavar las maderas con una violencia metódica. [SFX:golpe_seco] El viento ruge afuera, colándose por las rendijas de la casa. Facundo lo encara, mostrándole la carta con la mano temblorosa. \"¿Quién es, Cipriano? ¿Quién es el que camina por los juncos?\". El mayordomo se detiene un segundo, el martillo en alto. Su voz es una grava arrastrada por el suelo: \"El patrón decía que el honor no se divide, se hereda. Y usted es el único que debe quedar en esta casa\". [SFX:golpe_seco] Otro clavo atraviesa el marco. Cipriano está sellando La Voz, convirtiendo la estancia en un ataúd de lujo. De repente, un impacto sacude la puerta principal. [SFX:golpes_puerta] Son tres golpes lentos, pesados, que hacen vibrar los cimientos. Cipriano retrocede, palideciendo bajo la luz ámbar. \"No abra\", susurra. \"Él no viene a pedir lo suyo. Viene a cobrar el tiempo que pasó en la sombra\".\n\n¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación? ¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?"
+     "texto": "Es increíble cómo una simple hoja de papel puede hacer que todo lo que creías saber sobre tu vida se desmorone en un segundo. A veces, la curiosidad es una trampa de la que no se puede salir. [SFX:madera_cruje] Imaginen la escena: el silencio absoluto de la pampa bonaerense, el olor a queroseno quemado y esa carta que parece quemar en las manos. Facundo está ahí, en medio de esa estancia inmensa, sintiendo que las paredes de adobe se le vienen encima.\n\nLa luz del quinqué vacila, como si el aire mismo quisiera apagar la verdad que acaba de emerger del sobre. [SFX:fosforo] El papel cruje bajo sus dedos. Sus ojos recorren las líneas temblorosas de Juana, la comadrona. Mil ochocientos cincuenta. Una noche de tormenta seca. Juana escribe que no hubo un solo milagro, sino dos. Dos niños idénticos, con el mismo lunar marcado en la mejilla izquierda, como una moneda partida a la mitad. El corazón de Facundo golpea contra sus costillas con una fuerza nueva. [SFX:latido] Su padre, Don Esteban, siempre le habló de la pureza de la sangre, de la importancia de ser el único heredero. Pero la confesión de la mujer dice otra cosa: a uno lo envolvieron en lino fino; al otro, lo entregaron a la oscuridad del campo para proteger el apellido de una supuesta vergüenza.\n\nFacundo camina hacia el espejo del vestíbulo, sus botas resuenan con un eco hueco en la madera vieja. [SFX:pasos] Se mira. Toca con la yema del dedo ese lunar, esa pequeña mancha oscura que ahora se siente como una marca de Caín. La silueta que creyó ver en la puerta no era un fantasma de las leyendas rurales, ni una mala jugada de la luz. Era un reflejo vivo. De pronto, el silencio se rompe con un estruendo metálico. [SFX:madera_cruje] Cipriano Vega, el mayordomo, entra en la sala cargando tablones y un martillo. No saluda. Sus ojos están fijos en las ventanas, con un terror que ya no intenta ocultar tras su máscara de mando.\n\nComienza a clavar las maderas con una violencia metódica. [SFX:golpe_seco] El viento ruge afuera, colándose por las rendijas de la casa. Facundo lo encara, mostrándole la carta con la mano temblorosa. \"¿Quién es, Cipriano? ¿Quién es el que camina por los juncos?\". El mayordomo se detiene un segundo, el martillo en alto. Su voz es una grava arrastrada por el suelo: \"El patrón decía que el honor no se divide, se hereda. Y usted es el único que debe quedar en esta casa\". [SFX:golpe_seco] Otro clavo atraviesa el marco. Cipriano está sellando La Voz, convirtiendo la estancia en un ataúd de lujo. De repente, un impacto sacude la puerta principal. [SFX:golpes_puerta] Son tres golpes lentos, pesados, que hacen vibrar los cimientos. Cipriano retrocede, palideciendo bajo la luz ámbar. \"No abra\", susurra. \"Él no viene a pedir lo suyo. Viene a cobrar el tiempo que pasó en la sombra\".\n\n¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación? ¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "primer plano",
+       "prompt_en": "Extreme close-up of a piece of wrinkled parchment paper resting on a dark wooden table, illuminated by the flickering amber glow of a kerosene lamp, casting long, sharp shadows, muted earth tones, cinematic lighting, 1874 Argentina atmosphere, no people.",
+       "busca_en": "",
+       "trecho": "Es increíble cómo una simple hoja de papel puede hacer que todo lo que creías saber sobre tu vida se desmorone en un segundo.",
+       "_alvo": "img/p2_1_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "wind blowing through tall dry reeds night",
+       "trecho": "A veces, la curiosidad es una trampa de la que no se puede salir.",
+       "_conferido": true,
+       "_video": {
+        "id": 82630,
+        "url": "https://cdn.pixabay.com/video/2021/07/24/82630-578949814_large.mp4"
+       },
+       "_alvo": "img/p2_1_1.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle, Facundo Ferrero standing in a dimly lit adobe room, holding a letter with trembling hands, kerosene lamp light flickering on his face, look of anxiety, period-correct 1870s rural attire, dark brown and ochre palette, cinematic.",
+       "busca_en": "",
+       "trecho": "[SFX:madera_cruje] Imaginen la escena: el silencio absoluto de la pampa bonaerense, el olor a queroseno quemado y esa carta que parece quemar en las manos.",
+       "_alvo": "img/p2_1_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "picado",
+       "prompt_en": "High angle shot looking down at Facundo Ferrero standing in the center of an empty, dusty adobe courtyard, walls looming high above him, eroding the sense of safety, warm lamp light from a distant window, isolation, 1874 attire.",
+       "busca_en": "",
+       "trecho": "Facundo está ahí, en medio de esa estancia inmensa, sintiendo que las paredes de adobe se le vienen encima.",
+       "_alvo": "img/p2_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "detalle de manos",
+       "prompt_en": "Close-up of Facundo Ferrero's hands, wearing period-appropriate sleeves, gripping a crumpled letter, knuckles white, background blurred with the warm, flickering glow of a kerosene lamp, tension, cinematic lighting.",
+       "busca_en": "",
+       "trecho": "La luz del quinqué vacila, como si el aire mismo quisiera apagar la verdad que acaba de emerger del sobre. [SFX:fosforo] El papel cruje bajo sus dedos.",
+       "_alvo": "img/p2_1_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of the letter paper on a table, showing the texture of old parchment and a single ink stain, no readable text, lit by a single candle from the side, creating deep shadows, mysterious and intimate, 1874 style.",
+       "busca_en": "",
+       "trecho": "Sus ojos recorren las líneas temblorosas de Juana, la comadrona. Mil ochocientos cincuenta. Una noche de tormenta seca. Juana escribe que no hubo un solo milagro, sino dos.",
+       "_alvo": "img/p2_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "moonlight reflecting on dark still water",
+       "trecho": "Dos niños idénticos, con el mismo lunar marcado en la mejilla izquierda, como una moneda partida a la mitad.",
+       "_conferido": true,
+       "_video": {
+        "id": 107663,
+        "url": "https://cdn.pixabay.com/video/2022/02/13/107663-678971129_large.mp4"
+       },
+       "_alvo": "img/p2_1_6.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Extreme close-up of Facundo Ferrero's chest, his period shirt straining slightly as he breathes heavily, sweat on his brow, lit by warm candlelight, intense emotional reaction, cinematic focus.",
+       "busca_en": "",
+       "trecho": "El corazón de Facundo golpea contra sus costillas con una fuerza nueva.",
+       "_alvo": "img/p2_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Don Esteban Ferrero standing authoritatively in the foreground, looking at Facundo Ferrero in the background, dimly lit study, heavy atmosphere, period furniture, 1874 Argentina, power dynamic visible.",
+       "busca_en": "",
+       "trecho": "[SFX:latido] Su padre, Don Esteban, siempre le habló de la pureza de la sangre, de la importancia de ser el único heredero.",
+       "_alvo": "img/p2_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of the dark jungle at night, dense reeds and shadows, a faint figure barely visible in the distance, cold blue-grey moonlight, ominous and isolated, 1874 atmosphere.",
+       "busca_en": "",
+       "trecho": "Pero la confesión de la mujer dice otra cosa: a uno lo envolvieron en lino fino; al otro, lo entregaron a la oscuridad del campo para proteger el apellido de una supuesta vergüenza.",
+       "_alvo": "img/p2_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Facundo Ferrero walking towards a large mirror in the hallway, his boots echoing, dim lighting, adobe walls, period attire, sense of unease, cinematic composition.",
+       "busca_en": "",
+       "trecho": "Facundo camina hacia el espejo del vestíbulo, sus botas resuenan con un eco hueco en la madera vieja. [SFX:pasos] Se mira.",
+       "_alvo": "img/p2_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "detalle",
+       "prompt_en": "Close-up of Facundo Ferrero's hand touching a small dark mole on his cheek, reflection visible in a dark mirror surface, lighting focused on the skin texture, intimate and unsettling, 1874 context.",
+       "busca_en": "",
+       "trecho": "Toca con la yema del dedo ese lunar, esa pequeña mancha oscura que ahora se siente como una marca de Caín.",
+       "_alvo": "img/p2_1_11.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "contrapicado",
+       "prompt_en": "Low angle shot of a mirror in a dark hallway, showing the reflection of Facundo Ferrero, but the reflection seems slightly offset or distorted, eerie lighting, shadows lengthening, psychological horror vibe.",
+       "busca_en": "",
+       "trecho": "La silueta que creyó ver en la puerta no era un fantasma de las leyendas rurales, ni una mala jugada de la luz. Era un reflejo vivo.",
+       "_alvo": "img/p2_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Don Cipriano Vega entering a room carrying wooden planks and a hammer, expression of fear, kerosene lamp light flickering, period mayordomo attire, dynamic action, 1874 Argentina.",
+       "busca_en": "",
+       "trecho": "De pronto, el silencio se rompe con un estruendo metálico. [SFX:madera_cruje] Cipriano Vega, el mayordomo, entra en la sala cargando tablones y un martillo. No saluda.",
+       "_alvo": "img/p2_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "picado",
+       "prompt_en": "High angle shot of Cipriano Vega slamming a nail into a wooden window frame with a hammer, forceful action, chips of wood flying, dim lighting, fear in his eyes, 1874 setting.",
+       "busca_en": "",
+       "trecho": "Sus ojos están fijos en las ventanas, con un terror que ya no intenta ocultar tras su máscara de mando. Comienza a clavar las maderas con una violencia metódica.",
+       "_alvo": "img/p2_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium two-shot, Facundo Ferrero showing a letter to Cipriano Vega, who looks away in fear, tension between them, dim room, period clothing, 1874 Argentina.",
+       "busca_en": "",
+       "trecho": "[SFX:golpe_seco] El viento ruge afuera, colándose por las rendijas de la casa. Facundo lo encara, mostrándole la carta con la mano temblorosa. \"¿Quién es, Cipriano?",
+       "_alvo": "img/p2_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of Cipriano Vega's face, eyes wide with terror, hammer raised in hand (blurred in background), sweat on forehead, lighting from below (candle), intense psychological tension.",
+       "busca_en": "",
+       "trecho": "¿Quién es el que camina por los juncos?\". El mayordomo se detiene un segundo, el martillo en alto.",
+       "_alvo": "img/p2_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "",
+       "busca_en": "old antique clock ticking close up",
+       "trecho": "Su voz es una grava arrastrada por el suelo: \"El patrón decía que el honor no se divide, se hereda.",
+       "_conferido": true,
+       "_video": {
+        "id": 3965,
+        "url": "https://cdn.pixabay.com/video/2016/07/23/3965-175963617_large.mp4"
+       },
+       "_alvo": "img/p2_1_17.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot of the interior of the adobe house, windows being sealed with wooden planks, shadows stretching long across the floor, kerosene lamps casting warm pools of light, oppressive atmosphere, 1874.",
+       "busca_en": "",
+       "trecho": "Y usted es el único que debe quedar en esta casa\". [SFX:golpe_seco] Otro clavo atraviesa el marco. Cipriano está sellando La Voz, convirtiendo la estancia en un ataúd de lujo.",
+       "_alvo": "img/p2_1_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of the main door vibrating slightly from an external impact, Cipriano Vega leaning back in fear, dust falling from the ceiling, dim lighting, suspense, 1874 Argentina.",
+       "busca_en": "",
+       "trecho": "De repente, un impacto sacude la puerta principal. [SFX:golpes_puerta] Son tres golpes lentos, pesados, que hacen vibrar los cimientos. Cipriano retrocede, palideciendo bajo la luz ámbar. \"No abra\", susurra.",
+       "_alvo": "img/p2_1_19.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of Cipriano Vega's face, whispering, eyes darting towards the door, extreme fear, lighting dramatic, shadows on his face, 1874 period style.",
+       "busca_en": "",
+       "trecho": "\"Él no viene a pedir lo suyo. Viene a cobrar el tiempo que pasó en la sombra\". ¿Quién es el hombre que Cipriano intenta mantener afuera con tanta desesperación?",
+       "_alvo": "img/p2_1_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "silhouette walking in tall grass night moon, dark eerie cinematic scene matching: ¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?",
+       "busca_en": "silhouette walking in tall grass night moon",
+       "trecho": "¿Y qué sucede cuando el eco de un hermano olvidado decide que ya es hora de entrar a reclamar su parte del mundo?",
+       "_conferido": true,
+       "_alvo": "img/p2_1_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "El secreto de la comadrona",
@@ -4630,7 +5185,363 @@
       "La anciana muere susurrando: 'El agua lo limpia todo, pero la tierra siempre devuelve lo que se entierra'.",
       "Facundo comprende que la sombra no es un espectro, sino su propia sangre reclamando su lugar."
      ],
-     "texto": "No sé a ustedes, pero a mí me tiemblan un poco las manos al imaginar a Facundo ahí parado, frente a esa puerta que retumba. Cipriano tiene miedo, y un hombre como Cipriano no le teme a los fantasmas; le teme a lo que él mismo ayudó a sepultar. Pero para entender por qué el mayordomo está palideciendo, tenemos que retroceder unas semanas en este expediente, a una noche donde la pampa decidió escupir su primer secreto. [SFX:madera_cruje]\n\nLa lluvia de aquel otoño no era agua, era un sudor frío y espeso que caía del cielo. Facundo Ferrero cabalgaba con la desesperación mordiéndole los talones, buscando respuestas que la casa principal le negaba. [SFX:trueno] [SFX:caballo] Llegó al rancho de Doña Juana Cruz justo cuando la vida de la anciana se apagaba en un rincón. El aire olía a sebo quemado y a ese aroma metálico que precede a la muerte. [SFX:agua_gotea] Juana lo miró con ojos nublados y, por un segundo, su expresión fue de puro espanto. \"Pensé que eras el otro\", susurró ella con una voz que parecía el roce de dos piedras. Facundo se acercó al lecho, con la ropa pegada al cuerpo. \"Dígame la verdad, Juana. ¿A quién vio mi padre en el juncal antes de morir?\".\n\nLa comadrona soltó una risa seca que se convirtió en un silbido asmático. [SFX:susurros] Confesó que en mil ochocientos cincuenta no nació un solo heredero. Nacieron dos. Idénticos, gemelos, pero en la mente de Don Esteban Ferrero solo había lugar para un apellido limpio. El patrón no podía permitir que su linaje se \"partiera a la mitad\" ni que la herencia fluyera hacia dos cabezas. Le pagó a Juana para que se llevara al \"reflejo débil\", al segundo niño, y lo entregara a los Morales, una familia de peones que vivía en los ranchos de barro, al otro lado de la laguna.\n\n\"Eliseo creció mirándote, Facundo\", dijo la mujer, extendiendo una mano temblorosa hacia un libro de cuentas oculto bajo su almohada. [SFX:madera_cruje] Al abrirlo, Facundo encontró la caligrafía rígida de su padre. Entradas mensuales, frías, metódicas: \"Pago por el silencio del segundo\". \"Manutención del sobrante\". No eran actos de caridad; eran los recibos de una existencia borrada.\n\nJuana le apretó la muñeca con una fuerza final, desesperada. [SFX:latido] \"El agua lo limpia todo, muchacho, pero la tierra siempre devuelve lo que se entierra\", alcanzó a decir antes de que su pecho se hundiera para siempre. [SFX:respiracion] Murió dejando a Facundo con el peso de ese libro y una certeza que le heló la sangre: la sombra que rondaba la estancia no era un espíritu. Era su propio rostro, curtido por el sol y el rencor, que venía a cobrar veinticuatro años de oscuridad.\n\nImaginen el silencio en ese rancho mientras la tormenta sigue afuera. Facundo comprende ahora que cada vez que Cipriano cerraba las ventanas a las ocho en punto, no lo hacía por superstición. Lo hacía para que los hermanos no se miraran a los ojos a través del vidrio. Pero ahora la puerta de la estancia vuelve a sonar. [SFX:golpes_puerta] ¿Qué pasa por la mente de un hombre que descubre que su vida entera fue un privilegio pagado con la miseria de su propio reflejo?"
+     "texto": "No sé a ustedes, pero a mí me tiemblan un poco las manos al imaginar a Facundo ahí parado, frente a esa puerta que retumba. Cipriano tiene miedo, y un hombre como Cipriano no le teme a los fantasmas; le teme a lo que él mismo ayudó a sepultar. Pero para entender por qué el mayordomo está palideciendo, tenemos que retroceder unas semanas en este expediente, a una noche donde la pampa decidió escupir su primer secreto. [SFX:madera_cruje]\n\nLa lluvia de aquel otoño no era agua, era un sudor frío y espeso que caía del cielo. Facundo Ferrero cabalgaba con la desesperación mordiéndole los talones, buscando respuestas que la casa principal le negaba. [SFX:trueno] [SFX:caballo] Llegó al rancho de Doña Juana Cruz justo cuando la vida de la anciana se apagaba en un rincón. El aire olía a sebo quemado y a ese aroma metálico que precede a la muerte. [SFX:agua_gotea] Juana lo miró con ojos nublados y, por un segundo, su expresión fue de puro espanto. \"Pensé que eras el otro\", susurró ella con una voz que parecía el roce de dos piedras. Facundo se acercó al lecho, con la ropa pegada al cuerpo. \"Dígame la verdad, Juana. ¿A quién vio mi padre en el juncal antes de morir?\".\n\nLa comadrona soltó una risa seca que se convirtió en un silbido asmático. [SFX:susurros] Confesó que en mil ochocientos cincuenta no nació un solo heredero. Nacieron dos. Idénticos, gemelos, pero en la mente de Don Esteban Ferrero solo había lugar para un apellido limpio. El patrón no podía permitir que su linaje se \"partiera a la mitad\" ni que la herencia fluyera hacia dos cabezas. Le pagó a Juana para que se llevara al \"reflejo débil\", al segundo niño, y lo entregara a los Morales, una familia de peones que vivía en los ranchos de barro, al otro lado de la laguna.\n\n\"Eliseo creció mirándote, Facundo\", dijo la mujer, extendiendo una mano temblorosa hacia un libro de cuentas oculto bajo su almohada. [SFX:madera_cruje] Al abrirlo, Facundo encontró la caligrafía rígida de su padre. Entradas mensuales, frías, metódicas: \"Pago por el silencio del segundo\". \"Manutención del sobrante\". No eran actos de caridad; eran los recibos de una existencia borrada.\n\nJuana le apretó la muñeca con una fuerza final, desesperada. [SFX:latido] \"El agua lo limpia todo, muchacho, pero la tierra siempre devuelve lo que se entierra\", alcanzó a decir antes de que su pecho se hundiera para siempre. [SFX:respiracion] Murió dejando a Facundo con el peso de ese libro y una certeza que le heló la sangre: la sombra que rondaba la estancia no era un espíritu. Era su propio rostro, curtido por el sol y el rencor, que venía a cobrar veinticuatro años de oscuridad.\n\nImaginen el silencio en ese rancho mientras la tormenta sigue afuera. Facundo comprende ahora que cada vez que Cipriano cerraba las ventanas a las ocho en punto, no lo hacía por superstición. Lo hacía para que los hermanos no se miraran a los ojos a través del vidrio. Pero ahora la puerta de la estancia vuelve a sonar. [SFX:golpes_puerta] ¿Qué pasa por la mente de un hombre que descubre que su vida entera fue un privilegio pagado con la miseria de su propio reflejo?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, dim kerosene lamp light, doorway frame",
+       "prompt_en": "Medium shot of a young man in 1870s gaucho attire standing in the shadowed doorway of a adobe house, kerosene lamp flickering, wind rattling the wooden door, muted earth tones",
+       "trecho": "No sé a ustedes, pero a mí me tiemblan un poco las manos al imaginar a Facundo ahí parado, frente a esa puerta que retumba.",
+       "_alvo": "img/p2_2_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, low angle, candlelight",
+       "prompt_en": "Close-up of an older man in a butler's uniform gripping a candle, face half in shadow, eyes wide with dread, oil-painted walls in the background",
+       "trecho": "Cipriano tiene miedo, y un hombre como Cipriano no le teme a los fantasmas; le teme a lo que él mismo ayudó a sepultar.",
+       "_alvo": "img/p2_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Establishing shot",
+       "busca_en": "stormy night adobe house",
+       "trecho": "Pero para entender por qué el mayordomo está palideciendo, tenemos que retroceder unas semanas en este expediente, a una noche donde la pampa decidió escupir su primer secreto.",
+       "_conferido": true,
+       "_video": {
+        "id": 305,
+        "url": "https://cdn.pixabay.com/video/2015/08/11/305-135918495_large.mp4"
+       },
+       "_alvo": "img/p2_2_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "rain on adobe walls",
+       "trecho": "[SFX:madera_cruje]\n\nLa lluvia de aquel otoño no era agua, era un sudor frío y espeso que caía del cielo.",
+       "_conferido": true,
+       "prompt_en": "rain on adobe walls, dark eerie cinematic scene matching: \n\nLa lluvia de aquel otoño no era agua, era un sudor frío y espeso que caía del cielo.",
+       "_alvo": "img/p2_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Long shot, dusk, dusty road",
+       "prompt_en": "Long shot of a lone rider on a horse crossing a dusty pampas trail toward the main house, wind whipping his coat, muted ochre sky",
+       "trecho": "Facundo Ferrero cabalgaba con la desesperación mordiéndole los talones, buscando respuestas que la casa principal le negaba.",
+       "_alvo": "img/p2_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, interior, candlelight",
+       "prompt_en": "Medium shot of an elderly woman seated on a straw mattress in a modest adobe bedroom, candlelight casting long shadows, her hands clasped around a worn shawl",
+       "trecho": "[SFX:trueno] [SFX:caballo] Llegó al rancho de Doña Juana Cruz justo cuando la vida de la anciana se apagaba en un rincón.",
+       "_alvo": "img/p2_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "smoke scented oil lamp",
+       "trecho": "El aire olía a sebo quemado y a ese aroma metálico que precede a la muerte.",
+       "_conferido": true,
+       "_video": {
+        "id": 11186,
+        "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4"
+       },
+       "_alvo": "img/p2_2_6.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, side profile, candlelight",
+       "prompt_en": "Close-up side profile of an old woman's face, eyes wide with terror, candlelight flickering on her lined cheeks, shadows dancing on the adobe wall",
+       "trecho": "[SFX:agua_gotea] Juana lo miró con ojos nublados y, por un segundo, su expresión fue de puro espanto.",
+       "_alvo": "img/p2_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two-shot, low angle, dim light",
+       "prompt_en": "Two-shot of a young man leaning over an ailing woman's bedside, his coat collar up, candlelight highlighting the tension, the room filled with the smell of sebo",
+       "trecho": "\"Pensé que eras el otro\", susurró ella con una voz que parecía el roce de dos piedras. Facundo se acercó al lecho, con la ropa pegada al cuerpo.",
+       "_alvo": "img/p2_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up, over the shoulder",
+       "prompt_en": "Over‑the‑shoulder view of a man questioning a frail woman, her mouth open in a dry whisper, kerosene lamp casting a thin beam",
+       "trecho": "\"Dígame la verdad, Juana. ¿A quién vio mi padre en el juncal antes de morir?\". La comadrona soltó una risa seca que se convirtió en un silbido asmático.",
+       "_alvo": "img/p2_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Detail shot, parchment on table, candlelight",
+       "prompt_en": "Detail shot of a torn, partially crossed‑out ledger page lying on a rough wooden table, ink faded, a red wax seal impression visible in the corner",
+       "trecho": "[SFX:susurros] Confesó que en mil ochocientos cincuenta no nació un solo heredero. Nacieron dos. Idénticos, gemelos, pero en la mente de Don Esteban Ferrero solo había lugar para un apellido limpio.",
+       "_alvo": "img/p2_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Portrait style, low key, oil lamp",
+       "prompt_en": "Portrait‑style low‑key image of a stern patriarch standing by a fireplace, hands clasped, shadows emphasizing his authoritative posture",
+       "trecho": "El patrón no podía permitir que su linaje se \"partiera a la mitad\" ni que la herencia fluyera hacia dos cabezas.",
+       "_alvo": "img/p2_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, twilight, reeds swaying",
+       "prompt_en": "Medium shot in a reed thicket at dusk, a servant handing a wrapped bundle to a young laborer, wind rustling the reeds, muted slate grey tones",
+       "trecho": "Le pagó a Juana para que se llevara al \"reflejo débil\", al segundo niño, y lo entregara a los Morales, una familia de peones que vivía en los ranchos de barro, al otro lado de la laguna.",
+       "_alvo": "img/p2_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p4",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up, hand holding sealed envelope",
+       "prompt_en": "Close-up of an aged woman's hand pressing a red wax‑sealed envelope into a young man's palm, the seal glinting in candlelight",
+       "trecho": "\"Eliseo creció mirándote, Facundo\", dijo la mujer, extendiendo una mano temblorosa hacia un libro de cuentas oculto bajo su almohada. [SFX:madera_cruje] Al abrirlo, Facundo encontró la caligrafía rígida de su padre.",
+       "_alvo": "img/p2_2_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Detail shot, ledger open, candlelight",
+       "prompt_en": "Detail of an open ledger showing neat, cold entries: \"Payment for silence\" and \"Maintenance of the surplus\", ink dark against parchment, candle flame trembling",
+       "trecho": "Entradas mensuales, frías, metódicas: \"Pago por el silencio del segundo\". \"Manutención del sobrante\". No eran actos de caridad; eran los recibos de una existencia borrada.",
+       "_alvo": "img/p2_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up, hand grip",
+       "prompt_en": "Medium close-up of an elderly woman's hand clutching a young man's wrist with desperate force, knuckles white, background blurred by candlelight",
+       "trecho": "Juana le apretó la muñeca con una fuerza final, desesperada.",
+       "_alvo": "img/p2_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, side profile, fading light",
+       "prompt_en": "Close-up side profile of the dying woman whispering, her breath visible in the cold air, candlelight dimming as her chest sinks",
+       "trecho": "[SFX:latido] \"El agua lo limpia todo, muchacho, pero la tierra siempre devuelve lo que se entierra\", alcanzó a decir antes de que su pecho se hundiera para siempre.",
+       "_alvo": "img/p2_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, interior, shadows",
+       "prompt_en": "Medium shot of the young man standing alone in the dim bedroom, holding the ledger, his face half‑lit, shadows forming a looming silhouette behind him",
+       "trecho": "[SFX:respiracion] Murió dejando a Facundo con el peso de ese libro y una certeza que le heló la sangre: la sombra que rondaba la estancia no era un espíritu.",
+       "_alvo": "img/p2_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Atmospheric shot",
+       "busca_en": "wind howling adobe night",
+       "trecho": "Era su propio rostro, curtido por el sol y el rencor, que venía a cobrar veinticuatro años de oscuridad. Imaginen el silencio en ese rancho mientras la tormenta sigue afuera.",
+       "_conferido": true,
+       "_video": {
+        "id": 26790,
+        "url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4"
+       },
+       "_alvo": "img/p2_2_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, doorway, clock visible",
+       "prompt_en": "Medium shot of the butler closing heavy wooden shutters at exactly eight o'clock, an antique clock on the wall striking, moonlight barely filtering through",
+       "trecho": "Facundo comprende ahora que cada vez que Cipriano cerraba las ventanas a las ocho en punto, no lo hacía por superstición.",
+       "_alvo": "img/p2_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "old wooden door creaking night",
+       "trecho": "Lo hacía para que los hermanos no se miraran a los ojos a través del vidrio. Pero ahora la puerta de la estancia vuelve a sonar.",
+       "_conferido": true,
+       "_video": {
+        "id": 182289,
+        "url": "https://cdn.pixabay.com/video/2023/09/25/182289-868067173_large.mp4"
+       },
+       "_alvo": "img/p2_2_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, introspective, candlelight",
+       "prompt_en": "Close-up of the young man's face, eyes reflecting candle flame, expression haunted as he ponders the revelation, background blurred by darkness",
+       "trecho": "[SFX:golpes_puerta] ¿Qué pasa por la mente de un hombre que descubre que su vida entera fue un privilegio pagado con la miseria de su propio reflejo?",
+       "_alvo": "img/p2_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "La sombra en el juncal",
@@ -4645,7 +5556,304 @@
       "El extraño desaparece entre las cañas cuando Cipriano dispara una escopeta al aire desde el balcón.",
       "¿Por qué los animales reconocen a un extraño mejor que a su propio dueño?"
      ],
-     "texto": "Facundo camina por el sendero de tierra apisonada, sintiendo cómo el barro se aferra a sus botas de cuero pulido. El viento norte trae un silbido agudo, casi humano, que nace en el corazón del juncal. [SFX:trueno] Un relámpago parte el cielo de la pampa y ahí lo ve. A menos de diez pasos, de pie sobre el agua estancada, hay una figura que desafía toda lógica.\n\nNo es un fantasma, aunque la palidez de su rostro bajo la tormenta lo sugiera. Es un hombre de carne y hueso, con los mismos hombros anchos de Facundo, pero cubierto por una camisa de peón gastada por el sudor y los años. [SFX:respiracion] Facundo se detiene en seco, sintiendo que el suelo se desvanece bajo sus pies. Es como mirar un espejo deformado por la rabia y la miseria. El hombre entre las cañas tiene su misma cara, su mismo lunar en la mejilla izquierda, pero sus ojos... sus ojos no tienen la duda del heredero, sino el filo de un rencor que ha madurado en la sombra.\n\nEn su mano derecha, el extraño sostiene algo que Facundo reconoce con un escalofrío: la partitura de música que su padre guardaba bajo llave, aquella donde una sola nota fue tachada con una saña que perforó el papel. [SFX:trueno] El hombre la levanta frente a él, y por un segundo, el papel parece un estandarte de guerra bajo la luz blanca de la tormenta. Es una acusación que no necesita palabras.\n\nFacundo intenta gritar, llamar a los peones, pero la voz se le queda seca en la garganta. Entonces ocurre lo que termina por quebrarlo. Los perros de la estancia, esos mastines feroces criados para despedazar a cualquier intruso, aparecen rompiendo la oscuridad. [SFX:perro_lejos] Facundo espera el ataque, pero solo escucha el jadeo rítmico de los animales. [SFX:pasos] Al mirar, ve a los perros rodeando al extraño. No hay colmillos afuera. Los animales le lamen las manos con una familiaridad aterradora, reconociendo un rastro, una esencia de sangre que el apellido Ferrero no puede ocultar. [SFX:gruñido]\n\nEl extraño clava su mirada de odio absoluto en Facundo, una mirada que atraviesa la lluvia y el tiempo. [SFX:madera_cruje] Arriba, en el balcón de la casona, la silueta de Cipriano se recorta contra el quinqué con el cañón de la escopeta en alto. [SFX:golpe_seco] El disparo desgarra la noche y el eco rebota contra las paredes de adobe.\n\nCuando el humo se disipa, el juncal vuelve a ser solo viento y cañas. [SFX:agua_gotea] Solo queda el sonido de la lluvia. Facundo queda temblando, solo en la oscuridad. Si los perros, que no saben de leyes ni de testamentos, lo reconocieron como al amo... ¿quién es el verdadero extraño en la Estancia La Voz?"
+     "texto": "Facundo camina por el sendero de tierra apisonada, sintiendo cómo el barro se aferra a sus botas de cuero pulido. El viento norte trae un silbido agudo, casi humano, que nace en el corazón del juncal. [SFX:trueno] Un relámpago parte el cielo de la pampa y ahí lo ve. A menos de diez pasos, de pie sobre el agua estancada, hay una figura que desafía toda lógica.\n\nNo es un fantasma, aunque la palidez de su rostro bajo la tormenta lo sugiera. Es un hombre de carne y hueso, con los mismos hombros anchos de Facundo, pero cubierto por una camisa de peón gastada por el sudor y los años. [SFX:respiracion] Facundo se detiene en seco, sintiendo que el suelo se desvanece bajo sus pies. Es como mirar un espejo deformado por la rabia y la miseria. El hombre entre las cañas tiene su misma cara, su mismo lunar en la mejilla izquierda, pero sus ojos... sus ojos no tienen la duda del heredero, sino el filo de un rencor que ha madurado en la sombra.\n\nEn su mano derecha, el extraño sostiene algo que Facundo reconoce con un escalofrío: la partitura de música que su padre guardaba bajo llave, aquella donde una sola nota fue tachada con una saña que perforó el papel. [SFX:trueno] El hombre la levanta frente a él, y por un segundo, el papel parece un estandarte de guerra bajo la luz blanca de la tormenta. Es una acusación que no necesita palabras.\n\nFacundo intenta gritar, llamar a los peones, pero la voz se le queda seca en la garganta. Entonces ocurre lo que termina por quebrarlo. Los perros de la estancia, esos mastines feroces criados para despedazar a cualquier intruso, aparecen rompiendo la oscuridad. [SFX:perro_lejos] Facundo espera el ataque, pero solo escucha el jadeo rítmico de los animales. [SFX:pasos] Al mirar, ve a los perros rodeando al extraño. No hay colmillos afuera. Los animales le lamen las manos con una familiaridad aterradora, reconociendo un rastro, una esencia de sangre que el apellido Ferrero no puede ocultar. [SFX:gruñido]\n\nEl extraño clava su mirada de odio absoluto en Facundo, una mirada que atraviesa la lluvia y el tiempo. [SFX:madera_cruje] Arriba, en el balcón de la casona, la silueta de Cipriano se recorta contra el quinqué con el cañón de la escopeta en alto. [SFX:golpe_seco] El disparo desgarra la noche y el eco rebota contra las paredes de adobe.\n\nCuando el humo se disipa, el juncal vuelve a ser solo viento y cañas. [SFX:agua_gotea] Solo queda el sonido de la lluvia. Facundo queda temblando, solo en la oscuridad. Si los perros, que no saben de leyes ni de testamentos, lo reconocieron como al amo... ¿quién es el verdadero extraño en la Estancia La Voz?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up low angle, kerosene lamp glow: polished leather boots stepping into thick mud in a dirt path, dark ochre earth, 1870s attire, cinematic lighting, shallow depth of field.",
+       "trecho": "Facundo camina por el sendero de tierra apisonada, sintiendo cómo el barro se aferra a sus botas de cuero pulido.",
+       "_alvo": "img/p2_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "lightning strike dark stormy sky, dark eerie cinematic scene matching: El viento norte trae un silbido agudo, casi humano, que nace en el corazón del juncal.  Un relámpago parte el cielo de la pampa y ahí lo ve.",
+       "busca_en": "lightning strike dark stormy sky",
+       "trecho": "El viento norte trae un silbido agudo, casi humano, que nace en el corazón del juncal. [SFX:trueno] Un relámpago parte el cielo de la pampa y ahí lo ve.",
+       "_conferido": true,
+       "_alvo": "img/p2_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, lightning flash: a solitary silhouette standing in stagnant water amidst tall reeds, dark grey sky, 1870s rural Argentina, atmospheric fog, high contrast.",
+       "trecho": "A menos de diez pasos, de pie sobre el agua estancada, hay una figura que desafía toda lógica.",
+       "_alvo": "img/p2_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, moonlight: man standing in water, pale face visible through rain, wet hair, intense expression, dark reeds in background, cold blue-grey lighting.",
+       "trecho": "No es un fantasma, aunque la palidez de su rostro bajo la tormenta lo sugiera.",
+       "_alvo": "img/p2_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, rain: man in worn, sweat-stained peasant shirt, broad shoulders, standing in water, 1870s period clothing, mud splattered on fabric, dramatic lighting.",
+       "trecho": "Es un hombre de carne y hueso, con los mismos hombros anchos de Facundo, pero cubierto por una camisa de peón gastada por el sudor y los años.",
+       "_alvo": "img/p2_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, point of view: young man with polished boots and fine coat standing in dirt path, looking down at mud, tense posture, dark background, kerosene lamp flicker.",
+       "trecho": "[SFX:respiracion] Facundo se detiene en seco, sintiendo que el suelo se desvanece bajo sus pies. Es como mirar un espejo deformado por la rabia y la miseria.",
+       "_alvo": "img/p2_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up, side profile: face of a man with a distinct mole on his left cheek, raindrops on skin, eyes looking intensely, dark lighting, 1870s historical context.",
+       "trecho": "El hombre entre las cañas tiene su misma cara, su mismo lunar en la mejilla izquierda, pero sus ojos...",
+       "_alvo": "img/p2_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up, low angle: eyes of a man filled with deep resentment and rage, wet hair, dark shadows around eyes, intense gaze, cold moonlight reflecting in pupils.",
+       "trecho": "sus ojos no tienen la duda del heredero, sino el filo de un rencor que ha madurado en la sombra.",
+       "_alvo": "img/p2_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up, hands: man holding a piece of sheet music with a single note heavily crossed out in ink, paper tearing, rain dripping on the paper, dramatic lighting.",
+       "trecho": "En su mano derecha, el extraño sostiene algo que Facundo reconoce con un escalofrío: la partitura de música que su padre guardaba bajo llave, aquella donde una sola nota fue tachada con una saña que perforó el papel.",
+       "_alvo": "img/p2_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle: man raising a sheet of paper like a flag against the storm, lightning illuminating the white paper, dark reeds in background, 1870s attire.",
+       "trecho": "[SFX:trueno] El hombre la levanta frente a él, y por un segundo, el papel parece un estandarte de guerra bajo la luz blanca de la tormenta.",
+       "_alvo": "img/p2_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up, side profile: young man with mouth open as if to scream, throat tense, face pale, rain hitting his face, dark background, kerosene lamp glow from side.",
+       "trecho": "Es una acusación que no necesita palabras. Facundo intenta gritar, llamar a los peones, pero la voz se le queda seca en la garganta.",
+       "_alvo": "img/p2_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, point of view: two large mastiff dogs emerging from the darkness into the dirt path, silhouettes against the dim light, 1870s rural setting, tension in the air.",
+       "trecho": "Entonces ocurre lo que termina por quebrarlo. Los perros de la estancia, esos mastines feroces criados para despedazar a cualquier intruso, aparecen rompiendo la oscuridad.",
+       "_alvo": "img/p2_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, low angle: man standing calmly in water, large dogs circling him, heads lowered but not attacking, rain falling, dark atmospheric lighting.",
+       "trecho": "[SFX:perro_lejos] Facundo espera el ataque, pero solo escucha el jadeo rítmico de los animales. [SFX:pasos] Al mirar, ve a los perros rodeando al extraño. No hay colmillos afuera.",
+       "_alvo": "img/p2_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up: dog licking a man's hand gently, wet fur, water droplets, man's hand relaxed, dark background, intimate lighting, 1870s context.",
+       "trecho": "Los animales le lamen las manos con una familiaridad aterradora, reconociendo un rastro, una esencia de sangre que el apellido Ferrero no puede ocultar.",
+       "_alvo": "img/p2_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up, low angle: man's face looking up with absolute hatred, rain streaming down, eyes piercing, dark shadows, 1870s period, intense emotional expression.",
+       "trecho": "[SFX:gruñido]\n\nEl extraño clava su mirada de odio absoluto en Facundo, una mirada que atraviesa la lluvia y el tiempo.",
+       "_alvo": "img/p2_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, low angle: silhouette of a man on a balcony holding a shotgun, kerosene lamp on the railing, dark adobe wall background, 1870s attire, dramatic lighting.",
+       "trecho": "[SFX:madera_cruje] Arriba, en el balcón de la casona, la silueta de Cipriano se recorta contra el quinqué con el cañón de la escopeta en alto.",
+       "_alvo": "img/p2_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "gunshot smoke dark night",
+       "trecho": "[SFX:golpe_seco] El disparo desgarra la noche y el eco rebota contra las paredes de adobe. Cuando el humo se disipa, el juncal vuelve a ser solo viento y cañas.",
+       "_conferido": true,
+       "_video": {
+        "id": 245188,
+        "url": "https://cdn.pixabay.com/video/2024/12/06/245188_large.mp4"
+       },
+       "_alvo": "img/p2_3_16.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot: young man standing alone in the dark, trembling, rain falling, empty space around him, dim kerosene lamp in distance, 1870s attire, lonely atmosphere.",
+       "trecho": "[SFX:agua_gotea] Solo queda el sonido de la lluvia. Facundo queda temblando, solo en la oscuridad. Si los perros, que no saben de leyes ni de testamentos, lo reconocieron como al amo...",
+       "_alvo": "img/p2_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, high angle: empty reed field in the rain, dark water reflecting the grey sky, no people, just wind and rain, 1870s rural landscape, eerie silence.",
+       "trecho": "¿quién es el verdadero extraño en la Estancia La Voz?",
+       "_alvo": "img/p2_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "El fondo de la cisterna",
@@ -4660,7 +5868,365 @@
       "Cipriano aparece arriba, en el brocal, y confiesa: 'Él intentó matar a Eliseo ayer, pero el muchacho fue más rápido... yo solo oculté el desorden'.",
       "El mayordomo deja caer la tapa de la cisterna, dejando a Facundo a oscuras con el cadáver de su padre."
      ],
-     "texto": "Facundo se refugia en el despacho de su padre, buscando un orden que ya no existe entre los libros de cuentas y las partituras mudas. El silencio en La Voz es tan pesado que se siente en los oídos, una presión constante que solo el viento norte se atreve a desafiar. Al bajar la lámpara para revisar los papeles, nota algo extraño en el suelo de madera. [SFX:madera_cruje] Una línea oscura, un rastro de humedad que brilla bajo el quinqué, como si un animal herido hubiera sido arrastrado desde el patio hacia el interior de la casa. Sigue el rastro con el corazón martilleando contra las costillas, cruzando el umbral hasta la entrada de la cisterna subterránea, oculta bajo el piso del corredor. La tapa de madera está entreabierta, dejando escapar un aliento gélido que huele a moho, a tierra vieja y a un rancio aroma metálico que le revuelve el estómago. [SFX:puerta_cruje]\n\nFacundo toma la lámpara con fuerza y empieza a bajar por la escalera de cuerda. Sus botas resbalan en los peldaños húmedos, y cada movimiento parece amplificarse en el vacío del pozo. [SFX:pasos] El eco de sus movimientos suena como si alguien más estuviera descendiendo con él, un segundo después de cada paso. Al llegar al fondo, el agua estancada le cubre los tobillos, fría como el hielo de un invierno eterno. Levanta la luz y el horror cobra forma frente a sus ojos, revelando lo que el testamento no decía. [SFX:agua_gotea]\n\nDon Esteban Ferrero está ahí. Pero no murió de forma natural en su cama. El cuerpo del antiguo patrón está clavado contra la pared de ladrillos, sostenido por el pesado cuchillo de cocina que atraviesa su pecho hasta el mango de madera gastada. [SFX:golpe_seco] Su postura es lo más inquietante: está inclinado hacia adelante en una reverencia forzada, con el rostro oculto en las sombras y las manos abiertas, como un suplicante que ha sido congelado en un gesto de perdón eterno ante un altar de barro y olvido.\n\n\"No lo mire tanto, niño Facundo\", resuena una voz desde arriba, filtrándose por el brocal de la cisterna. [SFX:susurros] Es Cipriano. Su silueta bloquea la poca luz de luna que bajaba del techo. \"El patrón intentó terminar lo que empezó hace veinticuatro años. Quiso matar a Eliseo ayer por la tarde, en el patio de las mulas. No soportaba ver su propio pecado caminando por su tierra. Pero el muchacho fue más rápido... mucho más rápido de lo que un viejo puede prever.\"\n\nFacundo intenta subir, pero sus manos no encuentran la cuerda, que ha sido retirada. \"¡Cipriano, ayúdame a sacarlo!\", grita con la voz quebrada por el pánico. [SFX:grito_lejano] El mayordomo no se mueve. \"Yo solo oculté el desorden, niño. La voluntad del patrón era el silencio, y el silencio es lo que vamos a tener de ahora en adelante.\" [SFX:madera_cruje] La pesada tapa de la cisterna cae de golpe, sellando el pozo. [SFX:golpe_seco] Facundo se queda en una negrura total, atrapado en el vientre de la estancia. A su lado, el cadáver de su padre parece observar su pánico en el vacío absoluto. [SFX:respiracion] [SFX:agua_gotea] ¿Cuánto tiempo puede un hombre conservar la cordura cuando el único que sabe dónde está es el mismo que lo ha enterrado vivo con sus secretos?"
+     "texto": "Facundo se refugia en el despacho de su padre, buscando un orden que ya no existe entre los libros de cuentas y las partituras mudas. El silencio en La Voz es tan pesado que se siente en los oídos, una presión constante que solo el viento norte se atreve a desafiar. Al bajar la lámpara para revisar los papeles, nota algo extraño en el suelo de madera. [SFX:madera_cruje] Una línea oscura, un rastro de humedad que brilla bajo el quinqué, como si un animal herido hubiera sido arrastrado desde el patio hacia el interior de la casa. Sigue el rastro con el corazón martilleando contra las costillas, cruzando el umbral hasta la entrada de la cisterna subterránea, oculta bajo el piso del corredor. La tapa de madera está entreabierta, dejando escapar un aliento gélido que huele a moho, a tierra vieja y a un rancio aroma metálico que le revuelve el estómago. [SFX:puerta_cruje]\n\nFacundo toma la lámpara con fuerza y empieza a bajar por la escalera de cuerda. Sus botas resbalan en los peldaños húmedos, y cada movimiento parece amplificarse en el vacío del pozo. [SFX:pasos] El eco de sus movimientos suena como si alguien más estuviera descendiendo con él, un segundo después de cada paso. Al llegar al fondo, el agua estancada le cubre los tobillos, fría como el hielo de un invierno eterno. Levanta la luz y el horror cobra forma frente a sus ojos, revelando lo que el testamento no decía. [SFX:agua_gotea]\n\nDon Esteban Ferrero está ahí. Pero no murió de forma natural en su cama. El cuerpo del antiguo patrón está clavado contra la pared de ladrillos, sostenido por el pesado cuchillo de cocina que atraviesa su pecho hasta el mango de madera gastada. [SFX:golpe_seco] Su postura es lo más inquietante: está inclinado hacia adelante en una reverencia forzada, con el rostro oculto en las sombras y las manos abiertas, como un suplicante que ha sido congelado en un gesto de perdón eterno ante un altar de barro y olvido.\n\n\"No lo mire tanto, niño Facundo\", resuena una voz desde arriba, filtrándose por el brocal de la cisterna. [SFX:susurros] Es Cipriano. Su silueta bloquea la poca luz de luna que bajaba del techo. \"El patrón intentó terminar lo que empezó hace veinticuatro años. Quiso matar a Eliseo ayer por la tarde, en el patio de las mulas. No soportaba ver su propio pecado caminando por su tierra. Pero el muchacho fue más rápido... mucho más rápido de lo que un viejo puede prever.\"\n\nFacundo intenta subir, pero sus manos no encuentran la cuerda, que ha sido retirada. \"¡Cipriano, ayúdame a sacarlo!\", grita con la voz quebrada por el pánico. [SFX:grito_lejano] El mayordomo no se mueve. \"Yo solo oculté el desorden, niño. La voluntad del patrón era el silencio, y el silencio es lo que vamos a tener de ahora en adelante.\" [SFX:madera_cruje] La pesada tapa de la cisterna cae de golpe, sellando el pozo. [SFX:golpe_seco] Facundo se queda en una negrura total, atrapado en el vientre de la estancia. A su lado, el cadáver de su padre parece observar su pánico en el vacío absoluto. [SFX:respiracion] [SFX:agua_gotea] ¿Cuánto tiempo puede un hombre conservar la cordura cuando el único que sabe dónde está es el mismo que lo ha enterrado vivo con sus secretos?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, dim kerosene lamp light, interior of study",
+       "prompt_en": "Medium shot of a young man leaning over a cluttered wooden desk in a 19th century adobe house, kerosene lamp flickering, dusty books and ledgers scattered, autumn wind visible through a small window",
+       "trecho": "Facundo se refugia en el despacho de su padre, buscando un orden que ya no existe entre los libros de cuentas y las partituras mudas.",
+       "_alvo": "img/p2_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "busca_en": "wind through adobe walls",
+       "trecho": "El silencio en La Voz es tan pesado que se siente en los oídos, una presión constante que solo el viento norte se atreve a desafiar.",
+       "_conferido": true,
+       "prompt_en": "wind through adobe walls, dark eerie cinematic scene matching: El silencio en La Voz es tan pesado que se siente en los oídos, una presión constante que solo el viento norte se atreve a desafiar.",
+       "_alvo": "img/p2_4_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, low angle, lamp being lowered",
+       "prompt_en": "Close-up of a hand lowering a kerosene lamp on a wooden table, warm glow illuminating a dark floorboard, subtle shadow of a figure in the background",
+       "trecho": "Al bajar la lámpara para revisar los papeles, nota algo extraño en el suelo de madera.",
+       "_alvo": "img/p2_4_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Detail shot, top-down",
+       "prompt_en": "Top-down detail of a dark, wet streak on an aged wooden floor, reflecting the lamp light, faint animal tracks leading toward a doorway",
+       "trecho": "[SFX:madera_cruje] Una línea oscura, un rastro de humedad que brilla bajo el quinqué, como si un animal herido hubiera sido arrastrado desde el patio hacia el interior de la casa.",
+       "_alvo": "img/p2_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, following perspective",
+       "prompt_en": "Medium shot following a young man stepping cautiously across a wooden hallway toward a concealed trapdoor, lantern casting long shadows",
+       "trecho": "Sigue el rastro con el corazón martilleando contra las costillas, cruzando el umbral hasta la entrada de la cisterna subterránea, oculta bajo el piso del corredor.",
+       "_alvo": "img/p2_4_4.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, POV",
+       "prompt_en": "Point-of-view close-up of a half-open wooden hatch, cold vapor escaping, hint of mold and metallic odor visible in the dim light",
+       "trecho": "La tapa de madera está entreabierta, dejando escapar un aliento gélido que huele a moho, a tierra vieja y a un rancio aroma metálico que le revuelve el estómago.",
+       "_alvo": "img/p2_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "hand gripping rope",
+       "trecho": "[SFX:puerta_cruje]\n\nFacundo toma la lámpara con fuerza y empieza a bajar por la escalera de cuerda.",
+       "_conferido": true,
+       "prompt_en": "hand gripping rope, dark eerie cinematic scene matching: \n\nFacundo toma la lámpara con fuerza y empieza a bajar por la escalera de cuerda.",
+       "_alvo": "img/p2_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, rope ladder descending",
+       "prompt_en": "Low angle medium shot of a young man gripping a wet rope ladder descending into a dark underground cistern, boots slipping on slick wood, lantern swaying",
+       "trecho": "Sus botas resbalan en los peldaños húmedos, y cada movimiento parece amplificarse en el vacío del pozo.",
+       "_alvo": "img/p2_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "echoing footsteps underground",
+       "trecho": "[SFX:pasos] El eco de sus movimientos suena como si alguien más estuviera descendiendo con él, un segundo después de cada paso.",
+       "_conferido": true,
+       "_video": {
+        "id": 169981,
+        "url": "https://cdn.pixabay.com/video/2023/07/04/169981-842348755_large.mp4"
+       },
+       "_alvo": "img/p2_4_8.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide shot, low light",
+       "prompt_en": "Wide shot of a murky underground cistern, water up to the ankles, faint moonlight filtering through cracks, figure standing in the shallow pool",
+       "trecho": "Al llegar al fondo, el agua estancada le cubre los tobillos, fría como el hielo de un invierno eterno.",
+       "_alvo": "img/p2_4_9.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, dramatic lighting",
+       "prompt_en": "Medium shot of a pale figure slumped against a brick wall in a dim cistern, a large kitchen knife thrust through the chest, blade glinting in the lantern light",
+       "trecho": "Levanta la luz y el horror cobra forma frente a sus ojos, revelando lo que el testamento no decía. [SFX:agua_gotea]\n\nDon Esteban Ferrero está ahí.",
+       "_alvo": "img/p2_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "dark silhouette lingering",
+       "trecho": "Pero no murió de forma natural en su cama.",
+       "_conferido": true,
+       "_video": {
+        "id": 106087,
+        "url": "https://cdn.pixabay.com/video/2022/01/30/106087-672186045_large.mp4"
+       },
+       "_alvo": "img/p2_4_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail, knife",
+       "prompt_en": "Close-up detail of a wooden-handled kitchen knife embedded in a torso, rusted blade, wooden handle worn, faint blood implied by dark stain",
+       "trecho": "El cuerpo del antiguo patrón está clavado contra la pared de ladrillos, sostenido por el pesado cuchillo de cocina que atraviesa su pecho hasta el mango de madera gastada.",
+       "_alvo": "img/p2_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle, silhouette",
+       "prompt_en": "Low angle silhouette of a man bowed forward, hands raised in a pleading gesture, face hidden in shadow against a brick wall, lantern light outlining the pose",
+       "trecho": "[SFX:golpe_seco] Su postura es lo más inquietante: está inclinado hacia adelante en una reverencia forzada, con el rostro oculto en las sombras y las manos abiertas,",
+       "_alvo": "img/p2_4_13.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium close-up, atmospheric",
+       "prompt_en": "Medium close-up of a ghostly figure's outstretched hands, fingers slightly curled, surrounding darkness emphasizing a sense of eternal supplication",
+       "trecho": "como un suplicante que ha sido congelado en un gesto de perdón eterno ante un altar de barro y olvido.",
+       "_alvo": "img/p2_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot, backlit",
+       "prompt_en": "Medium shot of a gaunt man standing in the cistern's upper opening, backlit by moonlight, voice seemingly emanating from the darkness above",
+       "trecho": "\"No lo mire tanto, niño Facundo\", resuena una voz desde arriba, filtrándose por el brocal de la cisterna. [SFX:susurros] Es Cipriano.",
+       "_alvo": "img/p2_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle, profile",
+       "prompt_en": "Low angle profile of a stoic caretaker blocking a sliver of moonlight, his silhouette sharp against the stone, hands clasped around a rope",
+       "trecho": "Su silueta bloquea la poca luz de luna que bajaba del techo. \"El patrón intentó terminar lo que empezó hace veinticuatro años.",
+       "_alvo": "img/p2_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "busca_en": "reed marsh dusk",
+       "trecho": "Quiso matar a Eliseo ayer por la tarde, en el patio de las mulas. No soportaba ver su propio pecado caminando por su tierra. Pero el muchacho fue más rápido...",
+       "_conferido": true,
+       "prompt_en": "reed marsh dusk, dark eerie cinematic scene matching: Quiso matar a Eliseo ayer por la tarde, en el patio de las mulas. No soportaba ver su propio pecado caminando por su tierra. Pero el muchacho fue más rápido...",
+       "_alvo": "img/p2_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up, frantic",
+       "prompt_en": "Close-up of a young man's frantic hands searching for a rope, empty wooden pegs, panic reflected in the dim lantern glow",
+       "trecho": "mucho más rápido de lo que un viejo puede prever.\"\n\nFacundo intenta subir, pero sus manos no encuentran la cuerda, que ha sido retirada.",
+       "_alvo": "img/p2_4_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Two-shot, tension",
+       "prompt_en": "Two-shot of a desperate young man shouting upward, while a motionless older man stands unmoving in the moonlit opening, lantern light casting long shadows",
+       "trecho": "\"¡Cipriano, ayúdame a sacarlo!\", grita con la voz quebrada por el pánico. [SFX:grito_lejano] El mayordomo no se mueve. \"Yo solo oculté el desorden, niño.",
+       "_alvo": "img/p2_4_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide shot, finality",
+       "prompt_en": "Wide shot of the heavy cistern hatch slamming shut, dust swirling, lantern light extinguished, darkness consuming the scene",
+       "trecho": "La voluntad del patrón era el silencio, y el silencio es lo que vamos a tener de ahora en adelante.\" [SFX:madera_cruje] La pesada tapa de la cisterna cae de golpe, sellando el pozo.",
+       "_alvo": "img/p2_4_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p1"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot, oppressive darkness",
+       "prompt_en": "Medium shot of a lone figure trapped in total blackness, faint outline of a corpse beside him, only the faint glow of a distant lantern visible",
+       "trecho": "[SFX:golpe_seco] Facundo se queda en una negrura total, atrapado en el vientre de la estancia. A su lado, el cadáver de su padre parece observar su pánico en el vacío absoluto.",
+       "_alvo": "img/p2_4_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_21.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "heartbeat echo underground",
+       "trecho": "[SFX:respiracion] [SFX:agua_gotea] ¿Cuánto tiempo puede un hombre conservar la cordura cuando el único que sabe dónde está es el mismo que lo ha enterrado vivo con sus secretos?",
+       "_conferido": true,
+       "prompt_en": "heartbeat echo underground, dark eerie cinematic scene matching:   ¿Cuánto tiempo puede un hombre conservar la cordura cuando el único que sabe dónde está es el mismo que lo ha enterrado vivo con sus secretos?",
+       "_alvo": "img/p2_4_22.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      }
+     ]
     },
     {
      "titulo": "El reflejo roto",
@@ -4675,7 +6241,389 @@
       "Se oye el crujido de la madera; la casa parece quejarse bajo el peso de la verdad revelada.",
       "Eliseo se levanta y camina hacia la salida, dejando el cuchillo ensangrentado sobre la mesa del testamento."
      ],
-     "texto": "Facundo rasguña las paredes de ladrillo frío mientras el agua estancada le llega a las rodillas. Siente que el cadáver de su padre, flotando a pocos centímetros, lo juzga en la negrura absoluta. [SFX:respiracion] [SFX:agua_gotea] A tientas, sus dedos encuentran un hueco: un respiradero de hierro oxidado que da al jardín trasero. Con la fuerza que solo da el puro instinto de supervivencia, empuja hasta que el metal cede con un quejido sordo. [SFX:golpe_seco] Se arrastra por el túnel estrecho, sintiendo el peso de la estancia sobre su espalda, hasta que finalmente sale a la superficie, tosiendo barro y aire frío, bajo la luna indiferente de la pampa.\n\nNo huye. Entra en la casona por la puerta de la servidumbre, empapado y temblando. [SFX:puerta_cruje] El silencio de la casa es distinto ahora; ya no es el silencio del respeto, sino el de una tumba que ha sido profanada. Camina por el pasillo de madera hacia el despacho del patrón. [SFX:pasos] Al abrir la puerta, el aire se le escapa de los pulmones. Sentado en el gran sillón de cuero, justo debajo del retrato al óleo de Don Esteban, hay un hombre.\n\nLa luz de una sola lámpara de queroseno ilumina su rostro y Facundo siente que la cordura se le escapa por las grietas del suelo. Es él. Es su propia mandíbula, sus mismos ojos azules, el lunar exacto en la mejilla izquierda. Pero el hombre del sillón tiene la piel curtida por el sol y las manos apoyadas en el escritorio están llenas de cicatrices, nudosas y oscuras por el trabajo rudo. Es Eliseo.\n\n—Te estaba esperando, hermano —dice Eliseo. Su voz es la de Facundo, pero cargada de una amargura que el dinero no puede comprar.\n\nEliseo no se mueve para atacar. Desliza sobre la madera la vieja partitura de música, esa donde la nota fue tachada con furia hace décadas. [SFX:madera_cruje]\n\n—Él nos quitó la voz a ambos —susurra Eliseo con una calma que hiela la sangre—. A ti te dio el oro y las paredes; a mí me dio el barro y el viento. Pero la sangre siempre encuentra el camino de vuelta a casa.\n\nEn ese momento, la puerta se abre de par en par. [SFX:puerta_cruje] Don Cipriano entra en la habitación. El mayordomo ignora a Facundo por completo. Camina hacia Eliseo y, con un movimiento lento y solemne, se arrodilla ante él. [SFX:pasos] La casa parece quejarse bajo el peso de la traición, un crujido largo que recorre las vigas del techo. [SFX:madera_cruje] Eliseo se levanta, deja el cuchillo de cocina manchado de lodo y muerte sobre el testamento y camina hacia la salida sin mirar atrás. [SFX:golpe_seco]\n\nImaginen por un segundo encontrarse de frente con el reflejo de todo lo que pudieron ser y no fueron. Facundo se queda ahí, solo, en medio de una herencia que ahora se siente como una condena, dándose cuenta de que el verdadero fantasma siempre fue la voluntad de un padre que prefirió el silencio a la verdad. Pero Eliseo no se ha ido del todo. Se dirige a los juncales, donde la oscuridad todavía tiene algo que revelar. [SFX:madera_cruje] ¿Qué creen que buscaba Eliseo al dejar ese cuchillo precisamente sobre el nombre de su padre?"
+     "texto": "Facundo rasguña las paredes de ladrillo frío mientras el agua estancada le llega a las rodillas. Siente que el cadáver de su padre, flotando a pocos centímetros, lo juzga en la negrura absoluta. [SFX:respiracion] [SFX:agua_gotea] A tientas, sus dedos encuentran un hueco: un respiradero de hierro oxidado que da al jardín trasero. Con la fuerza que solo da el puro instinto de supervivencia, empuja hasta que el metal cede con un quejido sordo. [SFX:golpe_seco] Se arrastra por el túnel estrecho, sintiendo el peso de la estancia sobre su espalda, hasta que finalmente sale a la superficie, tosiendo barro y aire frío, bajo la luna indiferente de la pampa.\n\nNo huye. Entra en la casona por la puerta de la servidumbre, empapado y temblando. [SFX:puerta_cruje] El silencio de la casa es distinto ahora; ya no es el silencio del respeto, sino el de una tumba que ha sido profanada. Camina por el pasillo de madera hacia el despacho del patrón. [SFX:pasos] Al abrir la puerta, el aire se le escapa de los pulmones. Sentado en el gran sillón de cuero, justo debajo del retrato al óleo de Don Esteban, hay un hombre.\n\nLa luz de una sola lámpara de queroseno ilumina su rostro y Facundo siente que la cordura se le escapa por las grietas del suelo. Es él. Es su propia mandíbula, sus mismos ojos azules, el lunar exacto en la mejilla izquierda. Pero el hombre del sillón tiene la piel curtida por el sol y las manos apoyadas en el escritorio están llenas de cicatrices, nudosas y oscuras por el trabajo rudo. Es Eliseo.\n\n—Te estaba esperando, hermano —dice Eliseo. Su voz es la de Facundo, pero cargada de una amargura que el dinero no puede comprar.\n\nEliseo no se mueve para atacar. Desliza sobre la madera la vieja partitura de música, esa donde la nota fue tachada con furia hace décadas. [SFX:madera_cruje]\n\n—Él nos quitó la voz a ambos —susurra Eliseo con una calma que hiela la sangre—. A ti te dio el oro y las paredes; a mí me dio el barro y el viento. Pero la sangre siempre encuentra el camino de vuelta a casa.\n\nEn ese momento, la puerta se abre de par en par. [SFX:puerta_cruje] Don Cipriano entra en la habitación. El mayordomo ignora a Facundo por completo. Camina hacia Eliseo y, con un movimiento lento y solemne, se arrodilla ante él. [SFX:pasos] La casa parece quejarse bajo el peso de la traición, un crujido largo que recorre las vigas del techo. [SFX:madera_cruje] Eliseo se levanta, deja el cuchillo de cocina manchado de lodo y muerte sobre el testamento y camina hacia la salida sin mirar atrás. [SFX:golpe_seco]\n\nImaginen por un segundo encontrarse de frente con el reflejo de todo lo que pudieron ser y no fueron. Facundo se queda ahí, solo, en medio de una herencia que ahora se siente como una condena, dándose cuenta de que el verdadero fantasma siempre fue la voluntad de un padre que prefirió el silencio a la verdad. Pero Eliseo no se ha ido del todo. Se dirige a los juncales, donde la oscuridad todavía tiene algo que revelar. [SFX:madera_cruje] ¿Qué creen que buscaba Eliseo al dejar ese cuchillo precisamente sobre el nombre de su padre?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Plano medio, ángulo bajo",
+       "prompt_en": "Cinematic low angle medium shot, dark underground stone room 1874: young man in soaked linen shirt standing in knee-deep murky water, hands pressing against cold brick walls, face illuminated by faint moonlight filtering through a high grate, terrified expression, wet hair, realistic period clothing, no blood, shadows in the background.",
+       "trecho": "Facundo rasguña las paredes de ladrillo frío mientras el agua estancada le llega a las rodillas.",
+       "_alvo": "img/p2_5_0.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Primer plano, reflejo",
+       "prompt_en": "Cinematic close-up, dark water surface reflection 1874: face of a young man reflected in still, dark muddy water, eyes wide with fear, looking down, reflection slightly distorted, moonlight creating cold blue-grey contrast on the face, no blood, eerie atmosphere.",
+       "trecho": "Siente que el cadáver de su padre, flotando a pocos centímetros, lo juzga en la negrura absoluta.",
+       "_alvo": "img/p2_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Primer plano, manos",
+       "prompt_en": "Cinematic extreme close-up, hands in darkness 1874: wet, muddy fingers groping through the dark until they touch a rusty iron ventilation grate, metal bars covered in rust and grime, tense grip, limited light source from above, realistic texture of rust and skin.",
+       "trecho": "[SFX:respiracion] [SFX:agua_gotea] A tientas, sus dedos encuentran un hueco: un respiradero de hierro oxidado que da al jardín trasero.",
+       "_alvo": "img/p2_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Plano detalle, acción",
+       "prompt_en": "Cinematic detailed shot, physical struggle 1874: hands pushing against a heavy rusty iron grate, metal bending slightly under pressure, dust particles floating in the dim air, tension in the arms, no blood, focus on the mechanical resistance of the old iron.",
+       "trecho": "Con la fuerza que solo da el puro instinto de supervivencia, empuja hasta que el metal cede con un quejido sordo.",
+       "_alvo": "img/p2_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano general, exterior",
+       "prompt_en": "Cinematic wide shot, night exterior 1874: young man crawling out from an underground grate into tall reeds, coughing, moonlight illuminating the misty pampas, cold wind blowing through the grass, solitary figure in the vast darkness, realistic 19th century clothing.",
+       "trecho": "[SFX:golpe_seco] Se arrastra por el túnel estrecho, sintiendo el peso de la estancia sobre su espalda, hasta que finalmente sale a la superficie, tosiendo barro y aire frío, bajo la luna indiferente de la pampa.",
+       "_alvo": "img/p2_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano general, entrada",
+       "prompt_en": "Cinematic wide shot, exterior night 1874: silhouette of a man entering a side door of a large adobe ranch house, wet and shivering, moonlight casting long shadows across the dirt courtyard, isolated and desolate atmosphere.",
+       "trecho": "No huye. Entra en la casona por la puerta de la servidumbre, empapado y temblando.",
+       "_alvo": "img/p2_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano fijo, interior",
+       "prompt_en": "candle dark room, dark eerie cinematic scene matching:  El silencio de la casa es distinto ahora; ya no es el silencio del respeto, sino el de una tumba que ha sido profanada.",
+       "busca_en": "candle dark room",
+       "trecho": "[SFX:puerta_cruje] El silencio de la casa es distinto ahora; ya no es el silencio del respeto, sino el de una tumba que ha sido profanada.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano medio, punto de vista",
+       "prompt_en": "Cinematic medium shot, POV perspective 1874: view from a man opening a heavy wooden door into a dimly lit study, one kerosene lamp on a desk providing warm flickering light, the rest of the room in deep shadow, tension in the movement.",
+       "trecho": "Camina por el pasillo de madera hacia el despacho del patrón. [SFX:pasos] Al abrir la puerta, el aire se le escapa de los pulmones.",
+       "_alvo": "img/p2_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano medio, interior",
+       "prompt_en": "Cinematic medium shot, interior 1874: a man sitting in a large leather armchair under a large oil painting, lit by a single kerosene lamp, another man standing in the doorway with a shocked expression, contrast between the calm seated figure and the agitated standing figure.",
+       "trecho": "Sentado en el gran sillón de cuero, justo debajo del retrato al óleo de Don Esteban, hay un hombre.",
+       "_alvo": "img/p2_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Primer plano, rostro",
+       "prompt_en": "Cinematic close-up, face illumination 1874: face of a man with blue eyes and a mole on the left cheek, illuminated by warm kerosene lamp light, intense and calm expression, shadows deepening the features, realistic skin texture with sun damage.",
+       "trecho": "La luz de una sola lámpara de queroseno ilumina su rostro y Facundo siente que la cordura se le escapa por las grietas del suelo. Es él.",
+       "_alvo": "img/p2_5_9.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Primer plano, reacción",
+       "prompt_en": "Cinematic close-up, reaction shot 1874: face of a young man in shock, eyes wide, recognizing a mirror image of himself but with rugged features, sweat on forehead, trembling slightly, light source from the side creating high contrast.",
+       "trecho": "Es su propia mandíbula, sus mismos ojos azules, el lunar exacto en la mejilla izquierda.",
+       "_alvo": "img/p2_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano detalle, manos",
+       "prompt_en": "Cinematic extreme close-up, hands on desk 1874: rough, scarred, dark-skinned hands resting on a wooden desk, contrasting with the clean wood, showing signs of hard labor, no blood, just thick calluses and old scars.",
+       "trecho": "Pero el hombre del sillón tiene la piel curtida por el sol y las manos apoyadas en el escritorio están llenas de cicatrices, nudosas y oscuras por el trabajo rudo.",
+       "_alvo": "img/p2_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano medio, diálogo",
+       "prompt_en": "Cinematic medium shot, profile view 1874: man in armchair speaking calmly, looking at the doorway, kerosene lamp casting a warm glow on his face, background dark and ambiguous, atmosphere of finality.",
+       "trecho": "Es Eliseo. —Te estaba esperando, hermano —dice Eliseo. Su voz es la de Facundo, pero cargada de una amargura que el dinero no puede comprar.",
+       "_alvo": "img/p2_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Plano detalle, objeto",
+       "prompt_en": "Cinematic close-up, hand sliding object 1874: a hand sliding an old, yellowed sheet of music across a wooden desk, the paper looks aged and fragile, warm light highlighting the texture of the paper and the hand.",
+       "trecho": "Eliseo no se mueve para atacar. Desliza sobre la madera la vieja partitura de música, esa donde la nota fue tachada con furia hace décadas.",
+       "_alvo": "img/p2_5_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Primer plano, rostro",
+       "prompt_en": "Cinematic close-up, emotional intensity 1874: face of the older twin whispering a secret, voice filled with bitterness, eyes focused on the other person, warm lamp light creating deep shadows under the eyes, intimate and tense.",
+       "trecho": "[SFX:madera_cruje]\n\n—Él nos quitó la voz a ambos —susurra Eliseo con una calma que hiela la sangre—.",
+       "_alvo": "img/p2_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano general, exterior",
+       "prompt_en": "candle dark room, dark eerie cinematic scene matching: A ti te dio el oro y las paredes; a mí me dio el barro y el viento. Pero la sangre siempre encuentra el camino de vuelta a casa.",
+       "busca_en": "candle dark room",
+       "trecho": "A ti te dio el oro y las paredes; a mí me dio el barro y el viento. Pero la sangre siempre encuentra el camino de vuelta a casa.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano medio, entrada",
+       "prompt_en": "Cinematic medium shot, doorway entry 1874: an older man in a suit entering the room, ignoring the person in the doorway, walking with slow deliberate steps toward the seated man, lighting from the lamp behind him creating a silhouette effect.",
+       "trecho": "En ese momento, la puerta se abre de par en par. [SFX:puerta_cruje] Don Cipriano entra en la habitación. El mayordomo ignora a Facundo por completo.",
+       "_alvo": "img/p2_5_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano medio, acción",
+       "prompt_en": "Cinematic medium shot, kneeling action 1874: older man kneeling slowly and solemnly before the seated man, head bowed in submission, the atmosphere heavy with betrayal, warm light highlighting the movement of the fabric.",
+       "trecho": "Camina hacia Eliseo y, con un movimiento lento y solemne, se arrodilla ante él.",
+       "_alvo": "img/p2_5_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano detalle, techo",
+       "prompt_en": "old wooden beams creaking vibration dust",
+       "busca_en": "candle dark room",
+       "trecho": "[SFX:pasos] La casa parece quejarse bajo el peso de la traición, un crujido largo que recorre las vigas del techo.",
+       "_conferido": true,
+       "_video": {
+        "id": 95631,
+        "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+       },
+       "_alvo": "img/p2_5_18.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Plano detalle, objeto",
+       "prompt_en": "Cinematic close-up, placing object 1874: hand placing a kitchen knife covered in mud and dark stains onto a stack of papers on the desk, the reflection of the blade catching the lamp light, ominous and final.",
+       "trecho": "[SFX:madera_cruje] Eliseo se levanta, deja el cuchillo de cocina manchado de lodo y muerte sobre el testamento y camina hacia la salida sin mirar atrás.",
+       "_alvo": "img/p2_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Plano general, reflectivo",
+       "prompt_en": "candle dark room, dark eerie cinematic scene matching: \n\nImaginen por un segundo encontrarse de frente con el reflejo de todo lo que pudieron ser y no fueron.",
+       "busca_en": "candle dark room",
+       "trecho": "[SFX:golpe_seco]\n\nImaginen por un segundo encontrarse de frente con el reflejo de todo lo que pudieron ser y no fueron.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Plano general, interior",
+       "prompt_en": "Cinematic wide shot, empty room 1874: young man standing alone in the center of the study, looking at the desk, the room feels oppressive and empty, shadow of the armchair looming behind him, isolation emphasized by the framing.",
+       "trecho": "Facundo se queda ahí, solo, en medio de una herencia que ahora se siente como una condena, dándose cuenta de que el verdadero fantasma siempre fue la voluntad de un padre que prefirió el silencio a la verdad.",
+       "_alvo": "img/p2_5_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_21.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Plano general, exterior",
+       "prompt_en": "Cinematic wide shot, exterior night 1874: silhouette of a man walking away into the dark reeds of the swamp, moonlight barely visible through the mist, figure disappearing into the dark vegetation, sense of unknown destination.",
+       "trecho": "Pero Eliseo no se ha ido del todo. Se dirige a los juncales, donde la oscuridad todavía tiene algo que revelar.",
+       "_alvo": "img/p2_5_22.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_22.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Plano detalle, objeto",
+       "prompt_en": "Cinematic extreme close-up, static object 1874: kitchen knife lying on a document, the tip pointing towards a signature area, warm lamp light casting a long shadow of the blade across the paper, ominous and symbolic.",
+       "trecho": "[SFX:madera_cruje] ¿Qué creen que buscaba Eliseo al dejar ese cuchillo precisamente sobre el nombre de su padre?",
+       "_alvo": "img/p2_5_23.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_23.jpg"
+      }
+     ]
     },
     {
      "titulo": "El eco de la pampa",
@@ -4690,7 +6638,384 @@
       "La estancia ahora es una cárcel de lujo donde el heredero espera, noche tras noche, el regreso de su otra mitad.",
       "El silencio de la pampa se vuelve absoluto, roto solo por el tic‑tac del reloj de plata de Esteban."
      ],
-     "texto": "Eliseo no corría, se desvanecía. Bajo la primera luz de un sol que no lograba calentar la pampa, Facundo lo vio desde el porche: una silueta ruda que se fundía con el gris de los pastizales. [SFX:caballo] A lo lejos, un animal relinchó, pero Eliseo seguía a pie, hundiéndose en los juncales infinitos como si la tierra misma lo estuviera reclamando para siempre. No hubo despedidas, solo el rastro de sus pisadas hundiéndose en el barro fresco hacia la oscuridad de la vegetación. Facundo, ahora el dueño absoluto de La Voz, sintió un frío que no venía del viento norte, sino de sus propios huesos. Entró a la casona y su voz, antes vacilante, sonó con una autoridad desesperada. Ordenó a los peones traer maderas gruesas y clavos largos. [SFX:golpe_seco] El martilleo resonó en toda la estancia, rompiendo la paz del amanecer. Una a una, las ventanas fueron tapiadas desde adentro. Facundo no quería ver el horizonte, no quería que nada de afuera se filtrara por las rendijas, ni siquiera la luz. [SFX:madera_cruje] La mansión de adobe se convirtió en una cárcel de lujo, un mausoleo iluminado apenas por la llama temblorosa de las lámparas de queroseno. [SFX:fosforo] Facundo caminaba por los pasillos evitando los espejos, pero la curiosidad es una forma de veneno que siempre termina por beberse. Bajó a la cisterna subterránea, donde el aire es denso y el olor a piedra mojada se vuelve asfixiante. [SFX:agua_gotea] Se asomó al borde del pozo. El agua, estancada y negra, le devolvió su imagen. Pero no estaba solo. En el reflejo, emergiendo de la sombra justo a su lado, vio el rostro de Eliseo. [SFX:latido] Eran idénticos, dos versiones de una misma tragedia mirándose desde el abismo de la herencia. Facundo se apartó de un salto, pero el eco de esa imagen quedó sellado en sus ojos. Afuera, el viento comenzó a silbar entre los juncos. [SFX:susurros] No era un ruido cualquiera; la ráfaga encontraba los huecos de la madera y producía una nota larga, discordante, exactamente la misma nota que su padre había tachado con furia en aquella partitura. Era el sonido de lo que se quiso borrar y, sin embargo, persiste. La estancia se sumió en un silencio absoluto, roto únicamente por un recordatorio constante en el bolsillo de su chaleco. [SFX:reloj] El tic-tac del reloj de plata de Esteban Ferrero marcaba los segundos de una condena que Facundo aceptó sin decir palabra.\n\nEs curioso cómo un hombre puede construir su propia celda con tal de no aceptar que su sangre está manchada. ¿Ustedes creen que Facundo realmente quería protegerse de Eliseo, o simplemente no soportaba ver en su hermano el reflejo de todo lo que el padre despreciaba? Hay un detalle en las pruebas que me tiene dando vueltas. Ese cuchillo de cocina, el del mango gastado... si miran de cerca la fotografía, tiene tallada una pequeña montaña con un río. Es la misma marca que vimos en aquel objeto del Caso Mendoza, en la montaña chilena. Parece que los hilos de estas cajas se enredan mucho más atrás de lo que imaginamos. Mañana sacaremos el último sobre de esta caja para ver cómo termina el eco de la pampa. ¿Qué creen que pasará cuando el reloj de Esteban se detenga?"
+     "texto": "Eliseo no corría, se desvanecía. Bajo la primera luz de un sol que no lograba calentar la pampa, Facundo lo vio desde el porche: una silueta ruda que se fundía con el gris de los pastizales. [SFX:caballo] A lo lejos, un animal relinchó, pero Eliseo seguía a pie, hundiéndose en los juncales infinitos como si la tierra misma lo estuviera reclamando para siempre. No hubo despedidas, solo el rastro de sus pisadas hundiéndose en el barro fresco hacia la oscuridad de la vegetación. Facundo, ahora el dueño absoluto de La Voz, sintió un frío que no venía del viento norte, sino de sus propios huesos. Entró a la casona y su voz, antes vacilante, sonó con una autoridad desesperada. Ordenó a los peones traer maderas gruesas y clavos largos. [SFX:golpe_seco] El martilleo resonó en toda la estancia, rompiendo la paz del amanecer. Una a una, las ventanas fueron tapiadas desde adentro. Facundo no quería ver el horizonte, no quería que nada de afuera se filtrara por las rendijas, ni siquiera la luz. [SFX:madera_cruje] La mansión de adobe se convirtió en una cárcel de lujo, un mausoleo iluminado apenas por la llama temblorosa de las lámparas de queroseno. [SFX:fosforo] Facundo caminaba por los pasillos evitando los espejos, pero la curiosidad es una forma de veneno que siempre termina por beberse. Bajó a la cisterna subterránea, donde el aire es denso y el olor a piedra mojada se vuelve asfixiante. [SFX:agua_gotea] Se asomó al borde del pozo. El agua, estancada y negra, le devolvió su imagen. Pero no estaba solo. En el reflejo, emergiendo de la sombra justo a su lado, vio el rostro de Eliseo. [SFX:latido] Eran idénticos, dos versiones de una misma tragedia mirándose desde el abismo de la herencia. Facundo se apartó de un salto, pero el eco de esa imagen quedó sellado en sus ojos. Afuera, el viento comenzó a silbar entre los juncos. [SFX:susurros] No era un ruido cualquiera; la ráfaga encontraba los huecos de la madera y producía una nota larga, discordante, exactamente la misma nota que su padre había tachado con furia en aquella partitura. Era el sonido de lo que se quiso borrar y, sin embargo, persiste. La estancia se sumió en un silencio absoluto, roto únicamente por un recordatorio constante en el bolsillo de su chaleco. [SFX:reloj] El tic-tac del reloj de plata de Esteban Ferrero marcaba los segundos de una condena que Facundo aceptó sin decir palabra.\n\nEs curioso cómo un hombre puede construir su propia celda con tal de no aceptar que su sangre está manchada. ¿Ustedes creen que Facundo realmente quería protegerse de Eliseo, o simplemente no soportaba ver en su hermano el reflejo de todo lo que el padre despreciaba? Hay un detalle en las pruebas que me tiene dando vueltas. Ese cuchillo de cocina, el del mango gastado... si miran de cerca la fotografía, tiene tallada una pequeña montaña con un río. Es la misma marca que vimos en aquel objeto del Caso Mendoza, en la montaña chilena. Parece que los hilos de estas cajas se enredan mucho más atrás de lo que imaginamos. Mañana sacaremos el último sobre de esta caja para ver cómo termina el eco de la pampa. ¿Qué creen que pasará cuando el reloj de Esteban se detenga?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, misty reeds at dawn, low angle",
+       "prompt_en": "Medium shot of a lone man stumbling through tall reeds in early dawn, muted earth tones, wind blowing, no clear facial features",
+       "trecho": "Eliseo no corría, se desvanecía.",
+       "_alvo": "img/p2_6_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Long shot, porch of adobe house, sunrise, silhouette",
+       "prompt_en": "Long shot of a young man standing on the wooden porch of an adobe house, watching a distant figure merge with gray pampas, sunrise haze",
+       "trecho": "Bajo la primera luz de un sol que no lograba calentar la pampa, Facundo lo vio desde el porche: una silueta ruda que se fundía con el gris de los pastizales.",
+       "_alvo": "img/p2_6_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "reed marsh horse neigh",
+       "trecho": "[SFX:caballo] A lo lejos, un animal relinchó, pero Eliseo seguía a pie, hundiéndose en los juncales infinitos como si la tierra misma lo estuviera reclamando para siempre.",
+       "_conferido": true,
+       "_video": {
+        "id": 137113,
+        "url": "https://cdn.pixabay.com/video/2022/10/30/137113-766326108_large.mp4"
+       },
+       "_alvo": "img/p2_6_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up, mud-splattered boots, footprints disappearing",
+       "prompt_en": "Close-up of mud-covered boots leaving deep footprints in soft earth, fading into dark reeds, muted palette",
+       "trecho": "No hubo despedidas, solo el rastro de sus pisadas hundiéndose en el barro fresco hacia la oscuridad de la vegetación.",
+       "_alvo": "img/p2_6_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up, shivering shoulders, cold breath",
+       "prompt_en": "Medium close-up of a man's shoulders trembling, breath visible in cold air, interior of adobe house, dim kerosene lamp light",
+       "trecho": "Facundo, ahora el dueño absoluto de La Voz, sintió un frío que no venía del viento norte, sino de sus propios huesos.",
+       "_alvo": "img/p2_6_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two-shot, standing in main hall, commanding gesture",
+       "prompt_en": "Two-shot of a stern young man giving orders to an older butler in the main hall of a adobe manor, wooden beams, early morning shadows",
+       "trecho": "Entró a la casona y su voz, antes vacilante, sonó con una autoridad desesperada. Ordenó a los peones traer maderas gruesas y clavos largos.",
+       "_alvo": "img/p2_6_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "hammer pounding wood",
+       "trecho": "[SFX:golpe_seco] El martilleo resonó en toda la estancia, rompiendo la paz del amanecer. Una a una, las ventanas fueron tapiadas desde adentro.",
+       "_conferido": true,
+       "prompt_en": "hammer pounding wood, dark eerie cinematic scene matching:  El martilleo resonó en toda la estancia, rompiendo la paz del amanecer. Una a una, las ventanas fueron tapiadas desde adentro.",
+       "_alvo": "img/p2_6_6.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, eyes staring at blocked window",
+       "prompt_en": "Close-up of a man's eyes narrowed, looking at a boarded-up window, candlelight flickering, shadows on his face",
+       "trecho": "Facundo no quería ver el horizonte, no quería que nada de afuera se filtrara por las rendijas, ni siquiera la luz.",
+       "_alvo": "img/p2_6_7.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Establishing shot, adobe manor interior, dim lamps",
+       "prompt_en": "Establishing shot of an adobe manor interior transformed into a sealed chamber, kerosene lamps casting wavering amber light, muted earth tones",
+       "trecho": "[SFX:madera_cruje] La mansión de adobe se convirtió en una cárcel de lujo, un mausoleo iluminado apenas por la llama temblorosa de las lámparas de queroseno.",
+       "_alvo": "img/p2_6_8.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point of view, hallway without mirrors, footsteps echoing",
+       "prompt_en": "POV shot down a narrow hallway without mirrors, wooden floorboards creaking under cautious steps, low lamp glow at the end",
+       "trecho": "[SFX:fosforo] Facundo caminaba por los pasillos evitando los espejos, pero la curiosidad es una forma de veneno que siempre termina por beberse.",
+       "_alvo": "img/p2_6_9.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot, descending stone stairs to cistern",
+       "prompt_en": "Medium shot of a man descending rough stone stairs into a subterranean cistern, damp air, lantern light revealing mossy walls",
+       "trecho": "Bajó a la cisterna subterránea, donde el aire es denso y el olor a piedra mojada se vuelve asfixiante. [SFX:agua_gotea] Se asomó al borde del pozo.",
+       "_alvo": "img/p2_6_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Over‑the‑shoulder, reflection in black water showing ghostly figure",
+       "prompt_en": "Over‑the‑shoulder view of a man leaning over a dark cistern, his reflection merging with a faint, translucent silhouette of another man",
+       "trecho": "El agua, estancada y negra, le devolvió su imagen. Pero no estaba solo. En el reflejo, emergiendo de la sombra justo a su lado, vio el rostro de Eliseo.",
+       "_alvo": "img/p2_6_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Split‑screen composition, twin faces in water",
+       "prompt_en": "Split‑screen composition where the water surface reflects two identical faces, one of the heir and one of the lost brother, muted palette, candlelight rim",
+       "trecho": "[SFX:latido] Eran idénticos, dos versiones de una misma tragedia mirándose desde el abismo de la herencia.",
+       "_alvo": "img/p2_6_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "wind through reeds",
+       "trecho": "Facundo se apartó de un salto, pero el eco de esa imagen quedó sellado en sus ojos. Afuera, el viento comenzó a silbar entre los juncos.",
+       "_conferido": true,
+       "_video": {
+        "id": 133967,
+        "url": "https://cdn.pixabay.com/video/2022/10/07/133967-758552206_large.mp4"
+       },
+       "_alvo": "img/p2_6_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up, hand holding a torn music sheet, red ink crossing out notes",
+       "prompt_en": "Close-up of a weathered music manuscript on a wooden table, a red pen crossing out a long discordant note, candlelight highlighting the ink",
+       "trecho": "[SFX:susurros] No era un ruido cualquiera; la ráfaga encontraba los huecos de la madera y producía una nota larga, discordante, exactamente la misma nota que su padre había tachado con furia en aquella partitura.",
+       "_alvo": "img/p2_6_14.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, lingering echo visualized as faint vibration in air",
+       "prompt_en": "Medium shot of empty hallway where a faint ripple of air suggests an echo, dim lamp casting elongated shadows",
+       "trecho": "Era el sonido de lo que se quiso borrar y, sin embargo, persiste.",
+       "_alvo": "img/p2_6_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, hand gripping coat pocket, faint red wax seal visible",
+       "prompt_en": "Close-up of a man's hand clutching his coat pocket, a small red wax seal glinting faintly, low lantern light",
+       "trecho": "La estancia se sumió en un silencio absoluto, roto únicamente por un recordatorio constante en el bolsillo de su chaleco.",
+       "_alvo": "img/p2_6_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, antique silver pocket watch ticking",
+       "prompt_en": "Medium shot of an antique silver pocket watch on a wooden desk, its hands moving, soft ticking audible, warm amber glow",
+       "trecho": "[SFX:reloj] El tic-tac del reloj de plata de Esteban Ferrero marcaba los segundos de una condena que Facundo aceptó sin decir palabra.",
+       "_alvo": "img/p2_6_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle, man standing in doorway, shadows forming bars",
+       "prompt_en": "Low angle of a man standing in a doorway, his silhouette casting bars of shadow across the floor, candlelight flickering behind him",
+       "trecho": "Es curioso cómo un hombre puede construir su propia celda con tal de no aceptar que su sangre está manchada.",
+       "_alvo": "img/p2_6_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "slow wind gust interior",
+       "trecho": "¿Ustedes creen que Facundo realmente quería protegerse de Eliseo, o simplemente no soportaba ver en su hermano el reflejo de todo lo que el padre despreciaba?",
+       "_conferido": true,
+       "prompt_en": "slow wind gust interior, dark eerie cinematic scene matching: ¿Ustedes creen que Facundo realmente quería protegerse de Eliseo, o simplemente no soportaba ver en su hermano el reflejo de todo lo que el padre despreciaba?",
+       "_alvo": "img/p2_6_19.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, worn kitchen knife on a wooden table, handle engraved",
+       "prompt_en": "Close-up of a well‑worn kitchen knife lying on a rough wooden table, its handle bearing faint carved markings, dim kerosene lamp light",
+       "trecho": "Hay un detalle en las pruebas que me tiene dando vueltas. Ese cuchillo de cocina, el del mango gastado...",
+       "_alvo": "img/p2_6_20.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, old photograph on a wall, mountain carving visible",
+       "prompt_en": "Medium shot of an aged black‑and‑white photograph hanging on a wall, a tiny carved mountain with a river etched in the corner, candlelight casting soft shadows",
+       "trecho": "si miran de cerca la fotografía, tiene tallada una pequeña montaña con un río. Es la misma marca que vimos en aquel objeto del Caso Mendoza, en la montaña chilena.",
+       "_alvo": "img/p2_6_21.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "old wooden door creaking",
+       "trecho": "Parece que los hilos de estas cajas se enredan mucho más atrás de lo que imaginamos.",
+       "_conferido": true,
+       "prompt_en": "old wooden door creaking, dark eerie cinematic scene matching: Parece que los hilos de estas cajas se enredan mucho más atrás de lo que imaginamos.",
+       "_alvo": "img/p2_6_22.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "Close-up, red wax seal on an envelope, trembling fingers",
+       "prompt_en": "Close-up of a trembling hand sealing an envelope with a deep red wax seal, the seal bearing an indistinct emblem, warm lamp light highlighting the texture",
+       "trecho": "Mañana sacaremos el último sobre de esta caja para ver cómo termina el eco de la pampa. ¿Qué creen que pasará cuando el reloj de Esteban se detenga?",
+       "_alvo": "img/p2_6_23.jpg",
+       "_modo": "historia",
+       "_reuso": false
+      }
+     ]
     },
     {
      "titulo": "El registro de los olvidados",
@@ -4705,7 +7030,294 @@
       "Se escucha el motor de un camión de correo alejándose en la distancia, dejando una nueva caja en el porche.",
       "Julián invita a la audiencia a teorizar sobre quién envía estos sobres antes de que la neblina cubra Real de Ánimas."
      ],
-     "texto": "Y así, con el susurro de los juncos todavía dándome vueltas en la cabeza, guardo los papeles del expediente cuatrocientos dos. [SFX:madera_cruje] El lacre rojo vuelve a sellar el secreto de los Ferrero, pero me deja una sensación de frío en las manos que no se quita. Fue una historia de espejos rotos, ¿no creen? Al final, el mayor horror de la pampa no fue un espectro, sino ese silencio que el viejo Esteban cultivó con la misma dureza con la que manejaba su estancia. Suspiro y miro hacia la escalera que baja del ático, preguntándome cuántos secretos más aguantarán estos estantes antes de ceder.\n\nMe puse a revisar el escritorio del tío Elías mientras terminaba de leer y encontré su cuaderno de notas, ese que tiene las tapas de cuero ya casi lisas por el uso. El apellido Ferrero aparece en la lista de los olvidados, subrayado con una tinta roja tan vibrante que parece puesta ayer mismo. [SFX:susurros] Justo al margen, Elías escribió con su letra pequeña y temblorosa una frase que me tiene pensando: \"La sangre siempre encuentra su cauce, incluso en el desierto\". Me pregunto si mi tío ya sabía que Eliseo volvería de la oscuridad para reclamar su propio reflejo frente a Facundo.\n\nLo que más me inquieta es esa marca en el mango del cuchillo de cocina. Esa pequeña montaña tallada con un río... es una firma, una conexión directa con el Caso Mendoza que vimos hace tiempo en la sierra chilena. No es una coincidencia. Es como si el remitente anónimo estuviera reconstruyendo un árbol genealógico inmenso, uniendo tragedias separadas por miles de kilómetros y décadas de mentiras. ¿Quién se toma el trabajo de rastrear estos hilos invisibles que nos unen a todos de forma tan macabra?\n\n[SFX:perro_lejos] ¿Escuchan eso? Es el motor del camión del correo alejándose por el camino de piedra. En Real de Ánimas no recibimos paquetes a esta hora, a menos que traigan algo para esta loma. [SFX:golpe_seco] Ahí está. Una nueva caja acaba de aterrizar en el porche, esperando que alguien rompa el sello. \n\nDíganme en los comentarios, ¿quién creen que nos envía estos sobres? ¿Es un castigo o una advertencia? Suscríbanse para que estemos juntos cuando abra la caja once. La neblina ya está cubriendo la iglesia y el frío empieza a entrar por las rendijas del ático. [SFX:campana] Mañana veremos qué nuevo nombre nos reclama desde el fondo de un sobre. [SFX:llave_cerradura]"
+     "texto": "Y así, con el susurro de los juncos todavía dándome vueltas en la cabeza, guardo los papeles del expediente cuatrocientos dos. [SFX:madera_cruje] El lacre rojo vuelve a sellar el secreto de los Ferrero, pero me deja una sensación de frío en las manos que no se quita. Fue una historia de espejos rotos, ¿no creen? Al final, el mayor horror de la pampa no fue un espectro, sino ese silencio que el viejo Esteban cultivó con la misma dureza con la que manejaba su estancia. Suspiro y miro hacia la escalera que baja del ático, preguntándome cuántos secretos más aguantarán estos estantes antes de ceder.\n\nMe puse a revisar el escritorio del tío Elías mientras terminaba de leer y encontré su cuaderno de notas, ese que tiene las tapas de cuero ya casi lisas por el uso. El apellido Ferrero aparece en la lista de los olvidados, subrayado con una tinta roja tan vibrante que parece puesta ayer mismo. [SFX:susurros] Justo al margen, Elías escribió con su letra pequeña y temblorosa una frase que me tiene pensando: \"La sangre siempre encuentra su cauce, incluso en el desierto\". Me pregunto si mi tío ya sabía que Eliseo volvería de la oscuridad para reclamar su propio reflejo frente a Facundo.\n\nLo que más me inquieta es esa marca en el mango del cuchillo de cocina. Esa pequeña montaña tallada con un río... es una firma, una conexión directa con el Caso Mendoza que vimos hace tiempo en la sierra chilena. No es una coincidencia. Es como si el remitente anónimo estuviera reconstruyendo un árbol genealógico inmenso, uniendo tragedias separadas por miles de kilómetros y décadas de mentiras. ¿Quién se toma el trabajo de rastrear estos hilos invisibles que nos unen a todos de forma tan macabra?\n\n[SFX:perro_lejos] ¿Escuchan eso? Es el motor del camión del correo alejándose por el camino de piedra. En Real de Ánimas no recibimos paquetes a esta hora, a menos que traigan algo para esta loma. [SFX:golpe_seco] Ahí está. Una nueva caja acaba de aterrizar en el porche, esperando que alguien rompa el sello. \n\nDíganme en los comentarios, ¿quién creen que nos envía estos sobres? ¿Es un castigo o una advertencia? Suscríbanse para que estemos juntos cuando abra la caja once. La neblina ya está cubriendo la iglesia y el frío empieza a entrar por las rendijas del ático. [SFX:campana] Mañana veremos qué nuevo nombre nos reclama desde el fondo de un sobre. [SFX:llave_cerradura]",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A misty reed field in the late afternoon, wind swirling leaves, subtle light filtering through tall reeds, a lone figure standing backlit, hands slightly trembling, no faces visible, atmosphere of lingering whispers",
+       "trecho": "Y así, con el susurro de los juncos todavía dándome vueltas en la cabeza, guardo los papeles del expediente cuatrocientos dos.",
+       "_alvo": "img/p2_7_0.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "detail shot",
+       "prompt_en": "A close‑up of a red wax seal on a weathered envelope, the wax slightly cracked, light from a nearby lamp casting soft shadows, no text visible, the seal's texture catching the flicker of a candle",
+       "trecho": "[SFX:madera_cruje] El lacre rojo vuelve a sellar el secreto de los Ferrero, pero me deja una sensación de frío en las manos que no se quita.",
+       "_alvo": "img/p2_7_1.jpg",
+       "_modo": "cierre",
+       "_reuso": false
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "wind in reeds, distant hum",
+       "trecho": "Fue una historia de espejos rotos, ¿no creen?",
+       "_conferido": true,
+       "_video": {
+        "id": 15250,
+        "url": "https://cdn.pixabay.com/video/2018/03/29/15250-262569986_large.mp4"
+       },
+       "_alvo": "img/p2_7_2.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "low angle",
+       "prompt_en": "The interior of the estancia's main house at night, moonlight through a dusty window, a long hallway with wooden floorboards creaking, a faint silhouette of a doorway, no human presence visible, the silence palpable",
+       "trecho": "Al final, el mayor horror de la pampa no fue un espectro, sino ese silencio que el viejo Esteban cultivó con la misma dureza con la que manejaba su estancia.",
+       "_alvo": "img/p2_7_3.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A staircase descending into darkness, worn banister, a single lamp casting a narrow beam, the steps echoing faintly, the air thick with dust, no faces",
+       "trecho": "Suspiro y miro hacia la escalera que baja del ático, preguntándome cuántos secretos más aguantarán estos estantes antes de ceder.",
+       "_alvo": "img/p2_7_4.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A desk covered with old papers, a leather-bound notebook open, a quill resting beside, the light from a lamp casting a warm glow, no human hands visible, the room feels abandoned",
+       "trecho": "Me puse a revisar el escritorio del tío Elías mientras terminaba de leer y encontré su cuaderno de notas, ese que tiene las tapas de cuero ya casi lisas por el uso.",
+       "_alvo": "img/p2_7_5.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "detail shot",
+       "prompt_en": "The edge of an aged ledger page, a red ink underline marking a forgotten name, the ink still slightly moist, no visible handwriting, the page's texture highlighted by lamplight",
+       "trecho": "El apellido Ferrero aparece en la lista de los olvidados, subrayado con una tinta roja tan vibrante que parece puesta ayer mismo.",
+       "_alvo": "img/p2_7_6.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "old letter, flickering lamp",
+       "trecho": "[SFX:susurros] Justo al margen, Elías escribió con su letra pequeña y temblorosa una frase que me tiene pensando: \"La sangre siempre encuentra su cauce, incluso en el desierto\".",
+       "_conferido": true,
+       "_video": {
+        "id": 11186,
+        "url": "https://cdn.pixabay.com/video/2017/08/06/11186-228573647_large.mp4"
+       },
+       "_alvo": "img/p2_7_7.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "quiet house, distant wind",
+       "trecho": "Me pregunto si mi tío ya sabía que Eliseo volvería de la oscuridad para reclamar su propio reflejo frente a Facundo.",
+       "_conferido": true,
+       "_video": {
+        "id": 90447,
+        "url": "https://cdn.pixabay.com/video/2021/10/01/90447-626004877_large.mp4"
+       },
+       "_alvo": "img/p2_7_8.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "detail shot",
+       "prompt_en": "A kitchen knife with a carved handle, a small mountain-like pattern etched into the blade, light from a candle reflecting on the metal, the knife's edge visible, no human presence",
+       "trecho": "Lo que más me inquieta es esa marca en el mango del cuchillo de cocina. Esa pequeña montaña tallada con un río...",
+       "_alvo": "img/p2_7_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "The same knife resting on a wooden table, its handle carved with a river motif, the light from a lamp casting shadows, the knife's design hinting at a larger story, no faces visible",
+       "trecho": "es una firma, una conexión directa con el Caso Mendoza que vimos hace tiempo en la sierra chilena. No es una coincidencia.",
+       "_alvo": "img/p2_7_10.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "old map, hushed wind",
+       "trecho": "Es como si el remitente anónimo estuviera reconstruyendo un árbol genealógico inmenso, uniendo tragedias separadas por miles de kilómetros y décadas de mentiras.",
+       "_conferido": true,
+       "prompt_en": "old map, hushed wind, dark eerie cinematic scene matching: Es como si el remitente anónimo estuviera reconstruyendo un árbol genealógico inmenso, uniendo tragedias separadas por miles de kilómetros y décadas de mentiras.",
+       "_alvo": "img/p2_7_11.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "quiet countryside, moonlit night",
+       "trecho": "¿Quién se toma el trabajo de rastrear estos hilos invisibles que nos unen a todos de forma tan macabra? [SFX:perro_lejos] ¿Escuchan eso?",
+       "_conferido": true,
+       "_video": {
+        "id": 2144,
+        "url": "https://cdn.pixabay.com/video/2016/02/13/2144-155246341_large.mp4"
+       },
+       "_alvo": "img/p2_7_12.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "trailer moving, dusty road",
+       "trecho": "Es el motor del camión del correo alejándose por el camino de piedra.",
+       "_conferido": true,
+       "prompt_en": "trailer moving, dusty road, dark eerie cinematic scene matching: Es el motor del camión del correo alejándose por el camino de piedra.",
+       "_alvo": "img/p2_7_13.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "mail truck, dusty road",
+       "trecho": "En Real de Ánimas no recibimos paquetes a esta hora, a menos que traigan algo para esta loma. [SFX:golpe_seco] Ahí está.",
+       "_conferido": true,
+       "prompt_en": "mail truck, dusty road, dark eerie cinematic scene matching: En Real de Ánimas no recibimos paquetes a esta hora, a menos que traigan algo para esta loma.  Ahí está.",
+       "_alvo": "img/p2_7_14.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o3"
+       ],
+       "encuadre": "detail shot",
+       "prompt_en": "A new envelope on a porch, the red wax seal intact, a faint shadow of a hand lifting the lid, no faces visible, the envelope glistening under moonlight",
+       "trecho": "Una nueva caja acaba de aterrizar en el porche, esperando que alguien rompa el sello. Díganme en los comentarios, ¿quién creen que nos envía estos sobres?",
+       "_alvo": "img/p2_7_15.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "wind in reeds, distant hum",
+       "trecho": "¿Es un castigo o una advertencia? Suscríbanse para que estemos juntos cuando abra la caja once.",
+       "_conferido": true,
+       "prompt_en": "wind in reeds, distant hum, dark eerie cinematic scene matching: ¿Es un castigo o una advertencia? Suscríbanse para que estemos juntos cuando abra la caja once.",
+       "_alvo": "img/p2_7_16.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "cisterne, dark water, moonlight",
+       "trecho": "La neblina ya está cubriendo la iglesia y el frío empieza a entrar por las rendijas del ático.",
+       "_conferido": true,
+       "prompt_en": "cisterne, dark water, moonlight, dark eerie cinematic scene matching: La neblina ya está cubriendo la iglesia y el frío empieza a entrar por las rendijas del ático.",
+       "_alvo": "img/p2_7_17.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "night house, wind",
+       "trecho": "[SFX:campana] Mañana veremos qué nuevo nombre nos reclama desde el fondo de un sobre. [SFX:llave_cerradura]",
+       "_conferido": true,
+       "_video": {
+        "id": 276646,
+        "url": "https://cdn.pixabay.com/video/2025/05/04/276646_large.mp4"
+       },
+       "_alvo": "img/p2_7_18.jpg",
+       "_modo": "cierre"
+      }
+     ]
     }
    ],
    "meta": {
