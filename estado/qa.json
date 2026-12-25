@@ -1193,5 +1193,20 @@
   "quando": "2026-12-25T10:20",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-25T10:21",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Mendoza. Capítulo 7."
+ },
+ {
+  "quando": "2026-12-25T10:24",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-25T10:24",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]

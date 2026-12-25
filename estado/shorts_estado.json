@@ -30,7 +30,8 @@
   "El cuerno tallado | El Caso Mendoza · Parte 1 · Cap. 2",
   "La carta de la viuda | El Caso Mendoza · Parte 1 · Cap. 3",
   "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4",
-  "El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5"
+  "El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5",
+  "El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -49,14 +50,9 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-26T22:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261221-mendoza",
-   "arq": "estado/casos/20261221-mendoza/short_capitulo_2026122619.json"
   }
  },
- "rodizio": 30,
+ "rodizio": 31,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,
