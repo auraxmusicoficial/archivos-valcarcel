@@ -6878,7 +6878,8 @@
        "trecho": "[SFX:susurros] No era un ruido cualquiera; la ráfaga encontraba los huecos de la madera y producía una nota larga, discordante, exactamente la misma nota que su padre había tachado con furia en aquella partitura.",
        "_alvo": "img/p2_6_14.jpg",
        "_modo": "historia",
-       "_reuso": false
+       "_reuso": false,
+       "_arquivo": "img/p2_6_14.jpg"
       },
       {
        "n": 15,
