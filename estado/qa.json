@@ -1208,5 +1208,20 @@
   "quando": "2026-12-25T10:24",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-25T19:35",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Imaginen por un segundo encontrarse de frente con el reflejo; IA cortou: ¿Qué creen que buscaba Eliseo al dejar ese cuchillo precisam"
+ },
+ {
+  "quando": "2026-12-25T20:42",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-25T20:43",
+  "tipo": "vídeo",
+  "msg": "parte2.mp4: APROVADO"
  }
 ]

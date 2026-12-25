@@ -188,5 +188,46 @@
    "swQ1uvinjqQ"
   ],
   "ligado": false
+ },
+ {
+  "numero": 112,
+  "titulo": "El Caso Ferrero: El eco de la pampa oscura",
+  "epoca": "1874",
+  "lugar": "Estancia La Voz, pampa bonaerense, Argentina",
+  "personajes": [
+   {
+    "nombre": "Don Esteban Ferrero",
+    "rol": "antiguo patrón",
+    "destino": "Su cuerpo es encontrado en la cisterna, clavado con el cuchillo de cocina, en una posición que parece una reverencia."
+   },
+   {
+    "nombre": "Facundo Ferrero",
+    "rol": "heredero",
+    "destino": "Se convierte en el nuevo dueño de la estancia, pero vive aterrorizado por la presencia de Eliseo."
+   },
+   {
+    "nombre": "Eliseo Morales",
+    "rol": "buscador de identidad",
+    "destino": "Es visto huyendo hacia los juncales cuando los perros atacan, pero se sabe que sigue vivo en la pampa."
+   },
+   {
+    "nombre": "Doña Juana Cruz",
+    "rol": "testigo",
+    "destino": "Muere de fiebre poco después de confesar, dejando la carta que revela la verdad."
+   },
+   {
+    "nombre": "Don Cipriano Vega",
+    "rol": "mayordomo",
+    "destino": "Es confrontado por Facundo y revela la existencia de Eliseo antes de ser apartado de la escena."
+   }
+  ],
+  "pruebas": "Sobre grueso de papel kraft amarillento, sellado con lacre rojo oscuro. Etiqueta a mano: 'EXP. 402 – LOS HIERROS FERRERO'. Contenido: 1) Testamento notarial de 1874 con tachaduras, 2) Dos fotografías en blanco y negro de dos hombres jóvenes idénticos (una con sombrero de fieltro, otra con gorra de trabajo), 3) Libro de cuentas de la estancia con entradas borrosas, 4) Carta de una comadrona con tinta corrida por el agua, 5) Recorte del 'Diario de la Pampa' sobre la desaparición de la hija mayor, 6) Un cuchillo de cocina con mango de madera gastado, 7) Una partitura de música de iglesia con una nota tachada.",
+  "final": "resuelto",
+  "imagen_final": "Facundo de pie en el umbral de la puerta, mirando hacia el junco oscuro. En el agua estancada frente a sus pies, se ve el reflejo de dos hombres idénticos, uno con sombrero y uno sin él, mirándolo a la vez. El viento silba entre los juncos, y las ventanas de la casa están cerradas con llave.",
+  "videos": [
+   "wdBXasbTTFU",
+   "HQL5CWeUFrs"
+  ],
+  "ligado": true
  }
 ]
