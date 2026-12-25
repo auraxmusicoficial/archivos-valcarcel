@@ -1,0 +1,147 @@
+{
+ "titulo": "El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5",
+ "texto": "El Caso Mendoza. Capítulo 5. En una página del diario, [SFX:puerta_cruje] el joven minero [SFX:pasos] describe un tambor de guerra abandonado, oxidado y cubierto de musgo [SFX:agua_gotea] dentro de la mina. [SFX:golpe_seco] \"Cuando lo golpeo, el eco se vuelve un lamento\", escribe, sin saber que sus palabras resonarían en la plaza. [SFX:susurros] Joaquín, [SFX:gruñido] con la mirada perdida, menciona que el tambor vibra al cambiar la presión del suelo. [SFX:latido] La noche, [SFX:trueno] el sonido se mezcla con el llanto del río. [SFX:cuervo] ¿Podría ese tambor ser la clave del misterio que todos escuchan? Sígueme para el capítulo 6. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 5,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 6 ➜",
+ "cartela": {
+  "numero": 91,
+  "nome": "El Caso Mendoza"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, lantern light: ",
+   "prompt_en": "Wide establishing shot of Plaza del pueblo in 1953, stone adobe houses under gray sky, soft lanterns flickering, mist over the river, César Mendoza standing at the edge of the square, profile, holding a notebook",
+   "trecho": "El Caso Mendoza. Capítulo 5.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122612_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, dim oil lamp: ",
+   "prompt_en": "Medium shot inside Mina de San Lorenzo, dim oil lamp illumination, wooden horn leaning against a rusted drum covered in moss, the drum partially visible, shadows lengthening on the walls",
+   "trecho": "En una página del diario, [SFX:puerta_cruje] el joven minero [SFX:pasos] describe un tambor de guerra abandonado,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122612_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail, low angle: ",
+   "prompt_en": "Close-up of the rusted drum's surface, moss clinging to it, a wooden horn placed beside it, the drum's skin stretched tight, faint echoing vibration suggested by visual distortion",
+   "trecho": "oxidado y cubierto de musgo [SFX:agua_gotea] dentro de la mina.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, candlelit: ",
+   "prompt_en": "Medium shot of María Luisa González in Plaza del pueblo, holding the wooden horn, her face partially in shadow, listening intently as a distant mournful echo seems to arise from the drum",
+   "trecho": "[SFX:golpe_seco] \"Cuando lo golpeo, el eco se vuelve un lamento\", escribe, sin saber que sus palabras resonarían en la plaza.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122612_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Low angle medium shot, lantern glow: ",
+   "prompt_en": "Low angle medium shot of Joaquín Ríos inside the mine, gaze distant, pressing his hand against the ground as the wooden horn vibrates, faint tremor visible in dust particles",
+   "trecho": "[SFX:susurros] Joaquín, [SFX:gruñido] con la mirada perdida, menciona que el tambor vibra al cambiar la presión del suelo.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122612_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Establishing night street, rain on cobblestones: ",
+   "busca_en": "rain on cobblestone night",
+   "trecho": "[SFX:latido] La noche, [SFX:trueno] el sonido se mezcla con el llanto del río.",
+   "_conferido": true,
+   "prompt_en": "rain on cobblestone night, dark eerie cinematic scene matching:  La noche,  el sonido se mezcla con el llanto del río.",
+   "_reuso": true
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up, soft lantern light: ",
+   "prompt_en": "Close-up of the wooden horn resting on a rock in the mine, faint condensation on its surface, the echo of a distant lament implied by a wavering light",
+   "trecho": "[SFX:cuervo] ¿Podría ese tambor ser la clave del misterio que todos escuchan?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Text overlay on dark background, subtle drum thud sound: ",
+   "busca_en": "drum echo ambient",
+   "trecho": "Sígueme para el capítulo 6.",
+   "_conferido": true,
+   "_video": {
+    "id": 26790,
+    "url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Fade to black with soft drum reverberation: ",
+   "busca_en": "drum reverberation fade",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 202877,
+    "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1953"
+}
