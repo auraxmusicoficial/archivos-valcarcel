@@ -1,0 +1,130 @@
+{
+ "titulo": "El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7",
+ "texto": "El Caso Mendoza. Capítulo 7. En la plaza, un viejo minero, con la espalda encorvada y la mirada de acero, murmura: \"Yo fui expulsado injustamente, y la montaña me lo pagó\". [SFX:latido] [SFX:gritos] Sus palabras se pierden entre el crujido de la madera del banco. [SFX:madera_cruje] Señala al río, donde el llanto nunca cesa, y añade que el tambor suena cuando la tierra se queja. [SFX:trueno] Los niños se acercan, pero el hombre se retira, dejando una cadena oxidada colgando del poste. [SFX:cadenas] ¿Qué busca ese hombre en el eco que persiste? [SFX:susurros] Sígueme para el capítulo 8. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 7,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 8 ➜",
+ "cartela": {
+  "numero": 91,
+  "nome": "El Caso Mendoza"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, twilight, lantern light",
+   "prompt_en": "Wide shot of a dusty stone plaza in 1953 Chile, fog rolling over the river, a hunched old miner standing near a wooden bench, soft lantern illumination, muted earth tones with amber candlelight, curved wooden horn subtly placed on a nearby wall",
+   "trecho": "El Caso Mendoza. Capítulo 7. En la plaza, un viejo minero,",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122619_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium close-up, low angle, lantern glow",
+   "prompt_en": "Medium shot of the old miner from a low angle, his back bent, steel‑gray eyes glinting, mouth open as he whispers, lantern light casting deep shadows on his weathered face, muted earth palette",
+   "trecho": "con la espalda encorvada y la mirada de acero, murmura: \"Yo fui expulsado injustamente,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122619_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up, over‑the‑shoulder, wooden bench detail",
+   "prompt_en": "Close-up of the wooden bench in the plaza, creaking planks under the miner's weight, faint echo of a distant drum heard in the background, soft lantern light highlighting the grain of the wood",
+   "trecho": "y la montaña me lo pagó\".",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide shot, atmospheric, foggy riverbank",
+   "prompt_en": "Wide shot of the river beside the plaza at night, thick mist hovering over the water, the sound of a drum echoing faintly, muted earth tones, a faint silhouette of the miner pointing toward the river",
+   "trecho": "[SFX:latido] [SFX:gritos] Sus palabras se pierden entre el crujido de la madera del banco.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, side view, horn in foreground",
+   "prompt_en": "Medium shot of the miner gesturing toward the river, a curved wooden horn resting on a stone post in the foreground, lantern light catching the amber hue of the horn, fog swirling around",
+   "trecho": "[SFX:madera_cruje] Señala al río, donde el llanto nunca cesa, y añade que el tambor suena cuando la tierra se queja.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122619_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot, close‑up on rusted chain",
+   "prompt_en": "Close‑up of a rusted iron chain hanging from an old wooden post, the chain swaying slightly in the cold wind, soft lantern glow reflecting off the corrosion, muted earth palette",
+   "trecho": "[SFX:trueno] Los niños se acercan, pero el hombre se retira, dejando una cadena oxidada colgando del poste.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122619_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium atmospheric shot",
+   "busca_en": "misty night valley",
+   "trecho": "[SFX:cadenas] ¿Qué busca ese hombre en el eco que persiste? [SFX:susurros] Sígueme para el capítulo 8.",
+   "_conferido": true,
+   "_video": {
+    "id": 127123,
+    "url": "https://cdn.pixabay.com/video/2022/08/08/127123-737736791_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide night street",
+   "busca_en": "stone street night",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_conferido": true,
+   "prompt_en": "stone street night, dark eerie cinematic scene matching: La Parte dos se estrena este domingo en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1953"
+}
