@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1353",
+ "views_total": "1365",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 119,
+   "views": 120,
    "likes": 0,
    "coment": 1
   },
@@ -257,11 +257,11 @@
   {
    "id": "CzwCDzhC_uQ",
    "titulo": "El cuerno que resonó el llanto eterno | El Caso Mendoza · Parte 1 · Ar",
-   "publicado": "2026-12-21T23:20:15Z",
-   "status": "private",
+   "publicado": "2026-12-26T00:00:35Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
-   "coment": 0
+   "coment": 1
   },
   {
    "id": "vF2M2Kq4c2A",
@@ -338,10 +338,10 @@
   {
    "id": "TTmzh4I3dsE",
    "titulo": "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4 #shorts",
-   "publicado": "2026-12-24T10:17:22Z",
-   "status": "private",
-   "views": 0,
-   "likes": 0,
+   "publicado": "2026-12-25T22:00:10Z",
+   "status": "public",
+   "views": 6,
+   "likes": 1,
    "coment": 0
   },
   {
@@ -366,6 +366,15 @@
    "id": "EW6AdD5jCPE",
    "titulo": "El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7 #shorts",
    "publicado": "2026-12-25T10:24:18Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "HQL5CWeUFrs",
+   "titulo": "El hombre idéntico que espera entre los juncos | El Caso Ferrero · Par",
+   "publicado": "2026-12-25T20:43:47Z",
    "status": "private",
    "views": 0,
    "likes": 0,
