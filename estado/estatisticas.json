@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1372",
+ "views_total": "1377",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 124,
+   "views": 125,
    "likes": 0,
    "coment": 1
   },
@@ -52,7 +52,7 @@
    "titulo": "¿Quién oculta la verdad tras la campana rota? | Caso Monteverde 2 #sho",
    "publicado": "2026-12-12T22:00:21Z",
    "status": "public",
-   "views": 60,
+   "views": 61,
    "likes": 1,
    "coment": 0
   },
@@ -356,9 +356,9 @@
   {
    "id": "nStEH7FKds4",
    "titulo": "El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5 #shorts",
-   "publicado": "2026-12-25T10:20:10Z",
-   "status": "private",
-   "views": 0,
+   "publicado": "2026-12-26T15:00:11Z",
+   "status": "public",
+   "views": 7,
    "likes": 0,
    "coment": 0
   },
@@ -384,6 +384,15 @@
    "id": "G0HGj4dEd2E",
    "titulo": "El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1 #shorts",
    "publicado": "2026-12-26T09:53:50Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "huUPsBUPLsk",
+   "titulo": "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2 #shorts",
+   "publicado": "2026-12-26T15:46:09Z",
    "status": "private",
    "views": 0,
    "likes": 0,
