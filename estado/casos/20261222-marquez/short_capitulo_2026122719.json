@@ -1,0 +1,220 @@
+{
+ "titulo": "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2",
+ "texto": "El Caso Márquez. Capítulo 2. Ayer les mostré la figura de cera... hoy quiero que escuchen lo que dice este peritaje técnico [SFX:madera_cruje]. El quince de febrero de dos mil veintidós, María Luz Márquez conducía su todoterreno por una curva cerrada de la sierra [SFX:trueno]. El vehículo se precipitó al barranco entre la niebla [SFX:vidrio_roto]. No hubo frenada en el asfalto. El informe pericial que guardaba la casona revela algo espeluznante: el latiguillo de los frenos no se desgastó por el hielo de la sierra [SFX:latido]. Fue seccionado limpiamente con un instrumento quirúrgico [SFX:respiracion]. Y en el asiento del copiloto, intacta entre los restos del cristal desecho, la policía encontró otra figurilla idéntica de cera negra [SFX:susurros]. María Luz era la administradora meticulosa de la finca, la que revisaba cada factura y cada herencia [SFX:golpe_seco]. ¿Por qué alguien necesitaba silenciarla con tanta precisión? Sígueme para el capítulo 3. La Parte uno se estrena este lunes en el canal.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the stone manor house Márquez at dusk, cold grey sky, harsh directional light casting long shadows on the facade, fog rolling in, no people visible",
+   "busca_en": "",
+   "trecho": "El Caso Márquez. Capítulo 2. Ayer les mostré la figura de cera...",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122719_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "",
+   "busca_en": "rain on stone wall",
+   "trecho": "hoy quiero que escuchen lo que dice este peritaje técnico [SFX:madera_cruje].",
+   "_conferido": true,
+   "_video": {
+    "id": 218358,
+    "url": "https://cdn.pixabay.com/video/2024/06/26/218358_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, side profile",
+   "prompt_en": "Medium side profile of a woman in a modern winter coat standing in the manor hallway, smartphone glow on her hand, cold greys and pale yellow wax light from a candle on a table",
+   "busca_en": "",
+   "trecho": "El quince de febrero de dos mil veintidós,",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle tracking shot",
+   "prompt_en": "Low angle tracking shot of a woman driving a rugged 4x4 on a winding mountain road, fog thickening, headlights cutting through, stone walls on either side, no other vehicles",
+   "busca_en": "",
+   "trecho": "María Luz Márquez conducía su todoterreno por una curva cerrada de la sierra [SFX:trueno].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122719_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide shot, crash silhouette",
+   "prompt_en": "Wide shot of a 4x4 perched on a steep ravine edge, fog swirling, vehicle tilted, no visible occupants, harsh moonlight highlighting the crash",
+   "busca_en": "",
+   "trecho": "El vehículo se precipitó al barranco entre la niebla [SFX:vidrio_roto].",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "",
+   "busca_en": "empty road fog",
+   "trecho": "No hubo frenada en el asfalto.",
+   "_conferido": true,
+   "_video": {
+    "id": 144307,
+    "url": "https://cdn.pixabay.com/video/2022/12/26/144307-784384585_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close-up on hands",
+   "prompt_en": "Close-up of a man's hands flipping through a 1955 account book on a wooden desk, candlelight flickering, cold grey shadows, wax figure silhouette reflected in the window",
+   "busca_en": "",
+   "trecho": "El informe pericial que guardaba la casona revela algo espeluznante:",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122719_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail shot of an iron forged key lying on a velvet cloth, pale yellow wax light from a nearby candle, long shadows emphasizing the key's teeth",
+   "busca_en": "",
+   "trecho": "el latiguillo de los frenos no se desgastó por el hielo de la sierra [SFX:latido].",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of a black wax figurine placed on a wooden table, harsh directional light creating a deep shadow behind it, the figurine's smooth surface reflecting faint candlelight",
+   "busca_en": "",
+   "trecho": "Fue seccionado limpiamente con un instrumento quirúrgico [SFX:respiracion].",
+   "_reuso": true
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of the black wax figurine resting on a cracked car windshield fragment, cold greys and pale yellow light, the figurine's outline sharp against the glass",
+   "busca_en": "",
+   "trecho": "Y en el asiento del copiloto, intacta entre los restos del cristal desecho,",
+   "_reuso": true
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, profile",
+   "prompt_en": "Medium profile of a woman reviewing paperwork at a desk, surrounded by old ledgers, candlelight casting circles of light, her expression focused and uneasy",
+   "busca_en": "",
+   "trecho": "la policía encontró otra figurilla idéntica de cera negra [SFX:susurros].",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Establishing shot",
+   "prompt_en": "foggy village street night, dark eerie cinematic scene matching: María Luz era la administradora meticulosa de la finca, la que revisaba cada factura y cada herencia .",
+   "busca_en": "foggy village street night",
+   "trecho": "María Luz era la administradora meticulosa de la finca, la que revisaba cada factura y cada herencia [SFX:golpe_seco].",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 12,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "Low angle medium shot of a woman in a workshop holding an iron key, shadows stretching across wooden workbenches, a faint glow from a lamp illuminating her determined face partially",
+   "busca_en": "",
+   "trecho": "¿Por qué alguien necesitaba silenciarla con tanta precisión? Sígueme para el capítulo 3.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122719_12.jpg"
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Text overlay shot",
+   "prompt_en": "typewriter keys clicking, dark eerie cinematic scene matching: La Parte uno se estrena este lunes en el canal.",
+   "busca_en": "typewriter keys clicking",
+   "trecho": "La Parte uno se estrena este lunes en el canal.",
+   "_conferido": true,
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
