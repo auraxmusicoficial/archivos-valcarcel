@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1365",
+ "views_total": "1372",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 120,
+   "views": 124,
    "likes": 0,
    "coment": 1
   },
@@ -331,7 +331,7 @@
    "titulo": "La carta de la viuda | El Caso Mendoza · Parte 1 · Cap. 3 #shorts",
    "publicado": "2026-12-25T15:00:30Z",
    "status": "public",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "coment": 0
   },
@@ -375,6 +375,15 @@
    "id": "HQL5CWeUFrs",
    "titulo": "El hombre idéntico que espera entre los juncos | El Caso Ferrero · Par",
    "publicado": "2026-12-25T20:43:47Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "G0HGj4dEd2E",
+   "titulo": "El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1 #shorts",
+   "publicado": "2026-12-26T09:53:50Z",
    "status": "private",
    "views": 0,
    "likes": 0,
