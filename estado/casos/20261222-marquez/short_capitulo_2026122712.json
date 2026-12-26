@@ -1,0 +1,220 @@
+{
+ "titulo": "El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1",
+ "texto": "El Caso Márquez. Capítulo 1. Miren lo que venía dentro de este sobre sellado en dos mil veintidós [SFX:golpe_seco]. Es una figura minúscula, moldeada en cera negra [SFX:susurros]. Tiene la forma exacta de un niño de rodillas, y al tocarla todavía deja los dedos pringosos, con un leve olor a miel rancia [SFX:respiracion]. Ocurrió en Villalba de la Sierra, un pueblo de piedra en Castilla donde la niebla de las seis de la tarde parece borrarlo todo [SFX:campana]. Cuando el viejo patriarca de la familia Márquez murió en su casona señorial, no dejó paz, sino una disputa feroz entre herederos [SFX:puerta_cruje]. Pero junto al dinero apareció esto, exactamente igual a una vieja leyenda que los lugareños solo se atreven a contar en voz baja [SFX:perro_lejos]. Nadie sabe quién la moldeó, pero quien la recibió comprendió que su tiempo se acababa [SFX:latido]. ¿Qué deuda arrastra esa familia desde hace décadas? Sígueme para el capítulo 2. La Parte uno se estrena este lunes en el canal.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, misty afternoon: the stone façade of the Márquez manor under heavy fog, long shadows cast by the low sun.",
+   "prompt_en": "Wide establishing shot of a 19th‑century stone manor in a foggy Castilian village, muted cold greys and deep blacks, the pale yellow glow of an old wax seal visible on the doorway.",
+   "busca_en": "",
+   "trecho": "El Caso Márquez. Capítulo 1.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122712_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p1",
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Medium shot, interior: Carlos and María Luz standing at a wooden desk, opening a sealed envelope dated 2022, the wax seal glinting in the smartphone’s dim screen light.",
+   "prompt_en": "Medium shot inside a rustic study, two adults opening a sealed envelope on a wooden desk, smartphone screen illuminating the red wax seal, cold greys and harsh directional light.",
+   "busca_en": "",
+   "trecho": "Miren lo que venía dentro de este sobre sellado en dos mil veintidós [SFX:golpe_seco].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122712_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up detail, soft focus: a tiny black wax figurine placed on a cracked table, its surface catching a faint amber glow.",
+   "prompt_en": "Close‑up of a miniature black wax figurine on an old wooden table, pale yellow wax glow, cold grey background.",
+   "busca_en": "",
+   "trecho": "Es una figura minúscula, moldeada en cera negra [SFX:susurros].",
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Extreme close‑up, side view: the figurine’s kneeling posture, tiny hands clasped, shadows forming a circle around its base.",
+   "prompt_en": "Extreme close‑up of a kneeling wax figurine, tiny hands together, circular shadow pattern around its base, dim lighting.",
+   "busca_en": "",
+   "trecho": "Tiene la forma exacta de un niño de rodillas,",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Macro shot, hand touching: a gloved hand reaching for the figurine, fingers leaving a faint oily residue on the wax.",
+   "prompt_en": "Macro shot of a hand touching a black wax figurine, oily residue left on the surface, cold grey tones, harsh directional light.",
+   "busca_en": "",
+   "trecho": "y al tocarla todavía deja los dedos pringosos,",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric establishing, low angle: mist rolling over stone rooftops of Villalba de la Sierra at six p.m.",
+   "prompt_en": "",
+   "busca_en": "foggy village evening",
+   "trecho": "con un leve olor a miel rancia [SFX:respiracion]. Ocurrió en Villalba de la Sierra,",
+   "_conferido": true,
+   "_video": {
+    "id": 317874,
+    "url": "https://cdn.pixabay.com/video/2025/11/24/317874_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Slow pan, aerial view: the surrounding sierra swallowing the village as twilight deepens.",
+   "prompt_en": "mountain mist twilight, dark eerie cinematic scene matching: un pueblo de piedra en Castilla donde la niebla de las seis de la tarde parece borrarlo todo .",
+   "busca_en": "mountain mist twilight",
+   "trecho": "un pueblo de piedra en Castilla donde la niebla de las seis de la tarde parece borrarlo todo [SFX:campana].",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, standing in a dim hallway: Carlos Márquez looking at a large portrait of the deceased patriarch, his expression hidden in shadow.",
+   "prompt_en": "Medium shot of a man standing before an oil portrait of an elderly patriarch in a stone hallway, cold greys, harsh light from a single candle, circles of light on the floor.",
+   "busca_en": "",
+   "trecho": "Cuando el viejo patriarca de la familia Márquez murió en su casona señorial,",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p3",
+    "p5"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Two‑shot, workshop interior: Lucía and Teresa facing each other near a workbench, a forged iron key hanging on the wall behind them.",
+   "prompt_en": "Two‑shot in a rustic workshop, two women opposite each other, iron key on a wooden peg, harsh directional light from a hanging lantern, cold grey palette.",
+   "busca_en": "",
+   "trecho": "no dejó paz, sino una disputa feroz entre herederos [SFX:puerta_cruje].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122712_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up, side lighting: the wax figurine placed beside an old ledger, the candlelight flickering across its surface, hinting at an old legend.",
+   "prompt_en": "Close‑up of a black wax figurine next to an aged ledger, candlelight casting soft shadows, cold greys and pale yellow wax glow.",
+   "busca_en": "",
+   "trecho": "Pero junto al dinero apareció esto,",
+   "_reuso": true
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Point‑of‑view shot, looking down the old well: Alberto Ruiz peering into the darkness, the circular mouth of the well framed by stone.",
+   "prompt_en": "POV looking into an ancient stone well, circular opening, faint light from a lantern at the rim, cold grey tones, circles motif emphasized.",
+   "busca_en": "",
+   "trecho": "exactamente igual a una vieja leyenda que los lugareños solo se atreven a contar en voz baja [SFX:perro_lejos].",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e3",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Low angle medium shot, Teresa clutching the iron key, her face partially hidden, the key glinting under a single lamp.",
+   "prompt_en": "Low angle medium shot of a woman holding a forged iron key, face in shadow, harsh directional lamp light, cold greys and deep blacks.",
+   "busca_en": "",
+   "trecho": "Nadie sabe quién la moldeó, pero quien la recibió comprendió que su tiempo se acababa [SFX:latido].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122712_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Quick cut, hand scrolling on a smartphone: a finger swiping through a dark feed, the pale yellow of the screen contrasting with the surrounding gloom.",
+   "prompt_en": "smartphone screen night, dark eerie cinematic scene matching: ¿Qué deuda arrastra esa familia desde hace décadas? Sígueme para el capítulo 2.",
+   "busca_en": "smartphone screen night",
+   "trecho": "¿Qué deuda arrastra esa familia desde hace décadas? Sígueme para el capítulo 2.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Graphic title card, vertical layout: bold serif text reading “El Caso Márquez – Capítulo 1”, circles subtly embossed in the background.",
+   "prompt_en": "Vertical title card with stylized serif font, background featuring faint circular motifs, cold grey and pale yellow color scheme.",
+   "busca_en": "",
+   "trecho": "La Parte uno se estrena este lunes en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
