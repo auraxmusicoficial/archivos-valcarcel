@@ -1,9 +1,10 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 26/12/2026 02:39 (Brasília)
+Atualizado em 26/12/2026 09:50 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 26/12 12:00 — El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5 #shorts
 - 26/12 19:00 — El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7 #shorts
+- 27/12 12:00 — El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1 #shorts
 - 27/12 21:00 — El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · Archivo Nº 
 - 28/12 21:00 — La llave oxidada que abrió el pozo sin mano | El Caso Márquez · Parte 1 · Archiv
 - 30/12 21:00 — La llave que abrió el pozo susurra | El Caso Márquez · Parte 2 · Archivo Nº 104
