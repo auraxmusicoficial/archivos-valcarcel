@@ -1,8 +1,7 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 25/12/2026 20:57 (Brasília)
+Atualizado em 26/12/2026 02:39 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
-- 25/12 21:00 — El cuerno que resonó el llanto eterno | El Caso Mendoza · Parte 1 · Archivo Nº 0
 - 26/12 12:00 — El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5 #shorts
 - 26/12 19:00 — El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7 #shorts
 - 27/12 21:00 — El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · Archivo Nº 
