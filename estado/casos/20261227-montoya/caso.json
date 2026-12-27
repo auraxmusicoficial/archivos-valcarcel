@@ -3433,7 +3433,8 @@
      "HistoriaOscura"
     ],
     "texto_capa": "SILENCIO MORTAL",
-    "descricao": "Una reliquia familiar, el 'Polvo de la Empatía', es la última posesión de valor de la familia Montoya. Tras la muerte de Doña Emilia, la investigación revela que la muerte no fue un ritual, sino un asesinato encubierto tras el velo de la superstición, y que el verdadero culpable operaba desde las sombras del juego."
+    "descricao": "Una reliquia familiar, el 'Polvo de la Empatía', es la última posesión de valor de la familia Montoya. Tras la muerte de Doña Emilia, la investigación revela que la muerte no fue un ritual, sino un asesinato encubierto tras el velo de la superstición, y que el verdadero culpable operaba desde las sombras del juego.",
+    "frase_capa": "¿QUIÉN ABRIÓ LA PUERTA?"
    },
    "proximo": "Parte 2 · El Caso Montoya",
    "_legendas": [

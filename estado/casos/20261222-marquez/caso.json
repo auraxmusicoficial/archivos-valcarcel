@@ -2997,7 +2997,8 @@
      "SombraMortal",
      "Paranormal"
     ],
-    "texto_capa": "SOMBRA MORTAL"
+    "texto_capa": "SOMBRA MORTAL",
+    "frase_capa": "¿QUIÉN CAVA EN EL POZO?"
    },
    "proximo": "Parte 2 · El Caso Márquez",
    "_legendas": [
@@ -7260,7 +7261,8 @@
      "caso sin resolver",
      "parte2"
     ],
-    "texto_capa": "SOMBRA MORTAL"
+    "texto_capa": "SOMBRA MORTAL",
+    "frase_capa": "¿QUIÉN ESCUCHA EN EL POZO?"
    },
    "proximo": "Una nueva caja acaba de llegar",
    "_legendas": [

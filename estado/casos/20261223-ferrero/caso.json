@@ -3009,7 +3009,8 @@
      "paranormal sin fantasmas"
     ],
     "texto_capa": "SILENCIO MORTAL",
-    "descricao": "Dos hermanos, criados en familias rivales y separados por la vergüenza de una muerte en el parto, se encuentran en la herencia de su padre y descubren quién mantuvo vivo el secreto. El horror no es un fantasma, sino la voluntad inquebrantable de un hombre que sacrificó todo por el silencio."
+    "descricao": "Dos hermanos, criados en familias rivales y separados por la vergüenza de una muerte en el parto, se encuentran en la herencia de su padre y descubren quién mantuvo vivo el secreto. El horror no es un fantasma, sino la voluntad inquebrantable de un hombre que sacrificó todo por el silencio.",
+    "frase_capa": "¿QUIÉN TE MIRA DESDE AFUERA?"
    },
    "proximo": "Parte 2 · El Caso Ferrero",
    "_legendas": [
@@ -7438,7 +7439,8 @@
      "secretos familiares",
      "parte 2"
     ],
-    "texto_capa": "SILENCIO MORTAL"
+    "texto_capa": "SILENCIO MORTAL",
+    "frase_capa": "¿QUIÉN TE SIGUE EN LOS JUNCOS?"
    },
    "proximo": "Una nueva caja acaba de llegar",
    "_legendas": [
