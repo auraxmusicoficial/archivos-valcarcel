@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 26/12/2026 20:33 (Brasília)
+Atualizado em 27/12/2026 02:29 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 27/12 12:00 — El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1 #shorts
@@ -11,11 +11,10 @@ Atualizado em 26/12/2026 20:33 (Brasília)
 - 03/01 21:00 — El hombre idéntico que espera entre los juncos | El Caso Ferrero · Parte 2 · Arc
 
 ## O que eu fiz agora
-- nada: estava tudo certo
+- rodei producao.yml de novo — reparar o registro de vídeos já agendados (evita duplicado)
 
 ## Observações
 - vídeo(s) no YouTube sem registro: El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. , El susurro del inspector | El Caso Carvajal · Parte 2 · Cap.
-- queria rodar producao.yml de novo (reparar o registro de vídeos já agendados (evita duplicado)), mas já usei as 3 tentativas de hoje
 
 ## Avisos abertos
 - nenhum
