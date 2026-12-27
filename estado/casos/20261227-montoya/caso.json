@@ -1,0 +1,707 @@
+{
+ "dossie": {
+  "titulo": "El Caso Montoya: El polvo del silencio",
+  "apellido_caso": "Montoya",
+  "tipo": "criminal",
+  "epoca": "1927",
+  "lugar": "Barrio de San Juan, Ciudad de México, México",
+  "premisa": "Una reliquia familiar, el 'Polvo de la Empatía', es la última posesión de valor de la familia Montoya. Tras la muerte de Doña Emilia, la investigación revela que la muerte no fue un ritual, sino un asesinato encubierto tras el velo de la superstición, y que el verdadero culpable operaba desde las sombras del juego.",
+  "caja": "Sobre grueso de papel kraft, tamaño A4, con etiqueta escrita a mano en tinta negra: \"Archivo 7 – Caso Montoya – 1927\" y lacre de cera roja con sello de una mariposa. Dentro: 1) Informe de la Policía Judicial de la Ciudad de México; 2) Fotografía en blanco y negro del interior de la biblioteca Montoya, con el frasco visible en la repisa; 3) Carta de Doña Emilia Montoya a su hermano Arturo, escrita en caligrafía temblorosa y urgente; 4) Recorte de periódico del 15-abril-1927 sobre el \"fallo cardíaco\" de la señora Montoya durante una devoción privada; 5) Diario de campo del Inspector Hernández, con notas sobre las deudas de juego en el barrio; 6) Frasco de ámbar vacío, con residuos de polvo grisáceo (identificado como belladona); 7) Llave antigua de latón con forma de calavera; 8) Mapa del barrio de San Juan marcado con la casa de los Montoya, el taller de Rivera y la taberna de Salazar.",
+  "ambientacion": "Calles empedradas de la Ciudad de México bajo la luz grisácea de la tarde. Faroles de gas que chisporrotean. El interior de la casa Montoya huele a polvo viejo, madera de caoba y a un aroma herbal penetrante y dulce, casi adormecedor (belladona). Se escuchan los pasos resonando en las tablas y, al fondo, el repique metálico y lejano de la campana del convento. La atmósfera es de opresión silenciosa, donde cada susurro parece una acusación.",
+  "subtramas": [
+   "La deuda aplastante de Arturo Montoya con Don Federico Salazar, que amenaza con embargar la única propiedad no hipotecada: la biblioteca y sus reliquias.",
+   "El secreto de Doña Emilia: su relación no era sentimental con José, sino de dependencia; ella le debía dinero por probar el 'polvo' que él le conseguía, creyendo que era inofensivo.",
+   "La obsesión de Don Federico Salazar por el 'Polvo de la Empatía', no por su valor monetario, sino porque sabe que es una receta de belladona pura, un activo valioso en el mercado negro de la época."
+  ],
+  "pistas_falsas": [
+   "La llave de latón encontrada en el bolsillo de Arturo sugiere que él entró a la biblioteca; sin embargo, Arturo afirma que es una llave decorativa de su padre y no abre la puerta secreta, algo que se confirma al probarla en escena.",
+   "José Rivera es visto cerca de la casa la noche del incidente; sin embargo, estaba en el taller reparando el Ford de un cliente, testimoniado por tres mecánicos, y su presencia en la calle era para devolverle a Emilia una cuenta de taberna que ella le había pagado."
+  ],
+  "revelacion_media": "El 'Polvo de la Empatía' no tenía poderes mágicos, sino botánicos: era pudina de belladona, usada por la familia para aliviar dolores de cabeza y como sedante. La dosis que inhaló Doña Emilia esa noche fue letal, adulterada por un experto.",
+  "personajes": [
+   {
+    "id": "p1",
+    "nombre": "Doña Emilia Montoya",
+    "edad": 58,
+    "rol": "víctima",
+    "funcion_en_trama": "Propietaria del polvo y catalizadora del conflicto. Su muerte detona la crisis familiar.",
+    "historia_personal": "Viuda de un minero, rígida y tradicional. Desea preservar la pureza de la casa, pero es adicta al alivio que le da el polvo. Miedo a la pobreza. Habla con voz pausada pero firme: 'La casa se mantiene con esfuerzo, no con promesas'.",
+    "secreto": "Estaba ahogada en deudas con Salazar, no Arturo, y usaba el polvo para dormir sin pesadillas.",
+    "destino": "Muere en la biblioteca por una sobredosis de belladona adulterada.",
+    "aspecto_en": "female, 58, Hispanic, oval face, deep brown eyes, long dark hair in a low bun, no facial hair, faint scar on left cheek, slender build",
+    "ropa_en": "late 1920s high-collar silk blouse, dark wool skirt to ankle, black leather ankle boots, lace gloves, modest pearl necklace, wide-brimmed hat with ribbon, all in muted earth tones"
+   },
+   {
+    "id": "p2",
+    "nombre": "Arturo Montoya",
+    "edad": 45,
+    "rol": "sospechoso",
+    "funcion_en_trama": "Hermano endeudado, portador de la llave incriminatoria.",
+    "historia_personal": "Negociante de telas, orgulloso pero roto por las deudas. Desea salvar la casa de la subasta. Miedo al deshonra. Habla rápido y nervioso: 'Los números no perdonan, hermana'.",
+    "secreto": "No robó el polvo, pero lo estaba intentando vender por encargo de Emilia para saldar las deudas *del clan*, no solo las suyas.",
+    "destino": "Es detenido por posesión de la llave, pero liberado cuando se prueba su inocencia en el envenenamiento.",
+    "aspecto_en": "male, 45, Hispanic, rectangular face, hazel eyes, short slicked-back dark hair, light stubble, small tattoo of a cross on right wrist, medium build",
+    "ropa_en": "1927 three-piece suit: charcoal wool jacket, matching trousers, white cotton shirt, narrow tie, leather Oxfords, pocket watch on chain, fedora hat"
+   },
+   {
+    "id": "p3",
+    "nombre": "José Rivera",
+    "edad": 30,
+    "rol": "testigo",
+    "funcion_en_trama": "Mecánico y proveedor secundario del polvo. Su 'romance' era transaccional.",
+    "historia_personal": "Trabaja en el taller de la calle de la Palma. Sueña con salir de la ciudad. Miedo a los jefes como Salazar. Habla con tono bajo y pragmático: 'El motor funciona, o no funciona. Nada más'.",
+    "secreto": "Le vendía a Emilia pequeñas cantidades de polvo 'fino' (belladona pura) que conseguía de contrabando, cobrándole a crédito.",
+    "destino": "Sobrevive, pero es obligado a testificar. Se muda a Guadalajara para huir de las deudas.",
+    "aspecto_en": "male, 30, Hispanic, heart-shaped face, dark brown eyes, short curly black hair, clean-shaven, light scar on right forearm, lean build",
+    "ropa_en": "1927 work attire: oil-stained denim overalls, white cotton shirt, leather work boots, flat cap, leather belt with brass buckle"
+   },
+   {
+    "id": "p4",
+    "nombre": "Don Federico Salazar",
+    "edad": 52,
+    "rol": "culpable",
+    "funcion_en_trama": "Prestamista y traficante. El verdadero dueño del destino de la familia.",
+    "historia_personal": "Dueño de la taberna y juego. calculador y frío. Desea controlar el barrio. Miedo a la pérdida de control. Habla con tono grave y pausado: 'El juego siempre cobra, pero a su tiempo'.",
+    "secreto": "Sustituyó el polvo ritual por una mezcla concentrada de belladona para matar a Emilia antes de que pudiera donar la casa a la iglesia (lo cual habría salvado a Arturo de la quiebra, pero le habría quitado a Salazar su garantía).",
+    "destino": "Es confrontado por el Inspector con la prueba botánica y la confesión de Arturo. Intenta escapar, pero es detenido en la calle del convento.",
+    "aspecto_en": "male, 52, Hispanic, square face, dark brown eyes, greying side-parted hair, trimmed moustache, small mole on left cheek, stout build",
+    "ropa_en": "1927 tailored double-breasted coat, waistcoat, high-collar shirt, silk tie, leather gloves, polished leather shoes, homburg hat"
+   },
+   {
+    "id": "p5",
+    "nombre": "Inspector Hernández",
+    "edad": 38,
+    "rol": "testigo/investigador",
+    "funcion_en_trama": "Policía de investigación. Desconfía de los rituales, cree en las pruebas físicas.",
+    "historia_personal": "Veterano de la Revolución, pragmático. Desea resolver el caso para limpiar su expediente. Miedo a la impunidad. Habla cortante: 'Las sombras no matan, las manos sí'.",
+    "secreto": "Tenía una deuda personal con Salazar, lo que lo hacía ciego al principio. Al descubrir la verdad, rompe su lealtad cómplice.",
+    "destino": "Esclarezca el caso y asegura la detención de Salazar, ganándose un respeto silencioso del público.",
+    "aspecto_en": "male, 38, Hispanic, oval face, dark eyes, short cropped black hair, slight beard, scar across left eyebrow, athletic build",
+    "ropa_en": "1927 police uniform: dark navy wool coat, brass buttons, black trousers, leather belt with holster, polished black boots, flat cap, leather gloves"
+   }
+  ],
+  "guia_epoca_en": {
+   "permitido": "clothing: wool suits, silk blouses, denim overalls, leather boots; transportation: horse-drawn carriages, early automobiles (Ford Model T); communication: telegram, telegraph, handwritten letters; illumination: gas lamps, candles, oil lanterns; construction: adobe walls, colonial stone facades, wooden doors; daily objects: pocket watches, glass jars, paper newspapers, brass keys, botanical tinctures in small bottles.",
+   "prohibido": "jeans, zippers, sneakers, plastic, modern cars, electric streetlights, asphalt roads, skyscrapers, smartphones, digital cameras, synthetic fabrics, modern forensic science termns like 'fingerprint database' (only physical comparison)"
+  },
+  "escenarios": [
+   {
+    "id": "e1",
+    "nombre": "Casa Montoya - Biblioteca",
+    "descripcion_en": "Two-storey colonial room, high ceilings, mahogany floorboards. Large library with built-in shelves filled with leather-bound books. A crystal chandelier dimmed by gaslight. A small side table near the window holds an amber glass bottle and a silver tray. The air is still, heavy with the scent of dried herbs."
+   },
+   {
+    "id": "e2",
+    "nombre": "Taberna de Salazar",
+    "descripcion_en": "Dimly lit establishment with dark wood paneling. Smoke from cigars hangs in the air. Games of chance are set up on central tables. The back room has a locked door, implying private dealings. The atmosphere is tense, filled with the clinking of glasses and low, dangerous whispers."
+   }
+  ],
+  "objetos": [
+   {
+    "id": "o1",
+    "nombre": "Frasco del polvo grisáceo",
+    "descripcion_en": "Small amber-glass bottle, sealed with red wax, containing fine gray powder (belladonna). The residue inside is dark and clumped, indicating age and adulteration."
+   },
+   {
+    "id": "o2",
+    "nombre": "Llave de latón",
+    "descripcion_en": "Heavy brass key with an ornate skull-shaped bow, tarnished by age. It fits the decorative lock of the library door, but NOT the hidden panel. The shaft is worn differently on one side, indicating frequent use by someone with a specific grip."
+   }
+  ],
+  "linea_tiempo": [
+   "15-abril-1927, 18:00: Doña Emilia se encierra en la biblioteca para su ritual de la noche. Arturo la visita brevemente para exigirle que firme la venta de la casa a Salazar; ella se niega y cierra la puerta.",
+   "15-abril-1927, 21:30: Don Federico Salazar entra en la biblioteca por la puerta trasera (que conoce por sus visitas anteriores a Arturo). Cubre la nariz de Emilia con un paño empapado en tinción de belladona concentrada mientras ella inhalaba el polvo suave habitual.",
+   "15-abril-1927, 22:00: Emilia colapsa. Salazar retira el paño, deja la llave de latón (que había cogido de la mesa de Arturo, a quien vio entrar) en el bolsillo exterior del abrigo de Arturo que colgaba allí, y sale por la puerta trasera.",
+   "16-abril-1927, 08:00: La doncella encuentra a Emilia. El Inspector Hernández llega. Arturo es interrogado y la llave es hallada en su abrigo, dejándolo como principal sospechoso.",
+   "18-abril-1927: El análisis botánico del polvo (hecho por un farmacéutico local contratado por el Inspector) revela una concentración letal de belladona, no la dosis habitual."
+  ],
+  "pistas": [
+   {
+    "pista": "La llave de latón con desgaste asimétrico.",
+    "parte": 1,
+    "se_paga_en": "El Inspector nota que el desgaste no coincide con cómo Arturo sostiene las llaves (con guante de tela), sino con la mano desnuda y gruesa de Salazar. Además, Arturo no conocía la existencia de la puerta trasera secreta de la biblioteca."
+   },
+   {
+    "pista": "El olor a hierbas fuertes en el paño facial de Emilia.",
+    "parte": 2,
+    "se_paga_en": "El farmacéutico identifica que el paño tenía trazas de belladona pura, mucho más fuerte que el polvo del frasco. Salazar usó su propio suministro de contrabando para acelerar el efecto."
+   },
+   {
+    "pista": "La carta de Emilia a Arturo, interceptada.",
+    "parte": 1,
+    "se_paga_en": "En la carta, Emilia escribe: 'No puedes vender la casa. Salazar no quiere solo el dinero, quiere el polvo. He visto sus ojos cuando mira el frasco. Estoy asustada.' Esto traslada la sospecha de Arturo a Salazar, pero solo se confirma con la prueba de la belladona."
+   }
+  ],
+  "verdad": "Don Federico Salazar, sabiendo que Emilia planeaba donar la casa a la iglesia (lo que habría liberado a Arturo de la deuda pero le habría quitado a Salazar su garantía de cobro), la asesinó envenenándola con belladona concentrada durante su ritual. Plantó la llave de Arturo para desviar la investigación y asegurar que, al ser Arturo el heredero, la casa acabara en manos de los acreedores o fuera subastada, permitiéndole a Salazar comprarla por una fracción de su valor real.",
+  "giro": "El culpable no fue el hermano rival, sino el prestamista. El 'Polvo de la Empatía' era en realidad una herramienta de control y asesinato, y la muerte de Emilia fue un acto de contabilidad fría, no de superstición.",
+  "direccion_arte": {
+   "paleta_en": "muted sepia with deep charcoal shadows and occasional amber candlelight",
+   "luz_en": "soft gaslight and candle illumination",
+   "motivo_visual": "the silver-gray powder swirling in the air, but also the thick smoke of Salazar's cigar lingering in the air of the library",
+   "motivo_sonoro": "the distant, echoing toll of the convent bell each hour, and the faint, wheezing breath of Emilia in her final moments"
+  },
+  "final": "resuelto",
+  "imagen_final": "A close-up of Salazar's hand, gloved in leather, dropping the brass key onto the cobblestone street as the Inspector's shadow falls over him. In the background, the library window is dark, and the convent bell tolls the hour.",
+  "gancho_parte1": "La cámara se acerca a la mano temblorosa de Doña Emilia, que sostiene el frasco. El sonido de su respiración es agudo, como un silbido. De fondo, una llave metálica golpea suavemente contra una mesa de madera. ¿Quién entró en la habitación?",
+  "municion": [
+   "f0197",
+   "f0032",
+   "f0080"
+  ],
+  "_permitir_lore": false,
+  "pista_lore": "La caja de hoy llegó con el nombre de Julián escrito a mano... con la misma letra que las notas del tío.",
+  "numero": 121,
+  "caja_numero": 11,
+  "sobres_en_caja": 5
+ },
+ "partes": {
+  "1": {
+   "secoes": [
+    {
+     "titulo": "Inicio cálido y la caja",
+     "modo": "conversa",
+     "intensidad": 1,
+     "ambiente": "ninguno",
+     "que_pasa": [
+      {
+       "lugar": "cocina de la casona",
+       "personajes": [
+        "Julián"
+       ],
+       "accion": "Julián abre la caja con manos temblorosas, habla al público con voz amable",
+       "pista": "Etiqueta del sobre 7 con sello de mariposa",
+       "sonido": "crujido del papel"
+      }
+     ],
+     "texto": "Qué bueno que están aquí. Hoy el frío de la sierra se siente hasta en los huesos, pero ya puse a calentar un poco de café. [SFX:madera_cruje] ¿Escucharon eso? Es solo la casona acomodándose. Les cuento algo que me dejó pensando: esta caja, la número once, llegó hace apenas unas horas. Lo extraño es que mi nombre, Julián Valcárcel, está escrito en la etiqueta con la misma caligrafía exacta que las notas que mi tío Elías dejó en sus diarios. El mismo trazo firme. No sé quién la envió, pero parece que el remitente nos conoce mejor de lo que pensaba.\n\nVamos a lo que nos trajo aquí. Dentro de la caja hay cinco sobres. Hoy abriremos este, el archivo ciento veintiuno. [SFX:golpe_seco] Es un sobre de papel kraft, pesado, con un sello de cera roja que tiene grabada una mariposa. La etiqueta dice: El Caso Montoya: El polvo del silencio, mil novecientos veintisiete. Al romper el lacre, un aroma dulce y extraño invade la cocina. Aquí hay de todo: un informe policial, una fotografía de una biblioteca elegante, una carta desesperada de una mujer llamada Emilia y un frasco de ámbar con un residuo grisáceo. También hay una llave de latón con forma de calavera. Todo apunta a una familia que lo perdió casi todo, menos sus secretos.\n\nCiudad de México, mil novecientos veintisiete. El barrio de San Juan se ahoga en una neblina gris. [SFX:caballo] El eco de los cascos sobre el empedrado es lo único que rompe el silencio, hasta que las campanas del convento empiezan a sonar. [SFX:campana] Doña Emilia Montoya está sola en su biblioteca. Sus manos tiemblan mientras sostiene el frasco. [SFX:respiracion] El reloj de pared marca las seis. [SFX:reloj] Ella sabe que su hermano Arturo viene por el dinero, pero ella solo busca alivio. Enciende una cerilla. [SFX:fosforo] El humo se mezcla con el polvo gris. ¿Qué buscaba en esa sustancia que todos llamaban empatía, pero que olía a muerte? [SFX:susurros]"
+    },
+    {
+     "titulo": "El cold open: la mano temblorosa",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "biblioteca Montoya",
+       "personajes": [
+        "Doña Emilia"
+       ],
+       "accion": "Emilia sostiene el frasco, su respiración aguda",
+       "pista": "olor a belladona en el aire",
+       "sonido": "silencio profundo, respiración"
+      },
+      {
+       "lugar": "biblioteca",
+       "personajes": [
+        "Julián"
+       ],
+       "accion": "Julián observa la escena, pregunta interna",
+       "pista": "llave metálica golpea mesa",
+       "sonido": "golpe suave"
+      }
+     ],
+     "texto": "La luz de los faroles de gas afuera, en el viejo barrio de San Juan, se filtra por los ventanales de la biblioteca como una neblina sucia y amarillenta. Adentro, el aire está estancado, atrapado entre las vigas de madera pesada. Huele a caoba antigua y a ese aroma herbal, penetrante y dulzón que se pega a la garganta y adormece los sentidos. Doña Emilia Montoya, envuelta en su blusa de seda de cuello alto y con el cabello recogido en un moño impecable que oculta su angustia, ignora el frío de la noche. Sus dedos, finos y pálidos, aprietan el frasco de cristal ámbar con una fuerza desesperada, casi religiosa. [SFX:respiracion] Su respiración es un silbido corto y agudo, el sonido de alguien que está subiendo una montaña que no termina nunca y se queda sin oxígeno.\n\nElla no mira los miles de libros de lomo de cuero que cubren las paredes hasta el techo, la última herencia de un apellido que se desmorona. Mira el polvo grisáceo que baila dentro del vidrio. Para el resto de la Ciudad de México, los Montoya son una estirpe que se apaga en la sombra de la Revolución, pero para ella, ese polvo es lo único que mantiene encendida la cordura. Acerca el frasco a su rostro. El lacre rojo de la tapa, con ese sello de mariposa, parece una mancha de sangre fresca bajo la luz mortecina de la lámpara. [SFX:madera_cruje] Un crujido en el piso de caoba la hace respingar, pero al girar la vista, no hay nadie. O eso es lo que ella quiere creer mientras el miedo le recorre la espalda.\n\nEl informe del inspector Hernández describe la escena con una frialdad que hiela la sangre. Dice que el frasco estaba abierto y que el sello se había roto recientemente. Emilia vierte una pequeña cantidad sobre una bandeja de plata labrada. El polvo es fino, casi etéreo, como ceniza de un sueño. Al inhalarlo, el mundo debería volverse blando, las deudas de su hermano Arturo deberían desaparecer y el fantasma de la miseria debería retroceder un par de metros. Pero esta noche, el olor es distinto. Es más fuerte, más amargo. [SFX:reloj] El tictac del reloj de pared parece marcar el ritmo de su propio corazón, que late con una arritmia que le golpea las sienes con violencia. [SFX:latido]\n\nDe pronto, un sonido metálico rompe la parálisis de la habitación. No es un paso, ni un grito, sino algo mucho más pequeño y aterrador. Es el golpe seco de un objeto de latón sobre la mesa de centro, justo detrás de ella. [SFX:golpe_seco] Una llave pesada, con la forma de una calavera en el mango, brilla bajo la luz del gas. Emilia no se atreve a girar la cabeza por completo. Sabe que esa llave debería estar guardada bajo llave o en el bolsillo del abrigo de Arturo. ¿Cómo llegó allí sin que se abriera la puerta principal? [SFX:susurros] Los susurros del viento contra el cristal parecen decir nombres que ella ha pasado años tratando de olvidar. La mano de la mujer tiembla tanto que el frasco choca contra el borde de la bandeja. [SFX:vidrio_roto] Un poco de ese polvo gris cae al suelo, mezclándose con las sombras que se alargan desde las esquinas. Emilia cierra los ojos y aspira profundamente, buscando el alivio, sin saber que lo que está entrando en sus pulmones no es paz, sino una sentencia de muerte. En la penumbra de la biblioteca, el silencio se vuelve denso, casi sólido. [SFX:pasos] Alguien más está compartiendo ese aire viciado. ¿Quién dejó esa llave sobre la mesa mientras ella miraba hacia otro lado?"
+    },
+    {
+     "titulo": "Presentación de la familia y la deuda",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "biblioteca",
+       "personajes": [
+        "Arturo"
+       ],
+       "accion": "Arturo entra, exige firma",
+       "pista": "llave de latón en bolsillo de Arturo",
+       "sonido": "pasos sobre madera"
+      },
+      {
+       "lugar": "biblioteca",
+       "personajes": [
+        "Doña Emilia"
+       ],
+       "accion": "Rechaza, cierra puerta",
+       "pista": "carta de Emilia a Arturo",
+       "sonido": "tocar de la puerta"
+      }
+     ],
+     "texto": "Los pasos que rompen el silencio de la biblioteca no son ligeros. Son pesados, cargados de la urgencia de quien debe más de lo que posee. [SFX:pasos] Arturo Montoya entra en la habitación con el rostro desencajado, la corbata floja y el sudor perlado en la frente. No mira a su hermana a los ojos; mira los estantes, los libros de cuero, la herencia que se le escapa entre los dedos como arena fina.\n\n\"Firma de una vez, Emilia\", dice él, y su voz suena como una cuerda a punto de romperse. \"Los números no perdonan. Salazar ya tiene los documentos listos. Si no entregamos la casa, nos quedaremos en la calle antes de que termine el mes. ¿Es eso lo que quieres?\".\n\nEmilia no se mueve. Permanece sentada en su sillón de terciopelo, con la espalda tan recta como el honor que intenta proteger. El humo de las lámparas de gas dibuja figuras caprichosas entre los dos hermanos, nubes grises que huelen a olvido. [SFX:reloj] El tic-tac del reloj de pared parece marcar el ritmo de una ejecución inminente, un conteo regresivo que solo Arturo parece escuchar con desesperación.\n\n\"La casa se mantiene con esfuerzo, Arturo, no con promesas vacías hechas en la mesa de un prestamista de taberna\", responde ella con una frialdad que corta el aire.\n\nEs en ese momento, cuando Arturo se inclina sobre la mesa para insistir, que la luz de gas golpea un objeto metálico que asoma del bolsillo de su saco. [SFX:madera_cruje] Es una llave de latón, pesada, con la empuñadura tallada en forma de calavera. Un objeto tosco que parece fuera de lugar en el traje de un negociante de telas. Arturo se percata de la mirada fija de su hermana y se toca el costado, ocultando el metal con un gesto brusco y nervioso.\n\n\"No lo entiendes\", sisea él, acercándose tanto que Emilia puede oler el tabaco rancio en su aliento. \"Salazar no es un hombre paciente. Y yo no soy el único que le debe\".\n\n\"Fuera de aquí\", ordena Emilia sin levantar la voz, pero con una autoridad que hace que Arturo retroceda un paso.\n\nÉl sale de la estancia con un gruñido ahogado. [SFX:puerta_cruje] El golpe seco de la madera al cerrarse retumba en el pecho de la mujer. [SFX:golpe_seco] Sola de nuevo, Emilia saca un papel de su escritorio. Su caligrafía es temblorosa, pero urgente. Es la carta que encontramos en el sobre, dirigida a Arturo, aunque él nunca admitió haberla leído antes de esa noche. \"He visto los ojos de ese hombre cuando mira el frasco\", escribe ella. \"Estoy asustada\".\n\n[SFX:fosforo] Enciende una pequeña vela para sellar el sobre, pero sus manos fallan. El aroma a belladona, ese dulzor herbal y opresivo, parece haber inundado cada poro de la madera. [SFX:respiracion] Emilia siente que el aire le falta, que las sombras de la biblioteca se han vuelto más densas. Camina hacia la entrada principal y gira la llave para asegurarse de que nadie más interrumpa su ritual. [SFX:llave_cerradura] Pero en las viejas casonas de San Juan, los secretos tienen sus propios caminos.\n\nSi Arturo tenía la llave de la biblioteca en su bolsillo, ¿por qué Emilia se sentía amenazada por alguien que ni siquiera estaba en la casa? ¿O es que Salazar ya había encontrado la forma de entrar sin necesidad de llamar a la puerta?"
+    },
+    {
+     "titulo": "La entrada de Salazar",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "biblioteca trasera",
+       "personajes": [
+        "Don Federico Salazar"
+       ],
+       "accion": "Salazar entra, cubre nariz con paño",
+       "pista": "paño con olor a belladona",
+       "sonido": "canto de cigarro, susurro del viento"
+      },
+      {
+       "lugar": "biblioteca interior",
+       "personajes": [
+        "Doña Emilia"
+       ],
+       "accion": "Inhala polvo",
+       "pista": "residuo grisáceo en frasco",
+       "sonido": "silencio, respiración"
+      }
+     ],
+     "texto": "El silencio en la biblioteca de los Montoya no es el de una habitación vacía, sino el de una que guarda el aliento. Doña Emilia, con sus manos finas y ese gesto de quien carga el mundo sobre los hombros, se acerca a la repisa de caoba. Sus dedos rozan el frasco de vidrio ámbar, su única posesión de valor y, paradójicamente, su mayor condena. [SFX:madera_cruje] Ella cree estar sola, protegida por esa pesada puerta que acaba de cerrar para evitar que su hermano Arturo vuelva a importunarla con sus deudas. Pero Don Federico Salazar no es un hombre que espere a que le abran. Él conoce los planos de las viejas casonas de San Juan mejor que sus propios dueños; sabe que detrás de los estantes de la pared norte, una pequeña puerta de servicio comunica directamente con el callejón oscuro.\n\n[SFX:puerta_cruje] El chirrido es casi imperceptible, un lamento de madera vieja devorado por el viento que se cuela desde la calle. Salazar entra con la confianza de un acreedor que ya se siente dueño de las paredes que pisa. No lleva prisa. Su figura robusta se recorta contra la penumbra, y el olor a tabaco rancio de su abrigo empieza a mezclarse con el aroma dulce y herbal que emana de la biblioteca. [SFX:pasos] Sus botas de cuero apenas emiten un sonido sordo sobre la alfombra desgastada mientras se desliza entre las sombras.\n\nEmilia, ajena a la presencia que se alarga tras ella, destapa el frasco con un movimiento ritual. [SFX:susurros] El roce del aire contra el cristal suena como un suspiro. Un fino sedimento grisáceo brilla bajo la luz mortecina de la lámpara de gas. Es su refugio, el polvo que le prometía un sueño sin pesadillas. Inclina la cabeza, preparándose para inhalar esa dosis que cree inofensiva, sin saber que el aire a su alrededor ya ha sido reclamado.\n\nEn ese instante, el ambiente se vuelve denso, casi sólido. Salazar da un paso final, rápido y preciso. [SFX:pasos] Antes de que la mujer pueda reaccionar, una mano gruesa le sujeta el mentón con una fuerza que no admite réplica, mientras la otra presiona un paño húmedo contra su rostro. [SFX:respiracion] No hay gritos, solo el forcejeo inútil de una mujer que se apaga. El paño no huele al polvo seco del frasco; desprende un aroma punzante, una concentración letal de belladona pura que quema los pulmones de la anciana y le nubla la vista en un segundo.\n\n[SFX:campana] A lo lejos, la campana del convento marca las nueve y media de la noche. Un sonido metálico que parece anunciar el final de una era. Emilia intenta aferrarse a la mesa, sus dedos arañan la madera buscando un apoyo que ya no existe. [SFX:madera_cruje] Sus ojos, antes firmes, se pierden en el vacío mientras el frasco de ámbar queda olvidado, con su residuo grisáceo como único testigo del engaño. Salazar la sostiene con una calma aterradora hasta que el cuerpo de la mujer se vuelve de plomo.\n\n¿Cuánto tiempo puede un hombre sostener el peso de un cadáver antes de que su propia sombra lo delate? O mejor dicho, ¿qué otra cosa pensaba dejar Salazar en esa habitación para asegurarse de que todos los dedos apuntaran hacia Arturo?"
+    },
+    {
+     "titulo": "El colapso de Emilia",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "biblioteca",
+       "personajes": [
+        "Doña Emilia",
+        "Salazar"
+       ],
+       "accion": "Emilia colapsa, Salazar retira paño",
+       "pista": "llave de latón en bolsillo de Arturo",
+       "sonido": "suspiro de Emilia, susurro de viento"
+      },
+      {
+       "lugar": "biblioteca",
+       "personajes": [
+        "Julián"
+       ],
+       "accion": "Observa la llave y la puerta",
+       "pista": "llave con desgaste asimétrico",
+       "sonido": "golpe de la llave"
+      }
+     ],
+     "texto": "Salazar no tiene prisa. Observa el rostro de Doña Emilia, cuyas facciones se han relajado en una máscara de paz artificial, ajena al veneno que ya recorre sus venas. [SFX:respiracion] La respiración de la mujer es ahora apenas un hilo de aire, un silbido agudo que se va apagando conforme el corazón pierde el ritmo y la voluntad. Él retira el paño húmedo, impregnado con esa esencia concentrada de belladona, y lo guarda en el bolsillo interior de su levita con la frialdad de un contable que cierra un libro de deudas incobrables. [SFX:madera_cruje] Se mueve por la biblioteca como una mancha de aceite, silencioso, conociendo cada rincón de esa casa que ya siente como suya. No busca llevarse las pocas joyas que quedan; busca sembrar el destino de los que sobrevivan.\n\nEn el perchero de caoba oscura, junto a la puerta principal de la estancia, descansa el abrigo de lana gris de Arturo Montoya. Salazar mete la mano en su chaleco y extrae la llave de latón. Es una pieza pesada, con el arco tallado en forma de calavera, una reliquia que Arturo dejó olvidada sobre la mesa de la entrada minutos antes, en medio de su rabieta por dinero. [SFX:golpe_seco] Salazar la desliza con cuidado en el bolsillo profundo del abrigo. Es un movimiento quirúrgico, casi tierno. Sabe que cuando el Inspector Hernández llegue y encuentre el cuerpo, esa llave será el ancla que arrastrará a Arturo directamente al fondo del abismo, sin escalas.\n\nA ver, detengámonos un segundo aquí porque este detalle es fascinante y es lo que hace que este archivo sea especial. Tengo la fotografía forense de esa llave justo frente a mí, sobre mi escritorio. Si la miran con atención, el desgaste del metal es asimétrico. Está mucho más pulido y brillante del lado derecho del vástago, como si alguien la hubiera manipulado miles de veces con una presión bruta, de piel directamente sobre el latón. [SFX:madera_cruje] Arturo, el hermano orgulloso y refinado, era un hombre que jamás se quitaba sus guantes de tela en público por pura vanidad. Salazar, por el contrario, tiene esas manos gruesas y callosas de quien ha contado monedas de cobre y servido tragos en la taberna durante décadas. Es un error de cálculo, una marca de identidad que el asesino dejó grabada en el metal sin darse cuenta.\n\nSalazar se dirige entonces hacia el fondo de la biblioteca, donde los estantes parecen tragarse la poca luz de los faroles. [SFX:pasos] Hay una puerta lateral, disimulada tras un panel de madera, que Arturo ni siquiera sospechaba que existía. El prestamista la abre con una familiaridad inquietante, como si él mismo hubiera diseñado el escondite. [SFX:puerta_cruje] Antes de salir a la noche fría del barrio de San Juan, se detiene un instante a encender un fósforo. [SFX:fosforo] El humo denso de su cigarro se mezcla con el residuo del \"polvo de la empatía\" que aún flota en el aire estancado de la habitación. Un último vistazo al cuerpo inmóvil de Emilia. A lo lejos, la campana del convento empieza a sonar, anunciando que la medianoche ya no le pertenece a los vivos. [SFX:campana]\n\nPero el plan de Salazar tiene una grieta que ni siquiera su mente calculadora previó. ¿Qué pasaría si alguien más, alguien que no debería estar en esa casa, hubiera estado observando toda la escena desde las sombras de la escalera?"
+    },
+    {
+     "titulo": "El interrogatorio y la evidencia",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "casa Montoya",
+       "personajes": [
+        "Inspector Hernández",
+        "Arturo"
+       ],
+       "accion": "Interrogatorio, llave hallada",
+       "pista": "pista de desgaste de la llave",
+       "sonido": "crujido de papel, respiración pesada"
+      },
+      {
+       "lugar": "casa Montoya",
+       "personajes": [
+        "Julián"
+       ],
+       "accion": "Revisa la carta de Emilia",
+       "pista": "palabras de miedo sobre Salazar",
+       "sonido": "tinta al escribir"
+      }
+     ],
+     "texto": "El inspector Hernández no es un hombre de supersticiones. Como veterano de la Revolución, ha visto demasiada sangre real como para creer en fantasmas, pero cree firmemente en la codicia humana. En la biblioteca de los Montoya, el aire todavía pesa, cargado con ese aroma dulce y traicionero de la belladona concentrada que parece adherirse a las cortinas de terciopelo. Hernández observa a Arturo, quien se retuerce las manos frente al escritorio de caoba, evitando mirar el rincón vacío donde el cuerpo de su hermana permaneció durante horas. [SFX:silla_arrastre]\n\n—Las deudas no se mueren con las personas, Arturo —dice el inspector con una voz que suena a lija seca—. Su hermana está camino a la morgue y usted tiene el olor del miedo pegado al traje.\n\nArturo intenta responder, pero su voz se quiebra en un hilo de aire insuficiente. [SFX:respiracion] Hernández se acerca al pesado abrigo de lana que cuelga cerca de la puerta y, con un movimiento brusco, mete la mano en el bolsillo exterior. Sus dedos tropiezan con algo metálico y frío. Al sacarlo, la luz mortecina de los faroles de gas arranca un brillo opaco al latón. Es una llave antigua, pesada, con el arco tallado minuciosamente en forma de calavera. [SFX:golpe_seco]\n\n—Esta llave no es mía... bueno, lo es, pero yo no la puse ahí —balbucea Arturo, retrocediendo hasta que las tablas del suelo protestan bajo sus pies—. [SFX:madera_cruje] Es decorativa, era de mi padre. Ni siquiera abre la puerta secreta de la biblioteca.\n\nHernández no lo escucha. Gira la pieza de latón bajo la luz de un fósforo que acaba de encender para inspeccionar los detalles. [SFX:fosforo] Nota algo extraño: el desgaste en el metal es asimétrico, localizado en un punto específico del vástago, como si alguien con una mano mucho más gruesa y un agarre tosco la hubiera usado con fuerza recurrente, dejando marcas que no coinciden con los dedos largos y descuidados del hombre que tiene enfrente. Fuera, en la penumbra del pasillo, parece que las paredes mismas guardaran el secreto de quién más caminó por aquí. [SFX:susurros]\n\nMientras tanto, tengo entre mis manos la prueba que el inspector tardaría días en valorar: la carta que Emilia le escribió a su hermano y que nunca llegó a ser leída. La caligrafía es pequeña, apretada, escrita con una urgencia que casi rompe el papel. \"No puedes vender la casa\", escribe Emilia con una angustia que se palpa en cada trazo. \"Salazar no quiere solo el dinero, Arturo. Lo he visto mirar el frasco del polvo con un hambre que me hiela la sangre. Tengo miedo. Siento que me observa desde la taberna, esperando el momento en que me quede sola\". [SFX:reloj]\n\nEs una acusación directa que parece gritar desde el papel amarillento. Mientras Hernández presiona a un Arturo que parece a punto de desmayarse, el nombre de Salazar empieza a cobrar un peso oscuro en la habitación. Pero hay un detalle en el sobre, una pequeña mancha de aceite de motor cerca del sello, que sugiere que esta carta pasó por otras manos antes de ser guardada. [SFX:campana] ¿Y si el culpable no solo estuvo en la casa esa noche, sino que dejó una marca que el inspector está pasando por alto?"
+    },
+    {
+     "titulo": "El análisis botánico",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "laboratorio de farmacia",
+       "personajes": [
+        "Farmacéutico"
+       ],
+       "accion": "Analiza polvo",
+       "pista": "concentración letal de belladona",
+       "sonido": "ruido de frasco, susurro de agua"
+      },
+      {
+       "lugar": "casa Montoya",
+       "personajes": [
+        "Julián"
+       ],
+       "accion": "Revisa la carta y la llave",
+       "pista": "correlación entre llave y mano de Salazar",
+       "sonido": "crujido del papel"
+      }
+     ],
+     "texto": "El inspector Hernández no era hombre de corazonadas, sino de hechos que se pueden tocar con la punta de los dedos. [SFX:pasos] Con el frasco de ámbar quemándole en el bolsillo del uniforme, camina bajo la llovizna hasta una botica oscura en la calle de la Palma, un lugar que huele a alcanfor y a un dulzor que marea. El boticario, un hombre de dedos amarillentos por el tabaco y ojos hundidos tras cristales gruesos, recibe el objeto con una desconfianza casi instintiva. [SFX:madera_cruje] Al destapar el frasco, un vaho invisible parece llenar el mostrador, cargando el aire de una pesadez herbácea.\n\n[SFX:agua_gotea] El silencio en el laboratorio del fondo solo es interrumpido por el goteo rítmico de un alambique. El boticario observa el residuo grisáceo bajo la lente, y su respiración se vuelve pesada, un silbido asmático que delata su asombro. [SFX:respiracion] \"Esto no es para los nervios, Inspector\", murmura sin apartar la vista del polvo. \"Es pudina de belladona, pero la concentración es... criminal. Alguien adulteró el frasco para que la dosis fuera letal. Quien inhalara esto no iba a encontrar la paz, sino un paro cardíaco fulminante antes de poder pedir ayuda\". [SFX:campana]\n\nAquí entre nosotros, hay algo en esta llave de latón que viene en el sobre y que no me cuadra del todo. [SFX:madera_cruje] Si la miran de cerca, el arco tiene un desgaste muy particular, marcado por una presión constante y rugosa. Arturo Montoya, según las notas de Hernández, era un dandi de las telas, de esos que no tocan un picaporte sin ponerse guantes de cabritilla para no maltratarse la piel. [SFX:susurros] Esta llave cuenta una historia de manos curtidas, de alguien que trabaja con fuerza. Y miren la carta de nuevo; el crujido del papel viejo casi parece un lamento cuando lo sostengo frente a la lámpara. [SFX:madera_cruje]\n\n\"He visto sus ojos cuando mira el frasco\", escribió Doña Emilia con el pulso roto. Se refería a Salazar. El prestamista no solo quería la casa para cobrar la deuda; quería el control del suministro que José Rivera traía de contrabando. Pero hay un detalle en el mapa del barrio que me tiene dando vueltas. [SFX:reloj] Si Arturo jura que no conocía la puerta trasera de la biblioteca... ¿cómo entró el asesino sin alertar a los perros? El inspector Hernández subraya un nombre en sus notas: José Rivera, el mecánico. [SFX:perro_lejos] Un hombre que conoce cada entrada secreta y que esa noche fue visto merodeando la tapia de los Montoya con una herramienta pesada. [SFX:madera_cruje] ¿Fue un cómplice o simplemente otra víctima de Salazar? El aire en la biblioteca se vuelve cada vez más irrespirable. [SFX:respiracion] ¿Qué fue lo último que escuchó Doña Emilia antes de que el mundo se le borrara por completo?"
+    },
+    {
+     "titulo": "El descubrimiento de la verdad",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "lugar": "casa Montoya",
+       "personajes": [
+        "Inspector Hernández",
+        "Salazar"
+       ],
+       "accion": "Confrontación, Salazar intenta escapar",
+       "pista": "llave en la mano de Salazar",
+       "sonido": "ruido de puertas, respiración acelerada"
+      },
+      {
+       "lugar": "casa Montoya",
+       "personajes": [
+        "Julián"
+       ],
+       "accion": "Observa la escena, se pregunta",
+       "pista": "la llave no abre la puerta secreta",
+       "sonido": "silencio tenso"
+      }
+     ],
+     "texto": "El inspector Hernández entra en la biblioteca de los Montoya con la pesadez de quien carga un secreto demasiado antiguo. [SFX:puerta_golpe] La luz de gas chisporrotea en los apliques de bronce, proyectando sombras alargadas que parecen trepar por los lomos de cuero de los libros. Frente a él, Don Federico Salazar sostiene su sombrero con una elegancia que ya no engaña a nadie en esta habitación. El silencio es absoluto, roto solo por un tic-tac metálico que parece latir desde las paredes de caoba. \"Sus manos, Don Federico\", dice el inspector con una voz gélida que corta el aire. \"Tienen el rastro del polvo gris, y un temblor que no es propio de un hombre que tiene todas sus cuentas en orden\". Salazar da un paso atrás, su mirada esquiva busca la salida oculta detrás del pesado tapiz de seda. [SFX:pasos] Sabe que el tiempo se ha agotado. De pronto, arremete hacia la puerta trasera, sacando del bolsillo una llave de latón con forma de calavera. [SFX:respiracion]\n\nForcejea con la cerradura, pero el metal solo emite un chirrido inútil, un quejido de hierro contra hierro que no cede. [SFX:llave_cerradura] Hernández no se inmuta; se queda ahí, observando cómo la desesperación desmorona la fachada del prestamista. \"Esa llave es una reliquia, una pieza de adorno que Arturo Montoya cargaba por pura nostalgia. Pero no abre el panel que usted busca, ¿verdad?\". El rostro de Salazar se desencaja, perdiendo todo rastro de su habitual frialdad. En las notas del diario de campo del inspector, se describe este momento como el instante en que el lobo comprende que la trampa siempre estuvo bajo sus propios pies. [SFX:madera_cruje] La llave que Salazar plantó en el abrigo de Arturo para incriminarlo es la misma que ahora lo delata: tiene un desgaste asimétrico en el vástago, la marca inconfundible de una mano desnuda, gruesa y callosa que ha intentado forzar lo que no le pertenece.\n\nAl revisar estas pruebas, me pregunto qué pasaba por la mente de Salazar en ese segundo. Él conocía la casa, conocía la debilidad de Doña Emilia por ese 'polvo de la empatía' que no era más que veneno de belladona disfrazado de alivio espiritual. [SFX:campana] El repique lejano del convento suena a lo lejos, marcando una hora que Emilia ya no escuchará jamás. Hernández le arrebata la llave de un tirón y lo empuja contra la estantería. [SFX:golpe_seco] \"Usted no quería el dinero de la deuda, Salazar. Quería el silencio de esta biblioteca para que nadie preguntara por sus cargamentos de contrabando\".\n\nPero el archivo guarda un último detalle que me eriza la piel. La cámara se acerca a la mano temblorosa de Doña Emilia, que sostiene el frasco con una fuerza agónica. El sonido de su respiración es agudo, como un silbido que se apaga lentamente. [SFX:respiracion] De fondo, una llave metálica golpea suavemente contra una mesa de madera. [SFX:golpe_seco] ¿Quién entró en la habitación?\n\nEsto se está poniendo muy oscuro. Hernández rompió su lealtad al final, pero ¿será suficiente para que la justicia alcance a un hombre que tiene a medio barrio en el bolsillo? ¿Y qué hay de ese paño con olor a hierbas que mencionan las notas? Vayan dejando sus teorías en los comentarios, porque esto no se queda así. Los leo para saber quién creen que sostenía la lámpara mientras Emilia se hundía en el sueño eterno. No se retiren, en la Parte 2 vamos a abrir los sobres que faltan para revelar la verdad completa del Caso Montoya."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Montoya: El polvo del silencio | Parte 1",
+    "descripcion": "Una reliquia familiar desaparece y la muerte de Doña Emilia se viste de mito. ¿Qué secretos oculta el polvo que supuestamente brinda empatía? La investigación desentierra mentiras bajo el velo de la superstición...",
+    "tags": [
+     "Montoya",
+     "PolvoDeLaEmpatía",
+     "Misterio",
+     "Asesinato",
+     "Relicario",
+     "CasoSinResolver",
+     "ArchivoValcárcel",
+     "Investigación",
+     "Suspenso",
+     "TerrorFicción",
+     "RealDeÁnimas",
+     "HistoriaOscura"
+    ],
+    "texto_capa": "SILENCIO MORTAL",
+    "descricao": "Una reliquia familiar, el 'Polvo de la Empatía', es la última posesión de valor de la familia Montoya. Tras la muerte de Doña Emilia, la investigación revela que la muerte no fue un ritual, sino un asesinato encubierto tras el velo de la superstición, y que el verdadero culpable operaba desde las sombras del juego."
+   }
+  },
+  "2": {
+   "secoes": [
+    {
+     "titulo": "Inicio: El susurro de la llave",
+     "modo": "historia",
+     "intensidad": 2,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "escena": "Casa Montoya – Biblioteca, noche",
+       "personajes": [
+        "Doña Emilia",
+        "Arturo"
+       ],
+       "dialogo": "Emilia: ‘No puedes vender la casa, Salazar no quiere solo el dinero’",
+       "pista": "Frasco de polvo grisáceo se ve en la mesa",
+       "sonido": "Pasos de la puerta trasera"
+      },
+      {
+       "escena": "Pared de la biblioteca, luz de gas",
+       "personajes": [
+        "Arturo"
+       ],
+       "dialogo": "Arturo: ‘¿Qué es esto? Una llave? No, la cerradura no abre’",
+       "pista": "Llave de latón con desgaste asimétrico",
+       "sonido": "Rugido distante de la campana del convento"
+      },
+      {
+       "escena": "Ventana de la biblioteca",
+       "personajes": [
+        "Doña Emilia"
+       ],
+       "dialogo": "Emilia: ‘El polvo me alivia, pero no sé si es seguro’",
+       "pista": "Carta de Emilia a Arturo interpuesta",
+       "sonido": "Susurro del viento contra la ventana"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "La llave se deja caer en el bolsillo de Arturo",
+       "pregunta": "¿Quién dejó caer la llave?"
+      }
+     ],
+     "texto": "Retomamos el archivo número ciento veintiuno, la segunda parte de este Caso Montoya que nos dejó con más preguntas que certezas. Si se perdieron la primera parte, solo les diré que una llave de latón en el bolsillo de un hombre desesperado es, casi siempre, una sentencia de muerte. Pero en esta familia, nada es tan simple como parece. [SFX:madera_cruje] Vamos a abrir el segundo sobre de la caja once, a ver si logramos entender qué pasó realmente en esa biblioteca antes de que el silencio lo cubriera todo.\n\nCiudad de México, mil novecientos veintisiete. La biblioteca de los Montoya es un espacio donde el tiempo parece haberse espesado como el aceite. El aire huele a polvo viejo, a cuero de libros antiguos y a ese aroma herbal, dulzón y punzante, que emana del frasco de ámbar sobre la mesa. Doña Emilia está sentada frente a su hermano Arturo, cuya sombra se proyecta alargada y trémula bajo la luz mortecina de los faroles de gas. [SFX:pasos] Arturo camina con un nerviosismo eléctrico, los dedos le tiemblan mientras se ajusta el nudo de la corbata. \"No puedes vender la casa, Arturo\", dice ella con una voz que suena como hojas secas frotándose entre sí. \"Salazar no quiere solo el dinero. He visto sus ojos cuando mira ese frasco. Tiene hambre de algo que no se compra con monedas, y tú le estás abriendo la puerta\".\n\nArturo se detiene frente a un panel de madera tallada en la pared este. Saca de su chaleco una pesada llave de latón con forma de calavera, una reliquia que brilla con un tono opaco. La introduce en la cerradura con un movimiento brusco, casi violento. [SFX:llave_cerradura] El metal chirría, pero la cerradura no cede ni un milímetro. \"Maldita sea, Emilia, los números no perdonan. Esta llave era de nuestro padre, debería abrir todos los secretos de esta habitación, pero no gira\". Lo que Arturo no nota, o prefiere ignorar en su desesperación, es que el desgaste del latón es asimétrico, como si alguien con manos mucho más rudas y un agarre distinto la hubiera usado con frecuencia fuera de estas paredes.\n\nA lo lejos, el repique metálico de la campana del convento corta el silencio de la noche como un hachazo. [SFX:campana] Doña Emilia se queda sola cuando su hermano sale de la habitación hecho una furia, dejando su abrigo colgado en el perchero tras de sí. Ella se acerca a la ventana. El viento de abril golpea el vidrio con un lamento suave, casi un susurro. [SFX:susurros] Sostiene contra su pecho una carta escrita con caligrafía temblorosa, una advertencia desesperada. Mira el polvo grisáceo dentro del frasco. \"El polvo me alivia las pesadillas\", murmura con una respiración que empieza a volverse dificultosa, \"pero no sé si es seguro seguir confiando en lo que José me trae\". [SFX:respiracion]\n\nDe pronto, un crujido rompe la quietud desde el rincón en sombras, cerca de la puerta trasera que Arturo jura que está clausurada. [SFX:pasos] Una silueta se desliza con la familiaridad de quien conoce cada tabla que gime en esa casa. Mientras Emilia exhala un suspiro pesado, una mano firme deja caer la llave de latón en el bolsillo profundo del abrigo de Arturo. [SFX:golpe_seco] ¿Quién más tenía una copia de esa llave y por qué necesitaba que Arturo fuera el primer sospechoso antes del amanecer?"
+    },
+    {
+     "titulo": "La sombra del juego",
+     "modo": "historia",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "escena": "Taberna de Salazar, interior",
+       "personajes": [
+        "Don Federico",
+        "Arturo"
+       ],
+       "dialogo": "Salazar: ‘El polvo es mi mercancía, hermano’",
+       "pista": "Mapa del barrio marcado con la taberna",
+       "sonido": "Crisp de los dados de juego"
+      },
+      {
+       "escena": "Calle de la Palma",
+       "personajes": [
+        "José Rivera"
+       ],
+       "dialogo": "José: ‘El cliente me pidió un motor, no un polvo’",
+       "pista": "Llave de latón en la mesa de Arturo",
+       "sonido": "Rugido de un Ford Model T en la distancia"
+      },
+      {
+       "escena": "Taller de Rivera, noche",
+       "personajes": [
+        "José"
+       ],
+       "dialogo": "José: ‘El polvo no es lo que parece’",
+       "pista": "Residuo de belladona en el frasco",
+       "sonido": "Golpe de martillo sobre metal"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "El inspector Hernández llega con la carta",
+       "pregunta": "¿Quién tiene el control del polvo?"
+      }
+     ],
+     "texto": "La respuesta a esa pregunta está a unas cuantas calles de la casa Montoya, cruzando el empedrado hacia la Taberna de Salazar. [SFX:puerta_cruje] El aire aquí es denso, una mezcla de humo de puro y sudor de hombres que lo han perdido todo. Don Federico Salazar observa a Arturo Montoya desde el otro lado de una mesa de madera manchada de alcohol. Frente a ellos, un mapa del barrio de San Juan tiene marcas rojas sobre la taberna y la casona de los Montoya. Arturo está pálido, sus manos tiemblan mientras el sonido rítmico de los dados golpea el tablero. [SFX:golpe_seco] \"Necesito tiempo, Federico\", suplica Arturo, con la voz rota por el miedo. Salazar exhala un humo grisáceo que se parece demasiado al polvo del frasco de su hermana. \"El tiempo es un lujo que ya no tienes, Arturo. El polvo es mi mercancía, hermano, y tú solo eres el transporte\", dice Salazar con una voz grave, pausada, que suena como el roce de una lija sobre madera vieja.\n\nMientras tanto, en la Calle de la Palma, el rugido de un motor rompe la calma de la noche. [SFX:perro_lejos] Un Ford Modelo T avanza penosamente entre los baches, sus faros amarillentos cortando la neblina. José Rivera, con el rostro manchado de grasa negra, limpia sus manos con un trapo sucio en la penumbra de su taller. [SFX:golpe_seco] Suena un martillo contra el metal de un chasis desarmado, un eco metálico que rebota en las paredes de adobe. Rivera no parece un hombre de reliquias, pero en su mesa de trabajo, junto a las llaves inglesas, brilla una llave de latón con forma de calavera. \"El cliente me pidió un motor, no un polvo\", murmura Rivera para sí mismo, mirando un frasco de ámbar que guarda un residuo grisáceo en el fondo. Sabe que lo que Doña Emilia inhalaba para sus pesadillas no era una bendición familiar. El polvo no es lo que parece; es el rastro de una deuda que se cobra con la respiración. [SFX:vidrio_roto]\n\nPero la justicia en 1927 camina despacio, aunque con paso firme. El Inspector Hernández entra en el taller de Rivera, sus botas resonando contra el suelo frío. [SFX:pasos] No viene a hablar de reparaciones. En su mano sostiene la carta que Emilia escribió a su hermano antes de colapsar, esa caligrafía temblorosa que ahora es una prueba judicial. Hernández mira a Rivera, luego a la llave, y finalmente al frasco de belladona. El olor dulce y opresivo de la planta flota en el aire, mezclado con el aceite quemado. [SFX:respiracion] La pregunta ya no es solo quién entró en la biblioteca, sino quién tiene realmente el control de ese polvo que convierte la agonía en un silencio eterno. ¿Podrá el Inspector confrontar a Salazar antes de que el mapa del barrio termine de teñirse de rojo?"
+    },
+    {
+     "titulo": "El inspector y la botánica",
+     "modo": "historia",
+     "intensidad": 4,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "escena": "Laboratorio de farmacia local",
+       "personajes": [
+        "Inspector",
+        "Farmacéutico"
+       ],
+       "dialogo": "Farmacéutico: ‘La concentración es letal’",
+       "pista": "Análisis del polvo revela belladona pura",
+       "sonido": "Goteo de un frasco de vidrio"
+      },
+      {
+       "escena": "Casa Montoya, mañana",
+       "personajes": [
+        "Inspector",
+        "Arturo"
+       ],
+       "dialogo": "Inspector: ‘La llave fue encontrada en tu abrigo’",
+       "pista": "Llave con desgaste diferente a la de Arturo",
+       "sonido": "Rugido de la campana del convento"
+      },
+      {
+       "escena": "Calle del convento, noche",
+       "personajes": [
+        "Inspector",
+        "Salazar"
+       ],
+       "dialogo": "Inspector: ‘¿Dónde está la llave?’",
+       "pista": "La llave se deja caer en el bolsillo de Arturo",
+       "sonido": "Pasos apresurados en la acera"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "El inspector tiene una deuda con Salazar",
+       "pregunta": "¿Qué revelará la deuda?"
+      }
+     ],
+     "texto": "Hernández se encuentra en la parte trasera de una botica en el Barrio de San Juan. El aire está saturado de alcohol y raíces secas. El farmacéutico, un hombre de dedos amarillentos por los químicos, deja caer una gota de reactivo en un tubo de ensayo. [SFX:agua_gotea]. El líquido se torna de un color púrpura profundo, casi negro. “No es el remedio habitual, Inspector”, murmura el viejo sin despegar el ojo de la lente. “Esta belladona ha sido refinada. La concentración es letal. Quien preparó este polvo no buscaba que Doña Emilia durmiera; buscaba que no despertara jamás”. Hernández aprieta el puño, sintiendo el frío del metal en su bolsillo. El frasco de ámbar brilla bajo la luz mortecina de un quinqué, guardando el residuo de una agonía que debió ser silenciosa y lenta.\n\nHoras después, en la biblioteca de los Montoya, el sol de la mañana apenas logra atravesar el polvo en suspensión. Arturo está sentado frente al Inspector, con los hombros hundidos y la mirada perdida en las estanterías de caoba. Hernández saca la llave de latón con forma de calavera y la arroja sobre la mesa. [SFX:golpe_seco]. “La llave fue encontrada en tu abrigo, Arturo. Justo donde alguien la dejaría para que fuera hallada por mis hombres”. Arturo tiembla, sus ojos color avellana fijos en el metal empañado. “Esa llave es decorativa, Inspector. Era de mi padre. Ni siquiera abre el panel de las reliquias. Se lo juro por la memoria de mi hermana”. Hernández no responde de inmediato. Observa el desgaste del latón. El roce es asimétrico, fruto de una mano grande y desnuda que ha girado esa llave con fuerza bruta durante años. Arturo, siempre impecable y orgulloso, jamás toca el metal sin sus guantes de tela. [SFX:campana]. El rugido metálico del convento inunda la habitación, subrayando la mentira que flota entre los dos hombres.\n\nEl Inspector cierra los ojos un segundo y la imagen regresa. Ve la silueta de Don Federico Salazar deslizándose por la calle del convento la noche anterior, oculto tras el humo espeso de su cigarro y la neblina grisácea. [SFX:pasos]. En su mente, Hernández revive el momento en que Salazar se acercó al abrigo de Arturo, colgado cerca de la puerta trasera. Fue un movimiento fluido, casi elegante, de alguien que conoce los puntos ciegos de esa casa. [SFX:llave_cerradura]. “¿Dónde está la llave, Salazar?”, le había preguntado Hernández en un encuentro fugaz en la taberna, pero el prestamista solo respondió con una mirada gélida y un silencio que pesaba más que las piedras del barrio.\n\nSin embargo, hay una sombra que persigue al Inspector más que el propio crimen. En su propio bolsillo guarda un papel doblado: una deuda de juego que Salazar ha decidido no cobrar... todavía. [SFX:respiracion]. Hernández siente el sudor frío en la nuca mientras mira a Arturo. Sabe que el culpable está afuera, fumando un puro caro, mientras el inocente se quiebra en esta biblioteca de madera crujiente. [SFX:madera_cruje]. La pregunta que quema en el aire es inevitable: ¿qué revelará esa deuda cuando el Inspector deba elegir entre la justicia y su propia ruina?"
+    },
+    {
+     "titulo": "El velo del polvo",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "escena": "Biblioteca, noche",
+       "personajes": [
+        "Emilia",
+        "Salazar"
+       ],
+       "dialogo": "Salazar: ‘El polvo es tu muerte’",
+       "pista": "Paño de tela con olor a belladona",
+       "sonido": "Susurro de la respiración de Emilia"
+      },
+      {
+       "escena": "Cámara de la biblioteca",
+       "personajes": [
+        "Salazar"
+       ],
+       "dialogo": "Salazar: ‘Cierra la puerta, no te atrevas a abrir’",
+       "pista": "Llave de latón en el bolsillo de Arturo",
+       "sonido": "Pulsar de un reloj de bolsillo"
+      },
+      {
+       "escena": "Ventana de la biblioteca",
+       "personajes": [
+        "Emilia"
+       ],
+       "dialogo": "Emilia: ‘No puedo respirar’",
+       "pista": "Residuo de belladona en el frasco",
+       "sonido": "Silbido de la brisa"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "El polvo se ha adulterado",
+       "pregunta": "¿Quién tiene el suministro de belladona?"
+      }
+     ],
+     "texto": "A veces, los expedientes tienen un aroma que el tiempo no logra borrar por completo. Al abrir este sobre, el olor a hierba seca y rancia todavía se desprende del papel, como si la biblioteca de los Montoya se hubiera quedado atrapada entre estas hojas. [SFX:madera_cruje]. Es un olor dulce, pero con un trasfondo metálico que te revuelve el estómago. Es el olor de la traición.\n\nEsa noche del quince de abril, el reloj de la biblioteca marcaba las nueve y media cuando la penumbra se volvió espesa. [SFX:reloj]. Doña Emilia estaba sentada frente a su escritorio, con el frasco de ámbar abierto. No escuchó la puerta trasera, esa que Arturo siempre dejaba mal cerrada tras sus huidas nocturnas. [SFX:puerta_cruje]. Federico Salazar entró como una mancha de aceite, sus pasos pesados pero calculados sobre la madera. [SFX:pasos]. Cuando Emilia quiso girarse, ya era tarde. Una mano enguantada le sujetó el mentón mientras la otra presionaba un paño húmedo contra su nariz. \n\nEl aroma a belladona concentrada inundó sus pulmones, un golpe de calor que le nubló la vista. Salazar se acercó a su oído, su voz era un trueno apagado. \"El polvo es tu muerte, Emilia\", susurró con una frialdad que detendría cualquier corazón. [SFX:susurros]. Ella intentó luchar, pero sus dedos solo rasgaron el aire mientras su respiración se volvía un silbido agudo y desesperado. [SFX:respiracion]. Salazar no la soltó hasta que el cuerpo de la mujer se desplomó pesadamente sobre la alfombra. \n\nCon una calma aterradora, el prestamista sacó su reloj de bolsillo para cronometrar el silencio. [SFX:reloj]. Miró hacia el perchero. Allí colgaba el abrigo de Arturo, el mismo que el hermano se había quitado durante su discusión horas antes. Salazar sacó la llave de latón, esa con forma de calavera que le había arrebatado a Arturo en un descuido en la taberna, y la deslizó en el bolsillo de lana. [SFX:golpe_seco]. \"Cierra la puerta, Arturo... no te atrevas a abrirla\", murmuró Salazar hacia la nada, sellando el destino de ambos hermanos con un solo gesto.\n\nEmilia, en un último espasmo de vida, arrastró los dedos por el suelo. [SFX:madera_cruje]. Sus ojos, ya vidriosos, se fijaron en la ventana. Afuera, la brisa de la ciudad silbaba entre los marcos de madera, un sonido que parecía burlarse de ella. \"No... no puedo respirar\", alcanzó a balbucear antes de que el mundo se apagara. Sus dedos rozaron el frasco de ámbar. El polvo grisáceo en el fondo no era el que ella conocía; estaba apelmazado, oscuro, adulterado con una dosis que habría matado a un caballo. \n\nSalazar salió por donde vino, dejando tras de sí un vacío cargado de veneno. El Inspector Hernández encontraría después el residuo letal, pero la pregunta seguía flotando en el aire viciado de la casa: si la belladona pura era una sustancia restringida y costosa, ¿quién en todo el barrio de San Juan tenía el poder y los contactos para manejar un suministro tan letal sin levantar sospechas?"
+    },
+    {
+     "titulo": "El gran giro",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "escena": "Casa Montoya, mañana",
+       "personajes": [
+        "Inspector",
+        "Salazar"
+       ],
+       "dialogo": "Salazar: ‘No te vayas, inspector’",
+       "pista": "El inspector descubre la deuda con Salazar",
+       "sonido": "Golpe de la puerta cerrada"
+      },
+      {
+       "escena": "Biblioteca, noche",
+       "personajes": [
+        "Salazar",
+        "Inspector"
+       ],
+       "dialogo": "Salazar: ‘El polvo no es para ti’",
+       "pista": "El polvo era una herramienta de control",
+       "sonido": "Rugido de la campana del convento"
+      },
+      {
+       "escena": "Cámara de la biblioteca",
+       "personajes": [
+        "Inspector"
+       ],
+       "dialogo": "Inspector: ‘Tú fuiste tú’",
+       "pista": "La llave de latón con desgaste asimétrico coincide con la mano de Salazar",
+       "sonido": "Silencio abrupto"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "El polvo era una mezcla letal",
+       "pregunta": "¿Cómo se asegura Salazar la casa?"
+      }
+     ],
+     "texto": "La respuesta no estaba en las calles, sino en las libretas de préstamos que Salazar guardaba bajo el mostrador de su taberna. Esa mañana, en la estancia principal de los Montoya, el Inspector Hernández sintió un frío que no venía del clima de abril. [SFX:pasos] El eco de unas botas pesadas anunció la llegada del prestamista. Salazar entró con la suficiencia de quien se sabe dueño de las paredes que pisa. Hernández intentó dar un paso hacia la salida, buscando el aire de la calle, pero la voz del hombre lo clavó al suelo: \"No te vayas, inspector\". [SFX:puerta_golpe] El golpe seco de la puerta al cerrarse resonó como una sentencia. En ese instante, Hernández recordó el pagaré con su firma que descansaba en el bolsillo de Salazar. No era una investigación; era una emboscada silenciosa entre acreedor y deudor.\n\nSe movieron hacia la biblioteca, el santuario donde Doña Emilia había exhalado su último aliento. El aire allí todavía conservaba ese aroma herbal, dulce y traicionero, mezclado con el humo denso del cigarro de Salazar. [SFX:madera_cruje] El prestamista caminó hasta la repisa, acariciando los lomos de los libros con sus dedos gruesos. \"El polvo no es para ti\", soltó con una sonrisa gélida, \"ni para Arturo. Es un privilegio que se paga con la vida\". [SFX:campana] El rugido metálico de la campana del convento pareció sacudir las sombras de la habitación, subrayando la amenaza. \n\nHernández sacó la llave de latón, esa pieza pesada con forma de calavera que supuestamente incriminaba al hermano de la víctima. La observó bajo la luz mortecina que entraba por el ventanal. [SFX:reloj] El tictac de la pared marcaba un ritmo frenético mientras el inspector notaba el detalle final: el desgaste en el metal de la llave era asimétrico, pulido por una presión constante en el lado derecho, una marca que solo dejaría una mano grande y desnuda, acostumbrada a apretar con fuerza, no la mano nerviosa y siempre enguantada de Arturo Montoya. [SFX:llave_cerradura] \n\nEl inspector levantó la vista, sintiendo el peso de su propia corrupción. Sus ojos pasaron del metal al rostro impasible de Salazar. \"Tú fuiste tú\", susurró con una certeza que le heló la sangre. [SFX:golpe_seco] El silencio que siguió fue absoluto, roto solo por la [SFX:respiracion] agitada del policía. Salazar no quería la reliquia por su historia; quería la belladona para convertir la devoción de Emilia en una ejecución contable. Había adulterado el frasco con una precisión quirúrgica, transformando un sedante en un verdugo invisible. Pero el asesinato era solo el primer paso. Con Emilia muerta y Arturo bajo sospecha, ¿cómo se aseguraría Salazar de reclamar la propiedad antes de que el testamento llegara a manos de la iglesia?"
+    },
+    {
+     "titulo": "La caída de la llave",
+     "modo": "historia",
+     "intensidad": 5,
+     "ambiente": "interior_silencio",
+     "que_pasa": [
+      {
+       "escena": "Calle del convento, día",
+       "personajes": [
+        "Inspector",
+        "Salazar"
+       ],
+       "dialogo": "Inspector: ‘Te detendré’",
+       "pista": "La llave cae en el bolsillo de Arturo",
+       "sonido": "Pasos que se detienen"
+      },
+      {
+       "escena": "Casa Montoya, tarde",
+       "personajes": [
+        "Inspector"
+       ],
+       "dialogo": "Inspector: ‘El polvo fue adulterado’",
+       "pista": "El análisis botánico confirma la mezcla letal",
+       "sonido": "Goteo de un frasco"
+      },
+      {
+       "escena": "Cámara de la biblioteca",
+       "personajes": [
+        "Inspector"
+       ],
+       "dialogo": "Inspector: ‘El culpable es el prestamista’",
+       "pista": "La llave de latón se ajusta a la mano de Salazar",
+       "sonido": "Silencio profundo"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "Salazar es detenido",
+       "pregunta": "¿Qué pasa con la casa?"
+      }
+     ],
+     "texto": "Es increíble cómo un pequeño detalle, algo tan insignificante como el roce de una mano sobre el metal, puede derrumbar el plan más perfecto. Aquí, en el informe del Inspector, hay una nota marginal escrita con una furia evidente; Hernández sabía que algo no encajaba y que la verdad, a veces, se esconde en el desgaste asimétrico de una simple llave de latón.\n\nEl Inspector Hernández regresó a la biblioteca de los Montoya, un espacio donde el silencio se sentía pesado, como una losa de mármol sobre un ataúd. El aire todavía arrastraba ese aroma herbal, penetrante y dulce, que ahora sabía a sentencia de muerte. Sobre el escritorio de caoba, el farmacéutico local terminaba de examinar el residuo del frasco de ámbar con una lupa de aumento. [SFX:agua_gotea]. El sonido de una gota de reactivo golpeando el cristal fue el único veredicto necesario en medio de aquella penumbra. «Esto no es el sedante habitual que usaba la señora, Inspector», murmuró el hombre sin levantar la vista, con la voz temblorosa. «Es una concentración letal de belladona pura. Alguien adulteró el frasco con una precisión quirúrgica, asegurándose de que el primer aliento de Doña Emilia fuera también el último».\n\nHernández asintió en silencio, sintiendo el frío de la injusticia subirle por la espalda. Tomó la llave de latón con forma de calavera que habían hallado en el bolsillo del abrigo de Arturo. [SFX:madera_cruje]. Al observarla bajo la luz vacilante del quinqué, notó lo que buscaba: el arco del metal estaba pulido por el uso, pero solo de un lado. Arturo Montoya, un hombre que jamás se quitaba sus guantes de tela por temor a la suciedad del mundo, no podía ser el dueño de ese desgaste. Esa marca pertenecía a una mano desnuda, ruda y pesada; la mano de alguien acostumbrado a cobrar deudas con la fuerza.\n\nLa búsqueda terminó en la calle del convento, justo cuando la neblina empezaba a devorar los faroles de gas. [SFX:pasos]. Los pasos de Hernández resonaban firmes contra el empedrado húmedo, persiguiendo una sombra que se creía intocable. Salazar se detuvo frente a la pesada puerta de la iglesia, su figura robusta recortada contra la piedra antigua. «Te detendré, Federico», soltó el Inspector, con una voz que cortó el aire como una navaja. Salazar no se inmutó; exhaló una densa bocanada de humo de su cigarro. [SFX:respiracion]. «El juego siempre cobra, Hernández. Emilia era solo una cuenta pendiente que debía saldarse», respondió el prestamista con una calma que erizaba la piel. «Te detendré por asesinato», repitió el policía, acortando la distancia con la mano en su revólver. Salazar intentó un movimiento rápido, pero el Inspector fue más veloz. [SFX:golpe_seco]. El forcejeo fue breve y violento. [SFX:campana]. El bronce del convento tronó en ese instante, ahogando los insultos del criminal. Hernández presionó a Salazar contra el muro frío. «Esta llave no es de Arturo. Se ajusta perfectamente a tu palma, Federico». El prestamista fue esposado mientras la sombra de la iglesia lo cubría por completo. El culpable estaba atrapado, pero la pregunta seguía en el aire: ¿qué pasaría ahora con la casa y el testamento que Emilia defendió con su vida?"
+    },
+    {
+     "titulo": "Conclusión y la caja misteriosa",
+     "modo": "cierre",
+     "intensidad": 3,
+     "ambiente": "ciudad_noche",
+     "que_pasa": [
+      {
+       "escena": "Casa Montoya, interior",
+       "personajes": [
+        "Julián",
+        "Inspector"
+       ],
+       "dialogo": "Julián: ‘El caso está cerrado, pero la caja sigue llegando’",
+       "pista": "La caja lleva el mismo sello rojo y la palabra ‘Julián’ en letra manuscrita",
+       "sonido": "Rugido del viento en las calles"
+      },
+      {
+       "escena": "Cámara de la biblioteca",
+       "personajes": [
+        "Julián"
+       ],
+       "dialogo": "Julián: ‘El tío Elías dejó la casa para mí, pero su secreto permanece’",
+       "pista": "Llave de latón y el frasco de polvo se guardan en la caja",
+       "sonido": "Silencio de la noche"
+      },
+      {
+       "escena": "Cierre de la sección",
+       "pista": "La caja número 11 llega de nuevo",
+       "pregunta": "¿Qué misterio seguirá revelándose?"
+      }
+     ],
+     "texto": "El Inspector Hernández no soltó el brazo de Salazar hasta que el metal de las esposas mordió su piel. [SFX:golpe_seco]. En el suelo, la llave de latón con forma de calavera brillaba bajo el farol de gas, como un testigo mudo de la traición. «El polvo no da empatía, Federico», susurró Hernández mientras lo arrastraba hacia el coche. «Solo da sueño eterno». [SFX:caballo]. Los cascos de los caballos de la policía resonaron en el empedrado del Barrio de San Juan, alejándose del silencio que ahora reinaba en la biblioteca de los Montoya. Arturo, libre de sospecha pero cargado de luto, se quedó mirando el frasco ámbar vacío sobre la mesa de caoba. La casa estaba a salvo de la subasta, pero el aroma dulce y mortal de la belladona tardaría años en disiparse de las cortinas de seda. [SFX:campana]. El bronce del convento volvió a tronar, marcando el fin de una era para esa familia.\n\nBueno, ahí lo tienen. El Caso Montoya. Es curioso cómo un objeto tan pequeño como un frasco de botica puede destruir un linaje entero si cae en las manos equivocadas, ¿no creen? [SFX:madera_cruje]. Estoy aquí, en el ático de la casona, guardando estas pruebas en su lugar. Siento que el tío Elías me observa desde alguna de sus fotos viejas, con esa mirada fija que nunca supe si era de orgullo o de advertencia. Al final, el Inspector Hernández hizo lo correcto, rompiendo su propia lealtad con el prestamista para salvar lo poco que quedaba de la decencia en el barrio.\n\nLo que me tiene un poco inquieto no es el caso en sí, sino cómo llegó a mis manos. Esta caja, la número once, traía una etiqueta nueva. Mi nombre, Julián, estaba escrito con una caligrafía idéntica a las notas que el tío Elías dejó en los márgenes de sus libros de registro. [SFX:llave_cerradura]. Es como si el remitente anónimo supiera exactamente cuándo estoy listo para heredar no solo la casa, sino sus sombras.\n\nPero miren esto que encontré al fondo, debajo de los informes. Es un sobre negro, pesado, sin el lacre rojo habitual. Está envuelto en una cadena finísima y cerrado con un candado pequeño. [SFX:cadenas]. Solo tiene escrito el número ciento ochenta. No tengo la llave y, siendo honesto, no sé si quiero encontrarla. ¿Ustedes qué harían? ¿Lo dejarían cerrado o buscarían qué hay detrás de ese metal? Los leo en los comentarios. Suscríbanse, porque todavía quedan muchos archivos esperando en la loma de Real de Ánimas."
+    }
+   ],
+   "meta": {
+    "titulo": "El Caso Montoya: El polvo del silencio | Parte 2",
+    "descricao": "La investigación avanza entre sombras y susurros. Cada pista revela una mentira más profunda. ¿Quién oculta la verdad tras la reliquia familiar?",
+    "tags": [
+     "Caso Montoya",
+     "Polvo de la Empatía",
+     "misterio",
+     "asesinato encubierto",
+     "reliquia familiar",
+     "suspenso",
+     "investigación",
+     "paranormal",
+     "realidad y superstición",
+     "archivos Valcárcel",
+     "parte 2",
+     "youtube misterios"
+    ],
+    "texto_capa": "SOMBRA MORTAL"
+   }
+  }
+ },
+ "k": 7,
+ "temporada": 1,
+ "id": "20261227-montoya"
+}
