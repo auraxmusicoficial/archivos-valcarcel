@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 25,
+   "views": 26,
    "likes": 0,
    "coment": 1
   },
@@ -331,7 +331,7 @@
    "titulo": "La carta de la viuda | El Caso Mendoza · Parte 1 · Cap. 3 #shorts",
    "publicado": "2026-12-25T15:00:30Z",
    "status": "public",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "coment": 0
   },
@@ -340,7 +340,7 @@
    "titulo": "El informe del 52 | El Caso Mendoza · Parte 1 · Cap. 4 #shorts",
    "publicado": "2026-12-25T22:00:10Z",
    "status": "public",
-   "views": 7,
+   "views": 8,
    "likes": 1,
    "coment": 0
   },
@@ -367,7 +367,7 @@
    "titulo": "El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7 #shorts",
    "publicado": "2026-12-26T22:00:19Z",
    "status": "public",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "coment": 0
   },
@@ -393,6 +393,33 @@
    "id": "huUPsBUPLsk",
    "titulo": "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2 #shorts",
    "publicado": "2026-12-26T15:46:09Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "B514WWqylqI",
+   "titulo": "El titular de mil novecientos cincuenta | El Caso Márquez · Parte 1 · ",
+   "publicado": "2026-12-27T10:10:25Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "Ign1jRLEuDg",
+   "titulo": "La amenaza sobre la almohada | El Caso Márquez · Parte 1 · Cap. 4 #sho",
+   "publicado": "2026-12-27T10:16:26Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "uKJNFH089Ec",
+   "titulo": "La llave de latón que silenció a Emilia | El Caso Montoya · Parte 1 · ",
+   "publicado": "2026-12-27T12:17:45Z",
    "status": "private",
    "views": 0,
    "likes": 0,
