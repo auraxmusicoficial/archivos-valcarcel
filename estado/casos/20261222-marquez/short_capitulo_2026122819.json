@@ -1,0 +1,200 @@
+{
+ "titulo": "La amenaza sobre la almohada | El Caso Márquez · Parte 1 · Cap. 4",
+ "texto": "El Caso Márquez. Capítulo 4. Sé lo que viste en el pozo cuando tenías diez años\" [SFX:susurros]. Esa frase apareció escrita a máquina en una cuartilla sin firma [SFX:golpe_seco]. Carlos Márquez, el primogénito y ex guardia civil, la encontró pegada bajo su almohada mientras todos dormían [SFX:respiracion]. Carlos es un hombre corpulento, de mirada dura, que intentaba tapar la bancarrota de la finca familiar con desesperación [SFX:pasos]. Pero al leer ese papel, sus manos comenzaron a temblar [SFX:latido]. No llamó a las autoridades; cerró con cerrojo su dormitorio y apagó las luces [SFX:puerta_golpe]. Quien escribió esa nota conoce una escena que Carlos creyó sepultada en mil novecientos ochenta, en lo más profundo de las tierras familiares [SFX:madera_cruje]. Desde esa noche, Carlos duerme con una linterna encendida y un miedo que no cabe en esta casa [SFX:perro_lejos]. ¿Quién está vigilando sus pasos desde adentro? Sígueme para el capítulo 5. La Parte uno se estrena este lunes en el canal.",
+ "capitulo": 4,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 5 ➜",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the stone mansion Márquez at dusk, cold greys and deep blacks, fog rolling over the courtyard, harsh directional light from a lone lantern near the entrance",
+   "trecho": "El Caso Márquez. Capítulo 4.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122819_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "misty well night",
+   "trecho": "Sé lo que viste en el pozo cuando tenías diez años\" [SFX:susurros].",
+   "_conferido": true,
+   "_video": {
+    "id": 43024,
+    "url": "https://cdn.pixabay.com/video/2020/06/24/43024-434334069_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close-up detail of an old typewriter page on a wooden desk, typed line reads \"Sé lo que viste en el pozo cuando tenías diez años\", pale yellow wax seal glinting on the corner, harsh side light",
+   "trecho": "Esa frase apareció escrita a máquina en una cuartilla sin firma [SFX:golpe_seco].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot from behind",
+   "prompt_en": "Medium shot from behind Carlos Márquez standing in his dim bedroom, holding the typed page against his chest, smartphone screen faintly glowing on a nightstand, long shadows across stone walls",
+   "trecho": "Carlos Márquez, el primogénito y ex guardia civil, la encontró pegada bajo su almohada mientras todos dormían [SFX:respiracion].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "Low angle medium shot of Carlos Márquez, broad-shouldered, jaw set, looking out a small window at the foggy landscape, harsh light from the window edge accentuating his silhouette",
+   "trecho": "Carlos es un hombre corpulento, de mirada dura,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "old ledger pages",
+   "trecho": "que intentaba tapar la bancarrota de la finca familiar con desesperación [SFX:pasos].",
+   "_conferido": true,
+   "_video": {
+    "id": 111280,
+    "url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of Carlos' trembling hands gripping the 1955 account book, pages fluttering, candlelight flickering, wax seal on the page glistening",
+   "trecho": "Pero al leer ese papel, sus manos comenzaron a temblar [SFX:latido].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122819_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Point of view",
+   "prompt_en": "Point-of-view shot from inside Carlos' bedroom door as he slides the heavy iron lock bolt into place, darkness swallowing the room, smartphone screen still lit on the bedside table",
+   "trecho": "No llamó a las autoridades; cerró con cerrojo su dormitorio y apagó las luces [SFX:puerta_golpe].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of Carlos crouching at the old well, a black wax figurine half-submerged in the water, his lantern casting a cold circle of light, fog swirling above the well mouth",
+   "trecho": "Quien escribió esa nota conoce una escena que Carlos creyó sepultada en mil novecientos ochenta,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122819_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "busca_en": "night fog forest",
+   "trecho": "en lo más profundo de las tierras familiares [SFX:madera_cruje].",
+   "_conferido": true,
+   "_video": {
+    "id": 141158,
+    "url": "https://cdn.pixabay.com/video/2022/12/01/141158-777088846_large.mp4"
+   }
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of Carlos' face illuminated only by the weak glow of his smartphone, eyes wide, breath visible in the cold air, shadows of the stone walls pressing in",
+   "trecho": "Desde esa noche, Carlos duerme con una linterna encendida y un miedo que no cabe en esta casa [SFX:perro_lejos].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122819_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "creaking floorboard night",
+   "trecho": "¿Quién está vigilando sus pasos desde adentro? Sígueme para el capítulo 5.",
+   "_conferido": true,
+   "prompt_en": "creaking floorboard night, dark eerie cinematic scene matching: ¿Quién está vigilando sus pasos desde adentro? Sígueme para el capítulo 5.",
+   "_reuso": true
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Title card",
+   "prompt_en": "Title card overlay on a dark stone wall of the mansion, text reads \"La Parte uno se estrena este lunes en el canal\", pale yellow wax texture background, harsh directional light highlighting the letters",
+   "trecho": "La Parte uno se estrena este lunes en el canal.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
