@@ -1283,5 +1283,25 @@
   "quando": "2026-12-27T10:16",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-27T10:54",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: A ver, detengámonos un segundo aquí porque este detalle es f; IA cortou: Tengo la fotografía forense de esa llave justo frente a mí, "
+ },
+ {
+  "quando": "2026-12-27T10:58",
+  "tipo": "texto",
+  "msg": "corrigido (historia): IA cortou: Aquí entre nosotros, hay algo en esta llave de latón que vie; IA cortou: Si la miran de cerca, el arco tiene un desgaste muy particul; IA cortou: Y miren la carta de nuevo; el crujido del papel viejo casi p"
+ },
+ {
+  "quando": "2026-12-27T12:16",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-27T12:17",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
