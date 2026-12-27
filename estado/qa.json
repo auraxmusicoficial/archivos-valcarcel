@@ -1253,5 +1253,20 @@
   "quando": "2026-12-26T15:46",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-27T10:05",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Márquez. Capítulo 3."
+ },
+ {
+  "quando": "2026-12-27T10:10",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-27T10:10",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
  }
 ]

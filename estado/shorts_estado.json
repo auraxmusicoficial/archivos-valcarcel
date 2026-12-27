@@ -33,7 +33,8 @@
   "El tambor olvidado | El Caso Mendoza · Parte 2 · Cap. 5",
   "El viejo minero despedido | El Caso Mendoza · Parte 2 · Cap. 7",
   "El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1",
-  "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2"
+  "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2",
+  "El titular de mil novecientos cincuenta | El Caso Márquez · Parte 1 · Cap. 3"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -52,14 +53,9 @@
    "tipo": "casa",
    "caso": "20261207-monteverde",
    "arq": "estado/casos/20261207-monteverde/short_casa_2026121412.json"
-  },
-  "2026-12-28T15:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261222-marquez",
-   "arq": "estado/casos/20261222-marquez/short_capitulo_2026122812.json"
   }
  },
- "rodizio": 33,
+ "rodizio": 34,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,
