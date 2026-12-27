@@ -121,7 +121,8 @@ def frase_longa(d, parte, titulo="", recentes=()):
                "un DETALLE IMPOSIBLE (ej.: 'LA SOMBRA SE MOVIÓ SOLA', 'SU REFLEJO NO PARPADEÓ')"]
     estilo = estilos[(len(recentes) + parte) % len(estilos)]
     pers = [{"id": p.get("id"), "nombre": p.get("nombre"), "rol": p.get("rol") or p.get("papel")} for p in d.get("personajes", [])]
-    for _ in range(3):
+    reserva = ("", None)
+    for _ in range(4):
         r = CASO._json(f"Caso:\n{json.dumps(d, ensure_ascii=False)[:6000]}\nTítulo del video (Parte {parte}): {titulo}\n\n"
                        f"Escribe el TEXTO DE LA MINIATURA de YouTube de esta parte: de 2 a 5 palabras en español, en forma de {estilo}, "
                        "que dé ganas de hacer clic, con un detalle concreto de ESTE caso. Sin spoilers del final, sin el nombre del caso, "
@@ -129,10 +130,12 @@ def frase_longa(d, parte, titulo="", recentes=()):
                        f"personaje cuyo rostro debe mirar desde la miniatura (de esta lista): {json.dumps(pers, ensure_ascii=False)}. "
                        'Responde SOLO JSON: {"frase": "...", "personaje": "id"}', max_tokens=300)
         f = re.sub(r"[\"“”#*|]", "", str(r.get("frase", ""))).strip()
+        if 2 <= len(f.split()) <= 6 and len(f) <= 40 and not reserva[0]:
+            reserva = (f.upper(), r.get("personaje"))
         if 2 <= len(f.split()) <= 6 and len(f) <= 40 and f.upper() not in [x.upper() for x in recentes] \
                 and not any(f.upper().split()[0] == x.upper().split()[0] for x in recentes[-2:] if x):
             return f.upper(), r.get("personaje")
-    return "", None
+    return reserva   # nenhuma bem diferente das recentes: usa a melhor que saiu
 
 
 def retrato_de(pasta_caso, pid=None, semente=0):
