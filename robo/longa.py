@@ -419,7 +419,10 @@ def render(caso, parte, pasta, tmp, rnd=None):
         if not d.get("piloto"):   # estilo novo (27/12/2026): rosto + 2 a 5 palavras grandes
             try:
                 import capas
-                frase, pid = capas.frase_longa(d, parte, P["meta"].get("titulo", ""))
+                import glob as _g
+                rec = [json.load(open(f)).get("partes", {}).get(k, {}).get("meta", {}).get("frase_capa", "")
+                       for f in sorted(_g.glob(str(Path(pasta).parent / "*" / "caso.json")))[-6:] for k in ("1", "2")]
+                frase, pid = capas.frase_longa(d, parte, P["meta"].get("titulo", ""), [r for r in rec if r])
                 if frase:
                     capas.longa(capas.fundo_de(pasta, parte, melhor) or melhor,
                                 capas.retrato_de(pasta, pid, parte), capas.linhas_de(frase), parte, cp)

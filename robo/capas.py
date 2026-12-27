@@ -111,19 +111,26 @@ def linhas_de(frase, n_max=3):
     return [" ".join(p[i:i + tam]) for i in range(0, len(p), tam)]
 
 
-def frase_longa(d, parte, titulo=""):
-    """A IA escolhe a frase (2 a 5 palavras, sem spoiler) e o personagem que olha da capa."""
+def frase_longa(d, parte, titulo="", recentes=()):
+    """A IA escolhe a frase (2 a 5 palavras, sem spoiler) e o personagem que olha da capa. Varia o tipo de frase."""
     import caso as CASO
+    recentes = list(recentes)[-8:]
+    estilos = ["una ADVERTENCIA en imperativo (ej.: 'NUNCA ABRAS LA VENTANA', 'NO MIRES EL ESPEJO')",
+               "una AFIRMACIÓN inquietante (ej.: 'NO ESTABA SOLO EN EL POZO', 'ALGO VIVÍA EN LA MINA')",
+               "una PREGUNTA que no empiece con '¿Quién' (ej.: '¿POR QUÉ NADIE VOLVIÓ?', '¿QUÉ HABÍA EN LA CAJA?')",
+               "un DETALLE IMPOSIBLE (ej.: 'LA SOMBRA SE MOVIÓ SOLA', 'SU REFLEJO NO PARPADEÓ')"]
+    estilo = estilos[(len(recentes) + parte) % len(estilos)]
     pers = [{"id": p.get("id"), "nombre": p.get("nombre"), "rol": p.get("rol") or p.get("papel")} for p in d.get("personajes", [])]
     for _ in range(3):
         r = CASO._json(f"Caso:\n{json.dumps(d, ensure_ascii=False)[:6000]}\nTítulo del video (Parte {parte}): {titulo}\n\n"
-                       "Escribe el TEXTO DE LA MINIATURA de YouTube de esta parte: de 2 a 5 palabras en español, una pregunta o una "
-                       "advertencia inquietante que dé ganas de hacer clic (ej.: 'NUNCA ABRAS LA VENTANA', '¿QUIÉN LLORA EN EL RÍO?', "
-                       "'NO ESTABA SOLO EN EL POZO'). Sin spoilers del final, sin el nombre del caso, sin 'parte'. Elige también el "
+                       f"Escribe el TEXTO DE LA MINIATURA de YouTube de esta parte: de 2 a 5 palabras en español, en forma de {estilo}, "
+                       "que dé ganas de hacer clic, con un detalle concreto de ESTE caso. Sin spoilers del final, sin el nombre del caso, "
+                       f"sin 'parte'. Muy distinta de estas miniaturas recientes del canal: {recentes}. Elige también el "
                        f"personaje cuyo rostro debe mirar desde la miniatura (de esta lista): {json.dumps(pers, ensure_ascii=False)}. "
                        'Responde SOLO JSON: {"frase": "...", "personaje": "id"}', max_tokens=300)
         f = re.sub(r"[\"“”#*|]", "", str(r.get("frase", ""))).strip()
-        if 2 <= len(f.split()) <= 6 and len(f) <= 40:
+        if 2 <= len(f.split()) <= 6 and len(f) <= 40 and f.upper() not in [x.upper() for x in recentes] \
+                and not any(f.upper().split()[0] == x.upper().split()[0] for x in recentes[-2:] if x):
             return f.upper(), r.get("personaje")
     return "", None
 

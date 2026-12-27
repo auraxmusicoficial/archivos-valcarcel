@@ -1088,6 +1088,7 @@ def recapas():
     """Troca as capas dos vídeos longos ainda agendados pelo estilo novo (27/12/2026)."""
     import capas
     from youtube import capa as enviar_capa
+    recentes = []
     for x in ler(EST / "publicados.json", []):
         if x.get("tipo") != "longo" or x["publica"] <= iso(agora()) or not x.get("caso"):
             continue
@@ -1095,7 +1096,8 @@ def recapas():
         if not c:
             continue
         parte = int(x.get("parte") or 1); d = c["dossie"]; m = c["partes"][str(parte)]["meta"]
-        frase, pid = capas.frase_longa(d, parte, m.get("titulo", ""))
+        frase, pid = capas.frase_longa(d, parte, m.get("titulo", ""), recentes)
+        recentes.append(frase)
         fundo = capas.fundo_de(pc, parte)
         if not frase or not fundo:
             print("sem frase ou imagem para", x["titulo"][:50]); continue
