@@ -15,7 +15,9 @@ PROIBIDO = re.compile(r"christmas|xmas|santa|halloween|pumpkin|costume|toy|carto
                       r"cell|biology|microscop|virus|bacteri|dna|science|medical|abstract|particle|digital|technolog|futur|neon|"
                       r"hologram|cgi|render|3d|animation|motion graphic|tent|camping|boat|sail|kayak|lake|guitar|music|dance|"
                       r"dancer|yoga|woman body|silhouette of woman|model|smartphone|phone|car |cars|highway|road trip|skyscraper|tall building|downtown|urban|"
-                      r"shanghai|tokyo|new york|dubai|singapore|hong kong|las vegas|times square", re.I)
+                      r"shanghai|tokyo|new york|dubai|singapore|hong kong|las vegas|times square|"
+                      r"test pattern|color bars|colour bars|\btv\b|television|screen|monitor|heart|love|valentine|romantic|"
+                      r"deer|stag|elk|reindeer|wildlife", re.I)   # 27/12/2026: tela de teste de TV, copo de coração e cervo apareceram nos Shorts
 ESCURO = re.compile(r"night|dark|candle|fog|mist|storm|rain|shadow|lamp|fire|moon|thunder|smoke|ghost|old|abandoned|creepy|horror", re.I)
 
 
@@ -413,7 +415,19 @@ def render(caso, parte, pasta, tmp, rnd=None):
     melhor = melhor or next((pasta / pl["_arquivo"] for s in P["secoes"] for pl in s.get("planos", []) if pl.get("_arquivo")), None)
     cp = Path(tmp).parent / f"capa{parte}.jpg"
     if melhor:
-        capa(d, P["meta"], parte, melhor, cp)
+        feita = False
+        if not d.get("piloto"):   # estilo novo (27/12/2026): rosto + 2 a 5 palavras grandes
+            try:
+                import capas
+                frase, pid = capas.frase_longa(d, parte, P["meta"].get("titulo", ""))
+                if frase:
+                    capas.longa(capas.fundo_de(pasta, parte, melhor) or melhor,
+                                capas.retrato_de(pasta, pid, parte), capas.linhas_de(frase), parte, cp)
+                    P["meta"]["frase_capa"] = frase; feita = True
+            except Exception as e:
+                print("AVISO capa nova falhou, uso a antiga:", e)
+        if not feita:
+            capa(d, P["meta"], parte, melhor, cp)
     capitulos = []
     for (a, _), s in zip(secs_t, P["secoes"]):
         a = 0 if not capitulos else a

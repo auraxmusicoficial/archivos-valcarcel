@@ -38,10 +38,16 @@ def mixar_audio(ent, fc, saida, total, tmp):
     return saida
 
 
-def juntar(video, audio, ass, total, saida, fontes, extra):
-    """Vídeo + legendas + áudio já mixado (WAV) → MP4 final."""
-    run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", audio,
-         "-filter_complex", f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={fontes}[v]", "-map", "[v]", "-map", "1:a",
+def juntar(video, audio, ass, total, saida, fontes, extra, capa=None, capa_seg=1.0):
+    """Vídeo + legendas + áudio já mixado (WAV) → MP4 final. capa: imagem que cobre o primeiro instante (capa do Short)."""
+    ent = ["-i", video, "-i", audio]
+    fc = f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={fontes}[v]"
+    if capa and Path(capa).exists():
+        ent += ["-loop", "1", "-t", f"{capa_seg + 0.5:.2f}", "-i", str(capa)]
+        fc = (f"[0:v]trim=0:{total:.2f},ass='{ass}':fontsdir={fontes}[v0];[2:v]setpts=PTS-STARTPTS[cp];"
+              f"[v0][cp]overlay=0:0:eof_action=pass:enable='lt(t,{capa_seg:.2f})'[v]")
+    run(["ffmpeg", "-y", "-v", "error", *ent,
+         "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
          "-t", f"{total:.2f}", *extra, saida])
     return saida
 

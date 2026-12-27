@@ -100,7 +100,7 @@ def render(short, planos, base, saida, tmp, parte, semente=0):
     from comum import mixar_audio, juntar
     mixar_audio(ent, fc, tmp / "mix.wav", total, tmp)
     juntar(tmp / "visual.mp4", tmp / "mix.wav", ass, total, saida, FONTES,
-           ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart"])
+           ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart"], capa=short.get("capa_png"))
     import revisor   # revisor automático antes de publicar
     rev = revisor.revisar(saida, "Short vertical de Los Archivos Valcárcel: " + re.sub(r"\[[^\]]*\]", "", short["texto"])[:300],
                           short.get("epoca", ""), ass=ass, w=W, h=H, fps=FPS, fontes=FONTES)

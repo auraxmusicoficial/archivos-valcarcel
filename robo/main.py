@@ -496,6 +496,17 @@ def fazer_short(teste=False, alvo=None):
     import shorts
     pasta = RAIZ / "saida" / f"short_{alvo.strftime('%Y%m%d%H')}"; pasta.mkdir(parents=True, exist_ok=True)
     parte = {"resumo1": 1, "resumo2": 2}.get(tipo, 0)
+    try:   # capa do Short (27/12/2026): quadro desenhado no primeiro instante, no estilo das capas novas
+        import capas
+        gancho = re.sub(r"#\w+", "", (s.get("titulo") or "")).split("|")[0].strip()
+        img1 = next((pc / pl["_arquivo"] for pl in s["planos"] if pl.get("tipo") == "img" and pl.get("_arquivo") and (pc / pl["_arquivo"]).exists()), None)
+        rt = capas.retrato_de(pc, None, int(alvo.strftime("%d%H"))) if tipo == "capitulo" else (LORE_RT / "elias.jpg")
+        fundo = capas.fundo_de(pc, int(alvo.strftime("%d%H")), img1)
+        if gancho and fundo:
+            s["capa_png"] = str(capas.short(fundo, rt, capas.linhas_de(gancho), f"CAP. {s['capitulo']}" if s.get("capitulo") else "ARCHIVO",
+                                            pasta / "capa_short.jpg"))
+    except Exception as e:
+        print("AVISO capa do Short falhou:", e)
     video, motor = shorts.render(s, s["planos"], pc, pasta / "short.mp4", pasta / "tmp", parte, semente=int(alvo.strftime("%d%m")))
     print(f"Short pronto ({tipo}): {s.get('titulo')} ({dur(video):.0f}s, voz {motor})")
     if teste:
@@ -1073,7 +1084,32 @@ def redes_longo(video, titulo, descricao, slot):
         print("AVISO Buffer (vídeo longo):", str(e)[:200]); return {}
 
 
+def recapas():
+    """Troca as capas dos vídeos longos ainda agendados pelo estilo novo (27/12/2026)."""
+    import capas
+    from youtube import capa as enviar_capa
+    for x in ler(EST / "publicados.json", []):
+        if x.get("tipo") != "longo" or x["publica"] <= iso(agora()) or not x.get("caso"):
+            continue
+        pc = CASOS / x["caso"]; c = ler(pc / "caso.json", None)
+        if not c:
+            continue
+        parte = int(x.get("parte") or 1); d = c["dossie"]; m = c["partes"][str(parte)]["meta"]
+        frase, pid = capas.frase_longa(d, parte, m.get("titulo", ""))
+        fundo = capas.fundo_de(pc, parte)
+        if not frase or not fundo:
+            print("sem frase ou imagem para", x["titulo"][:50]); continue
+        arq = RAIZ / "saida" / f"recapa_{x['video_id']}.jpg"; arq.parent.mkdir(parents=True, exist_ok=True)
+        capas.longa(fundo, capas.retrato_de(pc, pid, parte), capas.linhas_de(frase), parte, arq)
+        enviar_capa(x["video_id"], arq)
+        m["frase_capa"] = frase; salvar(pc / "caso.json", c)
+        print("capa nova:", x["titulo"][:60], "→", frase)
+    git_salvar("valcarcel: capas novas nos vídeos agendados")
+
+
 def main():
+    if "recapas" in sys.argv:
+        return recapas()
     if "testebuffer" in sys.argv:   # só confere a chave e as redes conectadas (não posta nada)
         import redes
         print("chave do Buffer presente:", redes.ativo())
