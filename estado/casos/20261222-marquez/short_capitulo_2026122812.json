@@ -1,0 +1,178 @@
+{
+ "titulo": "El titular de mil novecientos cincuenta | El Caso Márquez · Parte 1 · Cap. 3",
+ "texto": "El Caso Márquez. Capítulo 3. Mil novecientos cincuenta y cinco [SFX:reloj]. Esa es la fecha impresa en este recorte de prensa amarillento que alguien dobló cuatro veces en el expediente [SFX:madera_cruje]. El titular dice: \"Continúa la búsqueda del menor desaparecido en la sierra\". Seis décadas después, en dos mil veintidós, una joven de veintidós años llamada Lucía Márquez llega a Villalba [SFX:pasos]. Afirma ser hija ilegítima del patriarca recién sepultado y reclama lo que por ley le pertenece [SFX:puerta_cruje]. Los Márquez la miran con terror, no por la herencia, sino por su rostro [SFX:susurros]. En el pueblo dicen que Lucía es idéntica a una fotografía que ya nadie conserva [SFX:campana]. El frío se instaló en la casona desde su llegada, y los perros no han dejado de aullar hacia la sierra [SFX:perro_lejos]. ¿Qué vino a buscar realmente a esta casa de piedra? Sígueme para el capítulo 4. La Parte uno se estrena este lunes en el canal.",
+ "capitulo": 3,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 4 ➜",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, dim interior: weathered stone façade of La Casona Márquez with a yellowed newspaper pinned to the door",
+   "prompt_en": "Wide establishing shot of an old stone manor in a misty Spanish village, night, cold greys palette, harsh directional light from a lantern, newspaper clamped to the door, no faces visible",
+   "trecho": "El Caso Márquez. Capítulo 3. Mil novecientos cincuenta y cinco [SFX:reloj].",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122812_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up detail shot: yellowed newspaper folded four times, creases visible",
+   "prompt_en": "Close-up of a folded 1955 newspaper article on a wooden table, soft candlelight, cold greys and pale yellow wax tones, focus on paper texture, no text readable",
+   "trecho": "Esa es la fecha impresa en este recorte de prensa amarillento que alguien dobló cuatro veces en el expediente [SFX:madera_cruje].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot: newspaper headline partially visible, hands of an unseen person turning the page",
+   "prompt_en": "Medium shot of a vintage newspaper on a desk, hand reaching to turn the page, dim lamp glow, shadows lengthening, cold greys palette",
+   "trecho": "El titular dice: \"Continúa la búsqueda del menor desaparecido en la sierra\".",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle medium shot, street at dusk: young woman with a suitcase walks toward the stone doorway of the manor",
+   "prompt_en": "Low angle medium shot of a young woman in 2022 rural clothing arriving at a stone manor entrance, fog low, street lanterns flickering, cold greys and deep blacks, no modern devices visible",
+   "trecho": "Seis décadas después, en dos mil veintidós, una joven de veintidós años llamada Lucía Márquez llega a Villalba [SFX:pasos].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p3",
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Two‑shot over the shoulder: Lucía Márquez stands before Teresa Márquez at a wooden kitchen table, tension palpable",
+   "prompt_en": "Two‑shot over the shoulder of a woman confronting another at an old kitchen table, candlelight casting long shadows, cold greys palette, no modern objects",
+   "trecho": "Afirma ser hija ilegítima del patriarca recién sepultado y reclama lo que por ley le pertenece [SFX:puerta_cruje].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122812_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [
+    "p1",
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up of faces partially hidden: Carlos and María Luz Márquez exchange terrified glances, eyes wide, mouths slightly open",
+   "prompt_en": "Close‑up of two middle‑aged faces in half‑shadow, eyes reflecting fear, candlelight flickering, cold greys and pale yellow wax tones",
+   "trecho": "Los Márquez la miran con terror, no por la herencia, sino por su rostro [SFX:susurros].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Detail shot: empty picture frame hanging on a wall, dust motes swirling in the beam of a single lamp",
+   "prompt_en": "Detail shot of an empty antique picture frame on a stone wall, dust illuminated by a solitary lamp, cold greys palette, no visible text",
+   "trecho": "En el pueblo dicen que Lucía es idéntica a una fotografía que ya nadie conserva [SFX:campana].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, night exterior: dogs silhouetted against a dimly lit doorway, howling",
+   "busca_en": "dogs howling night",
+   "trecho": "El frío se instaló en la casona desde su llegada,",
+   "_conferido": true,
+   "prompt_en": "dogs howling night, dark eerie cinematic scene matching: El frío se instaló en la casona desde su llegada,",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Silhouette detail: two dogs at the manor entrance, a black wax figurine perched on the windowsill catching the faint light",
+   "prompt_en": "Silhouette of two dogs at a stone doorway, black wax figurine on a windowsill illuminated by moonlight, cold greys and deep blacks, atmospheric",
+   "trecho": "y los perros no han dejado de aullar hacia la sierra [SFX:perro_lejos].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Wide shot of the old well: circular stone mouth, iron key hanging on a rusted hook nearby, mist swirling",
+   "prompt_en": "Wide shot of an ancient stone well in a foggy field, circular opening, iron key on a rusted hook, cold greys palette, harsh directional light from a lantern",
+   "trecho": "¿Qué vino a buscar realmente a esta casa de piedra?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122812_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Establishing shot, misty mountain road at night, headlights off, only the glow of distant lanterns",
+   "busca_en": "foggy mountain road night",
+   "trecho": "Sígueme para el capítulo 4.",
+   "_conferido": true,
+   "_video": {
+    "id": 40034,
+    "url": "https://cdn.pixabay.com/video/2020/05/24/40034-424911925_large.mp4"
+   }
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close‑up of an open ledger: 1955 accounting book pages flutter, candle flame flickering over the ink",
+   "prompt_en": "Close‑up of an old leather‑bound accounting ledger from 1955, pages turning in a draft, candle flame casting soft light, cold greys and pale yellow wax tones",
+   "trecho": "La Parte uno se estrena este lunes en el canal.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122812_11.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
