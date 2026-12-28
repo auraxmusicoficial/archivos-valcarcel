@@ -7658,7 +7658,12 @@
        "trecho": "Siento que el tío Elías me observa desde alguna de sus fotos viejas, con esa mirada fija que nunca supe si era de orgullo o de advertencia.",
        "_alvo": "img/p2_6_9.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 123824,
+        "url": "https://cdn.pixabay.com/video/2022/07/11/123824-729439888_large.mp4"
+       }
       },
       {
        "n": 10,
@@ -7741,21 +7746,28 @@
        "trecho": "Pero miren esto que encontré al fondo, debajo de los informes. Es un sobre negro, pesado, sin el lacre rojo habitual.",
        "_alvo": "img/p2_6_14.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_video": {
+        "id": 208621,
+        "url": "https://cdn.pixabay.com/video/2024/04/19/208621_large.mp4"
+       }
       },
       {
        "n": 15,
-       "tipo": "vid",
+       "tipo": "img",
        "personajes": [],
        "escenario": "e1",
        "objetos": [],
        "encuadre": "Medium shot, side view: The black envelope wrapped in a fine chain, a tiny padlock securing it, the number “180” etched faintly on the lock.",
-       "prompt_en": "medium side shot, black envelope chained, tiny padlock with faint 180 engraving, dim attic lighting",
+       "prompt_en": "dust light beam dark, dark eerie cinematic scene matching: Está envuelto en una cadena finísima y cerrado con un candado pequeño. . Solo tiene escrito el número ciento ochenta.",
        "busca_en": "dust light beam dark",
        "trecho": "Está envuelto en una cadena finísima y cerrado con un candado pequeño. [SFX:cadenas]. Solo tiene escrito el número ciento ochenta.",
        "_alvo": "img/p2_6_15.jpg",
        "_modo": "cierre",
-       "_reuso": true
+       "_reuso": true,
+       "_conferido": true,
+       "_arquivo": "img/p2_6_1.jpg"
       },
       {
        "n": 16,
