@@ -5082,7 +5082,405 @@
        "pregunta": "¿Quién dejó caer la llave?"
       }
      ],
-     "texto": "Retomamos el archivo número ciento veintiuno, la segunda parte de este Caso Montoya que nos dejó con más preguntas que certezas. Si se perdieron la primera parte, solo les diré que una llave de latón en el bolsillo de un hombre desesperado es, casi siempre, una sentencia de muerte. Pero en esta familia, nada es tan simple como parece. [SFX:madera_cruje] Vamos a abrir el segundo sobre de la caja once, a ver si logramos entender qué pasó realmente en esa biblioteca antes de que el silencio lo cubriera todo.\n\nCiudad de México, mil novecientos veintisiete. La biblioteca de los Montoya es un espacio donde el tiempo parece haberse espesado como el aceite. El aire huele a polvo viejo, a cuero de libros antiguos y a ese aroma herbal, dulzón y punzante, que emana del frasco de ámbar sobre la mesa. Doña Emilia está sentada frente a su hermano Arturo, cuya sombra se proyecta alargada y trémula bajo la luz mortecina de los faroles de gas. [SFX:pasos] Arturo camina con un nerviosismo eléctrico, los dedos le tiemblan mientras se ajusta el nudo de la corbata. \"No puedes vender la casa, Arturo\", dice ella con una voz que suena como hojas secas frotándose entre sí. \"Salazar no quiere solo el dinero. He visto sus ojos cuando mira ese frasco. Tiene hambre de algo que no se compra con monedas, y tú le estás abriendo la puerta\".\n\nArturo se detiene frente a un panel de madera tallada en la pared este. Saca de su chaleco una pesada llave de latón con forma de calavera, una reliquia que brilla con un tono opaco. La introduce en la cerradura con un movimiento brusco, casi violento. [SFX:llave_cerradura] El metal chirría, pero la cerradura no cede ni un milímetro. \"Maldita sea, Emilia, los números no perdonan. Esta llave era de nuestro padre, debería abrir todos los secretos de esta habitación, pero no gira\". Lo que Arturo no nota, o prefiere ignorar en su desesperación, es que el desgaste del latón es asimétrico, como si alguien con manos mucho más rudas y un agarre distinto la hubiera usado con frecuencia fuera de estas paredes.\n\nA lo lejos, el repique metálico de la campana del convento corta el silencio de la noche como un hachazo. [SFX:campana] Doña Emilia se queda sola cuando su hermano sale de la habitación hecho una furia, dejando su abrigo colgado en el perchero tras de sí. Ella se acerca a la ventana. El viento de abril golpea el vidrio con un lamento suave, casi un susurro. [SFX:susurros] Sostiene contra su pecho una carta escrita con caligrafía temblorosa, una advertencia desesperada. Mira el polvo grisáceo dentro del frasco. \"El polvo me alivia las pesadillas\", murmura con una respiración que empieza a volverse dificultosa, \"pero no sé si es seguro seguir confiando en lo que José me trae\". [SFX:respiracion]\n\nDe pronto, un crujido rompe la quietud desde el rincón en sombras, cerca de la puerta trasera que Arturo jura que está clausurada. [SFX:pasos] Una silueta se desliza con la familiaridad de quien conoce cada tabla que gime en esa casa. Mientras Emilia exhala un suspiro pesado, una mano firme deja caer la llave de latón en el bolsillo profundo del abrigo de Arturo. [SFX:golpe_seco] ¿Quién más tenía una copia de esa llave y por qué necesitaba que Arturo fuera el primer sospechoso antes del amanecer?"
+     "texto": "Retomamos el archivo número ciento veintiuno, la segunda parte de este Caso Montoya que nos dejó con más preguntas que certezas. Si se perdieron la primera parte, solo les diré que una llave de latón en el bolsillo de un hombre desesperado es, casi siempre, una sentencia de muerte. Pero en esta familia, nada es tan simple como parece. [SFX:madera_cruje] Vamos a abrir el segundo sobre de la caja once, a ver si logramos entender qué pasó realmente en esa biblioteca antes de que el silencio lo cubriera todo.\n\nCiudad de México, mil novecientos veintisiete. La biblioteca de los Montoya es un espacio donde el tiempo parece haberse espesado como el aceite. El aire huele a polvo viejo, a cuero de libros antiguos y a ese aroma herbal, dulzón y punzante, que emana del frasco de ámbar sobre la mesa. Doña Emilia está sentada frente a su hermano Arturo, cuya sombra se proyecta alargada y trémula bajo la luz mortecina de los faroles de gas. [SFX:pasos] Arturo camina con un nerviosismo eléctrico, los dedos le tiemblan mientras se ajusta el nudo de la corbata. \"No puedes vender la casa, Arturo\", dice ella con una voz que suena como hojas secas frotándose entre sí. \"Salazar no quiere solo el dinero. He visto sus ojos cuando mira ese frasco. Tiene hambre de algo que no se compra con monedas, y tú le estás abriendo la puerta\".\n\nArturo se detiene frente a un panel de madera tallada en la pared este. Saca de su chaleco una pesada llave de latón con forma de calavera, una reliquia que brilla con un tono opaco. La introduce en la cerradura con un movimiento brusco, casi violento. [SFX:llave_cerradura] El metal chirría, pero la cerradura no cede ni un milímetro. \"Maldita sea, Emilia, los números no perdonan. Esta llave era de nuestro padre, debería abrir todos los secretos de esta habitación, pero no gira\". Lo que Arturo no nota, o prefiere ignorar en su desesperación, es que el desgaste del latón es asimétrico, como si alguien con manos mucho más rudas y un agarre distinto la hubiera usado con frecuencia fuera de estas paredes.\n\nA lo lejos, el repique metálico de la campana del convento corta el silencio de la noche como un hachazo. [SFX:campana] Doña Emilia se queda sola cuando su hermano sale de la habitación hecho una furia, dejando su abrigo colgado en el perchero tras de sí. Ella se acerca a la ventana. El viento de abril golpea el vidrio con un lamento suave, casi un susurro. [SFX:susurros] Sostiene contra su pecho una carta escrita con caligrafía temblorosa, una advertencia desesperada. Mira el polvo grisáceo dentro del frasco. \"El polvo me alivia las pesadillas\", murmura con una respiración que empieza a volverse dificultosa, \"pero no sé si es seguro seguir confiando en lo que José me trae\". [SFX:respiracion]\n\nDe pronto, un crujido rompe la quietud desde el rincón en sombras, cerca de la puerta trasera que Arturo jura que está clausurada. [SFX:pasos] Una silueta se desliza con la familiaridad de quien conoce cada tabla que gime en esa casa. Mientras Emilia exhala un suspiro pesado, una mano firme deja caer la llave de latón en el bolsillo profundo del abrigo de Arturo. [SFX:golpe_seco] ¿Quién más tenía una copia de esa llave y por qué necesitaba que Arturo fuera el primer sospechoso antes del amanecer?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "Wide establishing shot of a dimly lit 1920s Mexican library interior, wooden bookshelves, dust motes swirling in amber gaslight, muted sepia palette",
+       "trecho": "Retomamos el archivo número ciento veintiuno, la segunda parte de este Caso Montoya que nos dejó con más preguntas que certezas.",
+       "_alvo": "img/p2_0_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_1.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of a nervous man in 1920s suit pulling a brass skull-shaped key from his coat pocket, candlelight flickering, shadows on his hand",
+       "trecho": "Si se perdieron la primera parte, solo les diré que una llave de latón en el bolsillo de un hombre desesperado es, casi siempre, una sentencia de muerte.",
+       "_alvo": "img/p2_0_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two-shot over the shoulder",
+       "prompt_en": "Two-shot over the shoulder of a woman and her brother seated at a heavy wooden table, gaslight casting long shadows, tension palpable",
+       "trecho": "Pero en esta familia, nada es tan simple como parece.",
+       "_alvo": "img/p2_0_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old envelope opening",
+       "trecho": "[SFX:madera_cruje] Vamos a abrir el segundo sobre de la caja once, a ver si logramos entender qué pasó realmente en esa biblioteca antes de que el silencio lo cubriera todo.",
+       "_conferido": true,
+       "_video": {
+        "id": 106885,
+        "url": "https://cdn.pixabay.com/video/2022/02/06/106885-674268702_large.mp4"
+       },
+       "_alvo": "img/p2_0_3.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide interior shot",
+       "prompt_en": "Wide interior shot of a 1920s Mexican library, oil-painted walls, thick wooden floorboards, amber gaslamps illuminating rows of leather-bound books",
+       "trecho": "Ciudad de México, mil novecientos veintisiete. La biblioteca de los Montoya es un espacio donde el tiempo parece haberse espesado como el aceite.",
+       "_alvo": "img/p2_0_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up detail of an amber glass vial filled with gray powder on a polished mahogany table, soft candlelight highlighting the swirling dust inside",
+       "trecho": "El aire huele a polvo viejo, a cuero de libros antiguos y a ese aroma herbal, dulzón y punzante, que emana del frasco de ámbar sobre la mesa.",
+       "_alvo": "img/p2_0_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Profile medium shot",
+       "prompt_en": "Profile medium shot of a woman seated opposite her brother, his elongated shadow cast by a flickering gaslamp, both dressed in 1920s attire",
+       "trecho": "Doña Emilia está sentada frente a su hermano Arturo, cuya sombra se proyecta alargada y trémula bajo la luz mortecina de los faroles de gas.",
+       "_alvo": "img/p2_0_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up on hands",
+       "prompt_en": "Close-up of trembling hands adjusting a cravat, 1920s suit jacket, gaslight reflecting on the fabric",
+       "trecho": "[SFX:pasos] Arturo camina con un nerviosismo eléctrico, los dedos le tiemblan mientras se ajusta el nudo de la corbata.",
+       "_alvo": "img/p2_0_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_22.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two-shot medium",
+       "prompt_en": "Two-shot medium of a woman speaking firmly, lips slightly pursed, brother listening with a tense expression, background of dark wooden shelves",
+       "trecho": "\"No puedes vender la casa, Arturo\", dice ella con una voz que suena como hojas secas frotándose entre sí. \"Salazar no quiere solo el dinero.",
+       "_alvo": "img/p2_0_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up on face",
+       "prompt_en": "Close-up on a woman's face, eyes narrowed, candlelight catching the fine lines of worry, faint smoke from a distant cigar visible",
+       "trecho": "He visto sus ojos cuando mira ese frasco. Tiene hambre de algo que no se compra con monedas, y tú le estás abriendo la puerta\".",
+       "_alvo": "img/p2_0_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_19.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot from behind",
+       "prompt_en": "Medium shot from behind a man standing before an intricately carved wooden panel, gaslamp halo outlining his silhouette",
+       "trecho": "Arturo se detiene frente a un panel de madera tallada en la pared este.",
+       "_alvo": "img/p2_0_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_11.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up detail of a brass skull-shaped key being withdrawn from a coat pocket, oil lamp glow highlighting the patina",
+       "trecho": "Saca de su chaleco una pesada llave de latón con forma de calavera, una reliquia que brilla con un tono opaco.",
+       "_alvo": "img/p2_0_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a man forcefully inserting the brass key into an old wooden lock, metal creaking, gaslight casting stark shadows",
+       "trecho": "La introduce en la cerradura con un movimiento brusco, casi violento. [SFX:llave_cerradura] El metal chirría, pero la cerradura no cede ni un milímetro. \"Maldita sea, Emilia, los números no perdonan.",
+       "_alvo": "img/p2_0_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up on key",
+       "prompt_en": "Close-up on the brass key, asymmetrical wear marks visible, amber light glinting off the uneven surface",
+       "trecho": "Esta llave era de nuestro padre, debería abrir todos los secretos de esta habitación, pero no gira\".",
+       "_alvo": "img/p2_0_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Extreme close-up",
+       "prompt_en": "Extreme close-up of the key's worn edges, showing rough, uneven abrasion suggesting heavy, rough-handed use",
+       "trecho": "Lo que Arturo no nota, o prefiere ignorar en su desesperación, es que el desgaste del latón es asimétrico, como si alguien con manos mucho más rudas y un agarre distinto la hubiera usado con frecuencia fuera de estas paredes.",
+       "_alvo": "img/p2_0_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Long shot",
+       "busca_en": "church bell toll",
+       "trecho": "A lo lejos, el repique metálico de la campana del convento corta el silencio de la noche como un hachazo.",
+       "_conferido": true,
+       "_video": {
+        "id": 98983,
+        "url": "https://cdn.pixabay.com/video/2021/11/26/98983-650523442_large.mp4"
+       },
+       "_alvo": "img/p2_0_15.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot exiting",
+       "prompt_en": "Medium shot of a man storming out of the library, coat flapping, his figure disappearing down a dark hallway, gaslight flickering",
+       "trecho": "[SFX:campana] Doña Emilia se queda sola cuando su hermano sale de la habitación hecho una furia, dejando su abrigo colgado en el perchero tras de sí.",
+       "_alvo": "img/p2_0_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_1.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot at window",
+       "prompt_en": "Medium shot of a woman approaching a tall leaded window, April wind rattling the panes, faint silhouette of the city beyond",
+       "trecho": "Ella se acerca a la ventana. El viento de abril golpea el vidrio con un lamento suave, casi un susurro.",
+       "_alvo": "img/p2_0_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_20.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up on hands",
+       "prompt_en": "Close-up of trembling hands clutching a handwritten letter, the amber vial of gray powder placed beside it, candlelight casting soft glow",
+       "trecho": "[SFX:susurros] Sostiene contra su pecho una carta escrita con caligrafía temblorosa, una advertencia desesperada. Mira el polvo grisáceo dentro del frasco.",
+       "_alvo": "img/p2_0_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Medium close-up of a woman whispering into the dim room, breath visible, eyes focused on the swirling powder inside the vial",
+       "trecho": "\"El polvo me alivia las pesadillas\", murmura con una respiración que empieza a volverse dificultosa, \"pero no sé si es seguro seguir confiando en lo que José me trae\".",
+       "_alvo": "img/p2_0_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "rain window night",
+       "trecho": "[SFX:respiracion]\n\nDe pronto, un crujido rompe la quietud desde el rincón en sombras, cerca de la puerta trasera que Arturo jura que está clausurada.",
+       "_conferido": true,
+       "prompt_en": "creaking floorboard, dark eerie cinematic scene matching: \n\nDe pronto, un crujido rompe la quietud desde el rincón en sombras, cerca de la puerta trasera que Arturo jura que está clausurada.",
+       "_alvo": "img/p2_0_20.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle silhouette",
+       "prompt_en": "Low angle silhouette of a figure slipping along the shadowed edge of the library, footfall barely audible on old wooden boards",
+       "trecho": "[SFX:pasos] Una silueta se desliza con la familiaridad de quien conoce cada tabla que gime en esa casa.",
+       "_alvo": "img/p2_0_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_9.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail",
+       "prompt_en": "Close-up of a hand slipping the brass key into the deep pocket of a coat, fingers tightening around it, gaslight glinting on metal",
+       "trecho": "Mientras Emilia exhala un suspiro pesado, una mano firme deja caer la llave de latón en el bolsillo profundo del abrigo de Arturo.",
+       "_alvo": "img/p2_0_22.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_0_22.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot with depth",
+       "prompt_en": "Medium shot showing the empty doorway in the library, the brass key now hidden inside the coat pocket, lingering dust motes and faint cigar smoke filling the frame",
+       "trecho": "[SFX:golpe_seco] ¿Quién más tenía una copia de esa llave y por qué necesitaba que Arturo fuera el primer sospechoso antes del amanecer?",
+       "_alvo": "img/p2_0_23.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_1.jpg"
+      }
+     ]
     },
     {
      "titulo": "La sombra del juego",
@@ -5124,7 +5522,346 @@
        "pregunta": "¿Quién tiene el control del polvo?"
       }
      ],
-     "texto": "La respuesta a esa pregunta está a unas cuantas calles de la casa Montoya, cruzando el empedrado hacia la Taberna de Salazar. [SFX:puerta_cruje] El aire aquí es denso, una mezcla de humo de puro y sudor de hombres que lo han perdido todo. Don Federico Salazar observa a Arturo Montoya desde el otro lado de una mesa de madera manchada de alcohol. Frente a ellos, un mapa del barrio de San Juan tiene marcas rojas sobre la taberna y la casona de los Montoya. Arturo está pálido, sus manos tiemblan mientras el sonido rítmico de los dados golpea el tablero. [SFX:golpe_seco] \"Necesito tiempo, Federico\", suplica Arturo, con la voz rota por el miedo. Salazar exhala un humo grisáceo que se parece demasiado al polvo del frasco de su hermana. \"El tiempo es un lujo que ya no tienes, Arturo. El polvo es mi mercancía, hermano, y tú solo eres el transporte\", dice Salazar con una voz grave, pausada, que suena como el roce de una lija sobre madera vieja.\n\nMientras tanto, en la Calle de la Palma, el rugido de un motor rompe la calma de la noche. [SFX:perro_lejos] Un Ford Modelo T avanza penosamente entre los baches, sus faros amarillentos cortando la neblina. José Rivera, con el rostro manchado de grasa negra, limpia sus manos con un trapo sucio en la penumbra de su taller. [SFX:golpe_seco] Suena un martillo contra el metal de un chasis desarmado, un eco metálico que rebota en las paredes de adobe. Rivera no parece un hombre de reliquias, pero en su mesa de trabajo, junto a las llaves inglesas, brilla una llave de latón con forma de calavera. \"El cliente me pidió un motor, no un polvo\", murmura Rivera para sí mismo, mirando un frasco de ámbar que guarda un residuo grisáceo en el fondo. Sabe que lo que Doña Emilia inhalaba para sus pesadillas no era una bendición familiar. El polvo no es lo que parece; es el rastro de una deuda que se cobra con la respiración. [SFX:vidrio_roto]\n\nPero la justicia en 1927 camina despacio, aunque con paso firme. El Inspector Hernández entra en el taller de Rivera, sus botas resonando contra el suelo frío. [SFX:pasos] No viene a hablar de reparaciones. En su mano sostiene la carta que Emilia escribió a su hermano antes de colapsar, esa caligrafía temblorosa que ahora es una prueba judicial. Hernández mira a Rivera, luego a la llave, y finalmente al frasco de belladona. El olor dulce y opresivo de la planta flota en el aire, mezclado con el aceite quemado. [SFX:respiracion] La pregunta ya no es solo quién entró en la biblioteca, sino quién tiene realmente el control de ese polvo que convierte la agonía en un silencio eterno. ¿Podrá el Inspector confrontar a Salazar antes de que el mapa del barrio termine de teñirse de rojo?"
+     "texto": "La respuesta a esa pregunta está a unas cuantas calles de la casa Montoya, cruzando el empedrado hacia la Taberna de Salazar. [SFX:puerta_cruje] El aire aquí es denso, una mezcla de humo de puro y sudor de hombres que lo han perdido todo. Don Federico Salazar observa a Arturo Montoya desde el otro lado de una mesa de madera manchada de alcohol. Frente a ellos, un mapa del barrio de San Juan tiene marcas rojas sobre la taberna y la casona de los Montoya. Arturo está pálido, sus manos tiemblan mientras el sonido rítmico de los dados golpea el tablero. [SFX:golpe_seco] \"Necesito tiempo, Federico\", suplica Arturo, con la voz rota por el miedo. Salazar exhala un humo grisáceo que se parece demasiado al polvo del frasco de su hermana. \"El tiempo es un lujo que ya no tienes, Arturo. El polvo es mi mercancía, hermano, y tú solo eres el transporte\", dice Salazar con una voz grave, pausada, que suena como el roce de una lija sobre madera vieja.\n\nMientras tanto, en la Calle de la Palma, el rugido de un motor rompe la calma de la noche. [SFX:perro_lejos] Un Ford Modelo T avanza penosamente entre los baches, sus faros amarillentos cortando la neblina. José Rivera, con el rostro manchado de grasa negra, limpia sus manos con un trapo sucio en la penumbra de su taller. [SFX:golpe_seco] Suena un martillo contra el metal de un chasis desarmado, un eco metálico que rebota en las paredes de adobe. Rivera no parece un hombre de reliquias, pero en su mesa de trabajo, junto a las llaves inglesas, brilla una llave de latón con forma de calavera. \"El cliente me pidió un motor, no un polvo\", murmura Rivera para sí mismo, mirando un frasco de ámbar que guarda un residuo grisáceo en el fondo. Sabe que lo que Doña Emilia inhalaba para sus pesadillas no era una bendición familiar. El polvo no es lo que parece; es el rastro de una deuda que se cobra con la respiración. [SFX:vidrio_roto]\n\nPero la justicia en 1927 camina despacio, aunque con paso firme. El Inspector Hernández entra en el taller de Rivera, sus botas resonando contra el suelo frío. [SFX:pasos] No viene a hablar de reparaciones. En su mano sostiene la carta que Emilia escribió a su hermano antes de colapsar, esa caligrafía temblorosa que ahora es una prueba judicial. Hernández mira a Rivera, luego a la llave, y finalmente al frasco de belladona. El olor dulce y opresivo de la planta flota en el aire, mezclado con el aceite quemado. [SFX:respiracion] La pregunta ya no es solo quién entró en la biblioteca, sino quién tiene realmente el control de ese polvo que convierte la agonía en un silencio eterno. ¿Podrá el Inspector confrontar a Salazar antes de que el mapa del barrio termine de teñirse de rojo?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, candlelit",
+       "prompt_en": "Interior of the Montoya house, the library at dusk, dim candlelight flickering on dusty shelves, a faint gray powder swirling in the air, the distant toll of a convent bell echoing through the stone walls",
+       "trecho": "La respuesta a esa pregunta está a unas cuantas calles de la casa Montoya, cruzando el empedrado hacia la Taberna de Salazar.",
+       "_alvo": "img/p2_1_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, low angle",
+       "prompt_en": "The smoky interior of Salazar's tavern, thick haze of tobacco and sweat, rough wooden tables, a lone lantern hanging overhead, the smell of old leather and spilled ale saturating the air",
+       "trecho": "[SFX:puerta_cruje] El aire aquí es denso, una mezcla de humo de puro y sudor de hombres que lo han perdido todo.",
+       "_alvo": "img/p2_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_19.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Arturo Montoya sitting at a worn wooden table, his face pale and strained, eyes flicking nervously toward the door, the clatter of dice echoing in the tavern's dim glow",
+       "trecho": "Don Federico Salazar observa a Arturo Montoya desde el otro lado de una mesa de madera manchada de alcohol.",
+       "_alvo": "img/p2_1_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Arturo Montoya looking at a large, aged map of San Juan spread across the table, red marks indicating the tavern and the Montoya mansion, his hands trembling as he traces a route with a finger",
+       "trecho": "Frente a ellos, un mapa del barrio de San Juan tiene marcas rojas sobre la taberna y la casona de los Montoya.",
+       "_alvo": "img/p2_1_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_20.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "Arturo Montoya and José Rivera seated side by side at the tavern table, their faces illuminated by the weak lantern light, the sound of dice and clinking glasses filling the smoky room",
+       "trecho": "Arturo está pálido, sus manos tiemblan mientras el sonido rítmico de los dados golpea el tablero. [SFX:golpe_seco] \"Necesito tiempo, Federico\", suplica Arturo, con la voz rota por el miedo.",
+       "_alvo": "img/p2_1_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Arturo Montoya speaking in a hushed, trembling voice, his lips moving slowly, the lantern's flame casting shadows across his gaunt features",
+       "trecho": "Salazar exhala un humo grisáceo que se parece demasiado al polvo del frasco de su hermana. \"El tiempo es un lujo que ya no tienes, Arturo.",
+       "_alvo": "img/p2_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_12.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Arturo Montoya leaning forward, his eyes fixed on Don Federico Salazar, the tavern's low hum surrounding them, the air thick with tension",
+       "trecho": "El polvo es mi mercancía, hermano, y tú solo eres el transporte\", dice Salazar con una voz grave, pausada, que suena como el roce de una lija sobre madera vieja.",
+       "_alvo": "img/p2_1_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_19.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "car engine revving through cobblestones",
+       "trecho": "Mientras tanto, en la Calle de la Palma, el rugido de un motor rompe la calma de la noche.",
+       "_conferido": true,
+       "prompt_en": "car engine revving through cobblestones, dark eerie cinematic scene matching: Mientras tanto, en la Calle de la Palma, el rugido de un motor rompe la calma de la noche.",
+       "_alvo": "img/p2_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "old car headlights cutting fog",
+       "trecho": "[SFX:perro_lejos] Un Ford Modelo T avanza penosamente entre los baches, sus faros amarillentos cortando la neblina.",
+       "_conferido": true,
+       "prompt_en": "old car headlights cutting fog, dark eerie cinematic scene matching:  Un Ford Modelo T avanza penosamente entre los baches, sus faros amarillentos cortando la neblina.",
+       "_alvo": "img/p2_1_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_11.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "José Rivera wiping his greasy hands on a rag, his face partially obscured by shadow, the flickering lantern light reflecting on his worn jacket",
+       "trecho": "José Rivera, con el rostro manchado de grasa negra, limpia sus manos con un trapo sucio en la penumbra de su taller.",
+       "_alvo": "img/p2_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_13.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "José Rivera hammering metal in a dim workshop, the clatter echoing off adobe walls, a faint glow from a single oil lamp in the background",
+       "trecho": "[SFX:golpe_seco] Suena un martillo contra el metal de un chasis desarmado, un eco metálico que rebota en las paredes de adobe.",
+       "_alvo": "img/p2_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_12.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "A brass key with a skull motif resting on a workbench, its polished surface catching the weak flame of a lantern, surrounded by tools and scattered metal fragments",
+       "trecho": "Rivera no parece un hombre de reliquias, pero en su mesa de trabajo, junto a las llaves inglesas, brilla una llave de latón con forma de calavera.",
+       "_alvo": "img/p2_1_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "A glass vial of amber liquid, a grayish residue at its bottom, held in José Rivera's hand, the faint glow of a lamp reflecting off its surface, the surrounding workshop dimly lit",
+       "trecho": "\"El cliente me pidió un motor, no un polvo\", murmura Rivera para sí mismo, mirando un frasco de ámbar que guarda un residuo grisáceo en el fondo.",
+       "_alvo": "img/p2_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium close-up",
+       "prompt_en": "José Rivera looking at the vial of grayish powder, his expression wary, the lantern's flame dancing across his face, a shadow of doubt crossing his features",
+       "trecho": "Sabe que lo que Doña Emilia inhalaba para sus pesadillas no era una bendición familiar.",
+       "_alvo": "img/p2_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "The Montoya library at night, a single candle flickering on a heavy wooden desk, dust motes swirling in the gray light, the distant bell tolling in the distance",
+       "trecho": "El polvo no es lo que parece; es el rastro de una deuda que se cobra con la respiración. [SFX:vidrio_roto]\n\nPero la justicia en 1927 camina despacio, aunque con paso firme.",
+       "_alvo": "img/p2_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_4.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Inspector Hernández entering the workshop, his boots echoing on the stone floor, the dim lamp casting long shadows, his face set in a determined expression",
+       "trecho": "El Inspector Hernández entra en el taller de Rivera, sus botas resonando contra el suelo frío. [SFX:pasos] No viene a hablar de reparaciones.",
+       "_alvo": "img/p2_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Inspector Hernández holding a trembling handwritten letter, the paper delicate, his fingers resting on its edge, the lantern light highlighting the ink",
+       "trecho": "En su mano sostiene la carta que Emilia escribió a su hermano antes de colapsar, esa caligrafía temblorosa que ahora es una prueba judicial.",
+       "_alvo": "img/p2_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_10.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1",
+        "o2"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Inspector Hernández's hand resting on the brass skull key and the gray powder vial, the lamp's glow reflecting on the objects, a tense silence surrounding them",
+       "trecho": "Hernández mira a Rivera, luego a la llave, y finalmente al frasco de belladona.",
+       "_alvo": "img/p2_1_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "The library at dusk, a single candle casting a trembling flame, the scent of belladonna lingering, the distant bell tolling, a faint shadow moving across the wall",
+       "trecho": "El olor dulce y opresivo de la planta flota en el aire, mezclado con el aceite quemado.",
+       "_alvo": "img/p2_1_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_17.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "The tavern at night, lantern light flickering, the map of San Juan on the table, the gray powder drifting in the air, a tense atmosphere thick with uncertainty",
+       "trecho": "[SFX:respiracion] La pregunta ya no es solo quién entró en la biblioteca, sino quién tiene realmente el control de ese polvo que convierte la agonía en un silencio eterno.",
+       "_alvo": "img/p2_1_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_17.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Inspector Hernández standing face to face with Don Federico Salazar, their faces illuminated by the weak lantern, the air heavy with accusation, the bell's toll echoing in the background",
+       "trecho": "¿Podrá el Inspector confrontar a Salazar antes de que el mapa del barrio termine de teñirse de rojo?",
+       "_alvo": "img/p2_1_20.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_1_20.jpg"
+      }
+     ]
     },
     {
      "titulo": "El inspector y la botánica",
@@ -5168,7 +5905,407 @@
        "pregunta": "¿Qué revelará la deuda?"
       }
      ],
-     "texto": "Hernández se encuentra en la parte trasera de una botica en el Barrio de San Juan. El aire está saturado de alcohol y raíces secas. El farmacéutico, un hombre de dedos amarillentos por los químicos, deja caer una gota de reactivo en un tubo de ensayo. [SFX:agua_gotea]. El líquido se torna de un color púrpura profundo, casi negro. “No es el remedio habitual, Inspector”, murmura el viejo sin despegar el ojo de la lente. “Esta belladona ha sido refinada. La concentración es letal. Quien preparó este polvo no buscaba que Doña Emilia durmiera; buscaba que no despertara jamás”. Hernández aprieta el puño, sintiendo el frío del metal en su bolsillo. El frasco de ámbar brilla bajo la luz mortecina de un quinqué, guardando el residuo de una agonía que debió ser silenciosa y lenta.\n\nHoras después, en la biblioteca de los Montoya, el sol de la mañana apenas logra atravesar el polvo en suspensión. Arturo está sentado frente al Inspector, con los hombros hundidos y la mirada perdida en las estanterías de caoba. Hernández saca la llave de latón con forma de calavera y la arroja sobre la mesa. [SFX:golpe_seco]. “La llave fue encontrada en tu abrigo, Arturo. Justo donde alguien la dejaría para que fuera hallada por mis hombres”. Arturo tiembla, sus ojos color avellana fijos en el metal empañado. “Esa llave es decorativa, Inspector. Era de mi padre. Ni siquiera abre el panel de las reliquias. Se lo juro por la memoria de mi hermana”. Hernández no responde de inmediato. Observa el desgaste del latón. El roce es asimétrico, fruto de una mano grande y desnuda que ha girado esa llave con fuerza bruta durante años. Arturo, siempre impecable y orgulloso, jamás toca el metal sin sus guantes de tela. [SFX:campana]. El rugido metálico del convento inunda la habitación, subrayando la mentira que flota entre los dos hombres.\n\nEl Inspector cierra los ojos un segundo y la imagen regresa. Ve la silueta de Don Federico Salazar deslizándose por la calle del convento la noche anterior, oculto tras el humo espeso de su cigarro y la neblina grisácea. [SFX:pasos]. En su mente, Hernández revive el momento en que Salazar se acercó al abrigo de Arturo, colgado cerca de la puerta trasera. Fue un movimiento fluido, casi elegante, de alguien que conoce los puntos ciegos de esa casa. [SFX:llave_cerradura]. “¿Dónde está la llave, Salazar?”, le había preguntado Hernández en un encuentro fugaz en la taberna, pero el prestamista solo respondió con una mirada gélida y un silencio que pesaba más que las piedras del barrio.\n\nSin embargo, hay una sombra que persigue al Inspector más que el propio crimen. En su propio bolsillo guarda un papel doblado: una deuda de juego que Salazar ha decidido no cobrar... todavía. [SFX:respiracion]. Hernández siente el sudor frío en la nuca mientras mira a Arturo. Sabe que el culpable está afuera, fumando un puro caro, mientras el inocente se quiebra en esta biblioteca de madera crujiente. [SFX:madera_cruje]. La pregunta que quema en el aire es inevitable: ¿qué revelará esa deuda cuando el Inspector deba elegir entre la justicia y su propia ruina?"
+     "texto": "Hernández se encuentra en la parte trasera de una botica en el Barrio de San Juan. El aire está saturado de alcohol y raíces secas. El farmacéutico, un hombre de dedos amarillentos por los químicos, deja caer una gota de reactivo en un tubo de ensayo. [SFX:agua_gotea]. El líquido se torna de un color púrpura profundo, casi negro. “No es el remedio habitual, Inspector”, murmura el viejo sin despegar el ojo de la lente. “Esta belladona ha sido refinada. La concentración es letal. Quien preparó este polvo no buscaba que Doña Emilia durmiera; buscaba que no despertara jamás”. Hernández aprieta el puño, sintiendo el frío del metal en su bolsillo. El frasco de ámbar brilla bajo la luz mortecina de un quinqué, guardando el residuo de una agonía que debió ser silenciosa y lenta.\n\nHoras después, en la biblioteca de los Montoya, el sol de la mañana apenas logra atravesar el polvo en suspensión. Arturo está sentado frente al Inspector, con los hombros hundidos y la mirada perdida en las estanterías de caoba. Hernández saca la llave de latón con forma de calavera y la arroja sobre la mesa. [SFX:golpe_seco]. “La llave fue encontrada en tu abrigo, Arturo. Justo donde alguien la dejaría para que fuera hallada por mis hombres”. Arturo tiembla, sus ojos color avellana fijos en el metal empañado. “Esa llave es decorativa, Inspector. Era de mi padre. Ni siquiera abre el panel de las reliquias. Se lo juro por la memoria de mi hermana”. Hernández no responde de inmediato. Observa el desgaste del latón. El roce es asimétrico, fruto de una mano grande y desnuda que ha girado esa llave con fuerza bruta durante años. Arturo, siempre impecable y orgulloso, jamás toca el metal sin sus guantes de tela. [SFX:campana]. El rugido metálico del convento inunda la habitación, subrayando la mentira que flota entre los dos hombres.\n\nEl Inspector cierra los ojos un segundo y la imagen regresa. Ve la silueta de Don Federico Salazar deslizándose por la calle del convento la noche anterior, oculto tras el humo espeso de su cigarro y la neblina grisácea. [SFX:pasos]. En su mente, Hernández revive el momento en que Salazar se acercó al abrigo de Arturo, colgado cerca de la puerta trasera. Fue un movimiento fluido, casi elegante, de alguien que conoce los puntos ciegos de esa casa. [SFX:llave_cerradura]. “¿Dónde está la llave, Salazar?”, le había preguntado Hernández en un encuentro fugaz en la taberna, pero el prestamista solo respondió con una mirada gélida y un silencio que pesaba más que las piedras del barrio.\n\nSin embargo, hay una sombra que persigue al Inspector más que el propio crimen. En su propio bolsillo guarda un papel doblado: una deuda de juego que Salazar ha decidido no cobrar... todavía. [SFX:respiracion]. Hernández siente el sudor frío en la nuca mientras mira a Arturo. Sabe que el culpable está afuera, fumando un puro caro, mientras el inocente se quiebra en esta biblioteca de madera crujiente. [SFX:madera_cruje]. La pregunta que quema en el aire es inevitable: ¿qué revelará esa deuda cuando el Inspector deba elegir entre la justicia y su propia ruina?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "",
+       "busca_en": "old pharmacy interior",
+       "trecho": "Hernández se encuentra en la parte trasera de una botica en el Barrio de San Juan. El aire está saturado de alcohol y raíces secas.",
+       "_conferido": true,
+       "_video": {
+        "id": 20276,
+        "url": "https://cdn.pixabay.com/video/2018/12/26/20276-308335595_large.mp4"
+       },
+       "_alvo": "img/p2_2_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail shot, candlelight: amber glass vial with a single drop falling into a glass tube, soft gaslight flickering",
+       "prompt_en": "Close-up of amber glass vial releasing a single drop into a glass test tube, candlelight glow, 1920s pharmacy background, no faces",
+       "busca_en": "",
+       "trecho": "El farmacéutico, un hombre de dedos amarillentos por los químicos, deja caer una gota de reactivo en un tubo de ensayo. [SFX:agua_gotea].",
+       "_alvo": "img/p2_2_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_18.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, low key lighting: the liquid in the tube turning deep purple-black, faint smoke rising",
+       "prompt_en": "Medium shot of a glass test tube with liquid turning deep purple-black, subtle smoke, dim gaslight, 1920s laboratory setting",
+       "busca_en": "",
+       "trecho": "El líquido se torna de un color púrpura profundo, casi negro. “No es el remedio habitual, Inspector”, murmura el viejo sin despegar el ojo de la lente.",
+       "_alvo": "img/p2_2_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_6.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, side lighting: hand holding the amber vial, label blurred, emphasizing the powdered belladonna inside",
+       "prompt_en": "Close-up of hand holding amber vial filled with powdered belladonna, side lighting, 1920s pharmacy, no faces",
+       "busca_en": "",
+       "trecho": "“Esta belladona ha sido refinada. La concentración es letal. Quien preparó este polvo no buscaba que Doña Emilia durmiera; buscaba que no despertara jamás”.",
+       "_alvo": "img/p2_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_7.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot, chiaroscuro: Inspector Hernández gripping a metal object in his pocket, his knuckles white",
+       "prompt_en": "Medium shot of a man's hand gripping a cold metal object inside a coat pocket, 1920s clothing, dim interior lighting",
+       "busca_en": "",
+       "trecho": "Hernández aprieta el puño, sintiendo el frío del metal en su bolsillo.",
+       "_alvo": "img/p2_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_9.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up detail, candlelit: amber bottle glowing on a quinqué table, dust motes swirling around",
+       "prompt_en": "Close-up of amber bottle on an old wooden table illuminated by a candle, dust particles visible in the air, 1920s interior",
+       "busca_en": "",
+       "trecho": "El frasco de ámbar brilla bajo la luz mortecina de un quinqué, guardando el residuo de una agonía que debió ser silenciosa y lenta.",
+       "_alvo": "img/p2_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_9.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "dusty library morning, dark eerie cinematic scene matching: Horas después, en la biblioteca de los Montoya, el sol de la mañana apenas logra atravesar el polvo en suspensión.",
+       "busca_en": "dusty library morning",
+       "trecho": "Horas después, en la biblioteca de los Montoya, el sol de la mañana apenas logra atravesar el polvo en suspensión.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_4.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two-shot medium, soft gaslight: Arturo seated, shoulders slumped, eyes staring at towering mahogany shelves",
+       "prompt_en": "Two characters in a 1927 library, one seated with slumped shoulders, the other standing opposite, gaslight casting soft shadows, mahogany bookshelves",
+       "busca_en": "",
+       "trecho": "Arturo está sentado frente al Inspector, con los hombros hundidos y la mirada perdida en las estanterías de caoba.",
+       "_alvo": "img/p2_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up, over‑the‑shoulder: Inspector throws a brass skull‑key onto the table, metal clinking",
+       "prompt_en": "Over‑the‑shoulder view of a hand tossing a brass skull‑shaped key onto a wooden table, candlelight flickering, 1920s library",
+       "busca_en": "",
+       "trecho": "Hernández saca la llave de latón con forma de calavera y la arroja sobre la mesa. [SFX:golpe_seco]. “La llave fue encontrada en tu abrigo, Arturo.",
+       "_alvo": "img/p2_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot, low angle: Arturo gripping the key, trembling, his hazel eyes fixed on the metal",
+       "prompt_en": "Medium low‑angle shot of a man trembling while holding a brass key, hazel eyes, 1920s library ambience, no background faces",
+       "busca_en": "",
+       "trecho": "Justo donde alguien la dejaría para que fuera hallada por mis hombres”. Arturo tiembla, sus ojos color avellana fijos en el metal empañado. “Esa llave es decorativa, Inspector.",
+       "_alvo": "img/p2_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close‑up, chiaroscuro: Inspector pauses, eyes narrowing, hand still on the table",
+       "prompt_en": "Medium close‑up of a man's face partially in shadow, eyes narrowed, hand resting on a wooden table, 1920s interior lighting",
+       "busca_en": "",
+       "trecho": "Era de mi padre. Ni siquiera abre el panel de las reliquias. Se lo juro por la memoria de mi hermana”. Hernández no responde de inmediato.",
+       "_alvo": "img/p2_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_8.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Extreme close‑up detail, side lighting: worn brass surface, uneven scratches indicating a large, bare hand turning it",
+       "prompt_en": "Extreme close‑up of worn brass key surface showing asymmetrical wear patterns, side lighting highlighting texture, 1920s metalwork",
+       "busca_en": "",
+       "trecho": "Observa el desgaste del latón. El roce es asimétrico, fruto de una mano grande y desnuda que ha girado esa llave con fuerza bruta durante años.",
+       "_alvo": "img/p2_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_13.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot, profile: Arturo wearing cloth gloves, hands folded, refusing to touch the key",
+       "prompt_en": "Profile of a gentleman in 1927 attire wearing cloth gloves, hands clasped, library background blurred, no faces fully shown",
+       "busca_en": "",
+       "trecho": "Arturo, siempre impecable y orgulloso, jamás toca el metal sin sus guantes de tela. [SFX:campana].",
+       "_alvo": "img/p2_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_2_9.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide atmospheric shot",
+       "prompt_en": "",
+       "busca_en": "church bell echo interior",
+       "trecho": "El rugido metálico del convento inunda la habitación, subrayando la mentira que flota entre los dos hombres. El Inspector cierra los ojos un segundo y la imagen regresa.",
+       "_conferido": true,
+       "_video": {
+        "id": 148047,
+        "url": "https://cdn.pixabay.com/video/2023/01/26/148047-793525175_large.mp4"
+       },
+       "_alvo": "img/p2_2_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Silhouette low angle, night street: Don Federico Salazar slipping past the convent, cigar smoke curling, gray fog",
+       "prompt_en": "Silhouette of a man in a long coat moving past a convent at night, cigar smoke trailing, thick gray fog, 1927 Mexico City street",
+       "busca_en": "",
+       "trecho": "Ve la silueta de Don Federico Salazar deslizándose por la calle del convento la noche anterior, oculto tras el humo espeso de su cigarro y la neblina grisácea. [SFX:pasos].",
+       "_alvo": "img/p2_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_20.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Point‑of‑view shot, over the shoulder of Inspector seeing Salazar hand the coat pocket to Arturo, dim streetlight",
+       "prompt_en": "POV over the shoulder of a man watching another hand a coat pocket to a second figure, dim gaslamp lighting, 1920s alley",
+       "busca_en": "",
+       "trecho": "En su mente, Hernández revive el momento en que Salazar se acercó al abrigo de Arturo, colgado cerca de la puerta trasera.",
+       "_alvo": "img/p2_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_15.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Medium shot, tracking: Salazar moving fluidly through narrow back‑alley, shadows hugging the walls",
+       "prompt_en": "Medium tracking shot of a man gliding through a narrow back‑alley, shadows stretching, 1927 Mexico City, no faces visible",
+       "busca_en": "",
+       "trecho": "Fue un movimiento fluido, casi elegante, de alguien que conoce los puntos ciegos de esa casa. [SFX:llave_cerradura].",
+       "_alvo": "img/p2_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Two‑shot medium, low light tavern: Inspector confronting Salazar at a table, Salazar’s icy stare, smoke from a cigar",
+       "prompt_en": "Two characters in a dimly lit 1920s tavern, one questioning the other, cigar smoke swirling, wooden tables, low light",
+       "busca_en": "",
+       "trecho": "“¿Dónde está la llave, Salazar?”, le había preguntado Hernández en un encuentro fugaz en la taberna, pero el prestamista solo respondió con una mirada gélida y un silencio que pesaba más que las piedras del barrio.",
+       "_alvo": "img/p2_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close atmospheric shot",
+       "prompt_en": "shadowy hallway footsteps, dark eerie cinematic scene matching: Sin embargo, hay una sombra que persigue al Inspector más que el propio crimen.",
+       "busca_en": "old stone wall shadows",
+       "trecho": "Sin embargo, hay una sombra que persigue al Inspector más que el propio crimen.",
+       "_conferido": true,
+       "_alvo": "img/p2_2_18.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close‑up detail, side lighting: Inspector’s hand pulling a folded paper from his pocket, faint ink visible",
+       "prompt_en": "Close‑up of a man's hand retrieving a folded paper from a coat pocket, side light highlighting the paper edge, 1927 style clothing",
+       "busca_en": "",
+       "trecho": "En su propio bolsillo guarda un papel doblado: una deuda de juego que Salazar ha decidido no cobrar... todavía. [SFX:respiracion].",
+       "_alvo": "img/p2_2_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_10.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, high angle: Inspector looking at Arturo, cold sweat visible on his neck, dust motes in the beam of light",
+       "prompt_en": "High‑angle medium shot of a man observing another seated man, cold sweat on the back of his neck, dust particles in a shaft of light, library setting",
+       "busca_en": "",
+       "trecho": "Hernández siente el sudor frío en la nuca mientras mira a Arturo.",
+       "_alvo": "img/p2_2_20.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_2_20.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Silhouette wide shot, street outside: Salazar smoking an expensive cigar, exhaling clouds, street lanterns flickering",
+       "prompt_en": "Wide silhouette of a man smoking a thick cigar on a cobblestone street, lantern light flickering, 1927 night atmosphere",
+       "busca_en": "",
+       "trecho": "Sabe que el culpable está afuera, fumando un puro caro, mientras el inocente se quiebra en esta biblioteca de madera crujiente. [SFX:madera_cruje].",
+       "_alvo": "img/p2_2_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_20.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close‑up, low key: Inspector’s face half‑in‑shadow, eyes narrowed, the question hanging in the air",
+       "prompt_en": "Close‑up of a man's face half in shadow, intense gaze, 1920s lighting, no background details, conveying tension",
+       "busca_en": "",
+       "trecho": "La pregunta que quema en el aire es inevitable: ¿qué revelará esa deuda cuando el Inspector deba elegir entre la justicia y su propia ruina?",
+       "_alvo": "img/p2_2_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      }
+     ]
     },
     {
      "titulo": "El velo del polvo",
@@ -5210,7 +6347,356 @@
        "pregunta": "¿Quién tiene el suministro de belladona?"
       }
      ],
-     "texto": "A veces, los expedientes tienen un aroma que el tiempo no logra borrar por completo. Al abrir este sobre, el olor a hierba seca y rancia todavía se desprende del papel, como si la biblioteca de los Montoya se hubiera quedado atrapada entre estas hojas. [SFX:madera_cruje]. Es un olor dulce, pero con un trasfondo metálico que te revuelve el estómago. Es el olor de la traición.\n\nEsa noche del quince de abril, el reloj de la biblioteca marcaba las nueve y media cuando la penumbra se volvió espesa. [SFX:reloj]. Doña Emilia estaba sentada frente a su escritorio, con el frasco de ámbar abierto. No escuchó la puerta trasera, esa que Arturo siempre dejaba mal cerrada tras sus huidas nocturnas. [SFX:puerta_cruje]. Federico Salazar entró como una mancha de aceite, sus pasos pesados pero calculados sobre la madera. [SFX:pasos]. Cuando Emilia quiso girarse, ya era tarde. Una mano enguantada le sujetó el mentón mientras la otra presionaba un paño húmedo contra su nariz. \n\nEl aroma a belladona concentrada inundó sus pulmones, un golpe de calor que le nubló la vista. Salazar se acercó a su oído, su voz era un trueno apagado. \"El polvo es tu muerte, Emilia\", susurró con una frialdad que detendría cualquier corazón. [SFX:susurros]. Ella intentó luchar, pero sus dedos solo rasgaron el aire mientras su respiración se volvía un silbido agudo y desesperado. [SFX:respiracion]. Salazar no la soltó hasta que el cuerpo de la mujer se desplomó pesadamente sobre la alfombra. \n\nCon una calma aterradora, el prestamista sacó su reloj de bolsillo para cronometrar el silencio. [SFX:reloj]. Miró hacia el perchero. Allí colgaba el abrigo de Arturo, el mismo que el hermano se había quitado durante su discusión horas antes. Salazar sacó la llave de latón, esa con forma de calavera que le había arrebatado a Arturo en un descuido en la taberna, y la deslizó en el bolsillo de lana. [SFX:golpe_seco]. \"Cierra la puerta, Arturo... no te atrevas a abrirla\", murmuró Salazar hacia la nada, sellando el destino de ambos hermanos con un solo gesto.\n\nEmilia, en un último espasmo de vida, arrastró los dedos por el suelo. [SFX:madera_cruje]. Sus ojos, ya vidriosos, se fijaron en la ventana. Afuera, la brisa de la ciudad silbaba entre los marcos de madera, un sonido que parecía burlarse de ella. \"No... no puedo respirar\", alcanzó a balbucear antes de que el mundo se apagara. Sus dedos rozaron el frasco de ámbar. El polvo grisáceo en el fondo no era el que ella conocía; estaba apelmazado, oscuro, adulterado con una dosis que habría matado a un caballo. \n\nSalazar salió por donde vino, dejando tras de sí un vacío cargado de veneno. El Inspector Hernández encontraría después el residuo letal, pero la pregunta seguía flotando en el aire viciado de la casa: si la belladona pura era una sustancia restringida y costosa, ¿quién en todo el barrio de San Juan tenía el poder y los contactos para manejar un suministro tan letal sin levantar sospechas?"
+     "texto": "A veces, los expedientes tienen un aroma que el tiempo no logra borrar por completo. Al abrir este sobre, el olor a hierba seca y rancia todavía se desprende del papel, como si la biblioteca de los Montoya se hubiera quedado atrapada entre estas hojas. [SFX:madera_cruje]. Es un olor dulce, pero con un trasfondo metálico que te revuelve el estómago. Es el olor de la traición.\n\nEsa noche del quince de abril, el reloj de la biblioteca marcaba las nueve y media cuando la penumbra se volvió espesa. [SFX:reloj]. Doña Emilia estaba sentada frente a su escritorio, con el frasco de ámbar abierto. No escuchó la puerta trasera, esa que Arturo siempre dejaba mal cerrada tras sus huidas nocturnas. [SFX:puerta_cruje]. Federico Salazar entró como una mancha de aceite, sus pasos pesados pero calculados sobre la madera. [SFX:pasos]. Cuando Emilia quiso girarse, ya era tarde. Una mano enguantada le sujetó el mentón mientras la otra presionaba un paño húmedo contra su nariz. \n\nEl aroma a belladona concentrada inundó sus pulmones, un golpe de calor que le nubló la vista. Salazar se acercó a su oído, su voz era un trueno apagado. \"El polvo es tu muerte, Emilia\", susurró con una frialdad que detendría cualquier corazón. [SFX:susurros]. Ella intentó luchar, pero sus dedos solo rasgaron el aire mientras su respiración se volvía un silbido agudo y desesperado. [SFX:respiracion]. Salazar no la soltó hasta que el cuerpo de la mujer se desplomó pesadamente sobre la alfombra. \n\nCon una calma aterradora, el prestamista sacó su reloj de bolsillo para cronometrar el silencio. [SFX:reloj]. Miró hacia el perchero. Allí colgaba el abrigo de Arturo, el mismo que el hermano se había quitado durante su discusión horas antes. Salazar sacó la llave de latón, esa con forma de calavera que le había arrebatado a Arturo en un descuido en la taberna, y la deslizó en el bolsillo de lana. [SFX:golpe_seco]. \"Cierra la puerta, Arturo... no te atrevas a abrirla\", murmuró Salazar hacia la nada, sellando el destino de ambos hermanos con un solo gesto.\n\nEmilia, en un último espasmo de vida, arrastró los dedos por el suelo. [SFX:madera_cruje]. Sus ojos, ya vidriosos, se fijaron en la ventana. Afuera, la brisa de la ciudad silbaba entre los marcos de madera, un sonido que parecía burlarse de ella. \"No... no puedo respirar\", alcanzó a balbucear antes de que el mundo se apagara. Sus dedos rozaron el frasco de ámbar. El polvo grisáceo en el fondo no era el que ella conocía; estaba apelmazado, oscuro, adulterado con una dosis que habría matado a un caballo. \n\nSalazar salió por donde vino, dejando tras de sí un vacío cargado de veneno. El Inspector Hernández encontraría después el residuo letal, pero la pregunta seguía flotando en el aire viciado de la casa: si la belladona pura era una sustancia restringida y costosa, ¿quién en todo el barrio de San Juan tenía el poder y los contactos para manejar un suministro tan letal sin levantar sospechas?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A close-up of a weathered envelope resting on a dusty table, the paper slightly curled and stained with old ink, with a faint scent of herbs implied in the surrounding atmosphere, soft gaslight illuminating the scene, muted sepia tones",
+       "trecho": "A veces, los expedientes tienen un aroma que el tiempo no logra borrar por completo.",
+       "_alvo": "img/p2_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_17.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "A hand holding a thin, brittle page from the envelope, the paper exuding a dry, rancid herb scent, faintly illuminated by a candle, the library walls in sepia shadows",
+       "trecho": "Al abrir este sobre, el olor a hierba seca y rancia todavía se desprende del papel, como si la biblioteca de los Montoya se hubiera quedado atrapada entre estas hojas.",
+       "_alvo": "img/p2_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_13.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "The library interior bathed in amber candlelight, dust particles drifting in the air, a subtle metallic undertone hinted by the shadows on the bookshelves, no faces visible",
+       "trecho": "[SFX:madera_cruje]. Es un olor dulce, pero con un trasfondo metálico que te revuelve el estómago. Es el olor de la traición.",
+       "_alvo": "img/p2_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "prompt_en": "The library interior at nine-thirty, the clock tower visible through a window, the room filled with a thick, gray powder swirling in the dim light, gas lamps flickering, muted sepia palette",
+       "trecho": "Esa noche del quince de abril, el reloj de la biblioteca marcaba las nueve y media cuando la penumbra se volvió espesa. [SFX:reloj].",
+       "_alvo": "img/p2_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_19.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Doña Emilia Montoya seated at a wooden desk, a glass jar of amber dust open beside her, her back to the camera, the library dimly lit by a single candle, her silhouette in soft sepia",
+       "trecho": "Doña Emilia estaba sentada frente a su escritorio, con el frasco de ámbar abierto. No escuchó la puerta trasera, esa que Arturo siempre dejaba mal cerrada tras sus huidas nocturnas.",
+       "_alvo": "img/p2_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "low angle medium shot",
+       "prompt_en": "Don Federico Salazar entering the library like a shadow, his heavy boots echoing on the wooden floor, the dim gaslight casting long silhouettes, the atmosphere tense, muted sepia tones",
+       "trecho": "[SFX:puerta_cruje]. Federico Salazar entró como una mancha de aceite, sus pasos pesados pero calculados sobre la madera. [SFX:pasos]. Cuando Emilia quiso girarse, ya era tarde.",
+       "_alvo": "img/p2_3_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_13.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p4",
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "A gloved hand gripping Emilia’s chin from behind, the other hand pressing a damp cloth against her nose, the library in low candlelight, a faint scent of belladonna implied, no faces visible",
+       "trecho": "Una mano enguantada le sujetó el mentón mientras la otra presionaba un paño húmedo contra su nariz.",
+       "_alvo": "img/p2_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p4",
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "The back of Emilia’s face, her eyes half-closed, the smell of concentrated belladonna filling the air, the library’s dim light casting a soft amber glow, no visible faces",
+       "trecho": "El aroma a belladona concentrada inundó sus pulmones, un golpe de calor que le nubló la vista. Salazar se acercó a su oído, su voz era un trueno apagado.",
+       "_alvo": "img/p2_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Don Salazar standing near Emilia, his voice a muted thunder, the library in deep charcoal shadows, the faint echo of a distant bell, no faces visible",
+       "trecho": "\"El polvo es tu muerte, Emilia\", susurró con una frialdad que detendría cualquier corazón. [SFX:susurros].",
+       "_alvo": "img/p2_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_16.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Emilia attempting to pull away, her fingers brushing the air, her breath becoming a high, desperate whistling sound, the library’s candlelight flickering, muted sepia palette",
+       "trecho": "Ella intentó luchar, pero sus dedos solo rasgaron el aire mientras su respiración se volvía un silbido agudo y desesperado. [SFX:respiracion].",
+       "_alvo": "img/p2_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_20.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p4",
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Salazar holding Emilia as she collapses onto a heavy rug, the library’s dark ambiance, the faint scent of belladonna lingering, no visible faces",
+       "trecho": "Salazar no la soltó hasta que el cuerpo de la mujer se desplomó pesadamente sobre la alfombra.",
+       "_alvo": "img/p2_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close-up",
+       "prompt_en": "Salazar’s hand pulling out a brass pocket watch, the watch ticking in the quiet, the library’s low lighting, muted sepia tones",
+       "trecho": "Con una calma aterradora, el prestamista sacó su reloj de bolsillo para cronometrar el silencio. [SFX:reloj]. Miró hacia el perchero.",
+       "_alvo": "img/p2_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_7.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "The coat rack in the library, a coat hanging, the cloth catching the weak candlelight, the room in charcoal shadows, no faces visible",
+       "trecho": "Allí colgaba el abrigo de Arturo, el mismo que el hermano se había quitado durante su discusión horas antes.",
+       "_alvo": "img/p2_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_9.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Salazar holding a brass key shaped like a skull, the key catching the candlelight, the library’s dim ambiance, muted sepia tones",
+       "trecho": "Salazar sacó la llave de latón, esa con forma de calavera que le había arrebatado a Arturo en un descuido en la taberna, y la deslizó en el bolsillo de lana.",
+       "_alvo": "img/p2_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Salazar whispering to the empty air, the library’s walls echoing, the faint bell toll in the distance, no faces visible",
+       "trecho": "[SFX:golpe_seco]. \"Cierra la puerta, Arturo... no te atrevas a abrirla\", murmuró Salazar hacia la nada, sellando el destino de ambos hermanos con un solo gesto.",
+       "_alvo": "img/p2_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_3_10.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Emilia’s fingers brushing the floor, her eyes fixed on a window, the library’s candlelight casting soft shadows, muted sepia palette",
+       "trecho": "Emilia, en un último espasmo de vida, arrastró los dedos por el suelo. [SFX:madera_cruje]. Sus ojos, ya vidriosos, se fijaron en la ventana.",
+       "_alvo": "img/p2_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_13.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "low angle medium shot",
+       "prompt_en": "The window frame with a faint breeze moving through it, the library’s dim light filtering, the scent of city air implied, no faces visible",
+       "trecho": "Afuera, la brisa de la ciudad silbaba entre los marcos de madera, un sonido que parecía burlarse de ella. \"No...",
+       "_alvo": "img/p2_3_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "medium shot",
+       "prompt_en": "Emilia’s trembling hands touching the amber jar, the jar catching a faint glow, the library’s soft candlelight, muted sepia tones",
+       "trecho": "no puedo respirar\", alcanzó a balbucear antes de que el mundo se apagara. Sus dedos rozaron el frasco de ámbar.",
+       "_alvo": "img/p2_3_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_3_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "close-up",
+       "prompt_en": "The gray powder in the jar, thickened and darkened, a hint of a lethal substance, the library’s dim candlelight, no faces visible",
+       "trecho": "El polvo grisáceo en el fondo no era el que ella conocía; estaba apelmazado, oscuro, adulterado con una dosis que habría matado a un caballo.",
+       "_alvo": "img/p2_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_2.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Salazar exiting the library, the heavy door closing with a thud, the corridor’s dim light, muted sepia palette, no faces visible",
+       "trecho": "Salazar salió por donde vino, dejando tras de sí un vacío cargado de veneno.",
+       "_alvo": "img/p2_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "Inspector Hernández inspecting the scene, his silhouette in the dim candlelight, the library’s shadows deepening, no faces visible",
+       "trecho": "El Inspector Hernández encontraría después el residuo letal, pero la pregunta seguía flotando en el aire viciado de la casa: si la belladona pura era una sustancia restringida y costosa,",
+       "_alvo": "img/p2_3_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "prompt_en": "The library’s dusty air, the faint scent of belladonna lingering, the distant bell tolling, muted sepia tones, no faces visible",
+       "trecho": "¿quién en todo el barrio de San Juan tenía el poder y los contactos para manejar un suministro tan letal sin levantar sospechas?",
+       "_alvo": "img/p2_3_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_10.jpg"
+      }
+     ]
     },
     {
      "titulo": "El gran giro",
@@ -5253,7 +6739,326 @@
        "pregunta": "¿Cómo se asegura Salazar la casa?"
       }
      ],
-     "texto": "La respuesta no estaba en las calles, sino en las libretas de préstamos que Salazar guardaba bajo el mostrador de su taberna. Esa mañana, en la estancia principal de los Montoya, el Inspector Hernández sintió un frío que no venía del clima de abril. [SFX:pasos] El eco de unas botas pesadas anunció la llegada del prestamista. Salazar entró con la suficiencia de quien se sabe dueño de las paredes que pisa. Hernández intentó dar un paso hacia la salida, buscando el aire de la calle, pero la voz del hombre lo clavó al suelo: \"No te vayas, inspector\". [SFX:puerta_golpe] El golpe seco de la puerta al cerrarse resonó como una sentencia. En ese instante, Hernández recordó el pagaré con su firma que descansaba en el bolsillo de Salazar. No era una investigación; era una emboscada silenciosa entre acreedor y deudor.\n\nSe movieron hacia la biblioteca, el santuario donde Doña Emilia había exhalado su último aliento. El aire allí todavía conservaba ese aroma herbal, dulce y traicionero, mezclado con el humo denso del cigarro de Salazar. [SFX:madera_cruje] El prestamista caminó hasta la repisa, acariciando los lomos de los libros con sus dedos gruesos. \"El polvo no es para ti\", soltó con una sonrisa gélida, \"ni para Arturo. Es un privilegio que se paga con la vida\". [SFX:campana] El rugido metálico de la campana del convento pareció sacudir las sombras de la habitación, subrayando la amenaza. \n\nHernández sacó la llave de latón, esa pieza pesada con forma de calavera que supuestamente incriminaba al hermano de la víctima. La observó bajo la luz mortecina que entraba por el ventanal. [SFX:reloj] El tictac de la pared marcaba un ritmo frenético mientras el inspector notaba el detalle final: el desgaste en el metal de la llave era asimétrico, pulido por una presión constante en el lado derecho, una marca que solo dejaría una mano grande y desnuda, acostumbrada a apretar con fuerza, no la mano nerviosa y siempre enguantada de Arturo Montoya. [SFX:llave_cerradura] \n\nEl inspector levantó la vista, sintiendo el peso de su propia corrupción. Sus ojos pasaron del metal al rostro impasible de Salazar. \"Tú fuiste tú\", susurró con una certeza que le heló la sangre. [SFX:golpe_seco] El silencio que siguió fue absoluto, roto solo por la [SFX:respiracion] agitada del policía. Salazar no quería la reliquia por su historia; quería la belladona para convertir la devoción de Emilia en una ejecución contable. Había adulterado el frasco con una precisión quirúrgica, transformando un sedante en un verdugo invisible. Pero el asesinato era solo el primer paso. Con Emilia muerta y Arturo bajo sospecha, ¿cómo se aseguraría Salazar de reclamar la propiedad antes de que el testamento llegara a manos de la iglesia?"
+     "texto": "La respuesta no estaba en las calles, sino en las libretas de préstamos que Salazar guardaba bajo el mostrador de su taberna. Esa mañana, en la estancia principal de los Montoya, el Inspector Hernández sintió un frío que no venía del clima de abril. [SFX:pasos] El eco de unas botas pesadas anunció la llegada del prestamista. Salazar entró con la suficiencia de quien se sabe dueño de las paredes que pisa. Hernández intentó dar un paso hacia la salida, buscando el aire de la calle, pero la voz del hombre lo clavó al suelo: \"No te vayas, inspector\". [SFX:puerta_golpe] El golpe seco de la puerta al cerrarse resonó como una sentencia. En ese instante, Hernández recordó el pagaré con su firma que descansaba en el bolsillo de Salazar. No era una investigación; era una emboscada silenciosa entre acreedor y deudor.\n\nSe movieron hacia la biblioteca, el santuario donde Doña Emilia había exhalado su último aliento. El aire allí todavía conservaba ese aroma herbal, dulce y traicionero, mezclado con el humo denso del cigarro de Salazar. [SFX:madera_cruje] El prestamista caminó hasta la repisa, acariciando los lomos de los libros con sus dedos gruesos. \"El polvo no es para ti\", soltó con una sonrisa gélida, \"ni para Arturo. Es un privilegio que se paga con la vida\". [SFX:campana] El rugido metálico de la campana del convento pareció sacudir las sombras de la habitación, subrayando la amenaza. \n\nHernández sacó la llave de latón, esa pieza pesada con forma de calavera que supuestamente incriminaba al hermano de la víctima. La observó bajo la luz mortecina que entraba por el ventanal. [SFX:reloj] El tictac de la pared marcaba un ritmo frenético mientras el inspector notaba el detalle final: el desgaste en el metal de la llave era asimétrico, pulido por una presión constante en el lado derecho, una marca que solo dejaría una mano grande y desnuda, acostumbrada a apretar con fuerza, no la mano nerviosa y siempre enguantada de Arturo Montoya. [SFX:llave_cerradura] \n\nEl inspector levantó la vista, sintiendo el peso de su propia corrupción. Sus ojos pasaron del metal al rostro impasible de Salazar. \"Tú fuiste tú\", susurró con una certeza que le heló la sangre. [SFX:golpe_seco] El silencio que siguió fue absoluto, roto solo por la [SFX:respiracion] agitada del policía. Salazar no quería la reliquia por su historia; quería la belladona para convertir la devoción de Emilia en una ejecución contable. Había adulterado el frasco con una precisión quirúrgica, transformando un sedante en un verdugo invisible. Pero el asesinato era solo el primer paso. Con Emilia muerta y Arturo bajo sospecha, ¿cómo se aseguraría Salazar de reclamar la propiedad antes de que el testamento llegara a manos de la iglesia?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, low angle, dim gaslight: Salazar behind the bar, hand reaching under the counter toward a stack of ledger books",
+       "prompt_en": "Medium shot, low angle, dim gaslight in 1927 Mexican tavern, Salazar's hand pulling a leather-bound ledger from beneath the wooden counter, shadows cast by flickering gas lamps",
+       "trecho": "La respuesta no estaba en las calles, sino en las libretas de préstamos que Salazar guardaba bajo el mostrador de su taberna.",
+       "_alvo": "img/p2_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "wide shot",
+       "busca_en": "old hallway cold draft",
+       "trecho": "Esa mañana, en la estancia principal de los Montoya, el Inspector Hernández sintió un frío que no venía del clima de abril.",
+       "_conferido": true,
+       "_video": {
+        "id": 26073,
+        "url": "https://cdn.pixabay.com/video/2019/08/15/26073-355469043_large.mp4"
+       },
+       "_alvo": "img/p2_4_1.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Full shot, tracking: Salazar entering the tavern, heavy boots echoing on stone floor, gas lamps sputtering",
+       "prompt_en": "Full shot, tracking Salazar entering a 1927 Mexican tavern, heavy boots on stone floor, gas lamps sputtering, his posture confident, shadows lengthening",
+       "trecho": "[SFX:pasos] El eco de unas botas pesadas anunció la llegada del prestamista. Salazar entró con la suficiencia de quien se sabe dueño de las paredes que pisa.",
+       "_alvo": "img/p2_4_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_16.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Two‑shot medium, over‑the‑shoulder: Inspector Hernández stepping toward the doorway, Salazar's hand gripping his coat, his voice tight",
+       "prompt_en": "Two‑shot medium over‑the‑shoulder, 1927 tavern interior, Inspector Hernández moving toward the exit, Salazar's hand gripping his coat, low gaslight creating stark contrast",
+       "trecho": "Hernández intentó dar un paso hacia la salida, buscando el aire de la calle, pero la voz del hombre lo clavó al suelo: \"No te vayas, inspector\".",
+       "_alvo": "img/p2_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_3.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close‑up, side view: Door slamming shut, wood splintering, a folded promissory note fluttering in the wind",
+       "prompt_en": "Close‑up side view of a heavy wooden door slamming in 1927 tavern, splintered wood, a folded promissory note catching a gust of air, gaslight flickering",
+       "trecho": "[SFX:puerta_golpe] El golpe seco de la puerta al cerrarse resonó como una sentencia. En ese instante, Hernández recordó el pagaré con su firma que descansaba en el bolsillo de Salazar.",
+       "_alvo": "img/p2_4_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_16.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Establishing wide shot, muted sepia: Library of Casa Montoya, tall shelves, dust motes swirling in amber candlelight",
+       "prompt_en": "Establishing wide shot, muted sepia, Casa Montoya library 1927, tall wooden bookshelves, dust motes swirling in amber candlelight, soft gaslight through a window",
+       "trecho": "No era una investigación; era una emboscada silenciosa entre acreedor y deudor. Se movieron hacia la biblioteca, el santuario donde Doña Emilia había exhalado su último aliento.",
+       "_alvo": "img/p2_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side profile: Salazar inhaling, his cigar smoke mixing with a faint gray powder drifting from an open jar on the desk",
+       "prompt_en": "Medium shot side profile of Salazar in 1927 library, cigar smoke mingling with gray powder drifting from an open jar on a wooden desk, candlelight highlighting his face",
+       "trecho": "El aire allí todavía conservaba ese aroma herbal, dulce y traicionero, mezclado con el humo denso del cigarro de Salazar.",
+       "_alvo": "img/p2_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up, hand detail: Salazar's rough fingers running along the spines of books, a glint of a metal clasp on a hidden compartment",
+       "prompt_en": "Close‑up of rough fingers tracing book spines in 1927 library, faint metal clasp catching candlelight, shadows across the wooden shelves",
+       "trecho": "[SFX:madera_cruje] El prestamista caminó hasta la repisa, acariciando los lomos de los libros con sus dedos gruesos. \"El polvo no es para ti\", soltó con una sonrisa gélida, \"ni para Arturo.",
+       "_alvo": "img/p2_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "medium shot",
+       "busca_en": "church bell echo",
+       "trecho": "Es un privilegio que se paga con la vida\". [SFX:campana] El rugido metálico de la campana del convento pareció sacudir las sombras de la habitación, subrayando la amenaza.",
+       "_conferido": true,
+       "_video": {
+        "id": 98983,
+        "url": "https://cdn.pixabay.com/video/2021/11/26/98983-650523442_large.mp4"
+       },
+       "_alvo": "img/p2_4_8.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close‑up, dramatic lighting: Inspector Hernández holding a heavy brass skull‑shaped key, his palm illuminated by a single candle",
+       "prompt_en": "Close‑up of Inspector Hernández gripping a heavy brass skull‑shaped key in 1927 library, candlelight casting deep shadows on his hand, dust particles floating",
+       "trecho": "Hernández sacó la llave de latón, esa pieza pesada con forma de calavera que supuestamente incriminaba al hermano de la víctima.",
+       "_alvo": "img/p2_4_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Point‑of‑view, over‑the‑shoulder: Key illuminated against the cracked glass of a window, street fog visible beyond",
+       "prompt_en": "Point‑of‑view over‑the‑shoulder of Inspector Hernández, brass key held before a cracked window, foggy 1927 Mexico City street outside, muted sepia tones",
+       "trecho": "La observó bajo la luz mortecina que entraba por el ventanal.",
+       "_alvo": "img/p2_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close‑up, detail: Old wall clock ticking, its pendulum swinging fast, shadows stretching across the floor",
+       "prompt_en": "Close‑up of an antique wall clock in 1927 library, pendulum swinging rapidly, candlelight creating elongated shadows on wooden floor",
+       "trecho": "[SFX:reloj] El tictac de la pared marcaba un ritmo frenético mientras el inspector notaba el detalle final: el desgaste en el metal de la llave era asimétrico,",
+       "_alvo": "img/p2_4_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_10.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Macro detail, side lighting: Asymmetrical wear on the right side of the brass key, a smooth groove indicating repeated pressure",
+       "prompt_en": "Macro detail of brass skull‑shaped key, asymmetrical wear on right side, smooth groove from repeated pressure, soft side lighting highlighting texture",
+       "trecho": "pulido por una presión constante en el lado derecho, una marca que solo dejaría una mano grande y desnuda, acostumbrada a apretar con fuerza,",
+       "_alvo": "img/p2_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_0_11.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, low angle: Inspector Hernández looking up, his face half‑shadowed, a subtle tremor in his posture",
+       "prompt_en": "Medium low‑angle shot of Inspector Hernández in 1927 library, half‑shadowed face, subtle tremor, candlelight flickering behind him",
+       "trecho": "no la mano nerviosa y siempre enguantada de Arturo Montoya. [SFX:llave_cerradura] \n\nEl inspector levantó la vista, sintiendo el peso de su propia corrupción.",
+       "_alvo": "img/p2_4_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two‑shot, eye level: Hernández whispers to Salazar, Salazar's expression impassive, the candle flame wavering between them",
+       "prompt_en": "Two‑shot eye‑level in 1927 library, Inspector Hernández whispering, Salazar's impassive face, candle flame trembling between them, shadows deepening",
+       "trecho": "Sus ojos pasaron del metal al rostro impasible de Salazar. \"Tú fuiste tú\", susurró con una certeza que le heló la sangre.",
+       "_alvo": "img/p2_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "close shot",
+       "busca_en": "silent room tension",
+       "trecho": "[SFX:golpe_seco] El silencio que siguió fue absoluto, roto solo por la [SFX:respiracion] agitada del policía.",
+       "_conferido": true,
+       "prompt_en": "silent room tension, dark eerie cinematic scene matching:  El silencio que siguió fue absoluto, roto solo por la  agitada del policía.",
+       "_alvo": "img/p2_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_12.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, side view: Salazar holding the gray powder jar, his eyes narrowed, a faint smile playing on his lips",
+       "prompt_en": "Medium side view of Salazar in 1927 tavern, holding a gray powder jar, eyes narrowed, faint smile, gaslight casting a thin halo around him",
+       "trecho": "Salazar no quería la reliquia por su historia; quería la belladona para convertir la devoción de Emilia en una ejecución contable.",
+       "_alvo": "img/p2_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close‑up, extreme detail: Powder being poured from the jar onto a delicate glass vial, the substance shimmering faintly",
+       "prompt_en": "Extreme close‑up of gray powder being poured from a jar into a delicate glass vial in 1927 tavern, powder shimmering, candlelight catching the edges",
+       "trecho": "Había adulterado el frasco con una precisión quirúrgica, transformando un sedante en un verdugo invisible. Pero el asesinato era solo el primer paso.",
+       "_alvo": "img/p2_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_4_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p4",
+        "p2"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Wide shot, high angle: Salazar leaning over a desk with a legal document, Arturo Montoya standing nervously nearby, the church bell toll echoing through the room",
+       "prompt_en": "Wide high‑angle shot of 1927 tavern interior, Salazar leaning over a desk with a legal document, Arturo Montoya standing tensely, distant church bell toll audible, muted sepia palette",
+       "trecho": "Con Emilia muerta y Arturo bajo sospecha, ¿cómo se aseguraría Salazar de reclamar la propiedad antes de que el testamento llegara a manos de la iglesia?",
+       "_alvo": "img/p2_4_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_0.jpg"
+      }
+     ]
     },
     {
      "titulo": "La caída de la llave",
@@ -5295,7 +7100,362 @@
        "pregunta": "¿Qué pasa con la casa?"
       }
      ],
-     "texto": "Es increíble cómo un pequeño detalle, algo tan insignificante como el roce de una mano sobre el metal, puede derrumbar el plan más perfecto. Aquí, en el informe del Inspector, hay una nota marginal escrita con una furia evidente; Hernández sabía que algo no encajaba y que la verdad, a veces, se esconde en el desgaste asimétrico de una simple llave de latón.\n\nEl Inspector Hernández regresó a la biblioteca de los Montoya, un espacio donde el silencio se sentía pesado, como una losa de mármol sobre un ataúd. El aire todavía arrastraba ese aroma herbal, penetrante y dulce, que ahora sabía a sentencia de muerte. Sobre el escritorio de caoba, el farmacéutico local terminaba de examinar el residuo del frasco de ámbar con una lupa de aumento. [SFX:agua_gotea]. El sonido de una gota de reactivo golpeando el cristal fue el único veredicto necesario en medio de aquella penumbra. «Esto no es el sedante habitual que usaba la señora, Inspector», murmuró el hombre sin levantar la vista, con la voz temblorosa. «Es una concentración letal de belladona pura. Alguien adulteró el frasco con una precisión quirúrgica, asegurándose de que el primer aliento de Doña Emilia fuera también el último».\n\nHernández asintió en silencio, sintiendo el frío de la injusticia subirle por la espalda. Tomó la llave de latón con forma de calavera que habían hallado en el bolsillo del abrigo de Arturo. [SFX:madera_cruje]. Al observarla bajo la luz vacilante del quinqué, notó lo que buscaba: el arco del metal estaba pulido por el uso, pero solo de un lado. Arturo Montoya, un hombre que jamás se quitaba sus guantes de tela por temor a la suciedad del mundo, no podía ser el dueño de ese desgaste. Esa marca pertenecía a una mano desnuda, ruda y pesada; la mano de alguien acostumbrado a cobrar deudas con la fuerza.\n\nLa búsqueda terminó en la calle del convento, justo cuando la neblina empezaba a devorar los faroles de gas. [SFX:pasos]. Los pasos de Hernández resonaban firmes contra el empedrado húmedo, persiguiendo una sombra que se creía intocable. Salazar se detuvo frente a la pesada puerta de la iglesia, su figura robusta recortada contra la piedra antigua. «Te detendré, Federico», soltó el Inspector, con una voz que cortó el aire como una navaja. Salazar no se inmutó; exhaló una densa bocanada de humo de su cigarro. [SFX:respiracion]. «El juego siempre cobra, Hernández. Emilia era solo una cuenta pendiente que debía saldarse», respondió el prestamista con una calma que erizaba la piel. «Te detendré por asesinato», repitió el policía, acortando la distancia con la mano en su revólver. Salazar intentó un movimiento rápido, pero el Inspector fue más veloz. [SFX:golpe_seco]. El forcejeo fue breve y violento. [SFX:campana]. El bronce del convento tronó en ese instante, ahogando los insultos del criminal. Hernández presionó a Salazar contra el muro frío. «Esta llave no es de Arturo. Se ajusta perfectamente a tu palma, Federico». El prestamista fue esposado mientras la sombra de la iglesia lo cubría por completo. El culpable estaba atrapado, pero la pregunta seguía en el aire: ¿qué pasaría ahora con la casa y el testamento que Emilia defendió con su vida?"
+     "texto": "Es increíble cómo un pequeño detalle, algo tan insignificante como el roce de una mano sobre el metal, puede derrumbar el plan más perfecto. Aquí, en el informe del Inspector, hay una nota marginal escrita con una furia evidente; Hernández sabía que algo no encajaba y que la verdad, a veces, se esconde en el desgaste asimétrico de una simple llave de latón.\n\nEl Inspector Hernández regresó a la biblioteca de los Montoya, un espacio donde el silencio se sentía pesado, como una losa de mármol sobre un ataúd. El aire todavía arrastraba ese aroma herbal, penetrante y dulce, que ahora sabía a sentencia de muerte. Sobre el escritorio de caoba, el farmacéutico local terminaba de examinar el residuo del frasco de ámbar con una lupa de aumento. [SFX:agua_gotea]. El sonido de una gota de reactivo golpeando el cristal fue el único veredicto necesario en medio de aquella penumbra. «Esto no es el sedante habitual que usaba la señora, Inspector», murmuró el hombre sin levantar la vista, con la voz temblorosa. «Es una concentración letal de belladona pura. Alguien adulteró el frasco con una precisión quirúrgica, asegurándose de que el primer aliento de Doña Emilia fuera también el último».\n\nHernández asintió en silencio, sintiendo el frío de la injusticia subirle por la espalda. Tomó la llave de latón con forma de calavera que habían hallado en el bolsillo del abrigo de Arturo. [SFX:madera_cruje]. Al observarla bajo la luz vacilante del quinqué, notó lo que buscaba: el arco del metal estaba pulido por el uso, pero solo de un lado. Arturo Montoya, un hombre que jamás se quitaba sus guantes de tela por temor a la suciedad del mundo, no podía ser el dueño de ese desgaste. Esa marca pertenecía a una mano desnuda, ruda y pesada; la mano de alguien acostumbrado a cobrar deudas con la fuerza.\n\nLa búsqueda terminó en la calle del convento, justo cuando la neblina empezaba a devorar los faroles de gas. [SFX:pasos]. Los pasos de Hernández resonaban firmes contra el empedrado húmedo, persiguiendo una sombra que se creía intocable. Salazar se detuvo frente a la pesada puerta de la iglesia, su figura robusta recortada contra la piedra antigua. «Te detendré, Federico», soltó el Inspector, con una voz que cortó el aire como una navaja. Salazar no se inmutó; exhaló una densa bocanada de humo de su cigarro. [SFX:respiracion]. «El juego siempre cobra, Hernández. Emilia era solo una cuenta pendiente que debía saldarse», respondió el prestamista con una calma que erizaba la piel. «Te detendré por asesinato», repitió el policía, acortando la distancia con la mano en su revólver. Salazar intentó un movimiento rápido, pero el Inspector fue más veloz. [SFX:golpe_seco]. El forcejeo fue breve y violento. [SFX:campana]. El bronce del convento tronó en ese instante, ahogando los insultos del criminal. Hernández presionó a Salazar contra el muro frío. «Esta llave no es de Arturo. Se ajusta perfectamente a tu palma, Federico». El prestamista fue esposado mientras la sombra de la iglesia lo cubría por completo. El culpable estaba atrapado, pero la pregunta seguía en el aire: ¿qué pasaría ahora con la casa y el testamento que Emilia defendió con su vida?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle macro",
+       "prompt_en": "Extreme close-up, cinematic realistic style: a gloved hand resting heavily on a cold iron table surface in a dim library, muted sepia tones with deep charcoal shadows, gaslight flickering softly, focus on the texture of the fabric and the metal edge, no faces, 1920s atmosphere.",
+       "trecho": "Es increíble cómo un pequeño detalle, algo tan insignificante como el roce de una mano sobre el metal, puede derrumbar el plan más perfecto.",
+       "_alvo": "img/p2_5_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_20.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, cinematic realistic style: a brass key with a skull handle lying on a wooden desk next to a notebook with angry scrawled notes, Inspector Hernández's hand enters frame holding a magnifying glass, soft gaslight illumination, muted sepia palette, 1927 Mexico interior, shallow depth of field.",
+       "trecho": "Aquí, en el informe del Inspector, hay una nota marginal escrita con una furia evidente; Hernández sabía que algo no encajaba y que la verdad, a veces, se esconde en el desgaste asimétrico de una simple llave de latón.",
+       "_alvo": "img/p2_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, cinematic realistic style: Inspector Hernández standing alone in the center of a large, dark 1920s wood-paneled library, dust particles floating in the air, heavy shadows created by a single gas lamp, oppressive atmosphere, muted sepia and charcoal tones, 1927 Mexico.",
+       "trecho": "El Inspector Hernández regresó a la biblioteca de los Montoya, un espacio donde el silencio se sentía pesado, como una losa de mármol sobre un ataúd.",
+       "_alvo": "img/p2_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_8.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano atmósfera",
+       "prompt_en": "dust particles dark room, dark eerie cinematic scene matching: El aire todavía arrastraba ese aroma herbal, penetrante y dulce, que ahora sabía a sentencia de muerte.",
+       "busca_en": "dust particles dark room",
+       "trecho": "El aire todavía arrastraba ese aroma herbal, penetrante y dulce, que ahora sabía a sentencia de muerte.",
+       "_conferido": true,
+       "_alvo": "img/p2_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, cinematic realistic style: a small amber glass bottle sitting on a mahogany desk, a hand holding a magnifying glass examining the residue inside, warm amber candlelight highlighting the glass, background is a blurred dark bookshelf, 1920s forensic examination, no faces.",
+       "trecho": "Sobre el escritorio de caoba, el farmacéutico local terminaba de examinar el residuo del frasco de ámbar con una lupa de aumento. [SFX:agua_gotea].",
+       "_alvo": "img/p2_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_22.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle extremo",
+       "prompt_en": "Extreme close-up, cinematic realistic style: a single drop of liquid falling into a small glass vial, the impact creating a tiny ripple, dark background with a rim light from a candle, high contrast, muted sepia tones, 1920s laboratory setting.",
+       "trecho": "El sonido de una gota de reactivo golpeando el cristal fue el único veredicto necesario en medio de aquella penumbra.",
+       "_alvo": "img/p2_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_4.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio lateral",
+       "prompt_en": "Medium shot from side, cinematic realistic style: a man in a 1920s pharmacist coat leaning over a desk, his head down in shadow, only the silhouette visible against a window with grey light, holding a glass vial, muted sepia palette, somber mood, 1927 Mexico.",
+       "trecho": "«Esto no es el sedante habitual que usaba la señora, Inspector», murmuró el hombre sin levantar la vista, con la voz temblorosa. «Es una concentración letal de belladona pura.",
+       "_alvo": "img/p2_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_2.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, cinematic realistic style: a jar of dried purple herbs (belladonna) sitting on a wooden shelf in the dark, a single shaft of light hitting the dried flowers, creating a ghostly purple hue in the otherwise sepia scene, 1920s apothecary detail.",
+       "trecho": "Alguien adulteró el frasco con una precisión quirúrgica, asegurándose de que el primer aliento de Doña Emilia fuera también el último».",
+       "_alvo": "img/p2_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_1.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio retrato",
+       "prompt_en": "Medium shot, cinematic realistic style: Inspector Hernández standing still, looking down at his hands, his face partially obscured by shadow, expression of cold determination, gaslight flickering on his hat and coat, deep charcoal shadows, 1927 Mexico.",
+       "trecho": "Hernández asintió en silencio, sintiendo el frío de la injusticia subirle por la espalda.",
+       "_alvo": "img/p2_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_9.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, cinematic realistic style: Inspector Hernández's hand picking up a brass key shaped like a skull from a coat pocket on a chair, the metal glinting under gaslight, focus on the key's unique shape, dark background, 1920s detective scene.",
+       "trecho": "Tomó la llave de latón con forma de calavera que habían hallado en el bolsillo del abrigo de Arturo. [SFX:madera_cruje].",
+       "_alvo": "img/p2_5_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle extremo",
+       "prompt_en": "Extreme close-up, cinematic realistic style: a magnifying glass held over a brass key, revealing the uneven wear pattern on one side of the metal, the light refracting through the glass, showing polished vs rough textures, dark moody lighting, 1920s forensic detail.",
+       "trecho": "Al observarla bajo la luz vacilante del quinqué, notó lo que buscaba: el arco del metal estaba pulido por el uso, pero solo de un lado.",
+       "_alvo": "img/p2_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, cinematic realistic style: a pair of pristine white cloth gloves hanging on the back of a wooden chair, untouched and clean, contrasting with the dusty, dark library environment, soft gaslight, muted sepia tones, symbolic of cleanliness.",
+       "trecho": "Arturo Montoya, un hombre que jamás se quitaba sus guantes de tela por temor a la suciedad del mundo, no podía ser el dueño de ese desgaste.",
+       "_alvo": "img/p2_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_19.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, cinematic realistic style: a rough, large, bare hand resting heavily on a wooden table, fingers thick and scarred, wearing a ring, the hand looks powerful and calloused, lit by low candlelight, dark shadows, 1920s laborer aesthetic.",
+       "trecho": "Esa marca pertenecía a una mano desnuda, ruda y pesada; la mano de alguien acostumbrado a cobrar deudas con la fuerza.",
+       "_alvo": "img/p2_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_15.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano ambiente",
+       "prompt_en": "foggy street gas lamp night, dark eerie cinematic scene matching: La búsqueda terminó en la calle del convento, justo cuando la neblina empezaba a devorar los faroles de gas. .",
+       "busca_en": "rain window night",
+       "trecho": "La búsqueda terminó en la calle del convento, justo cuando la neblina empezaba a devorar los faroles de gas. [SFX:pasos].",
+       "_conferido": true,
+       "_alvo": "img/p2_5_13.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general seguimiento",
+       "prompt_en": "Wide tracking shot, cinematic realistic style: Inspector Hernández walking briskly on wet cobblestones in a foggy 1920s Mexican street, his long coat trailing behind him, gas lamps casting long distorted shadows, mist swirling at his feet, muted sepia and charcoal, 1927.",
+       "trecho": "Los pasos de Hernández resonaban firmes contra el empedrado húmedo, persiguiendo una sombra que se creía intocable.",
+       "_alvo": "img/p2_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_1_15.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano contrapicado",
+       "prompt_en": "Low angle shot, cinematic realistic style: Don Federico Salazar standing in front of a heavy stone church door, his robust silhouette backlit by the grey twilight, smoke from his cigar drifting up, imposing and threatening, dark atmosphere, 1920s Mexico.",
+       "trecho": "Salazar se detuvo frente a la pesada puerta de la iglesia, su figura robusta recortada contra la piedra antigua.",
+       "_alvo": "img/p2_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_6.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio diálogo",
+       "prompt_en": "Medium two-shot, cinematic realistic style: Inspector Hernández facing Don Federico Salazar on a street corner, tension in their posture, Salazar exhaling a thick cloud of smoke that obscures part of the background, gaslight illuminating their faces from the side, dark and gritty, 1927.",
+       "trecho": "«Te detendré, Federico», soltó el Inspector, con una voz que cortó el aire como una navaja. Salazar no se inmutó; exhaló una densa bocanada de humo de su cigarro. [SFX:respiracion].",
+       "_alvo": "img/p2_5_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_6_0.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio retrato",
+       "prompt_en": "Medium shot, cinematic realistic style: Don Federico Salazar with a calm, almost bored expression, smoke swirling around his head, holding his cigar, the background is a blurred dark street, his eyes cold under the brim of his hat, muted sepia tones.",
+       "trecho": "«El juego siempre cobra, Hernández. Emilia era solo una cuenta pendiente que debía saldarse», respondió el prestamista con una calma que erizaba la piel.",
+       "_alvo": "img/p2_5_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_9.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio acción",
+       "prompt_en": "Medium action shot, cinematic realistic style: Inspector Hernández reaching for his revolver while Salazar makes a quick defensive move, motion blur on the hands, tension peaked, gaslight flickering wildly, dynamic composition, dark and gritty 1920s street.",
+       "trecho": "«Te detendré por asesinato», repitió el policía, acortando la distancia con la mano en su revólver. Salazar intentó un movimiento rápido, pero el Inspector fue más veloz. [SFX:golpe_seco].",
+       "_alvo": "img/p2_5_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_3.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano medio golpe",
+       "prompt_en": "Medium shot, cinematic realistic style: Inspector Hernández pinning a large man (Salazar) against a cold stone wall, the struggle intense but brief, Salazar's face contorted in anger, Hernández firm and controlled, dark shadows, dramatic lighting from a nearby gas lamp.",
+       "trecho": "El forcejeo fue breve y violento. [SFX:campana]. El bronce del convento tronó en ese instante, ahogando los insultos del criminal. Hernández presionó a Salazar contra el muro frío.",
+       "_alvo": "img/p2_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_14.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": null,
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Close-up, cinematic realistic style: brass handcuffs being snapped onto the wrist of Don Federico Salazar, the brass key from the pocket visible in the foreground, the metal cold and shiny, dark background, focus on the justice being served, 1920s police procedure.",
+       "trecho": "«Esta llave no es de Arturo. Se ajusta perfectamente a tu palma, Federico». El prestamista fue esposado mientras la sombra de la iglesia lo cubría por completo.",
+       "_alvo": "img/p2_5_20.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p2_5_20.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general simbólico",
+       "prompt_en": "Wide shot, cinematic realistic style: the dark interior of the Montoya house library, empty and silent, a single chair facing the window, dust motes dancing in the last light of day, the brass key lying forgotten on the desk, ominous and unresolved atmosphere, muted sepia.",
+       "trecho": "El culpable estaba atrapado, pero la pregunta seguía en el aire: ¿qué pasaría ahora con la casa y el testamento que Emilia defendió con su vida?",
+       "_alvo": "img/p2_5_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p2_5_1.jpg"
+      }
+     ]
     },
     {
      "titulo": "Conclusión y la caja misteriosa",
@@ -5328,7 +7488,309 @@
        "pregunta": "¿Qué misterio seguirá revelándose?"
       }
      ],
-     "texto": "El Inspector Hernández no soltó el brazo de Salazar hasta que el metal de las esposas mordió su piel. [SFX:golpe_seco]. En el suelo, la llave de latón con forma de calavera brillaba bajo el farol de gas, como un testigo mudo de la traición. «El polvo no da empatía, Federico», susurró Hernández mientras lo arrastraba hacia el coche. «Solo da sueño eterno». [SFX:caballo]. Los cascos de los caballos de la policía resonaron en el empedrado del Barrio de San Juan, alejándose del silencio que ahora reinaba en la biblioteca de los Montoya. Arturo, libre de sospecha pero cargado de luto, se quedó mirando el frasco ámbar vacío sobre la mesa de caoba. La casa estaba a salvo de la subasta, pero el aroma dulce y mortal de la belladona tardaría años en disiparse de las cortinas de seda. [SFX:campana]. El bronce del convento volvió a tronar, marcando el fin de una era para esa familia.\n\nBueno, ahí lo tienen. El Caso Montoya. Es curioso cómo un objeto tan pequeño como un frasco de botica puede destruir un linaje entero si cae en las manos equivocadas, ¿no creen? [SFX:madera_cruje]. Estoy aquí, en el ático de la casona, guardando estas pruebas en su lugar. Siento que el tío Elías me observa desde alguna de sus fotos viejas, con esa mirada fija que nunca supe si era de orgullo o de advertencia. Al final, el Inspector Hernández hizo lo correcto, rompiendo su propia lealtad con el prestamista para salvar lo poco que quedaba de la decencia en el barrio.\n\nLo que me tiene un poco inquieto no es el caso en sí, sino cómo llegó a mis manos. Esta caja, la número once, traía una etiqueta nueva. Mi nombre, Julián, estaba escrito con una caligrafía idéntica a las notas que el tío Elías dejó en los márgenes de sus libros de registro. [SFX:llave_cerradura]. Es como si el remitente anónimo supiera exactamente cuándo estoy listo para heredar no solo la casa, sino sus sombras.\n\nPero miren esto que encontré al fondo, debajo de los informes. Es un sobre negro, pesado, sin el lacre rojo habitual. Está envuelto en una cadena finísima y cerrado con un candado pequeño. [SFX:cadenas]. Solo tiene escrito el número ciento ochenta. No tengo la llave y, siendo honesto, no sé si quiero encontrarla. ¿Ustedes qué harían? ¿Lo dejarían cerrado o buscarían qué hay detrás de ese metal? Los leo en los comentarios. Suscríbanse, porque todavía quedan muchos archivos esperando en la loma de Real de Ánimas."
+     "texto": "El Inspector Hernández no soltó el brazo de Salazar hasta que el metal de las esposas mordió su piel. [SFX:golpe_seco]. En el suelo, la llave de latón con forma de calavera brillaba bajo el farol de gas, como un testigo mudo de la traición. «El polvo no da empatía, Federico», susurró Hernández mientras lo arrastraba hacia el coche. «Solo da sueño eterno». [SFX:caballo]. Los cascos de los caballos de la policía resonaron en el empedrado del Barrio de San Juan, alejándose del silencio que ahora reinaba en la biblioteca de los Montoya. Arturo, libre de sospecha pero cargado de luto, se quedó mirando el frasco ámbar vacío sobre la mesa de caoba. La casa estaba a salvo de la subasta, pero el aroma dulce y mortal de la belladona tardaría años en disiparse de las cortinas de seda. [SFX:campana]. El bronce del convento volvió a tronar, marcando el fin de una era para esa familia.\n\nBueno, ahí lo tienen. El Caso Montoya. Es curioso cómo un objeto tan pequeño como un frasco de botica puede destruir un linaje entero si cae en las manos equivocadas, ¿no creen? [SFX:madera_cruje]. Estoy aquí, en el ático de la casona, guardando estas pruebas en su lugar. Siento que el tío Elías me observa desde alguna de sus fotos viejas, con esa mirada fija que nunca supe si era de orgullo o de advertencia. Al final, el Inspector Hernández hizo lo correcto, rompiendo su propia lealtad con el prestamista para salvar lo poco que quedaba de la decencia en el barrio.\n\nLo que me tiene un poco inquieto no es el caso en sí, sino cómo llegó a mis manos. Esta caja, la número once, traía una etiqueta nueva. Mi nombre, Julián, estaba escrito con una caligrafía idéntica a las notas que el tío Elías dejó en los márgenes de sus libros de registro. [SFX:llave_cerradura]. Es como si el remitente anónimo supiera exactamente cuándo estoy listo para heredar no solo la casa, sino sus sombras.\n\nPero miren esto que encontré al fondo, debajo de los informes. Es un sobre negro, pesado, sin el lacre rojo habitual. Está envuelto en una cadena finísima y cerrado con un candado pequeño. [SFX:cadenas]. Solo tiene escrito el número ciento ochenta. No tengo la llave y, siendo honesto, no sé si quiero encontrarla. ¿Ustedes qué harían? ¿Lo dejarían cerrado o buscarían qué hay detrás de ese metal? Los leo en los comentarios. Suscríbanse, porque todavía quedan muchos archivos esperando en la loma de Real de Ánimas.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, gaslight flickering: Inspector Hernández gripping the wrist of Don Federico Salazar as iron handcuffs bite his skin, shadows of the tavern's wooden beams stretching behind them.",
+       "prompt_en": "low angle medium shot, dim gaslight, wooden tavern interior, Inspector Hernández holding handcuffs on Don Federico Salazar, metal clinking, dust motes in air",
+       "busca_en": "",
+       "trecho": "El Inspector Hernández no soltó el brazo de Salazar hasta que el metal de las esposas mordió su piel. [SFX:golpe_seco].",
+       "_alvo": "img/p2_6_0.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up detail, candlelight: Brass skull-shaped key lying on the polished floor of the Montoya library, illuminated by a solitary gaslamp, the key's surface catching a faint gleam.",
+       "prompt_en": "close-up detail, candlelit library floor, brass skull key glowing under gaslamp, dust swirling",
+       "busca_en": "",
+       "trecho": "En el suelo, la llave de latón con forma de calavera brillaba bajo el farol de gas, como un testigo mudo de la traición.",
+       "_alvo": "img/p2_6_1.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: Inspector Hernández whispering to a restrained Don Federico Salazar while dragging him toward a carriage outside, the library's tall shelves looming behind.",
+       "prompt_en": "medium side shot, gaslit library, Inspector Hernández whispering to handcuffed Don Federico Salazar, carriage door ajar, shadows of bookshelves",
+       "busca_en": "",
+       "trecho": "«El polvo no da empatía, Federico», susurró Hernández mientras lo arrastraba hacia el coche. «Solo da sueño eterno». [SFX:caballo].",
+       "_alvo": "img/p2_6_2.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p2_4_14.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Establishing wide shot, rainy cobblestones: Horse hooves clatter on the wet stone streets of Barrio San Juan, the distant bell of the convent tolling.",
+       "prompt_en": "horse hooves cobblestone rain, dark eerie cinematic scene matching: Los cascos de los caballos de la policía resonaron en el empedrado del Barrio de San Juan, alejándose del silencio que ahora reinaba en la biblioteca de los Montoya.",
+       "busca_en": "rain window night",
+       "trecho": "Los cascos de los caballos de la policía resonaron en el empedrado del Barrio de San Juan, alejándose del silencio que ahora reinaba en la biblioteca de los Montoya.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_3.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, over the shoulder: Arturo Montoya standing before a mahogany table, staring at an empty amber glass vial, his hands clasped tightly.",
+       "prompt_en": "medium over‑shoulder shot, gaslit library, Arturo Montoya looking at empty amber vial on mahogany table, muted sepia tones",
+       "busca_en": "",
+       "trecho": "Arturo, libre de sospecha pero cargado de luto, se quedó mirando el frasco ámbar vacío sobre la mesa de caoba.",
+       "_alvo": "img/p2_6_4.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, candlelight: The Montoya house interior, heavy silk curtains swaying slightly, a faint sweet herbal perfume visible as a translucent mist curling around the room.",
+       "prompt_en": "wide candlelit interior, silk curtains, subtle sweet herbal vapor, muted sepia, deep charcoal shadows",
+       "busca_en": "",
+       "trecho": "La casa estaba a salvo de la subasta, pero el aroma dulce y mortal de la belladona tardaría años en disiparse de las cortinas de seda. [SFX:campana].",
+       "_alvo": "img/p2_6_5.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_2.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle wide shot, twilight: The bronze bell of the convent towers above the neighborhood, its reverberating clang echoing over the rooftops.",
+       "prompt_en": "low angle wide shot, bronze convent bell, twilight, echoing clang, muted sepia sky",
+       "busca_en": "",
+       "trecho": "El bronce del convento volvió a tronar, marcando el fin de una era para esa familia. Bueno, ahí lo tienen. El Caso Montoya.",
+       "_alvo": "img/p2_6_6.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up, flickering flame: Candle flame dancing, casting amber light on a wooden surface, emphasizing the quiet tension.",
+       "prompt_en": "",
+       "busca_en": "candle flame closeup",
+       "trecho": "Es curioso cómo un objeto tan pequeño como un frasco de botica puede destruir un linaje entero si cae en las manos equivocadas, ¿no creen? [SFX:madera_cruje].",
+       "_conferido": true,
+       "_video": {
+        "id": 325753,
+        "url": "https://cdn.pixabay.com/video/2026/01/03/325753_large.mp4"
+       },
+       "_alvo": "img/p2_6_7.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point‑of‑view shot, attic dust: Julian standing in the attic of the Montoya house, surrounded by towering boxes, a single bulb casting a narrow beam on his hands.",
+       "prompt_en": "POV attic, boxes stacked to ceiling, single dim bulb, Julian silhouette, muted sepia",
+       "busca_en": "",
+       "trecho": "Estoy aquí, en el ático de la casona, guardando estas pruebas en su lugar.",
+       "_alvo": "img/p2_6_8.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_7.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side profile: Julian glancing at a faded family photograph on the attic wall, the eyes of Uncle Elías seemingly watching.",
+       "prompt_en": "medium side profile, attic wall, old family photo, Uncle Elías gaze, soft gaslight, muted sepia",
+       "busca_en": "candle flame dark",
+       "trecho": "Siento que el tío Elías me observa desde alguna de sus fotos viejas, con esa mirada fija que nunca supe si era de orgullo o de advertencia.",
+       "_alvo": "img/p2_6_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p5",
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, street lantern: Inspector Hernández confronting Don Federico Salazar in the tavern doorway, the latter’s shoulders slumped, the street lamp casting long shadows.",
+       "prompt_en": "medium shot, tavern doorway, gas lantern, Inspector Hernández confronting Don Federico Salazar, deep charcoal shadows",
+       "busca_en": "",
+       "trecho": "Al final, el Inspector Hernández hizo lo correcto, rompiendo su propia lealtad con el prestamista para salvar lo poco que quedaba de la decencia en el barrio.",
+       "_alvo": "img/p2_6_10.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p2_6_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up, tabletop: Julian holding a weathered cardboard box labeled “11”, the paper’s texture evident under the amber glow.",
+       "prompt_en": "close-up tabletop, weathered box labeled 11, amber candlelight, muted sepia tones",
+       "busca_en": "",
+       "trecho": "Lo que me tiene un poco inquieto no es el caso en sí, sino cómo llegó a mis manos. Esta caja, la número once, traía una etiqueta nueva.",
+       "_alvo": "img/p2_6_11.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, over the shoulder: Julian reading a handwritten note, his fingers tracing the familiar script, a faint silhouette of Uncle Elías reflected in a nearby window.",
+       "prompt_en": "medium over‑shoulder, Julian reading note, familiar handwriting, window reflection of Uncle Elías, soft gaslight",
+       "busca_en": "",
+       "trecho": "Mi nombre, Julián, estaba escrito con una caligrafía idéntica a las notas que el tío Elías dejó en los márgenes de sus libros de registro. [SFX:llave_cerradura].",
+       "_alvo": "img/p2_6_12.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_7.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Slow pan, dust motes: Dust swirling in a shaft of light from a high window, emphasizing the lingering mystery.",
+       "prompt_en": "dust particles light shaft, dark eerie cinematic scene matching: Es como si el remitente anónimo supiera exactamente cuándo estoy listo para heredar no solo la casa, sino sus sombras.",
+       "busca_en": "candle flame dark",
+       "trecho": "Es como si el remitente anónimo supiera exactamente cuándo estoy listo para heredar no solo la casa, sino sus sombras.",
+       "_conferido": true,
+       "_alvo": "img/p2_6_13.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up detail, low light: A heavy black envelope lying atop a stack of reports, its surface matte and unmarked.",
+       "prompt_en": "close-up detail, black envelope on reports, low gaslight, muted sepia, no visible writing",
+       "busca_en": "rain window night",
+       "trecho": "Pero miren esto que encontré al fondo, debajo de los informes. Es un sobre negro, pesado, sin el lacre rojo habitual.",
+       "_alvo": "img/p2_6_14.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: The black envelope wrapped in a fine chain, a tiny padlock securing it, the number “180” etched faintly on the lock.",
+       "prompt_en": "medium side shot, black envelope chained, tiny padlock with faint 180 engraving, dim attic lighting",
+       "busca_en": "dust light beam dark",
+       "trecho": "Está envuelto en una cadena finísima y cerrado con un candado pequeño. [SFX:cadenas]. Solo tiene escrito el número ciento ochenta.",
+       "_alvo": "img/p2_6_15.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Close-up, ticking clock: An old brass clock’s hands pause, suggesting hesitation and the weight of choice.",
+       "prompt_en": "old brass clock closeup, dark eerie cinematic scene matching: No tengo la llave y, siendo honesto, no sé si quiero encontrarla. ¿Ustedes qué harían? ¿Lo dejarían cerrado o buscarían qué hay detrás de ese metal?",
+       "busca_en": "old stone wall shadows",
+       "trecho": "No tengo la llave y, siendo honesto, no sé si quiero encontrarla. ¿Ustedes qué harían? ¿Lo dejarían cerrado o buscarían qué hay detrás de ese metal?",
+       "_conferido": true,
+       "_alvo": "img/p2_6_16.jpg",
+       "_modo": "cierre",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Wide shot, evening street: A quiet cobblestone street at dusk, gas lamps flickering, inviting the viewer to linger and comment.",
+       "prompt_en": "",
+       "busca_en": "cobblestone street evening",
+       "trecho": "Los leo en los comentarios. Suscríbanse, porque todavía quedan muchos archivos esperando en la loma de Real de Ánimas.",
+       "_conferido": true,
+       "_video": {
+        "id": 257859,
+        "url": "https://cdn.pixabay.com/video/2025/02/12/257859_large.mp4"
+       },
+       "_alvo": "img/p2_6_17.jpg",
+       "_modo": "cierre"
+      }
+     ]
     }
    ],
    "meta": {
