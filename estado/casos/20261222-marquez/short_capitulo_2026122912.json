@@ -1,0 +1,201 @@
+{
+ "titulo": "La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6",
+ "texto": "El Caso Márquez. Capítulo 6. Ayer vimos el libro de cuentas... hoy bajamos hasta el límite de la finca [SFX:perro_lejos]. Hay un rincón que no figura en los planos modernos de la propiedad: un brocal de piedra oculto bajo un manto espeso de zarzas [SFX:pasos]. Es el pozo viejo. Huele a fango estancado y a tierra removida [SFX:agua_gotea]. Nadie en Villalba se acerca a este sitio al caer la tarde, cuando la campana de la iglesia toca el ángelus [SFX:campana]. La madera podrida de la tapa tiene arañazos recientes, marcas de uñas desesperadas en los bordes [SFX:madera_cruje]. En el fondo, donde el agua apenas refleja la luz de una linterna, algo parece flotar cada vez que el viento sopla desde los picos [SFX:susurros]. Carlos Márquez solía rondar este lugar en silencio, aterrado [SFX:latido]. ¿Qué guarda el agua negra desde hace más de sesenta años? Sígueme para el capítulo 7. La Parte dos se estrena este miércoles en el canal.",
+ "capitulo": 6,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 7 ➜",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Medium shot, dim candlelight on wooden desk",
+   "prompt_en": "Medium shot of an old wooden desk in a stone manor interior, candle flickering, open 1955 ledger pages illuminated, shadows cast on the walls, no faces visible",
+   "trecho": "El Caso Márquez. Capítulo 6. Ayer vimos el libro de cuentas...",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122912_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Establishing shot",
+   "busca_en": "misty mountain road",
+   "trecho": "hoy bajamos hasta el límite de la finca [SFX:perro_lejos].",
+   "_conferido": true,
+   "_video": {
+    "id": 53358,
+    "url": "https://cdn.pixabay.com/video/2020/10/26/53358-472726684_large.mp4"
+   }
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle wide shot, overgrown stone wall",
+   "prompt_en": "Low angle wide shot of a stone wall covered in brambles, hidden corner revealed, early evening light filtering through fog, no people",
+   "trecho": "Hay un rincón que no figura en los planos modernos de la propiedad:",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up detail, overgrown stones",
+   "prompt_en": "Close-up of a stone well mouth half concealed by thick brambles, damp earth around, faint mist, handheld camera perspective",
+   "trecho": "un brocal de piedra oculto bajo un manto espeso de zarzas [SFX:pasos].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122912_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, side view",
+   "prompt_en": "Medium side view of the old well, water black and still, faint smell of mud implied, lantern light glimmering on the surface, surrounding stones wet",
+   "trecho": "Es el pozo viejo. Huele a fango estancado y a tierra removida [SFX:agua_gotea].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Atmospheric shot",
+   "busca_en": "church bell at dusk",
+   "trecho": "Nadie en Villalba se acerca a este sitio al caer la tarde,",
+   "_conferido": true,
+   "_video": {
+    "id": 98983,
+    "url": "https://cdn.pixabay.com/video/2021/11/26/98983-650523442_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up detail, wooden lid",
+   "prompt_en": "Close-up of a rotten wooden well lid with fresh claw-like scratches on its edge, soft glow from a distant lantern, shadows emphasizing the gouges",
+   "trecho": "cuando la campana de la iglesia toca el ángelus [SFX:campana].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "POV shot, handheld",
+   "prompt_en": "Point‑of‑view handheld shot looking into the dark water of the well, faint reflection of a lantern, subtle movement of something drifting just below the surface",
+   "trecho": "La madera podrida de la tapa tiene arañazos recientes, marcas de uñas desesperadas en los bordes [SFX:madera_cruje].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, profile",
+   "prompt_en": "Medium profile of a man in a dark coat standing at the well rim, silent, eyes fixed on the water, cold wind rustling his coat, lantern in hand",
+   "trecho": "En el fondo, donde el agua apenas refleja la luz de una linterna,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122912_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close-up of a black wax figurine half‑submerged in the well water, faint glint of candlelight on its surface, eerie stillness",
+   "trecho": "algo parece flotar cada vez que el viento sopla desde los picos [SFX:susurros].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122912_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Atmospheric shot",
+   "busca_en": "wind through pine trees",
+   "trecho": "Carlos Márquez solía rondar este lugar en silencio, aterrado [SFX:latido].",
+   "_conferido": true,
+   "prompt_en": "wind through pine trees, dark eerie cinematic scene matching: Carlos Márquez solía rondar este lugar en silencio, aterrado .",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Medium shot, low light",
+   "prompt_en": "Medium shot of the well interior, black water barely reflecting a dim lantern, a faint ripple suggesting something hidden beneath for decades",
+   "trecho": "¿Qué guarda el agua negra desde hace más de sesenta años?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Text overlay shot",
+   "busca_en": "digital glitch overlay",
+   "trecho": "Sígueme para el capítulo 7.",
+   "_conferido": true,
+   "prompt_en": "digital glitch overlay, dark eerie cinematic scene matching: Sígueme para el capítulo 7.",
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Teaser shot",
+   "busca_en": "mysterious dark hallway",
+   "trecho": "La Parte dos se estrena este miércoles en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 371998,
+    "url": "https://cdn.pixabay.com/video/2026/08/22/371998_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
