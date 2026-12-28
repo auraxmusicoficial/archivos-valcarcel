@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1394",
+ "views_total": "1403",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -232,7 +232,7 @@
    "titulo": "La botella que guardaba la tinta del culpable | El Caso Marín · Parte ",
    "publicado": "2026-12-24T00:00:39Z",
    "status": "public",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "coment": 1
   },
@@ -266,11 +266,11 @@
   {
    "id": "vF2M2Kq4c2A",
    "titulo": "El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · A",
-   "publicado": "2026-12-22T00:38:55Z",
-   "status": "private",
+   "publicado": "2026-12-28T00:00:10Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
-   "coment": 0
+   "coment": 1
   },
   {
    "id": "orVm_4-OzqY",
@@ -385,17 +385,17 @@
    "titulo": "El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1 #shorts",
    "publicado": "2026-12-27T15:00:29Z",
    "status": "public",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "huUPsBUPLsk",
    "titulo": "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2 #shorts",
-   "publicado": "2026-12-26T15:46:09Z",
-   "status": "private",
-   "views": 0,
-   "likes": 0,
+   "publicado": "2026-12-27T22:00:09Z",
+   "status": "public",
+   "views": 2,
+   "likes": 1,
    "coment": 0
   },
   {
