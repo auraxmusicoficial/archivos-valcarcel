@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1403",
+ "views_total": "1423",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -106,7 +106,7 @@
    "titulo": "El Caso Monteverde · Parte 1 · Cap. 1: Las campanas mudas de 1924 #sho",
    "publicado": "2026-12-16T15:00:14Z",
    "status": "public",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "coment": 0
   },
@@ -268,7 +268,7 @@
    "titulo": "El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · A",
    "publicado": "2026-12-28T00:00:10Z",
    "status": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "coment": 1
   },
@@ -394,7 +394,7 @@
    "titulo": "El corte en los frenos | El Caso Márquez · Parte 1 · Cap. 2 #shorts",
    "publicado": "2026-12-27T22:00:09Z",
    "status": "public",
-   "views": 2,
+   "views": 5,
    "likes": 1,
    "coment": 0
   },
@@ -420,6 +420,15 @@
    "id": "uKJNFH089Ec",
    "titulo": "La llave de latón que silenció a Emilia | El Caso Montoya · Parte 1 · ",
    "publicado": "2026-12-27T12:17:45Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "SwjFBwKe-qs",
+   "titulo": "La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6 #shorts",
+   "publicado": "2026-12-28T11:20:05Z",
    "status": "private",
    "views": 0,
    "likes": 0,
