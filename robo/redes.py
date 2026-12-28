@@ -45,12 +45,24 @@ def hospedar(arquivo, nome, quando=None):
     return f"https://github.com/{REPO}/releases/download/{tag}/{nome}"
 
 
-def limpar_releases(dias=3):   # apaga só releases cuja data de publicação passou há mais de 3 dias
+def limpar_releases(dias=3):
+    """Apaga um release só quando TODOS os vídeos dele já foram publicados há mais de `dias` dias.
+    28/12/2026: o Buffer busca o vídeo no GitHub na hora de publicar, então nada agendado pode ser apagado.
+    A data de publicação vem do nome do arquivo (longo_AAAAMMDDhhmm.mp4 / short_AAAAMMDDhhmm.mp4)."""
+    import re
     out = subprocess.run(["gh", "release", "list", "-R", REPO, "--limit", "60", "--json", "tagName"], capture_output=True, text=True).stdout
-    limite = (datetime.now(BRT) - timedelta(days=dias)).strftime("%Y-%m-%d")
+    limite = (datetime.utcnow() - timedelta(days=dias)).strftime("%Y%m%d")
     for r in json.loads(out or "[]"):
-        if r["tagName"].startswith("pub-") and r["tagName"][4:] < limite:
-            subprocess.run(["gh", "release", "delete", r["tagName"], "-R", REPO, "--yes", "--cleanup-tag"], capture_output=True)
+        tag = r["tagName"]
+        if not tag.startswith("pub-"):
+            continue
+        info = subprocess.run(["gh", "release", "view", tag, "-R", REPO, "--json", "assets"], capture_output=True, text=True).stdout
+        nomes = [x["name"] for x in json.loads(info or "{}").get("assets", [])]
+        datas = [m.group(1) for n in nomes for m in [re.search(r"_(\d{8})\d{4}\.mp4$", n)] if m]
+        if not nomes or len(datas) != len(nomes) or max(datas) >= limite:
+            continue   # na dúvida, não apaga
+        subprocess.run(["gh", "release", "delete", tag, "-R", REPO, "--yes", "--cleanup-tag"], capture_output=True)
+        print("release apagado (já publicado):", tag)
 
 
 def _post(rede, url, texto, quando_iso, meta):
