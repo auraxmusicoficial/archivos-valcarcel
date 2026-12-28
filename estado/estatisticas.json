@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1423",
+ "views_total": "1430",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -401,17 +401,17 @@
   {
    "id": "B514WWqylqI",
    "titulo": "El titular de mil novecientos cincuenta | El Caso Márquez · Parte 1 · ",
-   "publicado": "2026-12-27T10:10:25Z",
-   "status": "private",
-   "views": 0,
+   "publicado": "2026-12-28T15:00:25Z",
+   "status": "public",
+   "views": 2,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "Ign1jRLEuDg",
    "titulo": "La amenaza sobre la almohada | El Caso Márquez · Parte 1 · Cap. 4 #sho",
-   "publicado": "2026-12-27T10:16:26Z",
-   "status": "private",
+   "publicado": "2026-12-28T22:00:12Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
    "coment": 0
@@ -429,6 +429,15 @@
    "id": "SwjFBwKe-qs",
    "titulo": "La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6 #shorts",
    "publicado": "2026-12-28T11:20:05Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "TZl46jMcQPg",
+   "titulo": "La llave de calavera que nunca encaja | El Caso Montoya · Parte 2 · Ar",
+   "publicado": "2026-12-28T22:36:02Z",
    "status": "private",
    "views": 0,
    "likes": 0,
