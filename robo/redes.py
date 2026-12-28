@@ -32,8 +32,9 @@ def canais():
     return _CANAIS
 
 
-def hospedar(arquivo, nome):
-    tag = f"pub-{datetime.now(BRT):%Y-%m-%d}"
+def hospedar(arquivo, nome, quando=None):
+    # 28/12/2026: o release leva a DATA DE PUBLICAÇÃO (não a de hoje), para o vídeo só ser apagado depois que o post sair
+    tag = f"pub-{(quando.astimezone(BRT) if quando else datetime.now(BRT)):%Y-%m-%d}"
     if subprocess.run(["gh", "release", "view", tag, "-R", REPO], capture_output=True).returncode != 0:
         subprocess.run(["gh", "release", "create", tag, "-R", REPO, "-t", f"Publicaciones {tag[4:]}", "-n", "videos del día (el robot los borra después)"], check=True)
     import shutil
@@ -44,7 +45,7 @@ def hospedar(arquivo, nome):
     return f"https://github.com/{REPO}/releases/download/{tag}/{nome}"
 
 
-def limpar_releases(dias=4):
+def limpar_releases(dias=3):   # apaga só releases cuja data de publicação passou há mais de 3 dias
     out = subprocess.run(["gh", "release", "list", "-R", REPO, "--limit", "60", "--json", "tagName"], capture_output=True, text=True).stdout
     limite = (datetime.now(BRT) - timedelta(days=dias)).strftime("%Y-%m-%d")
     for r in json.loads(out or "[]"):
@@ -73,10 +74,10 @@ def agendar_short(arquivo, titulo, texto, quando_utc):
     if not ativo():
         return {}
     try:
-        limpar_releases()   # apaga os vídeos de mais de 4 dias (o Buffer já baixou)
+        limpar_releases()   # apaga os vídeos cujo post já saiu há mais de 3 dias
     except Exception:
         pass
-    url = hospedar(arquivo, f"short_{quando_utc:%Y%m%d%H%M}.mp4")
+    url = hospedar(arquivo, f"short_{quando_utc:%Y%m%d%H%M}.mp4", quando_utc)
     q = quando_utc.strftime("%Y-%m-%dT%H:%M:%S.000Z"); ids = {}
     for rede, meta in (("facebook", {"facebook": {"type": "reel"}}),
                        ("instagram", {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}),
@@ -93,6 +94,21 @@ def agendar_longo(arquivo, texto, quando_utc):
     """Parte do caso → vídeo longo na página do Facebook."""
     if not ativo():
         return {}
-    url = hospedar(arquivo, f"longo_{quando_utc:%Y%m%d%H%M}.mp4")
+    url = hospedar(arquivo, f"longo_{quando_utc:%Y%m%d%H%M}.mp4", quando_utc)
     pid = _post("facebook", url, texto, quando_utc.strftime("%Y-%m-%dT%H:%M:%S.000Z"), {"facebook": {"type": "post"}})
     return {"facebook": pid} if pid else {}
+
+
+def conferir(ids):
+    """Mostra o estado de cada post agendado (sem mudar nada)."""
+    campos = [f["name"] for f in gql('{ __type(name: "Post") { fields { name } } }')["data"]["__type"]["fields"]]
+    print("campos do post:", campos)
+    quer = [c for c in ("id", "status", "dueAt", "text") if c in campos]
+    extra = " error { message }" if "error" in campos else ""
+    extra += " assets { __typename ... on VideoAsset { source } }" if "assets" in campos else ""
+    for pid in ids:
+        try:
+            r = gql('{ post(input: {id: "%s"}) { %s%s } }' % (pid, " ".join(quer), extra))
+            print("POST", json.dumps(r, ensure_ascii=False)[:600])
+        except Exception as e:
+            print("POST", pid, "erro:", getattr(e, "read", lambda: b"")()[:400] or e)

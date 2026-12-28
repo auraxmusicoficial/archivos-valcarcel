@@ -1117,6 +1117,8 @@ def main():
         print("chave do Buffer presente:", redes.ativo())
         if redes.ativo():
             print("redes:", sorted(redes.canais()))
+            ids = [x["redes"]["facebook"] for x in ler(EST / "publicados.json", []) if isinstance(x, dict) and x.get("redes", {}).get("facebook")]
+            redes.conferir(ids)   # 28/12/2026: confere se os posts agendados estão com o vídeo guardado
         return
     if "renomear" in sys.argv:
         return renomear_capitulos()
