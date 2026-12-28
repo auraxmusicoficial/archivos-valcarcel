@@ -105,10 +105,11 @@ def conferir(ids):
     print("campos do post:", campos)
     quer = [c for c in ("id", "status", "dueAt", "text") if c in campos]
     extra = " error { message }" if "error" in campos else ""
-    extra += " assets { __typename ... on VideoAsset { source } }" if "assets" in campos else ""
+    extra += " assets { __typename ... on VideoAsset { source thumbnail } }" if "assets" in campos else ""
     for pid in ids:
         try:
             r = gql('{ post(input: {id: "%s"}) { %s%s } }' % (pid, " ".join(quer), extra))
-            print("POST", json.dumps(r, ensure_ascii=False)[:600])
+            post = (r.get("data") or {}).get("post") or {}; post.pop("text", None)
+            print("POST", json.dumps(post or r, ensure_ascii=False)[:600])
         except Exception as e:
             print("POST", pid, "erro:", getattr(e, "read", lambda: b"")()[:400] or e)
