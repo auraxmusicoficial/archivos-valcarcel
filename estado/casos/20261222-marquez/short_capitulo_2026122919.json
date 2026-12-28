@@ -38,29 +38,33 @@
   },
   {
    "n": 2,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": "e3",
    "objetos": [
     "o2"
    ],
    "encuadre": "Medium shot, low angle",
-   "prompt_en": "Medium low-angle shot of a hand turning the ancient iron key, rough texture evident, the hand belongs to a middle‑aged woman in a faded apron, workshop shadows deep, pale yellow of an oil lamp flickering",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: Es una pieza antigua, áspera al tacto, forjada a mano para una sola cerradura .",
    "trecho": "Es una pieza antigua, áspera al tacto, forjada a mano para una sola cerradura [SFX:cadenas].",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2026122919_6.jpg"
   },
   {
    "n": 3,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": "e1",
    "objetos": [],
    "encuadre": "Wide shot, over‑shoulder",
-   "prompt_en": "Over‑shoulder wide shot of the dim hallway inside Casona Márquez, pointing toward a sealed basement door covered with wooden planks and a mouldy iron bolt, cold grey walls, faint light from a lantern at the end",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: En la casona Márquez existe una puerta en el sótano que nadie se ha atrevido a franquear en generaciones:",
    "trecho": "En la casona Márquez existe una puerta en el sótano que nadie se ha atrevido a franquear en generaciones:",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2026122919_0.jpg"
   },
   {
    "n": 4,
@@ -69,24 +73,27 @@
    "escenario": "e1",
    "objetos": [],
    "encuadre": "Close-up detail",
-   "prompt_en": "Close‑up detail of the wooden planks nailed over the basement entrance, moss and decay, a rusted iron latch protruding, illuminated by a narrow beam of moonlight through a cracked window",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: está tapiada con tablones y un cerrojo enmohecido .",
    "trecho": "está tapiada con tablones y un cerrojo enmohecido [SFX:madera_cruje].",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "storm clouds night",
+   "_conferido": true
   },
   {
    "n": 5,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": "e1",
    "objetos": [
     "o2"
    ],
    "encuadre": "Medium shot, side view",
-   "prompt_en": "Side medium shot of the iron key lying on an old wooden table beside a handwritten label with the single word \"Altar\" blurred, the label's ink dry and faded, cold shadows across the surface",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: La etiqueta de esta llave tiene una sola palabra escrita con tinta seca: \"Altar\" .",
    "trecho": "La etiqueta de esta llave tiene una sola palabra escrita con tinta seca: \"Altar\" [SFX:susurros].",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2026122919_1.jpg"
   },
   {
    "n": 6,
