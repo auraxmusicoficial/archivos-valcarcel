@@ -1,0 +1,180 @@
+{
+ "titulo": "La llave del sótano tapiado | El Caso Márquez · Parte 2 · Cap. 7",
+ "texto": "El Caso Márquez. Capítulo 7. Esta llave de hierro forjado pesa casi medio kilo y venía envuelta en un paño engrasado dentro de la caja [SFX:golpe_seco]. Es una pieza antigua, áspera al tacto, forjada a mano para una sola cerradura [SFX:cadenas]. En la casona Márquez existe una puerta en el sótano que nadie se ha atrevido a franquear en generaciones: está tapiada con tablones y un cerrojo enmohecido [SFX:madera_cruje]. La etiqueta de esta llave tiene una sola palabra escrita con tinta seca: \"Altar\" [SFX:susurros]. Cuando Carlos Márquez fue visto por última vez, caminaba en plena noche hacia esa parte subterránea con esta misma llave en la mano [SFX:pasos]. Dicen que desde los respiraderos de la bodega se escuchaba un rumor metálico [SFX:llave_cerradura], como si alguien intentara abrir la puerta desde el otro lado [SFX:golpes_puerta]. ¿Qué quedó encerrado en ese sótano? Sígueme para el capítulo 8. La Parte dos se estrena este miércoles en el canal.",
+ "capitulo": 7,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 8 ➜",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the stone Casona Márquez at dusk, cold grey sky, fog rolling in, harsh directional light casting long shadows on the façade, pale yellow candlelight visible through a small window",
+   "trecho": "El Caso Márquez. Capítulo 7.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122919_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close-up detail shot",
+   "prompt_en": "Close-up detail of an iron forged key wrapped in an oily rag, heavy, half a kilogram, lying on a wooden table in Teresa's workshop, harsh side light highlighting the rusted metal and the dark texture of the rag",
+   "trecho": "Esta llave de hierro forjado pesa casi medio kilo y venía envuelta en un paño engrasado dentro de la caja [SFX:golpe_seco].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122919_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Medium shot, low angle",
+   "prompt_en": "Medium low-angle shot of a hand turning the ancient iron key, rough texture evident, the hand belongs to a middle‑aged woman in a faded apron, workshop shadows deep, pale yellow of an oil lamp flickering",
+   "trecho": "Es una pieza antigua, áspera al tacto, forjada a mano para una sola cerradura [SFX:cadenas].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide shot, over‑shoulder",
+   "prompt_en": "Over‑shoulder wide shot of the dim hallway inside Casona Márquez, pointing toward a sealed basement door covered with wooden planks and a mouldy iron bolt, cold grey walls, faint light from a lantern at the end",
+   "trecho": "En la casona Márquez existe una puerta en el sótano que nadie se ha atrevido a franquear en generaciones:",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close‑up detail of the wooden planks nailed over the basement entrance, moss and decay, a rusted iron latch protruding, illuminated by a narrow beam of moonlight through a cracked window",
+   "trecho": "está tapiada con tablones y un cerrojo enmohecido [SFX:madera_cruje].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Medium shot, side view",
+   "prompt_en": "Side medium shot of the iron key lying on an old wooden table beside a handwritten label with the single word \"Altar\" blurred, the label's ink dry and faded, cold shadows across the surface",
+   "trecho": "La etiqueta de esta llave tiene una sola palabra escrita con tinta seca: \"Altar\" [SFX:susurros].",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Point‑of‑view shot",
+   "prompt_en": "POV shot of Carlos Márquez walking down a dark stone corridor at night, clutching the iron key, his silhouette lit by the glow of his smartphone screen, fog seeping under the door cracks",
+   "trecho": "Cuando Carlos Márquez fue visto por última vez,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122919_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric B‑roll",
+   "busca_en": "metallic scraping echo",
+   "trecho": "caminaba en plena noche hacia esa parte subterránea con esta misma llave en la mano [SFX:pasos].",
+   "_conferido": true,
+   "prompt_en": "metallic scraping echo, dark eerie cinematic scene matching: caminaba en plena noche hacia esa parte subterránea con esta misma llave en la mano .",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric B‑roll",
+   "busca_en": "distant metal clank underground",
+   "trecho": "Dicen que desde los respiraderos de la bodega se escuchaba un rumor metálico [SFX:llave_cerradura],",
+   "_conferido": true,
+   "_video": {
+    "id": 34855,
+    "url": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_large.mp4"
+   }
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Low angle silhouette",
+   "prompt_en": "Low‑angle silhouette of a dark basement doorway, faint outline of a black wax figurine placed on a stone ledge near the entrance, cold greys and deep black, a circle of light from a flickering lantern revealing the figurine's glossy surface",
+   "trecho": "como si alguien intentara abrir la puerta desde el otro lado [SFX:golpes_puerta].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026122919_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric B‑roll",
+   "busca_en": "fog rolling night village",
+   "trecho": "¿Qué quedó encerrado en ese sótano? Sígueme para el capítulo 8.",
+   "_conferido": true,
+   "_video": {
+    "id": 327388,
+    "url": "https://cdn.pixabay.com/video/2026/01/13/327388_large.mp4"
+   }
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric B‑roll",
+   "busca_en": "old stone door closing",
+   "trecho": "La Parte dos se estrena este miércoles en el canal.",
+   "_conferido": true,
+   "prompt_en": "old stone door closing, dark eerie cinematic scene matching: La Parte dos se estrena este miércoles en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
