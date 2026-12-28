@@ -229,5 +229,46 @@
    "HQL5CWeUFrs"
   ],
   "ligado": true
+ },
+ {
+  "numero": 121,
+  "titulo": "El Caso Montoya: El polvo del silencio",
+  "epoca": "1927",
+  "lugar": "Barrio de San Juan, Ciudad de México, México",
+  "personajes": [
+   {
+    "nombre": "Doña Emilia Montoya",
+    "rol": "víctima",
+    "destino": "Muere en la biblioteca por una sobredosis de belladona adulterada."
+   },
+   {
+    "nombre": "Arturo Montoya",
+    "rol": "sospechoso",
+    "destino": "Es detenido por posesión de la llave, pero liberado cuando se prueba su inocencia en el envenenamiento."
+   },
+   {
+    "nombre": "José Rivera",
+    "rol": "testigo",
+    "destino": "Sobrevive, pero es obligado a testificar. Se muda a Guadalajara para huir de las deudas."
+   },
+   {
+    "nombre": "Don Federico Salazar",
+    "rol": "culpable",
+    "destino": "Es confrontado por el Inspector con la prueba botánica y la confesión de Arturo. Intenta escapar, pero es detenido en la calle del convento."
+   },
+   {
+    "nombre": "Inspector Hernández",
+    "rol": "testigo/investigador",
+    "destino": "Esclarezca el caso y asegura la detención de Salazar, ganándose un respeto silencioso del público."
+   }
+  ],
+  "pruebas": "Sobre grueso de papel kraft, tamaño A4, con etiqueta escrita a mano en tinta negra: \"Archivo 7 – Caso Montoya – 1927\" y lacre de cera roja con sello de una mariposa. Dentro: 1) Informe de la Policía Judicial de la Ciudad de México; 2) Fotografía en blanco y negro del interior de la biblioteca Montoya, con el frasco visible en la repisa; 3) Carta de Doña Emilia Montoya a su hermano Arturo, escrita en caligrafía temblorosa y urgente; 4) Recorte de periódico del 15-abril-1927 sobre el \"fallo cardíaco\" de la señora Montoya durante una devoción privada; 5) Diario de campo del Inspector Hernández, con notas sobre las deudas de juego en el barrio; 6) Frasco de ámbar vacío, con residuos de polvo grisáceo (identificado como belladona); 7) Llave antigua de latón con forma de calavera; 8) Mapa del barrio de San Juan marcado con la casa de los Montoya, el taller de Rivera y la taberna de Salazar.",
+  "final": "resuelto",
+  "imagen_final": "A close-up of Salazar's hand, gloved in leather, dropping the brass key onto the cobblestone street as the Inspector's shadow falls over him. In the background, the library window is dark, and the convent bell tolls the hour.",
+  "videos": [
+   "uKJNFH089Ec",
+   "TZl46jMcQPg"
+  ],
+  "ligado": false
  }
 ]
