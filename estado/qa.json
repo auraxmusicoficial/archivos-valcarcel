@@ -1318,5 +1318,15 @@
   "quando": "2026-12-28T12:10",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2026-12-28T20:00",
+  "tipo": "voz",
+  "msg": "a voz pulou partes (68% do texto) — gerando de novo (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "quando": "2026-12-28T20:49",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
 ]
