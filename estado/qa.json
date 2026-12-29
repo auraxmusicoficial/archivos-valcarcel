@@ -1348,5 +1348,10 @@
   "quando": "2026-12-28T22:36",
   "tipo": "vídeo",
   "msg": "parte2.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-29T00:21",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
 ]
