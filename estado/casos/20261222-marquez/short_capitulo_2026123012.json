@@ -56,17 +56,17 @@
   },
   {
    "n": 3,
-   "tipo": "vid",
-   "personajes": [
-    "p5"
-   ],
+   "tipo": "img",
+   "personajes": [],
    "escenario": "",
    "objetos": [],
    "encuadre": "Wide street shot, over‑the‑shoulder: villagers gathered in the stone lane of Villalba de la Sierra, whispering, with Teresa Márquez, a frail woman in a dark shawl, standing apart, eyes downcast",
-   "prompt_en": "Stone village street, foggy evening, villagers murmuring, elderly woman in shawl, cold greys and deep blacks, subtle yellow from lanterns",
+   "prompt_en": "old stone wall shadows, dark eerie cinematic scene matching: Todos en el pueblo creían que doña Teresa Márquez,",
    "busca_en": "old stone wall shadows",
    "trecho": "Todos en el pueblo creían que doña Teresa Márquez,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2026123012_0.jpg"
   },
   {
    "n": 4,
@@ -80,7 +80,12 @@
    "prompt_en": "Attic window, elderly woman praying rosary, soft candlelight, cold grey palette, long shadows across the floor",
    "busca_en": "candle flame dark",
    "trecho": "la anciana matriarca de setenta años, había perdido el juicio [SFX:madera_cruje].",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 95631,
+    "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+   }
   },
   {
    "n": 5,
@@ -94,7 +99,12 @@
    "prompt_en": "Old wardrobe interior, hidden iron staircase, dim lantern glow, cold greys, circles of light from the lantern",
    "busca_en": "moon clouds night",
    "trecho": "La veían rezar el rosario frente a la ventana sin hablar con nadie [SFX:campana].",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 2145,
+    "url": "https://cdn.pixabay.com/video/2016/02/13/2145-155246345_large.mp4"
+   }
   },
   {
    "n": 6,
@@ -113,17 +123,19 @@
   },
   {
    "n": 7,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": "e1",
    "objetos": [
     "o1"
    ],
    "encuadre": "Medium shot, eye level: a wooden table covered with faded anatomical sketches and rows of black wax figurines standing like silent sentinels",
-   "prompt_en": "Attic table with anatomical drawings, black wax figurines aligned, muted lighting, cold greys, pale yellow wax highlights",
+   "prompt_en": "old wooden stairs dark, dark eerie cinematic scene matching: En el centro: ollas para fundir cera,",
    "busca_en": "old wooden stairs dark",
    "trecho": "En el centro: ollas para fundir cera,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2026123012_9.jpg"
   },
   {
    "n": 8,
@@ -137,7 +149,12 @@
    "prompt_en": "Silver scalpel next to vintage black‑and‑white child photo on a wooden nightstand, candlelight flickering, cold grey tones",
    "busca_en": "rain window night",
    "trecho": "láminas con dibujos anatómicos y decenas de figurillas negras alineadas sobre una mesa [SFX:susurros].",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 74388,
+    "url": "https://cdn.pixabay.com/video/2021/05/18/74388-552236080_large.mp4"
+   }
   },
   {
    "n": 9,
@@ -195,10 +212,11 @@
    "escenario": "",
    "objetos": [],
    "encuadre": "Title card, centered: \"El Caso Márquez. Capítulo 8\" in vintage typeface, textured parchment background",
-   "prompt_en": "Vintage title card on aged parchment, cold greys and pale yellow wax accents, circular motif framing the text",
+   "prompt_en": "candle flame dark, dark eerie cinematic scene matching: ¿Qué promete la sombra que cuida esta casa? Y el final...",
    "busca_en": "candle flame dark",
    "trecho": "¿Qué promete la sombra que cuida esta casa? Y el final...",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true
   },
   {
    "n": 13,
@@ -223,7 +241,12 @@
    "prompt_en": "Close‑up of vintage TV screen with text overlay, cold greys, pale yellow glow from the screen, circular vignette",
    "busca_en": "rain window night",
    "trecho": "La Parte dos se estrena este miércoles en el canal.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 369508,
+    "url": "https://cdn.pixabay.com/video/2026/08/09/369508_large.mp4"
+   }
   }
  ],
  "tipo": "capitulo",
