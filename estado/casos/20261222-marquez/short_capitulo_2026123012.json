@@ -1,0 +1,231 @@
+{
+ "titulo": "El taller bajo el tejado | El Caso Márquez · Parte 2 · Cap. 8",
+ "texto": "El Caso Márquez. Capítulo 8. El olor en el ático de la casona no es de humedad, sino de parafina caliente y miel rancia [SFX:fosforo]. Todos en el pueblo creían que doña Teresa Márquez, la anciana matriarca de setenta años, había perdido el juicio [SFX:madera_cruje]. La veían rezar el rosario frente a la ventana sin hablar con nadie [SFX:campana]. Pero detrás del armario de su cuarto hay una escalera que sube a una habitación sin ventanas [SFX:pasos]. En el centro: ollas para fundir cera, láminas con dibujos anatómicos y decenas de figurillas negras alineadas sobre una mesa [SFX:susurros]. En una mesita, junto a un bisturí plateado [SFX:golpe_seco], descansa la foto en blanco y negro de un niño que no es ninguno de sus hijos [SFX:latido]. Teresa pasa las noches en vela acariciando esa cera fría [SFX:respiracion]. ¿Qué promete la sombra que cuida esta casa? Y el final... solo en el video completo. La Parte dos se estrena este miércoles en el canal.",
+ "capitulo": 8,
+ "parte_longo": 2,
+ "fim": "EL FINAL\\NEN EL CANAL",
+ "cartela": {
+  "numero": 104,
+  "nome": "El Caso Márquez"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "old parchment title, dark eerie cinematic scene matching: El Caso Márquez. Capítulo 8.",
+   "busca_en": "old parchment title",
+   "trecho": "El Caso Márquez. Capítulo 8.",
+   "_conferido": true,
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123012_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up detail shot, candlelight: a bubbling pot of melted paraffin beside an open jar of dark honey, the warm glow reflecting on a black wax figurine",
+   "prompt_en": "Attic interior, close‑up of paraffin pot and honey jar, black wax figurine on a wooden shelf, warm candlelight, cold grey palette, long shadows",
+   "busca_en": "",
+   "trecho": "El olor en el ático de la casona no es de humedad,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123012_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, low angle: the attic space filled with stacked cardboard boxes, a faint steam rising from the paraffin, the air shimmering with a sweet‑sour scent",
+   "prompt_en": "Attic filled with old boxes, steam above a paraffin kettle, muted cold greys, pale yellow wax glow, atmospheric lighting",
+   "busca_en": "",
+   "trecho": "sino de parafina caliente y miel rancia [SFX:fosforo].",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123012_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide street shot, over‑the‑shoulder: villagers gathered in the stone lane of Villalba de la Sierra, whispering, with Teresa Márquez, a frail woman in a dark shawl, standing apart, eyes downcast",
+   "prompt_en": "Stone village street, foggy evening, villagers murmuring, elderly woman in shawl, cold greys and deep blacks, subtle yellow from lanterns",
+   "busca_en": "old stone wall shadows",
+   "trecho": "Todos en el pueblo creían que doña Teresa Márquez,",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, side view: Teresa kneeling before an old wooden window, rosary beads glinting in the dim light, her hands moving slowly",
+   "prompt_en": "Attic window, elderly woman praying rosary, soft candlelight, cold grey palette, long shadows across the floor",
+   "busca_en": "candle flame dark",
+   "trecho": "la anciana matriarca de setenta años, había perdido el juicio [SFX:madera_cruje].",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Point‑of‑view shot, low angle: a wooden wardrobe door ajar, revealing a narrow iron‑forged staircase disappearing into darkness",
+   "prompt_en": "Old wardrobe interior, hidden iron staircase, dim lantern glow, cold greys, circles of light from the lantern",
+   "busca_en": "moon clouds night",
+   "trecho": "La veían rezar el rosario frente a la ventana sin hablar con nadie [SFX:campana].",
+   "_reuso": true
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up detail, top‑down: several copper pots on a metal table, wax bubbling inside, the surface shimmering like molten amber",
+   "prompt_en": "Top‑down view of wax‑melting pots, copper surfaces, pale yellow wax glow, cold grey background, long shadows",
+   "busca_en": "",
+   "trecho": "Pero detrás del armario de su cuarto hay una escalera que sube a una habitación sin ventanas [SFX:pasos].",
+   "_reuso": true,
+   "_arquivo": "sh/short_capitulo_2026122919_9.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, eye level: a wooden table covered with faded anatomical sketches and rows of black wax figurines standing like silent sentinels",
+   "prompt_en": "Attic table with anatomical drawings, black wax figurines aligned, muted lighting, cold greys, pale yellow wax highlights",
+   "busca_en": "old wooden stairs dark",
+   "trecho": "En el centro: ollas para fundir cera,",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close‑up detail, shallow depth: a silver scalpel lying beside an old black‑and‑white photograph of a boy, the picture slightly curled at the edges",
+   "prompt_en": "Silver scalpel next to vintage black‑and‑white child photo on a wooden nightstand, candlelight flickering, cold grey tones",
+   "busca_en": "rain window night",
+   "trecho": "láminas con dibujos anatómicos y decenas de figurillas negras alineadas sobre una mesa [SFX:susurros].",
+   "_reuso": true
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, side profile: Teresa sitting on a wooden stool, her hands gently tracing the cold surface of a wax figurine, the only light coming from a small oil lamp",
+   "prompt_en": "Elderly woman caressing wax figurine, oil lamp glow, cold greys, deep shadows, circles of light from lamp",
+   "busca_en": "",
+   "trecho": "En una mesita, junto a un bisturí plateado [SFX:golpe_seco],",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123012_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Slow pan shot",
+   "prompt_en": "",
+   "busca_en": "shadow moving hallway",
+   "trecho": "descansa la foto en blanco y negro de un niño que no es ninguno de sus hijos [SFX:latido].",
+   "_conferido": true,
+   "_video": {
+    "id": 20837,
+    "url": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_large.mp4"
+   }
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Atmospheric cutaway",
+   "prompt_en": "",
+   "busca_en": "foggy village night",
+   "trecho": "Teresa pasa las noches en vela acariciando esa cera fría [SFX:respiracion].",
+   "_conferido": true,
+   "_video": {
+    "id": 327388,
+    "url": "https://cdn.pixabay.com/video/2026/01/13/327388_large.mp4"
+   }
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Title card, centered: \"El Caso Márquez. Capítulo 8\" in vintage typeface, textured parchment background",
+   "prompt_en": "Vintage title card on aged parchment, cold greys and pale yellow wax accents, circular motif framing the text",
+   "busca_en": "candle flame dark",
+   "trecho": "¿Qué promete la sombra que cuida esta casa? Y el final...",
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Fade out shot",
+   "prompt_en": "old film reel ending, dark eerie cinematic scene matching: solo en el video completo.",
+   "busca_en": "fog night forest",
+   "trecho": "solo en el video completo.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 14,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close‑up detail, text overlay: \"La Parte dos se estrena este miércoles en el canal\" on a cracked screen of an old television",
+   "prompt_en": "Close‑up of vintage TV screen with text overlay, cold greys, pale yellow glow from the screen, circular vignette",
+   "busca_en": "rain window night",
+   "trecho": "La Parte dos se estrena este miércoles en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "2022"
+}
