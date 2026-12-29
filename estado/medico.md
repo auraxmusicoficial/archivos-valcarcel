@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 28/12/2026 22:45 (Brasília)
+Atualizado em 29/12/2026 06:24 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 29/12 12:00 — La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6 #shorts
@@ -10,11 +10,10 @@ Atualizado em 28/12/2026 22:45 (Brasília)
 - 06/01 21:00 — La llave de calavera que nunca encaja | El Caso Montoya · Parte 2 · Archivo Nº 1
 
 ## O que eu fiz agora
-- nada: estava tudo certo
+- rodei producao.yml de novo — reparar o registro de vídeos já agendados (evita duplicado)
 
 ## Observações
 - vídeo(s) no YouTube sem registro: El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. , El susurro del inspector | El Caso Carvajal · Parte 2 · Cap.
-- producao.yml já está rodando ou na fila; não disparei de novo (reparar o registro de vídeos já agendados (evita duplicado))
 
 ## Avisos abertos
 - nenhum
