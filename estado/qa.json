@@ -1433,5 +1433,15 @@
   "quando": "2026-12-29T22:37",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2026-12-29T22:38",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Márquez. Capítulo 8.; IA cortou: Y el final... solo en el video completo."
+ },
+ {
+  "quando": "2026-12-29T23:28",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
 ]
