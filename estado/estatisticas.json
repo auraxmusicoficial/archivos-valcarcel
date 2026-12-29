@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1430",
+ "views_total": "1435",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 126,
+   "views": 127,
    "likes": 0,
    "coment": 1
   },
@@ -205,7 +205,7 @@
    "titulo": "El precio del honor | El Caso Monteverde · Parte 1 · Cap. 3 #shorts",
    "publicado": "2026-12-21T15:00:30Z",
    "status": "public",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "coment": 0
   },
@@ -214,7 +214,7 @@
    "titulo": "El tiempo se detuvo | El Caso Monteverde · Parte 1 · Cap. 4 #shorts",
    "publicado": "2026-12-21T22:00:11Z",
    "status": "public",
-   "views": 15,
+   "views": 16,
    "likes": 1,
    "coment": 0
   },
@@ -232,7 +232,7 @@
    "titulo": "La botella que guardaba la tinta del culpable | El Caso Marín · Parte ",
    "publicado": "2026-12-24T00:00:39Z",
    "status": "public",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "coment": 1
   },
@@ -302,11 +302,11 @@
   {
    "id": "iZyQ5lDO9hQ",
    "titulo": "La llave oxidada que abrió el pozo sin mano | El Caso Márquez · Parte ",
-   "publicado": "2026-12-23T11:19:15Z",
-   "status": "private",
+   "publicado": "2026-12-29T00:00:08Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
-   "coment": 0
+   "coment": 1
   },
   {
    "id": "swQ1uvinjqQ",
@@ -385,8 +385,8 @@
    "titulo": "El niño de cera negra | El Caso Márquez · Parte 1 · Cap. 1 #shorts",
    "publicado": "2026-12-27T15:00:29Z",
    "status": "public",
-   "views": 7,
-   "likes": 0,
+   "views": 9,
+   "likes": 1,
    "coment": 0
   },
   {
@@ -412,7 +412,7 @@
    "titulo": "La amenaza sobre la almohada | El Caso Márquez · Parte 1 · Cap. 4 #sho",
    "publicado": "2026-12-28T22:00:12Z",
    "status": "public",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "coment": 0
   },
