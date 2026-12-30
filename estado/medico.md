@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 30/12/2026 02:59 (Brasília)
+Atualizado em 30/12/2026 11:03 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 30/12 21:00 — La llave que abrió el pozo susurra | El Caso Márquez · Parte 2 · Archivo Nº 104
@@ -10,10 +10,11 @@ Atualizado em 30/12/2026 02:59 (Brasília)
 - 08/01 21:00 — El cuchillo que desaparece bajo el agua | El Caso Marín · Parte 1 · Archivo Nº 1
 
 ## O que eu fiz agora
-- rodei producao.yml de novo — reparar o registro de vídeos já agendados (evita duplicado)
+- rodei producao.yml de novo — falta o Short de 30/12 às 12:00 na agenda do YouTube
 
 ## Observações
 - vídeo(s) no YouTube sem registro: El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. , El susurro del inspector | El Caso Carvajal · Parte 2 · Cap.
+- producao.yml já está rodando ou na fila; não disparei de novo (reparar o registro de vídeos já agendados (evita duplicado))
 
 ## Avisos abertos
 - nenhum
