@@ -1,0 +1,210 @@
+{
+ "titulo": "El testamento de los Ferrero | El Caso Ferrero · Parte 1 · Cap. 1",
+ "texto": "El Caso Ferrero. Capítulo 1. El silencio es oro. [SFX:trueno] La sangre no se lava.\" Esas palabras abren el expediente de hoy. [SFX:madera_cruje] Estamos en mil ochocientos setenta y cuatro, en la inmensidad de la pampa argentina. Estancia La Voz. [SFX:puerta_golpe] Don Esteban Ferrero acaba de morir, pero su testamento no es una simple repartición de tierras. Tiene tachaduras violentas, como si alguien hubiera querido borrar un nombre antes de que se secara la tinta. [SFX:pasos] Don Cipriano, el mayordomo, cierra todas las ventanas a las ocho en punto. No es por el frío. Es por algo que camina entre los juncos y que el patrón temía más que a la muerte misma. [SFX:llave_cerradura] En el papel kraft de la caja, el lacre rojo oculta una verdad que Facundo, el heredero, aún no sospecha. ¿Qué se intenta ocultar cuando ya no queda nadie para reclamar? [SFX:reloj] Sígueme para el capítulo 2. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Extreme close-up of a dark red wax seal on brown kraft paper, the wax is cracked and textured, reflecting a single flickering candle flame nearby, shallow depth of field, muted earth tones, cinematic lighting, 1870s period aesthetic.",
+   "trecho": "El Caso Ferrero. Capítulo 1. El silencio es oro.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123019_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of an old yellowed document with heavy, violent black ink scratches crossing out a name, the paper is brittle and stained, held by a gloved hand or resting on a wooden table, harsh side lighting from a kerosene lamp, atmosphere of secret and erasure.",
+   "trecho": "[SFX:trueno] La sangre no se lava.\" Esas palabras abren el expediente de hoy.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "windy pampas landscape dusk, dark eerie cinematic scene matching:  Estamos en mil ochocientos setenta y cuatro, en la inmensidad de la pampa argentina.",
+   "busca_en": "windy pampas landscape dusk",
+   "trecho": "[SFX:madera_cruje] Estamos en mil ochocientos setenta y cuatro, en la inmensidad de la pampa argentina.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide establishing shot of Estancia La Voz, a large isolated adobe house with clay roof tiles in the middle of the flat pampa, surrounded by reeds, dark blue-grey twilight sky, cold moonlight hitting the facade, sense of absolute isolation, cinematic composition.",
+   "trecho": "Estancia La Voz.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot from a low angle, looking up at Don Esteban Ferrero standing in a dimly lit room, back to the camera, staring out a window at the dark night, wearing a heavy 1870s coat, holding a piece of paper, dramatic shadows from a kerosene lamp, conveying finality and weight.",
+   "trecho": "[SFX:puerta_golpe] Don Esteban Ferrero acaba de morir, pero su testamento no es una simple repartición de tierras.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Macro shot of the scratched-out name on the will, focusing on the ragged edges of the paper where the ink was scrubbed out, revealing faint traces of the original letters, warm amber candlelight illuminating the texture of the old paper, intense detail.",
+   "trecho": "Tiene tachaduras violentas, como si alguien hubiera querido borrar un nombre antes de que se secara la tinta.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot of Don Cipriano Vega, an elderly butler with a stern face, seen from the side, forcefully closing a heavy wooden window with an iron latch, his hand gripping the handle tightly, dust motes dancing in the beam of a kerosene lamp, expression of fear and determination.",
+   "trecho": "[SFX:pasos] Don Cipriano, el mayordomo, cierra todas las ventanas a las ocho en punto.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "wind blowing against wooden door night, dark eerie cinematic scene matching: No es por el frío.",
+   "busca_en": "wind blowing against wooden door night",
+   "trecho": "No es por el frío.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot of the Junco forest at night, tall reeds swaying violently in the wind, a distant, indistinct shadow moving between the stalks, cold blue moonlight cutting through the dark, eerie and silent atmosphere, high contrast.",
+   "trecho": "Es por algo que camina entre los juncos y que el patrón temía más que a la muerte misma.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of a brown kraft paper envelope sealed with a dark red wax seal, sitting on a dark wooden desk, the texture of the paper is rough, a single candle flickers nearby casting long shadows, mysterious and intimate lighting.",
+   "trecho": "[SFX:llave_cerradura] En el papel kraft de la caja,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123019_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "plano medio",
+   "prompt_en": "Medium shot of Facundo Ferrero, a young man with a troubled expression, holding the sealed envelope in his hands, looking down at it, his face illuminated from below by a candle, shadows covering the upper half of his face, conveying suspicion and unease.",
+   "trecho": "el lacre rojo oculta una verdad que Facundo, el heredero, aún no sospecha.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123019_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "Close-up of a dark, still water surface in a cistern or basin, reflecting the distorted shape of a window and a candle flame, ripples disturbing the reflection, dark earth tones, symbolic of hidden truths and duality.",
+   "trecho": "¿Qué se intenta ocultar cuando ya no queda nadie para reclamar?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": null,
+   "objetos": [],
+   "encuadre": "plano detalle",
+   "prompt_en": "slow motion of wind chimes or reeds swaying in the wind, dark background, abstract and rhythmic, tension building.",
+   "busca_en": "reeds swaying in wind dark night",
+   "trecho": "[SFX:reloj] Sígueme para el capítulo 2.",
+   "_conferido": true,
+   "_video": {
+    "id": 137113,
+    "url": "https://cdn.pixabay.com/video/2022/10/30/137113-766326108_large.mp4"
+   }
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "plano general",
+   "prompt_en": "Wide shot from the doorway looking into the dark interior of the main house, Facundo Ferrero standing alone in the center, small figure against the large shadows, a kitchen knife visible on a table in the foreground, cold light from the open door contrasting with the dark interior, ominous ending.",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123019_13.jpg"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}
