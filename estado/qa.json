@@ -1,15 +1,5 @@
 [
  {
-  "quando": "2026-12-09T12:49",
-  "tipo": "texto",
-  "msg": "corrigido (historia): marca entre colchetes; rubrica entre parênteses; rótulo de quem fala; frase de instrução: Say this in a calm voice."
- },
- {
-  "quando": "2026-12-09T15:37",
-  "tipo": "texto",
-  "msg": "corrigido (conversa): IA cortou: En el margen de la caja, una nota a lápiz del tío Elías: Est"
- },
- {
   "quando": "2026-12-09T15:37",
   "tipo": "texto",
   "msg": "ainda suspeito (avisado, não cortado): protagonista"
@@ -1496,6 +1486,16 @@
  },
  {
   "quando": "2026-12-30T14:53",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2026-12-30T14:55",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Ferrero. Capítulo 1. El silencio es oro."
+ },
+ {
+  "quando": "2026-12-30T15:43",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
