@@ -155,7 +155,12 @@
   "pista_lore": "Julián encuentra una llave antigua dentro de un sobre de esta caja. No abre ninguna puerta de la casa. Todavía.",
   "numero": 128,
   "caja_numero": 11,
-  "sobres_en_caja": 5
+  "sobres_en_caja": 5,
+  "_cenarios": {
+   "e1": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261229-marin/cenarios/e1.jpg",
+   "e2": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261229-marin/cenarios/e2.jpg",
+   "e3": "/home/runner/work/archivos-valcarcel/archivos-valcarcel/estado/casos/20261229-marin/cenarios/e3.jpg"
+  }
  },
  "partes": {
   "1": {
@@ -172,7 +177,218 @@
       "Julián encuentra una llave antigua de bronce que no pertenece al caso Marín; reflexiona sobre cómo el tío Elías guardaba cosas que no encajaban en ninguna cerradura de la casona.",
       "Muestra la fotografía de la hacienda dividida y explica la tensión social entre la zona de recreo y las chozas de adobe."
      ],
-     "texto": "—¿Alguna vez han sentido que el aire se vuelve más denso cuando abres un sobre que no debería haber? Yo, Julián, estoy aquí en el ático de la casona, y la neblina de Real de Ánimas parece empujar contra los cristales como si quisiera detenerme. El olor a salitre, inusualmente fuerte, sale de la caja antes de que siquiera la abra. [SFX:agua_gotea]\n\nCierro la puerta con un golpe seco, [SFX:puerta_golpe], y saco la Caja número once. Cinco sobres gruesos, cada uno con un sello de cera roja que parece latir bajo mis manos. Abro el sobre 128, el cual lleva escrito con una caligrafía temblorosa: “El Caso Marín: La Danza del Cuchillo”. “2023”, digo, y rompo el lacre. [SFX:puerta_cruje] Se escucha el crujido del papel al desprenderse, y una sombra de luz se cuela entre las rendijas de la ventana.\n\nEl cuchillo de obsidiana aparece, envuelto en un paño negro. Su superficie es inusualmente fría, como si hubiera sido tocado por la noche. “Parece que el calor del mar no logra calentar esta pieza”, comento, mientras la lanza con cuidado. [SFX:llave_cerradura] Justo al lado, una llave antigua de bronce, que no tiene relación alguna con el caso Marín, me recuerda a los secretos que el tío Elías guardaba en su ático. ¿Quiénes son esos que dejan cosas sin usar, pero que siguen marcando la historia? [SFX:susurros]\n\nMiro la fotografía de la hacienda dividida: la zona de recreo con su piscina de azulejo azul y el contraste de las chozas de adobe. La tensión social se refleja en la distancia entre los dos mundos. ¿Qué historia oculta se esconde detrás de esa división? Manténganse conmigo, porque la respuesta está a punto de surgir como una sombra bajo el agua de la piscina."
+     "texto": "—¿Alguna vez han sentido que el aire se vuelve más denso cuando abres un sobre que no debería haber? Yo, Julián, estoy aquí en el ático de la casona, y la neblina de Real de Ánimas parece empujar contra los cristales como si quisiera detenerme. El olor a salitre, inusualmente fuerte, sale de la caja antes de que siquiera la abra. [SFX:agua_gotea]\n\nCierro la puerta con un golpe seco, [SFX:puerta_golpe], y saco la Caja número once. Cinco sobres gruesos, cada uno con un sello de cera roja que parece latir bajo mis manos. Abro el sobre 128, el cual lleva escrito con una caligrafía temblorosa: “El Caso Marín: La Danza del Cuchillo”. “2023”, digo, y rompo el lacre. [SFX:puerta_cruje] Se escucha el crujido del papel al desprenderse, y una sombra de luz se cuela entre las rendijas de la ventana.\n\nEl cuchillo de obsidiana aparece, envuelto en un paño negro. Su superficie es inusualmente fría, como si hubiera sido tocado por la noche. “Parece que el calor del mar no logra calentar esta pieza”, comento, mientras la lanza con cuidado. [SFX:llave_cerradura] Justo al lado, una llave antigua de bronce, que no tiene relación alguna con el caso Marín, me recuerda a los secretos que el tío Elías guardaba en su ático. ¿Quiénes son esos que dejan cosas sin usar, pero que siguen marcando la historia? [SFX:susurros]\n\nMiro la fotografía de la hacienda dividida: la zona de recreo con su piscina de azulejo azul y el contraste de las chozas de adobe. La tensión social se refleja en la distancia entre los dos mundos. ¿Qué historia oculta se esconde detrás de esa división? Manténganse conmigo, porque la respuesta está a punto de surgir como una sombra bajo el agua de la piscina.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, candlelit attic: dust motes floating in a beam of moonlight through a cracked window, old wooden beams and stacked boxes casting long shadows",
+       "prompt_en": "Wide shot, candlelit attic, dust motes in moonbeam through cracked window, wooden beams, stacked boxes, shadows, muted teal and rust palette, crimson ribbon motif subtle in background",
+       "busca_en": "",
+       "trecho": "—¿Alguna vez han sentido que el aire se vuelve más denso cuando abres un sobre que no debería haber?",
+       "_alvo": "img/p1_0_0.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot from behind, showing a dark sweater-clad man’s back and hands reaching for a wooden chest, candle flame flickering",
+       "prompt_en": "Medium shot from behind, man in dark sweater, hands opening wooden chest in attic, candlelight, night fog outside, muted teal and rust colors, red silk ribbon visible on a nearby object",
+       "busca_en": "",
+       "trecho": "Yo, Julián, estoy aquí en el ático de la casona, y la neblina de Real de Ánimas parece empujar contra los cristales como si quisiera detenerme.",
+       "_alvo": "img/p1_0_1.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_7.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up of a weathered cardboard box being lifted, a faint salty scent hinted by a wavy line graphic, candlelight glinting on the edge",
+       "prompt_en": "Close-up of aged cardboard box lifted in attic, candlelight highlights texture, subtle salty aroma visualized, muted teal palette, crimson ribbon detail on box edge",
+       "busca_en": "",
+       "trecho": "El olor a salitre, inusualmente fuerte, sale de la caja antes de que siquiera la abra. [SFX:agua_gotea]\n\nCierro la puerta con un golpe seco, [SFX:puerta_golpe], y saco la Caja número once.",
+       "_alvo": "img/p1_0_2.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Detail shot of a heavy wooden door slamming shut, the impact echoing in the quiet attic, dust scattering",
+       "prompt_en": "Detail shot of heavy wooden door slamming shut in attic, dust particles burst, candlelight flickers, muted teal and rust tones, faint red ribbon reflected on floor",
+       "busca_en": "",
+       "trecho": "Cinco sobres gruesos, cada uno con un sello de cera roja que parece latir bajo mis manos.",
+       "_alvo": "img/p1_0_3.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_6.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium close-up of five thick envelopes stacked, each sealed with a deep red wax seal, the wax slightly glistening",
+       "prompt_en": "Medium close-up of five thick envelopes stacked on attic table, each with deep red wax seal, candlelight accentuates texture, muted teal and rust palette, crimson ribbon motif on seal edge",
+       "busca_en": "",
+       "trecho": "Abro el sobre 128, el cual lleva escrito con una caligrafía temblorosa: “El Caso Marín: La Danza del Cuchillo”. “2023”, digo, y rompo el lacre.",
+       "_alvo": "img/p1_0_4.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of paper tearing, a narrow shaft of light slipping through the window cracks onto the torn edge",
+       "prompt_en": "Close-up of paper tearing, narrow beam of moonlight through attic window cracks onto torn edge, candlelight shadows, muted teal background, subtle red ribbon reflection",
+       "busca_en": "",
+       "trecho": "[SFX:puerta_cruje] Se escucha el crujido del papel al desprenderse, y una sombra de luz se cuela entre las rendijas de la ventana.",
+       "_alvo": "img/p1_0_5.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_2.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot of an obsidian bicolor knife wrapped in a black cloth, the blade glinting coldly under candlelight",
+       "prompt_en": "Detail shot of obsidian bicolor knife wrapped in black cloth, blade cold, candlelight reflection, muted teal and rust tones, red silk ribbon tied around knife handle",
+       "busca_en": "",
+       "trecho": "El cuchillo de obsidiana aparece, envuelto en un paño negro. Su superficie es inusualmente fría, como si hubiera sido tocado por la noche.",
+       "_alvo": "img/p1_0_6.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot of hands gently holding the knife, candle flame dancing, a faint sea breeze suggested by a ripple in a nearby curtain",
+       "prompt_en": "Medium shot of hands holding obsidian knife, candle flame dancing, curtain rippling as if sea breeze, muted teal palette, crimson ribbon visible on knife handle",
+       "busca_en": "",
+       "trecho": "“Parece que el calor del mar no logra calentar esta pieza”, comento, mientras la lanza con cuidado.",
+       "_alvo": "img/p1_0_7.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up of an oxidized bronze key lying beside the knife, its surface mottled with rust, a red ribbon looped around it",
+       "prompt_en": "Close-up of oxidized bronze key beside knife, rusted surface, red silk ribbon looped around shank, candlelight highlights texture, muted teal background",
+       "busca_en": "",
+       "trecho": "[SFX:llave_cerradura] Justo al lado, una llave antigua de bronce, que no tiene relación alguna con el caso Marín, me recuerda a los secretos que el tío Elías guardaba en su ático.",
+       "_alvo": "img/p1_0_8.jpg",
+       "_modo": "conversa",
+       "_reuso": false,
+       "_arquivo": "img/p1_0_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Atmospheric shot, candle flame flickering slowly in the darkness",
+       "prompt_en": "",
+       "busca_en": "candle flame closeup",
+       "trecho": "¿Quiénes son esos que dejan cosas sin usar, pero que siguen marcando la historia?",
+       "_conferido": true,
+       "_video": {
+        "id": 95631,
+        "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+       },
+       "_alvo": "img/p1_0_9.jpg",
+       "_modo": "conversa"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot of an old photograph spread on a wooden table, showing the hacienda split between a blue-tiled pool and adobe huts, red ribbon draped over the frame",
+       "prompt_en": "Medium shot of vintage photograph on attic table, hacienda divided: blue tile pool on east, adobe huts on west, red silk ribbon draped over photo frame, muted teal and rust tones",
+       "busca_en": "",
+       "trecho": "[SFX:susurros]\n\nMiro la fotografía de la hacienda dividida: la zona de recreo con su piscina de azulejo azul y el contraste de las chozas de adobe.",
+       "_alvo": "img/p1_0_10.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_4.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up of the photograph's edge, focusing on the contrast between the polished pool tiles and the rough adobe walls, a faint red ribbon glinting",
+       "prompt_en": "Close-up of photograph edge, contrasting polished blue tiles with rough adobe walls, red silk ribbon glinting, candlelight from attic spilling onto image, muted teal palette",
+       "busca_en": "",
+       "trecho": "La tensión social se refleja en la distancia entre los dos mundos. ¿Qué historia oculta se esconde detrás de esa división?",
+       "_alvo": "img/p1_0_11.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_8.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide atmospheric shot of the attic at night, moonlight filtering through the window, shadows dancing across boxes",
+       "prompt_en": "moonlit attic interior, dark eerie cinematic scene matching: Manténganse conmigo, porque la respuesta está a punto de surgir como una sombra bajo el agua de la piscina.",
+       "busca_en": "moonlit attic interior",
+       "trecho": "Manténganse conmigo, porque la respuesta está a punto de surgir como una sombra bajo el agua de la piscina.",
+       "_conferido": true,
+       "_alvo": "img/p1_0_12.jpg",
+       "_modo": "conversa",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_2.jpg"
+      }
+     ]
     },
     {
      "titulo": "El Filo sobre el Terciopelo",
@@ -186,7 +402,334 @@
       "El sonido rítmico de una orquesta ensayando para el baile de la noche; el roce de los pañuelos de seda al girar crea un siseo hipnótico.",
       "Cierre: La cámara baja hacia la base del cojín del cuchillo, donde una pequeña mancha de agua con arena comienza a humedecer la tela."
      ],
-     "texto": "El cuchillo descansa sobre el terciopelo carmesí, inmóvil, en una esquina del gran salón colonial. Su hoja de obsidiana bicolor parece tragar la luz mortecina de los quinqués de gasolina: una mitad es negra y brillante como una noche sin estrellas; la otra, blanca y áspera como el sílex de río. Alrededor del mango, una cinta de seda roja se enrolla con una precisión casi quirúrgica. No hay una sola mota de polvo sobre el filo. [SFX:respiracion] Hay algo profundamente perturbador en su presencia, como si esa piedra antigua no fuera un adorno familiar, sino un depredador agazapado esperando su momento.\n\n[SFX:pasos] El eco de unas suelas de cuero fino golpea las maderas enceradas del piso. Alberto Marín cruza el salón con paso pesado y dominante, con el porte rígido de quien se cree dueño indiscutible de cada rincón de la isla. Con cuarenta y cinco años cumplidos y una fina cicatriz cortándole la mejilla izquierda, se detiene frente a un espejo de marco dorado para ajustarse los gemelos de plata. Mira su propio reflejo en la penumbra. [SFX:madera_cruje] Se acomoda las solapas del traje oscuro, respira hondo y sentencia en un murmullo cavernoso:\n\n—La tradición nos protege, Alberto, no lo olvides.\n\nA la distancia, el viento arrastra el graznido áspero de las aves marinas y el hedor denso a combustible que nadie en la hacienda se atreve a nombrar en voz alta. [SFX:cuervo]\n\nDesde la penumbra fresca de una columna, Lucía lo vigila en absoluto silencio. [SFX:latido] Su vestido de lino beige resalta como una herida clara contra la opulencia sombría de las paredes coloniales. Sus ojos avellana siguen la espalda de su padre sin pestañear. A sus veintiocho años, Lucía reconoce perfectamente esa frialdad: es la misma con la que Alberto pactó su matrimonio arreglado, tratándola como una simple transacción comercial. Ella aprieta las manos contra la tela áspera de su falda, conteniendo la rabia.\n\nEn el estrado del fondo, los músicos afinan para la fiesta que comenzará al caer la noche. [SFX:susurros] El roce rítmico de los pañuelos de seda al girar durante el ensayo produce un siseo constante, hipnótico y sofocante, que parece marcar el pulso secreto de la casa. Pero el compás de la danza no logra disimular la pesadez del aire.\n\nAlberto da media vuelta y sale a paso firme hacia los jardines. [SFX:pasos] El salón queda en una quietud tensa. Entonces, algo rompe la aparente calma del rincón. Justo bajo el cojín donde reposa el arma, comienza a brotar una humedad oscura. [SFX:agua_gotea] Una mancha lenta de agua densa, mezclada con granos de arena gris del viejo pozo, empapa el terciopelo rojo desde la base... como si una presencia invisible acabara de salir del fondo de la tierra."
+     "texto": "El cuchillo descansa sobre el terciopelo carmesí, inmóvil, en una esquina del gran salón colonial. Su hoja de obsidiana bicolor parece tragar la luz mortecina de los quinqués de gasolina: una mitad es negra y brillante como una noche sin estrellas; la otra, blanca y áspera como el sílex de río. Alrededor del mango, una cinta de seda roja se enrolla con una precisión casi quirúrgica. No hay una sola mota de polvo sobre el filo. [SFX:respiracion] Hay algo profundamente perturbador en su presencia, como si esa piedra antigua no fuera un adorno familiar, sino un depredador agazapado esperando su momento.\n\n[SFX:pasos] El eco de unas suelas de cuero fino golpea las maderas enceradas del piso. Alberto Marín cruza el salón con paso pesado y dominante, con el porte rígido de quien se cree dueño indiscutible de cada rincón de la isla. Con cuarenta y cinco años cumplidos y una fina cicatriz cortándole la mejilla izquierda, se detiene frente a un espejo de marco dorado para ajustarse los gemelos de plata. Mira su propio reflejo en la penumbra. [SFX:madera_cruje] Se acomoda las solapas del traje oscuro, respira hondo y sentencia en un murmullo cavernoso:\n\n—La tradición nos protege, Alberto, no lo olvides.\n\nA la distancia, el viento arrastra el graznido áspero de las aves marinas y el hedor denso a combustible que nadie en la hacienda se atreve a nombrar en voz alta. [SFX:cuervo]\n\nDesde la penumbra fresca de una columna, Lucía lo vigila en absoluto silencio. [SFX:latido] Su vestido de lino beige resalta como una herida clara contra la opulencia sombría de las paredes coloniales. Sus ojos avellana siguen la espalda de su padre sin pestañear. A sus veintiocho años, Lucía reconoce perfectamente esa frialdad: es la misma con la que Alberto pactó su matrimonio arreglado, tratándola como una simple transacción comercial. Ella aprieta las manos contra la tela áspera de su falda, conteniendo la rabia.\n\nEn el estrado del fondo, los músicos afinan para la fiesta que comenzará al caer la noche. [SFX:susurros] El roce rítmico de los pañuelos de seda al girar durante el ensayo produce un siseo constante, hipnótico y sofocante, que parece marcar el pulso secreto de la casa. Pero el compás de la danza no logra disimular la pesadez del aire.\n\nAlberto da media vuelta y sale a paso firme hacia los jardines. [SFX:pasos] El salón queda en una quietud tensa. Entonces, algo rompe la aparente calma del rincón. Justo bajo el cojín donde reposa el arma, comienza a brotar una humedad oscura. [SFX:agua_gotea] Una mancha lenta de agua densa, mezclada con granos de arena gris del viejo pozo, empapa el terciopelo rojo desde la base... como si una presencia invisible acabara de salir del fondo de la tierra.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle",
+       "prompt_en": "Extreme close-up, low angle, candlelit: An obsidian knife with a red silk ribbon wrapped around the handle rests statically on a crimson velvet cloth in the corner of a dim colonial hall, muted teal and rust tones, sharp focus on the blade texture",
+       "busca_en": "",
+       "trecho": "El cuchillo descansa sobre el terciopelo carmesí, inmóvil, en una esquina del gran salón colonial.",
+       "_alvo": "img/p1_1_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "macro",
+       "prompt_en": "Macro shot, candlelight: The bicolor obsidian blade of the knife absorbing the dim light from gas lamps, one half black and glossy, the other white and rough like river flint, sharp contrast, no text",
+       "busca_en": "",
+       "trecho": "Su hoja de obsidiana bicolor parece tragar la luz mortecina de los quinqués de gasolina: una mitad es negra y brillante como una noche sin estrellas; la otra, blanca y áspera como el sílex de río.",
+       "_alvo": "img/p1_1_1.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_1.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up, soft focus: The red silk ribbon wrapped surgically around the knife handle, pristine without a single speck of dust, resting on dark wood, warm candlelight highlights",
+       "busca_en": "",
+       "trecho": "Alrededor del mango, una cinta de seda roja se enrolla con una precisión casi quirúrgica. No hay una sola mota de polvo sobre el filo.",
+       "_alvo": "img/p1_1_2.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_2.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general lento",
+       "prompt_en": "",
+       "busca_en": "dark room candle flicker",
+       "trecho": "[SFX:respiracion] Hay algo profundamente perturbador en su presencia, como si esa piedra antigua no fuera un adorno familiar, sino un depredador agazapado esperando su momento.",
+       "_conferido": true,
+       "_video": {
+        "id": 4340,
+        "url": "https://cdn.pixabay.com/video/2016/08/10/4340-178324604_large.mp4"
+       },
+       "_alvo": "img/p1_1_3.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 4,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle suelo",
+       "prompt_en": "",
+       "busca_en": "wooden floor footsteps echo",
+       "trecho": "[SFX:pasos] El eco de unas suelas de cuero fino golpea las maderas enceradas del piso.",
+       "_conferido": true,
+       "_video": {
+        "id": 129459,
+        "url": "https://cdn.pixabay.com/video/2022/08/28/129459-744370693_large.mp4"
+       },
+       "_alvo": "img/p1_1_4.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general seguimiento",
+       "prompt_en": "Wide tracking shot, low angle: Alberto Marín, a man in a dark suit with a scar on his left cheek, walks with heavy, dominant steps across the polished wooden floor of the colonial hall, moonlit shadows, muted teal atmosphere",
+       "busca_en": "",
+       "trecho": "Alberto Marín cruza el salón con paso pesado y dominante, con el porte rígido de quien se cree dueño indiscutible de cada rincón de la isla.",
+       "_alvo": "img/p1_1_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_14.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, profile view: Alberto Marín stands before a gold-framed mirror, adjusting his silver cufflinks, his reflection faintly visible in the darkness, warm candlelight on his face, rust color palette",
+       "busca_en": "",
+       "trecho": "Con cuarenta y cinco años cumplidos y una fina cicatriz cortándole la mejilla izquierda, se detiene frente a un espejo de marco dorado para ajustarse los gemelos de plata.",
+       "_alvo": "img/p1_1_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano rostro",
+       "prompt_en": "Close-up, front view but slightly angled: Alberto Marín's face half in shadow, adjusting his suit lapels, mouth moving in a whisper, intense expression, candlelight casting long shadows, deep teal background",
+       "busca_en": "",
+       "trecho": "Mira su propio reflejo en la penumbra. [SFX:madera_cruje] Se acomoda las solapas del traje oscuro, respira hondo y sentencia en un murmullo cavernoso:\n\n—La tradición nos protege, Alberto, no lo olvides.",
+       "_alvo": "img/p1_1_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_9.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano fijo",
+       "prompt_en": "",
+       "busca_en": "dark window wind blowing",
+       "trecho": "A la distancia, el viento arrastra el graznido áspero de las aves marinas y el hedor denso a combustible que nadie en la hacienda se atreve a nombrar en voz alta.",
+       "_conferido": true,
+       "_video": {
+        "id": 26790,
+        "url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4"
+       },
+       "_alvo": "img/p1_1_8.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio a través de columna",
+       "prompt_en": "Medium shot, through a column: Lucía, a woman in a beige linen dress, stands silently in the cool shadows, watching the scene, her face partially obscured, muted teal and rust tones",
+       "busca_en": "",
+       "trecho": "[SFX:cuervo]\n\nDesde la penumbra fresca de una columna, Lucía lo vigila en absoluto silencio.",
+       "_alvo": "img/p1_1_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_6.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano ojos",
+       "prompt_en": "Close-up on eyes: Lucía's hazel eyes unblinking, reflecting the dim light, following a figure in the distance, intense stare, warm candlelight contrast against cool shadows",
+       "busca_en": "",
+       "trecho": "[SFX:latido] Su vestido de lino beige resalta como una herida clara contra la opulencia sombría de las paredes coloniales. Sus ojos avellana siguen la espalda de su padre sin pestañear.",
+       "_alvo": "img/p1_1_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_21.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio lado",
+       "prompt_en": "Medium shot, side profile: Lucía looking down, her expression cold and distant, the beige dress standing out against the dark colonial wall, somber atmosphere, rust and teal palette",
+       "busca_en": "",
+       "trecho": "A sus veintiocho años, Lucía reconoce perfectamente esa frialdad: es la misma con la que Alberto pactó su matrimonio arreglado, tratándola como una simple transacción comercial.",
+       "_alvo": "img/p1_1_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_18.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle manos",
+       "prompt_en": "Close-up on hands: Lucía's hands clenching the rough fabric of her beige skirt, knuckles tight, tension visible, candlelight highlighting the texture of the linen, crimson accents",
+       "busca_en": "",
+       "trecho": "Ella aprieta las manos contra la tela áspera de su falda, conteniendo la rabia.",
+       "_alvo": "img/p1_1_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_24.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general fondo",
+       "prompt_en": "musicians tuning instruments dark, dark eerie cinematic scene matching: En el estrado del fondo, los músicos afinan para la fiesta que comenzará al caer la noche.",
+       "busca_en": "musicians tuning instruments dark",
+       "trecho": "En el estrado del fondo, los músicos afinan para la fiesta que comenzará al caer la noche.",
+       "_conferido": true,
+       "_alvo": "img/p1_1_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_0.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle movimiento",
+       "prompt_en": "silk shawls spinning blur, dark eerie cinematic scene matching:  El roce rítmico de los pañuelos de seda al girar durante el ensayo produce un siseo constante, hipnótico y sofocante, que parece marcar el pulso secreto de la casa.",
+       "busca_en": "silk shawls spinning blur",
+       "trecho": "[SFX:susurros] El roce rítmico de los pañuelos de seda al girar durante el ensayo produce un siseo constante, hipnótico y sofocante, que parece marcar el pulso secreto de la casa.",
+       "_conferido": true,
+       "_alvo": "img/p1_1_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general salida",
+       "prompt_en": "Wide shot, back view: Alberto Marín turns and walks firmly towards the exit of the hall, his silhouette small against the dark doorway, the musicians blurred in the background, muted teal lighting",
+       "busca_en": "",
+       "trecho": "Pero el compás de la danza no logra disimular la pesadez del aire. Alberto da media vuelta y sale a paso firme hacia los jardines.",
+       "_alvo": "img/p1_1_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_14.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano detalle extremo",
+       "prompt_en": "Extreme close-up: The crimson velvet cloth under the knife begins to show a dark, wet stain spreading from the base, mysterious and slow, candlelight glinting on the moisture",
+       "busca_en": "",
+       "trecho": "[SFX:pasos] El salón queda en una quietud tensa. Entonces, algo rompe la aparente calma del rincón. Justo bajo el cojín donde reposa el arma, comienza a brotar una humedad oscura.",
+       "_alvo": "img/p1_1_16.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "macro",
+       "prompt_en": "Macro shot: A dense, dark liquid mixed with grey sand grains seeps into the red velvet fabric, granular texture visible, ominous and slow, rust and teal color grading",
+       "busca_en": "",
+       "trecho": "[SFX:agua_gotea] Una mancha lenta de agua densa, mezclada con granos de arena gris del viejo pozo, empapa el terciopelo rojo desde la base...",
+       "_alvo": "img/p1_1_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_1_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano fijo atmósfera",
+       "prompt_en": "",
+       "busca_en": "dark mist rising floor",
+       "trecho": "como si una presencia invisible acabara de salir del fondo de la tierra.",
+       "_conferido": true,
+       "_video": {
+        "id": 3068,
+        "url": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_large.mp4"
+       },
+       "_alvo": "img/p1_1_18.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "Donde no llegan los Gritos",
@@ -200,7 +743,312 @@
       "Ana muestra a Lucía el amuleto en su muñeca: un tatuaje de luna creciente que coincide exactamente con el sello de cera de la caja.",
       "Pregunta final: ¿Por qué una empleada de la limpieza comparte simbología con el patriarca de la hacienda?"
      ],
-     "texto": "Lucía necesita aire. Cruza el umbral de la casona y se aleja a paso rápido, [SFX:pasos] dejando atrás el olor a cera pulida y los perfumes importados de los invitados. Camina hacia el límite oeste de la hacienda, donde el sendero de piedra blanca se rompe y se convierte en tierra suelta.\n\nAllí, el aire cambia de golpe. El perfume burgués se desvanece ante el aroma denso de la tierra mojada, el humo de leña y el café recién colado que escapa de los hornos de barro de las chozas campesinas. Un portón destartalado rechina a su paso. [SFX:madera_cruje] En ese rincón olvidado no hay sirvientes uniformados ni copas de cristal; solo el rumor del salitre y la sombra espesa de los manglares.\n\nCerca del lavadero comunal, una figura delgada carga una pesada cesta de mimbre llena de ropa blanca. Es Ana Castillo. Lleva el cabello rizado revuelto por la brisa y un gastado overol de mezclilla. Al sentir la presencia de Lucía, Ana se detiene. El crujido suave de la tela entre sus manos [SFX:respiracion] suspende el tiempo. Ambas se miran en silencio, inmóviles. Es una mirada cargada de un entendimiento clandestino, de un pacto que no necesita palabras y que, de ser descubierto, incendiaría la isla entera.\n\n—No deberías andar sola por aquí, niña Lucía —interrumpe una voz áspera desde la penumbra.\n\nUn chispazo rasga la penumbra. [SFX:fosforo] Don Ernesto Valdez enciende un cigarro barato, iluminando por un segundo su rostro curtido y su espeso bigote canoso. Avanza arrastrando las sandalias sobre el fango seco, [SFX:pasos] con la mirada fija en el sendero que conduce a las ruinas de la antigua capilla.\n\n—Su padre la busca en el salón —dice el capataz, soltando una bocanada de humo grisáceo—. Y no se acerque al pozo viejo. Esta tierra no es buena de noche. Los muertos no duermen en esta isla.\n\nUn ladrido apagado se pierde a la distancia, [SFX:perro_lejos] ahogado por la neblina marina. Don Ernesto le da la espalda y se aleja entre las sombras de adobe, vigilante.\n\nCuando sus pasos desaparecen, Ana da dos pasos rápidos hacia Lucía. El pulso de ambas parece retumbar en la oscuridad. [SFX:latido] Sin decir una sola palabra, Ana levanta el brazo izquierdo y desliza la manga de su camisa. En la piel pálida de su muñeca no hay adornos, sino tinta fresca: un tatuaje nítido de una luna creciente, idéntico al sello de cera roja que Alberto estampa en sus documentos más herméticos. A pocos metros, desde la boca del viejo pozo tapiado, un goteo constante resuena en las profundidades. [SFX:agua_gotea]\n\n¿Por qué una simple empleada de la hacienda lleva grabada en la piel la misma marca prohibida del patriarca?"
+     "texto": "Lucía necesita aire. Cruza el umbral de la casona y se aleja a paso rápido, [SFX:pasos] dejando atrás el olor a cera pulida y los perfumes importados de los invitados. Camina hacia el límite oeste de la hacienda, donde el sendero de piedra blanca se rompe y se convierte en tierra suelta.\n\nAllí, el aire cambia de golpe. El perfume burgués se desvanece ante el aroma denso de la tierra mojada, el humo de leña y el café recién colado que escapa de los hornos de barro de las chozas campesinas. Un portón destartalado rechina a su paso. [SFX:madera_cruje] En ese rincón olvidado no hay sirvientes uniformados ni copas de cristal; solo el rumor del salitre y la sombra espesa de los manglares.\n\nCerca del lavadero comunal, una figura delgada carga una pesada cesta de mimbre llena de ropa blanca. Es Ana Castillo. Lleva el cabello rizado revuelto por la brisa y un gastado overol de mezclilla. Al sentir la presencia de Lucía, Ana se detiene. El crujido suave de la tela entre sus manos [SFX:respiracion] suspende el tiempo. Ambas se miran en silencio, inmóviles. Es una mirada cargada de un entendimiento clandestino, de un pacto que no necesita palabras y que, de ser descubierto, incendiaría la isla entera.\n\n—No deberías andar sola por aquí, niña Lucía —interrumpe una voz áspera desde la penumbra.\n\nUn chispazo rasga la penumbra. [SFX:fosforo] Don Ernesto Valdez enciende un cigarro barato, iluminando por un segundo su rostro curtido y su espeso bigote canoso. Avanza arrastrando las sandalias sobre el fango seco, [SFX:pasos] con la mirada fija en el sendero que conduce a las ruinas de la antigua capilla.\n\n—Su padre la busca en el salón —dice el capataz, soltando una bocanada de humo grisáceo—. Y no se acerque al pozo viejo. Esta tierra no es buena de noche. Los muertos no duermen en esta isla.\n\nUn ladrido apagado se pierde a la distancia, [SFX:perro_lejos] ahogado por la neblina marina. Don Ernesto le da la espalda y se aleja entre las sombras de adobe, vigilante.\n\nCuando sus pasos desaparecen, Ana da dos pasos rápidos hacia Lucía. El pulso de ambas parece retumbar en la oscuridad. [SFX:latido] Sin decir una sola palabra, Ana levanta el brazo izquierdo y desliza la manga de su camisa. En la piel pálida de su muñeca no hay adornos, sino tinta fresca: un tatuaje nítido de una luna creciente, idéntico al sello de cera roja que Alberto estampa en sus documentos más herméticos. A pocos metros, desde la boca del viejo pozo tapiado, un goteo constante resuena en las profundidades. [SFX:agua_gotea]\n\n¿Por qué una simple empleada de la hacienda lleva grabada en la piel la misma marca prohibida del patriarca?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelit hallway: Lucía exits the manor, her silhouette framed by polished waxed floors and drifting perfume.",
+       "prompt_en": "Medium shot, candlelit hallway, woman in elegant dress exiting a grand manor, polished waxed floor, lingering perfume, muted teal and rust tones, crimson ribbon subtly visible on a decorative handle.",
+       "trecho": "Lucía necesita aire. Cruza el umbral de la casona y se aleja a paso rápido, [SFX:pasos] dejando atrás el olor a cera pulida y los perfumes importados de los invitados.",
+       "_alvo": "img/p1_2_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_10.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Establishing shot",
+       "busca_en": "stone path turning dirt",
+       "trecho": "Camina hacia el límite oeste de la hacienda, donde el sendero de piedra blanca se rompe y se convierte en tierra suelta. Allí, el aire cambia de golpe.",
+       "_conferido": true,
+       "_video": {
+        "id": 212477,
+        "url": "https://cdn.pixabay.com/video/2024/05/18/212477_large.mp4"
+       },
+       "_alvo": "img/p1_2_1.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide shot, dusk: humid earth, smoke from clay ovens, coffee steam rising, hibiscus shadows.",
+       "prompt_en": "Wide shot at dusk, humid tropical ground, smoke from clay ovens, steam of fresh coffee, hibiscus garden, muted teal and rust palette, crimson ribbon reflected in a metal pot.",
+       "trecho": "El perfume burgués se desvanece ante el aroma denso de la tierra mojada, el humo de leña y el café recién colado que escapa de los hornos de barro de las chozas campesinas.",
+       "_alvo": "img/p1_2_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e3.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "rusty gate creaking",
+       "trecho": "Un portón destartalado rechina a su paso.",
+       "_conferido": true,
+       "prompt_en": "rusty gate creaking, dark eerie cinematic scene matching: Un portón destartalado rechina a su paso.",
+       "_alvo": "img/p1_2_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_0.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Long shot, low angle: abandoned corner, mangrove shadows, sea salt mist, no servants, no crystal glasses.",
+       "prompt_en": "Long low-angle shot of an abandoned mangrove fringe, sea salt mist, overgrown path, no people, muted teal and rust colors, a crimson silk ribbon tangled in a broken fence.",
+       "trecho": "[SFX:madera_cruje] En ese rincón olvidado no hay sirvientes uniformados ni copas de cristal; solo el rumor del salitre y la sombra espesa de los manglares.",
+       "_alvo": "img/p1_2_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_27.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot, side view: Ana Castillo carrying a heavy wicker basket of white laundry near communal wash.",
+       "prompt_en": "Medium side view of a woman in worn denim overalls carrying a large wicker basket filled with white laundry, communal wash area, twilight, muted teal and rust palette, crimson ribbon tied to basket handle.",
+       "trecho": "Cerca del lavadero comunal, una figura delgada carga una pesada cesta de mimbre llena de ropa blanca. Es Ana Castillo.",
+       "_alvo": "img/p1_2_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up, profile: wind tousling Ana's curly hair, denim overalls texture.",
+       "prompt_en": "Close-up profile of a woman with curly hair blown by wind, denim overalls, soft candlelight from nearby lantern, muted teal background, crimson ribbon glimpse on a nearby tool.",
+       "trecho": "Lleva el cabello rizado revuelto por la brisa y un gastado overol de mezclilla. Al sentir la presencia de Lucía, Ana se detiene.",
+       "_alvo": "img/p1_2_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_10.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Two-shot, medium: Lucía and Ana lock eyes, hands slightly raised, fabric rustling.",
+       "prompt_en": "Two-shot medium view of two women facing each other, hands poised, fabric of dresses rustling, candlelight flickering, muted teal and rust tones, a red silk ribbon draped over a nearby post.",
+       "trecho": "El crujido suave de la tela entre sus manos [SFX:respiracion] suspende el tiempo. Ambas se miran en silencio, inmóviles.",
+       "_alvo": "img/p1_2_7.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up, over the shoulder: both women’s eyes, silent pact, tension.",
+       "prompt_en": "Close-up over-the-shoulder of two women's eyes meeting, silent understanding, low light, muted teal background, faint crimson ribbon reflected in a puddle.",
+       "trecho": "Es una mirada cargada de un entendimiento clandestino, de un pacto que no necesita palabras y que, de ser descubierto, incendiaría la isla entera.",
+       "_alvo": "img/p1_2_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, candlelight: Don Ernesto emerges from shadows, cigarette glowing.",
+       "prompt_en": "Low angle medium shot of an elderly man with thick gray mustache, lit cigarette, emerging from darkness, candlelight casting deep shadows, muted teal and rust palette, a crimson silk ribbon tied to his belt.",
+       "trecho": "—No deberías andar sola por aquí, niña Lucía —interrumpe una voz áspera desde la penumbra. Un chispazo rasga la penumbra.",
+       "_alvo": "img/p1_2_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_11.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up, side: flame of cigarette briefly illuminates his weathered face.",
+       "prompt_en": "Close-up side view of a weathered face illuminated by a cigarette ember, candlelight background, muted teal tones, crimson ribbon visible on a nearby lantern.",
+       "trecho": "[SFX:fosforo] Don Ernesto Valdez enciende un cigarro barato, iluminando por un segundo su rostro curtido y su espeso bigote canoso.",
+       "_alvo": "img/p1_2_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_9.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Tracking shot, low: Don Ernesto trudges through dry mud, sandaled feet splashing.",
+       "prompt_en": "Low tracking shot of an elderly man in sandaled feet walking through dry mud, lantern light, muted teal and rust colors, a red silk ribbon fluttering from a hanging lantern.",
+       "trecho": "Avanza arrastrando las sandalias sobre el fango seco, [SFX:pasos] con la mirada fija en el sendero que conduce a las ruinas de la antigua capilla.",
+       "_alvo": "img/p1_2_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot, backlight: silhouette of a capataz speaking, smoke curling.",
+       "prompt_en": "Medium backlit shot of a foreman speaking, gray smoke curling from his pipe, twilight, muted teal palette, crimson ribbon tied to his coat strap.",
+       "trecho": "—Su padre la busca en el salón —dice el capataz, soltando una bocanada de humo grisáceo—. Y no se acerque al pozo viejo. Esta tierra no es buena de noche.",
+       "_alvo": "img/p1_2_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_9.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Ambient sound",
+       "busca_en": "distant dog bark fog",
+       "trecho": "Los muertos no duermen en esta isla. Un ladrido apagado se pierde a la distancia, [SFX:perro_lejos] ahogado por la neblina marina.",
+       "_conferido": true,
+       "_video": {
+        "id": 368458,
+        "url": "https://cdn.pixabay.com/video/2026/08/04/368458_large.mp4"
+       },
+       "_alvo": "img/p1_2_13.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Wide shot, silhouette: Don Ernesto fades into adobe shadows, Ana steps forward.",
+       "prompt_en": "Wide silhouette of an elderly man disappearing into adobe shadows, another woman stepping forward, candlelight, muted teal and rust tones, red silk ribbon caught on a broken wall.",
+       "trecho": "Don Ernesto le da la espalda y se aleja entre las sombras de adobe, vigilante. Cuando sus pasos desaparecen, Ana da dos pasos rápidos hacia Lucía.",
+       "_alvo": "img/p1_2_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e3.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up, hand: Ana lifts left arm, sliding her shirt sleeve.",
+       "prompt_en": "Close-up of a woman's left arm lifting, denim sleeve sliding, candlelight glint on fabric, muted teal background, crimson ribbon tied around a nearby tool.",
+       "trecho": "El pulso de ambas parece retumbar en la oscuridad. [SFX:latido] Sin decir una sola palabra, Ana levanta el brazo izquierdo y desliza la manga de su camisa.",
+       "_alvo": "img/p1_2_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_8.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Extreme close-up: fresh ink tattoo of a crescent moon on Ana's wrist, matching red wax seal imprint.",
+       "prompt_en": "Extreme close-up of a fresh ink tattoo of a crescent moon on a woman's wrist, ink still glistening, candlelight highlighting, muted teal tones, a hint of crimson ribbon reflected in the wet ink.",
+       "trecho": "En la piel pálida de su muñeca no hay adornos, sino tinta fresca: un tatuaje nítido de una luna creciente, idéntico al sello de cera roja que Alberto estampa en sus documentos más herméticos.",
+       "_alvo": "img/p1_2_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_18.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot, low angle: rusted well mouth, water dripping, echoing in darkness.",
+       "prompt_en": "Medium low-angle shot of an old rusted well mouth, water dripping steadily, shadows deep, muted teal and rust palette, a red silk ribbon draped over the well rim.",
+       "trecho": "A pocos metros, desde la boca del viejo pozo tapiado, un goteo constante resuena en las profundidades.",
+       "_alvo": "img/p1_2_17.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_2_17.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "Atmospheric fade",
+       "busca_en": "stormy sea night",
+       "trecho": "[SFX:agua_gotea]\n\n¿Por qué una simple empleada de la hacienda lleva grabada en la piel la misma marca prohibida del patriarca?",
+       "_conferido": true,
+       "_video": {
+        "id": 352155,
+        "url": "https://cdn.pixabay.com/video/2026/05/11/352155_large.mp4"
+       },
+       "_alvo": "img/p1_2_18.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "Ojos en la Oscuridad",
@@ -214,7 +1062,477 @@
       "El sonido de un motor de lancha acercándose a la costa en mitad de la noche; Alberto apaga las luces de su oficina, pero su silueta queda marcada por la luna.",
       "Mini giro: Sofía no busca proteger a su hermana, sino asegurar que la herencia no se diluya en escándalos."
      ],
-     "texto": "Sofía se desliza entre los pasillos de la hacienda como una sombra con propósito. Sus pasos sobre la madera crujiente susurran el eco de las voces que una vez resonaron en esas mismas paredes. [SFX:pasos] En su mano, el smartphone vibra con la imagen de la cámara oculta detrás del cuadro de la vieja familia. El rostro de Sofía, siempre calculador, se detiene por un instante, su mirada se alinea con la lente oculta. “No hay nada que ver”, murmura en voz baja, pero el sonido de su respiración parece un susurro de la misma noche. [SFX:respiracion]\n\nAl otro extremo, Alberto Marín se sienta en su despacho, rodeado de papeles que huelen a tinta y a gasolina. El teléfono satelital en su mano vibra, y él responde con voz grave: “Los litros de oro negro se entierran bajo la arena, y las deudas se queman en la llama del silencio”. [SFX:telefono_antiguo] El sonido del reloj de pared, marcando las horas que no se pueden contar, se mezcla con el leve crujido de la puerta que se cierra detrás de él. [SFX:puerta_cruje] El aire se vuelve denso, como si la misma isla estuviera respirando entre la humedad y la salitre del mar.\n\nSofía, sin dejar de mirar la pantalla, ve la grabación que había escondido. En la imagen, Lucía le entrega una llave oxidada a Ana, justo detrás de la capilla en ruinas. Los rostros son sombríos, las manos temblorosas, la cámara se inclina, como si temiera ser vista. “La llave es la entrada a la verdad”, dice Sofía, con una voz que mezcla la determinación y la preocupación. [SFX:grito_lejano] Se detiene, la cámara hace un ruido de agua goteando. [SFX:agua_gotea] El sonido parece un latido en el pecho de la isla, recordándole que algo profundo y antiguo está presente.\n\nAlberto, en su despacho, apaga las luces con un gesto decisivo, y la silueta del hombre se alinea contra la ventana. La luna, en su pleno esplendor, refleja la figura del patriarca en la ventana. La sombra se alarga, y el silencio se hace pesado. [SFX:latido] A través del silencio, se oye el motor de una lancha acercándose a la costa, rompiendo la quietud de la noche. [SFX:motor] El sonido del agua golpeando la cubierta de la lancha se vuelve una nota disonante en el aire. [SFX:golpes_puerta]\n\nEn la cámara de seguridad, Sofía vuelve a mirar la escena. Lucía, con la llave en mano, se acerca a Ana. Sus ojos se encuentran, y la cámara captura el intercambio de un objeto que, según la leyenda, tiene un poder que trasciende la carne. “No busco proteger a mi hermana”, dice Sofía, pero su voz se desvanece en la bruma de la noche. [SFX:campana] El sonido de una campana que parece provenir de la propia tierra, de la misma capilla que guarda secretos. Sofía se da cuenta de que su plan no es solo un juego de herencia; es una jugada que podría desatar fuerzas que el patriarca no comprendió.\n\nMientras la cámara se aleja, el sonido de la llave oxidada golpeando la piedra del pozo resuena en la distancia. [SFX:llave_cerradura] El eco de la llave se funde con el goteo del agua, creando una sinfonía que hace temblar el corazón de quien lo escucha. ¿Y si la llave no solo abre un pozo, sino también un portal que ya está esperando a quien la posea? \n\nEl silencio cae pesado. En el fondo, el murmullo de las olas golpeando la costa parece decir: “Escucha, escucha”. ¿Qué será lo que la llave y el cuchillo de obsidiana han preparado para la isla? La respuesta, por ahora, permanece oculta, esperando al siguiente episodio."
+     "texto": "Sofía se desliza entre los pasillos de la hacienda como una sombra con propósito. Sus pasos sobre la madera crujiente susurran el eco de las voces que una vez resonaron en esas mismas paredes. [SFX:pasos] En su mano, el smartphone vibra con la imagen de la cámara oculta detrás del cuadro de la vieja familia. El rostro de Sofía, siempre calculador, se detiene por un instante, su mirada se alinea con la lente oculta. “No hay nada que ver”, murmura en voz baja, pero el sonido de su respiración parece un susurro de la misma noche. [SFX:respiracion]\n\nAl otro extremo, Alberto Marín se sienta en su despacho, rodeado de papeles que huelen a tinta y a gasolina. El teléfono satelital en su mano vibra, y él responde con voz grave: “Los litros de oro negro se entierran bajo la arena, y las deudas se queman en la llama del silencio”. [SFX:telefono_antiguo] El sonido del reloj de pared, marcando las horas que no se pueden contar, se mezcla con el leve crujido de la puerta que se cierra detrás de él. [SFX:puerta_cruje] El aire se vuelve denso, como si la misma isla estuviera respirando entre la humedad y la salitre del mar.\n\nSofía, sin dejar de mirar la pantalla, ve la grabación que había escondido. En la imagen, Lucía le entrega una llave oxidada a Ana, justo detrás de la capilla en ruinas. Los rostros son sombríos, las manos temblorosas, la cámara se inclina, como si temiera ser vista. “La llave es la entrada a la verdad”, dice Sofía, con una voz que mezcla la determinación y la preocupación. [SFX:grito_lejano] Se detiene, la cámara hace un ruido de agua goteando. [SFX:agua_gotea] El sonido parece un latido en el pecho de la isla, recordándole que algo profundo y antiguo está presente.\n\nAlberto, en su despacho, apaga las luces con un gesto decisivo, y la silueta del hombre se alinea contra la ventana. La luna, en su pleno esplendor, refleja la figura del patriarca en la ventana. La sombra se alarga, y el silencio se hace pesado. [SFX:latido] A través del silencio, se oye el motor de una lancha acercándose a la costa, rompiendo la quietud de la noche. [SFX:motor] El sonido del agua golpeando la cubierta de la lancha se vuelve una nota disonante en el aire. [SFX:golpes_puerta]\n\nEn la cámara de seguridad, Sofía vuelve a mirar la escena. Lucía, con la llave en mano, se acerca a Ana. Sus ojos se encuentran, y la cámara captura el intercambio de un objeto que, según la leyenda, tiene un poder que trasciende la carne. “No busco proteger a mi hermana”, dice Sofía, pero su voz se desvanece en la bruma de la noche. [SFX:campana] El sonido de una campana que parece provenir de la propia tierra, de la misma capilla que guarda secretos. Sofía se da cuenta de que su plan no es solo un juego de herencia; es una jugada que podría desatar fuerzas que el patriarca no comprendió.\n\nMientras la cámara se aleja, el sonido de la llave oxidada golpeando la piedra del pozo resuena en la distancia. [SFX:llave_cerradura] El eco de la llave se funde con el goteo del agua, creando una sinfonía que hace temblar el corazón de quien lo escucha. ¿Y si la llave no solo abre un pozo, sino también un portal que ya está esperando a quien la posea? \n\nEl silencio cae pesado. En el fondo, el murmullo de las olas golpeando la costa parece decir: “Escucha, escucha”. ¿Qué será lo que la llave y el cuchillo de obsidiana han preparado para la isla? La respuesta, por ahora, permanece oculta, esperando al siguiente episodio.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía moving stealthily through the narrow corridors of the hacienda, the floorboards creaking under her feet, the air heavy with salt and coffee aroma, candlelight casting long shadows on the walls, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "Sofía se desliza entre los pasillos de la hacienda como una sombra con propósito.",
+       "_alvo": "img/p1_3_0.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_0.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Sofía’s feet on the wooden floor, the sound echoing like distant voices, the flicker of a single candle illuminating the dust motes, the subtle rustle of fabric as she glides, moonlit shadows on the corridor walls",
+       "trecho": "Sus pasos sobre la madera crujiente susurran el eco de las voces que una vez resonaron en esas mismas paredes.",
+       "_alvo": "img/p1_3_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_27.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Over-the-shoulder",
+       "prompt_en": "Sofía holding her smartphone, the screen glowing with a hidden camera image behind an old family portrait, the room dimly lit by a single lantern, the faint scent of sea salt in the air",
+       "trecho": "[SFX:pasos] En su mano, el smartphone vibra con la imagen de la cámara oculta detrás del cuadro de la vieja familia.",
+       "_alvo": "img/p1_3_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_0.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Sofía’s face in profile, her expression tense, the camera’s reflection in her eyes, the subtle movement of her breath, candlelight flickering against the walls, crimson ribbon visible on a nearby table",
+       "trecho": "El rostro de Sofía, siempre calculador, se detiene por un instante, su mirada se alinea con la lente oculta.",
+       "_alvo": "img/p1_3_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_23.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía whispering, her lips moving silently, the candlelight casting a soft glow on her shoulders, the faint sound of her breathing, the muted teal palette dominating the scene",
+       "trecho": "“No hay nada que ver”, murmura en voz baja, pero el sonido de su respiración parece un susurro de la misma noche.",
+       "_alvo": "img/p1_3_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_14.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "prompt_en": "",
+       "busca_en": "desk with papers, dim light",
+       "trecho": "[SFX:respiracion]\n\nAl otro extremo, Alberto Marín se sienta en su despacho, rodeado de papeles que huelen a tinta y a gasolina.",
+       "_conferido": true,
+       "_video": {
+        "id": 130513,
+        "url": "https://cdn.pixabay.com/video/2022/09/07/130513-747472688_large.mp4"
+       },
+       "_alvo": "img/p1_3_5.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Alberto seated in his study, surrounded by stacks of papers, a satellite phone glowing on the desk, the scent of ink and gasoline in the air, candlelight reflecting off the window, muted teal and rust palette, crimson ribbon motif in the background",
+       "trecho": "El teléfono satelital en su mano vibra, y él responde con voz grave: “Los litros de oro negro se entierran bajo la arena, y las deudas se queman en la llama del silencio”.",
+       "_alvo": "img/p1_3_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Alberto’s hand holding the satellite phone, the screen lighting his face, the clock ticking on the wall, the soft rustle of the curtains, candlelight casting long shadows",
+       "trecho": "[SFX:telefono_antiguo] El sonido del reloj de pared, marcando las horas que no se pueden contar, se mezcla con el leve crujido de la puerta que se cierra detrás de él.",
+       "_alvo": "img/p1_3_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Alberto speaking into the phone, his voice deep, the candle flame dancing, the heavy air of the island, muted teal and rust palette, crimson ribbon visible on a nearby desk",
+       "trecho": "[SFX:puerta_cruje] El aire se vuelve denso, como si la misma isla estuviera respirando entre la humedad y la salitre del mar.",
+       "_alvo": "img/p1_3_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_6.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía watching a hidden video on her phone, the image of Lucía handing a rusted key to Ana behind the ruined chapel, the room dimly lit by a single lantern, muted teal and rust palette, crimson ribbon motif in the background",
+       "trecho": "Sofía, sin dejar de mirar la pantalla, ve la grabación que había escondido.",
+       "_alvo": "img/p1_3_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Lucía handing a rusted key to Ana, the key glinting in the candlelight, the ruined chapel walls in the background, the air thick with sea salt, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "En la imagen, Lucía le entrega una llave oxidada a Ana, justo detrás de la capilla en ruinas.",
+       "_alvo": "img/p1_3_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Lucía and Ana in profile, the key in motion, the camera angle low, the candlelight casting dramatic shadows, muted teal and rust palette, crimson ribbon motif in the foreground",
+       "trecho": "Los rostros son sombríos, las manos temblorosas, la cámara se inclina, como si temiera ser vista.",
+       "_alvo": "img/p1_3_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía’s face in profile, her voice trembling, the candle flame flickering, the air heavy with mystery, muted teal and rust palette, crimson ribbon motif on a nearby table",
+       "trecho": "“La llave es la entrada a la verdad”, dice Sofía, con una voz que mezcla la determinación y la preocupación. [SFX:grito_lejano] Se detiene, la cámara hace un ruido de agua goteando.",
+       "_alvo": "img/p1_3_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_23.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Sofía’s hand gripping the phone, the sound of dripping water echoing, candlelight dancing on her fingertips, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "[SFX:agua_gotea] El sonido parece un latido en el pecho de la isla, recordándole que algo profundo y antiguo está presente.",
+       "_alvo": "img/p1_3_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_18.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Alberto turning off the lights, the silhouette of his figure against the window, the moonlight casting a silver glow, candlelight flickering in the room, muted teal and rust palette, crimson ribbon motif in the background",
+       "trecho": "Alberto, en su despacho, apaga las luces con un gesto decisivo, y la silueta del hombre se alinea contra la ventana.",
+       "_alvo": "img/p1_3_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Alberto’s silhouette reflected in the window, the moon shining brightly, the candle flame trembling, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "La luna, en su pleno esplendor, refleja la figura del patriarca en la ventana. La sombra se alarga, y el silencio se hace pesado.",
+       "_alvo": "img/p1_3_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "prompt_en": "boat approaching shore, night, dark eerie cinematic scene matching:  A través del silencio, se oye el motor de una lancha acercándose a la costa, rompiendo la quietud de la noche.",
+       "busca_en": "fog night forest",
+       "trecho": "[SFX:latido] A través del silencio, se oye el motor de una lancha acercándose a la costa, rompiendo la quietud de la noche.",
+       "_conferido": true,
+       "_alvo": "img/p1_3_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "prompt_en": "",
+       "busca_en": "waves hitting hull, night",
+       "trecho": "[SFX:motor] El sonido del agua golpeando la cubierta de la lancha se vuelve una nota disonante en el aire. [SFX:golpes_puerta]\n\nEn la cámara de seguridad, Sofía vuelve a mirar la escena.",
+       "_conferido": true,
+       "_video": {
+        "id": 283533,
+        "url": "https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4"
+       },
+       "_alvo": "img/p1_3_17.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Lucía with the rusted key in hand approaching Ana, the ruined chapel behind them, the candlelight casting long shadows, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "Lucía, con la llave en mano, se acerca a Ana.",
+       "_alvo": "img/p1_3_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p2",
+        "p3"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium close-up",
+       "prompt_en": "Lucía handing the rusted key to Ana, the key glinting in the candlelight, the chapel walls in the background, muted teal and rust palette, crimson ribbon motif in the foreground",
+       "trecho": "Sus ojos se encuentran, y la cámara captura el intercambio de un objeto que, según la leyenda, tiene un poder que trasciende la carne.",
+       "_alvo": "img/p1_3_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía speaking softly, her voice fading into the night, candlelight flickering, the air thick with salt, muted teal and rust palette, crimson ribbon motif on a nearby table",
+       "trecho": "“No busco proteger a mi hermana”, dice Sofía, pero su voz se desvanece en la bruma de la noche.",
+       "_alvo": "img/p1_3_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_10.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Sofía standing near the ruined chapel, the bell chime echoing from the ground, candlelight casting a halo, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "[SFX:campana] El sonido de una campana que parece provenir de la propia tierra, de la misma capilla que guarda secretos.",
+       "_alvo": "img/p1_3_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_19.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía realizing her plan’s danger, her face in profile, the candle flame trembling, the sea salt air thick, muted teal and rust palette, crimson ribbon motif in the foreground",
+       "trecho": "Sofía se da cuenta de que su plan no es solo un juego de herencia; es una jugada que podría desatar fuerzas que el patriarca no comprendió.",
+       "_alvo": "img/p1_3_22.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_3_11.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Medium shot",
+       "prompt_en": "Sofía watching the key hit the stone of the abandoned well, the sound echoing, candlelight reflecting off the stone, muted teal and rust palette, crimson ribbon motif on a nearby table",
+       "trecho": "Mientras la cámara se aleja, el sonido de la llave oxidada golpeando la piedra del pozo resuena en la distancia.",
+       "_alvo": "img/p1_3_23.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_23.jpg"
+      },
+      {
+       "n": 24,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "The sound of the key striking the stone, the dripping water mixing, candlelight flickering, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "[SFX:llave_cerradura] El eco de la llave se funde con el goteo del agua, creando una sinfonía que hace temblar el corazón de quien lo escucha.",
+       "_alvo": "img/p1_3_24.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_17.jpg"
+      },
+      {
+       "n": 25,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "prompt_en": "",
+       "busca_en": "water dripping, night",
+       "trecho": "¿Y si la llave no solo abre un pozo, sino también un portal que ya está esperando a quien la posea? El silencio cae pesado.",
+       "_conferido": true,
+       "_video": {
+        "id": 186705,
+        "url": "https://cdn.pixabay.com/video/2023/10/27/186705-878842531_large.mp4"
+       },
+       "_alvo": "img/p1_3_25.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 26,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "",
+       "objetos": [],
+       "encuadre": "",
+       "prompt_en": "",
+       "busca_en": "ocean waves at night",
+       "trecho": "En el fondo, el murmullo de las olas golpeando la costa parece decir: “Escucha, escucha”.",
+       "_conferido": true,
+       "_video": {
+        "id": 107663,
+        "url": "https://cdn.pixabay.com/video/2022/02/13/107663-678971129_large.mp4"
+       },
+       "_alvo": "img/p1_3_26.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 27,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e3",
+       "objetos": [
+        "o1",
+        "o2"
+       ],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Sofía staring at the obsidian knife and the rusted key, the candle flame casting long shadows, the ruined chapel in the background, muted teal and rust palette, crimson ribbon motif visible on a nearby table",
+       "trecho": "¿Qué será lo que la llave y el cuchillo de obsidiana han preparado para la isla? La respuesta, por ahora, permanece oculta, esperando al siguiente episodio.",
+       "_alvo": "img/p1_3_27.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_3_27.jpg"
+      }
+     ]
     },
     {
      "titulo": "La Danza de los Pañuelos",
@@ -228,7 +1546,404 @@
       "Ana le susurra a Lucía: 'El mar se lleva todo lo que no está amarrado'; se escucha el distante llamado de las gaviotas a pesar de ser medianoche.",
       "La tensión estalla cuando un invitado tropieza y el silencio que sigue revela que el cuchillo ya no está sobre el cojín."
      ],
-     "texto": "La madera del viejo salón cruje bajo el peso de los pasos, como si la casa misma susurrara que algo no encaja. La fiesta oficial ya está en marcha; los invitados giran en la pista de baile, el crujido de los zapatos sobre el parquet marcando un compás que vibra entre la elegancia y la tensión.\n\nLucía, con su vestido de lino beige ondeando ligeramente, se escabulle hacia un rincón sombrío donde la luz de los candelabros apenas llega. Allí, Ana la espera, sus manos temblorosas rozan la tela del pañuelo de seda que lleva atado al brazo. \n\n—¿Te sientes segura? —le susurra Ana, casi imperceptible, mientras el viento de la noche se cuela por la ventana abierta y trae el distante llamado de las gaviotas. \n\n—Más de lo que debería —responde Lucía, su voz un hilo que se corta con la música. \n\n Desde el balcón, Sofía sostiene su cámara, el obturador parpadea como un latido. Captura el instante: dos figuras entrelazadas, el rojo de la cinta del cuchillo de obsidiana que yace sobre el cojín, ahora desatada, su tela roja caída sobre el suelo como una señal.\n\nAlberto, con su traje gris y la mirada de quien siempre controla todo, se acerca al cojín donde reposaba el cuchillo. Sus dedos se posan sobre la cinta suelta, la siente, la arruga.\n\n—¿Qué ocurre con el cuchillo? —pregunta en voz alta, intentando romper la atmósfera, pero su tono suena más a interrogante que a orden. \n\n Un murmullo recorre la sala, como si las paredes mismas estuvieran escuchando. La cinta roja se desprende por completo, el tejido cae al suelo, y el cuchillo queda a la vista, su filo negro y blanco reflejando la luz de los candelabros.\n\nAna, sin perder la compostura, le lanza una mirada a Lucía y murmura:\n\n—El mar se lleva todo lo que no está amarrado. \n\n Un cuervo, inesperado, grazna desde la terraza, como un presagio que corta la música.\n\nDe pronto, un invitado tropieza, su tacón golpea la tabla y el sonido se vuelve un golpe seco, , que silencia la orquesta. La sala entera se queda inmóvil, el aire se vuelve denso, y en ese instante, la ausencia del cuchillo sobre el cojín se hace evidente. \n\n—¡¿Dónde está?! —exclama Alberto, su voz retumbando contra los muros, mientras su mano se aferra al borde del cojín como quien busca un ancla. \n\n El reloj de la pared, detenido hacía horas, parece latir de nuevo, marcando el pulso de una noche que se vuelve más oscura. \n\nLucía da un paso atrás, su rostro se contrae entre la culpa y el miedo. Ana, con los ojos fijos en el cuchillo, parece vacilar, como si una corriente invisible la empujara a decidir.\n\n—No lo dejé… —dice Ana, la voz quebrada, mientras una sombra se desliza bajo la luz de la lámpara, una sombra que no pertenece a ninguno de los presentes.\n\n El sonido de una gota de agua cayendo desde el techo se cuela entre los murmullos, marcando el ritmo de una revelación que aún no se ha dicho. \n\nEl silencio vuelve a caer, pesado, mientras los ojos de todos se clavan en el vacío donde el cuchillo debería estar. En la penumbra, la cinta roja yace en el suelo, como un lazo suelto que todavía espera a ser atado.\n\n¿Qué fuerza invisible ha arrancado el talismán de su lugar, y qué destino aguarda a quien lo ha perdido? \n\n El latido de la noche se hace más fuerte, y la pregunta queda suspendida, como la última nota de una canción que aún no termina."
+     "texto": "La madera del viejo salón cruje bajo el peso de los pasos, como si la casa misma susurrara que algo no encaja. La fiesta oficial ya está en marcha; los invitados giran en la pista de baile, el crujido de los zapatos sobre el parquet marcando un compás que vibra entre la elegancia y la tensión.\n\nLucía, con su vestido de lino beige ondeando ligeramente, se escabulle hacia un rincón sombrío donde la luz de los candelabros apenas llega. Allí, Ana la espera, sus manos temblorosas rozan la tela del pañuelo de seda que lleva atado al brazo. \n\n—¿Te sientes segura? —le susurra Ana, casi imperceptible, mientras el viento de la noche se cuela por la ventana abierta y trae el distante llamado de las gaviotas. \n\n—Más de lo que debería —responde Lucía, su voz un hilo que se corta con la música. \n\n Desde el balcón, Sofía sostiene su cámara, el obturador parpadea como un latido. Captura el instante: dos figuras entrelazadas, el rojo de la cinta del cuchillo de obsidiana que yace sobre el cojín, ahora desatada, su tela roja caída sobre el suelo como una señal.\n\nAlberto, con su traje gris y la mirada de quien siempre controla todo, se acerca al cojín donde reposaba el cuchillo. Sus dedos se posan sobre la cinta suelta, la siente, la arruga.\n\n—¿Qué ocurre con el cuchillo? —pregunta en voz alta, intentando romper la atmósfera, pero su tono suena más a interrogante que a orden. \n\n Un murmullo recorre la sala, como si las paredes mismas estuvieran escuchando. La cinta roja se desprende por completo, el tejido cae al suelo, y el cuchillo queda a la vista, su filo negro y blanco reflejando la luz de los candelabros.\n\nAna, sin perder la compostura, le lanza una mirada a Lucía y murmura:\n\n—El mar se lleva todo lo que no está amarrado. \n\n Un cuervo, inesperado, grazna desde la terraza, como un presagio que corta la música.\n\nDe pronto, un invitado tropieza, su tacón golpea la tabla y el sonido se vuelve un golpe seco, , que silencia la orquesta. La sala entera se queda inmóvil, el aire se vuelve denso, y en ese instante, la ausencia del cuchillo sobre el cojín se hace evidente. \n\n—¡¿Dónde está?! —exclama Alberto, su voz retumbando contra los muros, mientras su mano se aferra al borde del cojín como quien busca un ancla. \n\n El reloj de la pared, detenido hacía horas, parece latir de nuevo, marcando el pulso de una noche que se vuelve más oscura. \n\nLucía da un paso atrás, su rostro se contrae entre la culpa y el miedo. Ana, con los ojos fijos en el cuchillo, parece vacilar, como si una corriente invisible la empujara a decidir.\n\n—No lo dejé… —dice Ana, la voz quebrada, mientras una sombra se desliza bajo la luz de la lámpara, una sombra que no pertenece a ninguno de los presentes.\n\n El sonido de una gota de agua cayendo desde el techo se cuela entre los murmullos, marcando el ritmo de una revelación que aún no se ha dicho. \n\nEl silencio vuelve a caer, pesado, mientras los ojos de todos se clavan en el vacío donde el cuchillo debería estar. En la penumbra, la cinta roja yace en el suelo, como un lazo suelto que todavía espera a ser atado.\n\n¿Qué fuerza invisible ha arrancado el talismán de su lugar, y qué destino aguarda a quien lo ha perdido? \n\n El latido de la noche se hace más fuerte, y la pregunta queda suspendida, como la última nota de una canción que aún no termina.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot",
+       "prompt_en": "Wide shot of an old ballroom with creaking wooden floorboards, candlelight flickering, shadows stretching across the parquet, muted teal and rust palette",
+       "trecho": "La madera del viejo salón cruje bajo el peso de los pasos, como si la casa misma susurrara que algo no encaja.",
+       "_alvo": "img/p1_4_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_9.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium tracking shot",
+       "prompt_en": "Medium shot following guests swirling on the dance floor, shoes clicking on polished wood, candlelight reflecting on silk dresses, subtle crimson accents",
+       "trecho": "La fiesta oficial ya está en marcha; los invitados giran en la pista de baile, el crujido de los zapatos sobre el parquet marcando un compás que vibra entre la elegancia y la tensión.",
+       "_alvo": "img/p1_4_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot",
+       "prompt_en": "Low angle medium shot of a woman in a beige linen dress slipping into a shadowed corner of the ballroom, dim chandelier light barely reaching her",
+       "trecho": "Lucía, con su vestido de lino beige ondeando ligeramente, se escabulle hacia un rincón sombrío donde la luz de los candelabros apenas llega.",
+       "_alvo": "img/p1_4_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_5.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a trembling hand touching a silk shawl tied to the arm, candlelight highlighting the red silk ribbon on a nearby knife handle",
+       "trecho": "Allí, Ana la espera, sus manos temblorosas rozan la tela del pañuelo de seda que lleva atado al brazo. —¿Te sientes segura?",
+       "_alvo": "img/p1_4_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_7.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "wind through open window",
+       "trecho": "—le susurra Ana, casi imperceptible, mientras el viento de la noche se cuela por la ventana abierta y trae el distante llamado de las gaviotas.",
+       "_conferido": true,
+       "prompt_en": "wind through open window, dark eerie cinematic scene matching: —le susurra Ana, casi imperceptible, mientras el viento de la noche se cuela por la ventana abierta y trae el distante llamado de las gaviotas.",
+       "_alvo": "img/p1_4_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_1.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p5"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Over-the-shoulder shot",
+       "prompt_en": "Over-the-shoulder view of a woman on a balcony holding a vintage camera, flash blinking like a heartbeat, moonlit shadows behind her",
+       "trecho": "—Más de lo que debería —responde Lucía, su voz un hilo que se corta con la música. Desde el balcón, Sofía sostiene su cámara, el obturador parpadea como un latido.",
+       "_alvo": "img/p1_4_5.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_2.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail shot of an obsidian bicolor knife lying on a cushion, its handle wrapped in a vivid red silk ribbon that has slipped onto the floor",
+       "trecho": "Captura el instante: dos figuras entrelazadas, el rojo de la cinta del cuchillo de obsidiana que yace sobre el cojín, ahora desatada, su tela roja caída sobre el suelo como una señal.",
+       "_alvo": "img/p1_4_6.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a man in a gray suit walking toward the cushion, candlelight casting a soft halo around him",
+       "trecho": "Alberto, con su traje gris y la mirada de quien siempre controla todo, se acerca al cojín donde reposaba el cuchillo.",
+       "_alvo": "img/p1_4_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a hand reaching for the red ribbon, fingers brushing the fabric, the obsidian knife glinting in the background",
+       "trecho": "Sus dedos se posan sobre la cinta suelta, la siente, la arruga. —¿Qué ocurre con el cuchillo?",
+       "_alvo": "img/p1_4_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "whispering crowd ballroom",
+       "trecho": "—pregunta en voz alta, intentando romper la atmósfera, pero su tono suena más a interrogante que a orden. Un murmullo recorre la sala, como si las paredes mismas estuvieran escuchando.",
+       "_conferido": true,
+       "prompt_en": "whispering crowd ballroom, dark eerie cinematic scene matching: —pregunta en voz alta, intentando romper la atmósfera, pero su tono suena más a interrogante que a orden. Un murmullo recorre la sala, como si las paredes mismas estuvieran escuchando.",
+       "_alvo": "img/p1_4_9.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Full shot",
+       "prompt_en": "Full shot of the ballroom floor where the obsidian knife now lies exposed, its black and white blade catching candlelight, red ribbon scattered nearby",
+       "trecho": "La cinta roja se desprende por completo, el tejido cae al suelo, y el cuchillo queda a la vista, su filo negro y blanco reflejando la luz de los candelabros.",
+       "_alvo": "img/p1_4_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p3",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Two-shot medium",
+       "prompt_en": "Two-shot of a woman glancing at another woman, tension visible, muted teal walls, a faint crimson glint from the knife's ribbon",
+       "trecho": "Ana, sin perder la compostura, le lanza una mirada a Lucía y murmura:\n\n—El mar se lleva todo lo que no está amarrado.",
+       "_alvo": "img/p1_4_11.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_11.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "busca_en": "crow on terrace",
+       "trecho": "Un cuervo, inesperado, grazna desde la terraza, como un presagio que corta la música.",
+       "_conferido": true,
+       "prompt_en": "crow on terrace, dark eerie cinematic scene matching: Un cuervo, inesperado, grazna desde la terraza, como un presagio que corta la música.",
+       "_alvo": "img/p1_4_12.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_16.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a guest stumbling, high heel striking the wooden floor, a sharp crack echoing, candlelight flickering",
+       "trecho": "De pronto, un invitado tropieza, su tacón golpea la tabla y el sonido se vuelve un golpe seco, , que silencia la orquesta.",
+       "_alvo": "img/p1_4_13.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_10.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a panicked man's face, hand gripping the edge of the cushion, empty space where the knife should be, candle shadows deepening",
+       "trecho": "La sala entera se queda inmóvil, el aire se vuelve denso, y en ese instante, la ausencia del cuchillo sobre el cojín se hace evidente. —¡¿Dónde está?!",
+       "_alvo": "img/p1_4_14.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_9.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium low angle",
+       "prompt_en": "Medium low angle of a man shouting, voice reverberating, his hand clinging to the cushion as if searching for an anchor",
+       "trecho": "—exclama Alberto, su voz retumbando contra los muros, mientras su mano se aferra al borde del cojín como quien busca un ancla.",
+       "_alvo": "img/p1_4_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "old clock ticking",
+       "trecho": "El reloj de la pared, detenido hacía horas, parece latir de nuevo, marcando el pulso de una noche que se vuelve más oscura.",
+       "_conferido": true,
+       "prompt_en": "old clock ticking, dark eerie cinematic scene matching: El reloj de la pared, detenido hacía horas, parece latir de nuevo, marcando el pulso de una noche que se vuelve más oscura.",
+       "_alvo": "img/p1_4_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_17.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a woman's face turning backward, eyes wide, guilt and fear mixing, candlelight casting a crimson highlight on her cheek",
+       "trecho": "Lucía da un paso atrás, su rostro se contrae entre la culpa y el miedo.",
+       "_alvo": "img/p1_4_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_21.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "prompt_en": "Medium shot of a woman staring at the empty spot where the knife was, her posture wavering as if an unseen wind pushes her",
+       "trecho": "Ana, con los ojos fijos en el cuchillo, parece vacilar, como si una corriente invisible la empujara a decidir. —No lo dejé…",
+       "_alvo": "img/p1_4_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_11.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Silhouette shot",
+       "prompt_en": "Silhouette of a woman speaking, a strange shadow slipping beneath the lamp light, the outline barely discernible against the dark walls",
+       "trecho": "—dice Ana, la voz quebrada, mientras una sombra se desliza bajo la luz de la lámpara, una sombra que no pertenece a ninguno de los presentes.",
+       "_alvo": "img/p1_4_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_7.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "busca_en": "single water droplet ceiling",
+       "trecho": "El sonido de una gota de agua cayendo desde el techo se cuela entre los murmullos, marcando el ritmo de una revelación que aún no se ha dicho.",
+       "_conferido": true,
+       "_video": {
+        "id": 180728,
+        "url": "https://cdn.pixabay.com/video/2023/09/15/180728-864967837_large.mp4"
+       },
+       "_alvo": "img/p1_4_20.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot",
+       "prompt_en": "Wide shot of the ballroom frozen in silence, all eyes fixed on the empty space where the knife vanished, candlelight dimming",
+       "trecho": "El silencio vuelve a caer, pesado, mientras los ojos de todos se clavan en el vacío donde el cuchillo debería estar.",
+       "_alvo": "img/p1_4_21.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_10.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot",
+       "prompt_en": "Detail shot of the red silk ribbon lying alone on the floor, fibers slightly curled, soft candle glow highlighting its crimson hue",
+       "trecho": "En la penumbra, la cinta roja yace en el suelo, como un lazo suelto que todavía espera a ser atado.",
+       "_alvo": "img/p1_4_22.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 23,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot",
+       "busca_en": "mysterious invisible force",
+       "trecho": "¿Qué fuerza invisible ha arrancado el talismán de su lugar, y qué destino aguarda a quien lo ha perdido?",
+       "_conferido": true,
+       "_video": {
+        "id": 148702,
+        "url": "https://cdn.pixabay.com/video/2023/01/30/148702-794355853_large.mp4"
+       },
+       "_alvo": "img/p1_4_23.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 24,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close-up",
+       "prompt_en": "Close-up of a heart-beating rhythmic pulse of night, candle flame flickering faster, crimson ribbon still on the floor, tension palpable",
+       "trecho": "El latido de la noche se hace más fuerte, y la pregunta queda suspendida, como la última nota de una canción que aún no termina.",
+       "_alvo": "img/p1_4_24.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_12.jpg"
+      }
+     ]
     },
     {
      "titulo": "El Precio de la Traición",
@@ -242,7 +1957,353 @@
       "Don Ernesto observa desde la ventana del jardín, sosteniendo la llave oxidada; su rostro muestra un terror absoluto hacia la piscina.",
       "La escena termina con Alberto arrastrando a Lucía hacia la zona de recreo mientras el cielo se torna de un color púrpura antinatural."
      ],
-     "texto": "Afuera, el viento del Caribe embistió las persianas de madera de la sala de estar con un crujido seco y violento [SFX:madera_cruje]. Adentro, el aire se había vuelto tan denso que costaba respirar. Alberto Marín caminaba de un lado a otro frente al gran ventanal, con la mandíbula tensa y los ojos fijos en su hija. \n\n—Todo tiene su precio en esta isla, Lucía —dijo Alberto con una calma forzada, antes de golpear el borde de la mesa con los nudillos [SFX:golpe_seco]—. La tradición nos protege. Lo que hiciste esta noche en la pista nos condena a todos.\n\nLucía no bajó la mirada. Su vestido de lino claro temblaba apenas, y entre sus dedos aún apretaba un retazo de cinta de seda roja, el mismo lazo que envolvía el mango del cuchillo. \n\n—No voy a seguir fingiendo, papá —respondió ella, con la voz quebrada pero firme—. Amo a Ana. Y no puedes comprar mi vida como compraste el silencio del contrabandista.\n\nEl patriarca se detuvo en seco. Su rostro palideció antes de encenderse de rabia. Apartó una butaca con un movimiento brusco [SFX:silla_arrastre].\n\n—¡Crees que se trata de amor! —gritó, invadiendo el espacio de la joven [SFX:respiracion]—. ¡Esa muchacha campesina no te ama a ti! Te está usando para llegar al cuchillo. Esa hoja de obsidiana no es una reliquia de adorno, es la llave de algo mucho más antiguo y hambriento que esta hacienda. ¡Y la has puesto en sus manos!\n\nAl otro lado del cristal empañado, inmóvil entre las sombras del jardín de hibiscos, una figura observaba en silencio. Era Don Ernesto. El capataz no miraba a la familia; sus ojos verdes y hundidos estaban clavados en las aguas oscuras de la piscina. En su mano derecha, con los nudillos blancos por la fuerza, apretaba la pesada llave oxidada del pozo, mientras un temblor helado le recorría el cuerpo [SFX:latido]. Ernesto sabía lo que ocurría cuando el pacto se rompía. \n\nAlberto no dio tiempo a que su hija replicara. La tomó con fuerza del brazo. Lucía intentó zafarse, pero su padre la arrastró hacia el umbral con una furia desesperada [SFX:pasos]. La puerta trasera se abrió de golpe contra el marco de piedra por la ráfaga exterior [SFX:puerta_golpe].\n\nArriba, sobre las palmeras y las pérgolas, el cielo no era negro ni azul de tormenta: se había teñido de un púrpura espeso, antinatural, como un moretón que se abría en la noche. Un trueno sordo rodó a lo lejos sobre el mar sin encender ningún relámpago [SFX:trueno]. Alberto la empujaba directo hacia el agua turquesa de los azulejos, donde la superficie ya no reflejaba las estrellas, sino una mancha oscura que parecía retorcerse desde el fondo.\n\n¿Iba Alberto a destruir el cuchillo para romper el hechizo, o estaba a punto de entregar a su propia sangre al abismo que él mismo había despertado?"
+     "texto": "Afuera, el viento del Caribe embistió las persianas de madera de la sala de estar con un crujido seco y violento [SFX:madera_cruje]. Adentro, el aire se había vuelto tan denso que costaba respirar. Alberto Marín caminaba de un lado a otro frente al gran ventanal, con la mandíbula tensa y los ojos fijos en su hija. \n\n—Todo tiene su precio en esta isla, Lucía —dijo Alberto con una calma forzada, antes de golpear el borde de la mesa con los nudillos [SFX:golpe_seco]—. La tradición nos protege. Lo que hiciste esta noche en la pista nos condena a todos.\n\nLucía no bajó la mirada. Su vestido de lino claro temblaba apenas, y entre sus dedos aún apretaba un retazo de cinta de seda roja, el mismo lazo que envolvía el mango del cuchillo. \n\n—No voy a seguir fingiendo, papá —respondió ella, con la voz quebrada pero firme—. Amo a Ana. Y no puedes comprar mi vida como compraste el silencio del contrabandista.\n\nEl patriarca se detuvo en seco. Su rostro palideció antes de encenderse de rabia. Apartó una butaca con un movimiento brusco [SFX:silla_arrastre].\n\n—¡Crees que se trata de amor! —gritó, invadiendo el espacio de la joven [SFX:respiracion]—. ¡Esa muchacha campesina no te ama a ti! Te está usando para llegar al cuchillo. Esa hoja de obsidiana no es una reliquia de adorno, es la llave de algo mucho más antiguo y hambriento que esta hacienda. ¡Y la has puesto en sus manos!\n\nAl otro lado del cristal empañado, inmóvil entre las sombras del jardín de hibiscos, una figura observaba en silencio. Era Don Ernesto. El capataz no miraba a la familia; sus ojos verdes y hundidos estaban clavados en las aguas oscuras de la piscina. En su mano derecha, con los nudillos blancos por la fuerza, apretaba la pesada llave oxidada del pozo, mientras un temblor helado le recorría el cuerpo [SFX:latido]. Ernesto sabía lo que ocurría cuando el pacto se rompía. \n\nAlberto no dio tiempo a que su hija replicara. La tomó con fuerza del brazo. Lucía intentó zafarse, pero su padre la arrastró hacia el umbral con una furia desesperada [SFX:pasos]. La puerta trasera se abrió de golpe contra el marco de piedra por la ráfaga exterior [SFX:puerta_golpe].\n\nArriba, sobre las palmeras y las pérgolas, el cielo no era negro ni azul de tormenta: se había teñido de un púrpura espeso, antinatural, como un moretón que se abría en la noche. Un trueno sordo rodó a lo lejos sobre el mar sin encender ningún relámpago [SFX:trueno]. Alberto la empujaba directo hacia el agua turquesa de los azulejos, donde la superficie ya no reflejaba las estrellas, sino una mancha oscura que parecía retorcerse desde el fondo.\n\n¿Iba Alberto a destruir el cuchillo para romper el hechizo, o estaba a punto de entregar a su propia sangre al abismo que él mismo había despertado?",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "",
+       "busca_en": "wind heavy rain storm night",
+       "trecho": "Afuera, el viento del Caribe embistió las persianas de madera de la sala de estar con un crujido seco y violento [SFX:madera_cruje].",
+       "_conferido": true,
+       "_video": {
+        "id": 200244,
+        "url": "https://cdn.pixabay.com/video/2024/02/12/200244-912370046_large.mp4"
+       },
+       "_alvo": "img/p1_5_0.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "Medium close-up of heavy wooden window shutters creaking open in a dimly lit room, thick humid air visible as a faint haze, muted teal and rust color palette, cinematic lighting, no people",
+       "busca_en": "",
+       "trecho": "Adentro, el aire se había vuelto tan denso que costaba respirar.",
+       "_alvo": "img/p1_5_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_17.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Alberto Marín pacing nervously in a dim tropical living room, back turned slightly, heavy atmosphere, candlelight flickering, muted teal shadows",
+       "busca_en": "",
+       "trecho": "Alberto Marín caminaba de un lado a otro frente al gran ventanal, con la mandíbula tensa y los ojos fijos en su hija.",
+       "_alvo": "img/p1_5_2.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_14.jpg"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of Alberto Marín's clenched jaw and tense eyes, staring forward, dramatic side lighting, background blurred, intense mood",
+       "busca_en": "",
+       "trecho": "—Todo tiene su precio en esta isla, Lucía —dijo Alberto con una calma forzada, antes de golpear el borde de la mesa con los nudillos [SFX:golpe_seco]—. La tradición nos protege.",
+       "_alvo": "img/p1_5_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_19.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot of Lucía Marín standing firm, looking up with defiance, unblinking eyes, soft moonlight from window, muted color palette",
+       "busca_en": "",
+       "trecho": "Lo que hiciste esta noche en la pista nos condena a todos. Lucía no bajó la mirada.",
+       "_alvo": "img/p1_5_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_10.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano detalle",
+       "prompt_en": "Extreme close-up of Lucía's hands tightly gripping a scrap of red silk ribbon, the ribbon tied around the handle of a bicolor obsidian knife, shallow depth of field, dramatic lighting",
+       "busca_en": "",
+       "trecho": "Su vestido de lino claro temblaba apenas, y entre sus dedos aún apretaba un retazo de cinta de seda roja, el mismo lazo que envolvía el mango del cuchillo.",
+       "_alvo": "img/p1_5_5.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_5.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Lucía speaking with a cracked but firm voice, face partially in shadow, emotional intensity, rust and teal tones",
+       "busca_en": "",
+       "trecho": "—No voy a seguir fingiendo, papá —respondió ella, con la voz quebrada pero firme—. Amo a Ana. Y no puedes comprar mi vida como compraste el silencio del contrabandista.",
+       "_alvo": "img/p1_5_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Alberto Marín suddenly stopping, face pale with rising rage, harsh light hitting his features, dynamic tension",
+       "busca_en": "",
+       "trecho": "El patriarca se detuvo en seco. Su rostro palideció antes de encenderse de rabia. Apartó una butaca con un movimiento brusco [SFX:silla_arrastre]. —¡Crees que se trata de amor!",
+       "_alvo": "img/p1_5_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "picado",
+       "prompt_en": "Low angle shot, Alberto Marín shouting, invading space, aggressive posture, distorted perspective, dramatic shadows",
+       "busca_en": "",
+       "trecho": "—gritó, invadiendo el espacio de la joven [SFX:respiracion]—. ¡Esa muchacha campesina no te ama a ti! Te está usando para llegar al cuchillo.",
+       "_alvo": "img/p1_5_8.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_19.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of Alberto's horrified face, eyes wide with fear and anger, referencing the obsidian dagger, intense emotional shift",
+       "busca_en": "",
+       "trecho": "Esa hoja de obsidiana no es una reliquia de adorno, es la llave de algo mucho más antiguo y hambriento que esta hacienda. ¡Y la has puesto en sus manos!",
+       "_alvo": "img/p1_5_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "punto de vista",
+       "prompt_en": "Point of view shot looking out through a foggy glass window, silhouette of a man standing motionless in the hibiscus garden shadows, mysterious and voyeuristic",
+       "busca_en": "",
+       "trecho": "Al otro lado del cristal empañado, inmóvil entre las sombras del jardín de hibiscos, una figura observaba en silencio. Era Don Ernesto.",
+       "_alvo": "img/p1_5_10.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "primer plano",
+       "prompt_en": "Close-up of Don Ernesto's sunken green eyes, staring intently at dark water, face half in shadow, unsettling calm",
+       "busca_en": "",
+       "trecho": "El capataz no miraba a la familia; sus ojos verdes y hundidos estaban clavados en las aguas oscuras de la piscina.",
+       "_alvo": "img/p1_5_11.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_9.jpg"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "primer plano detalle",
+       "prompt_en": "Extreme close-up of a man's knuckles turning white as he grips a heavy, rusted iron key, trembling hand, tactile detail, dramatic lighting",
+       "busca_en": "",
+       "trecho": "En su mano derecha, con los nudillos blancos por la fuerza, apretaba la pesada llave oxidada del pozo, mientras un temblor helado le recorría el cuerpo [SFX:latido].",
+       "_alvo": "img/p1_5_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Alberto grabbing Lucía's arm forcefully, dynamic movement, blur of motion, desperate energy, muted colors",
+       "busca_en": "",
+       "trecho": "Ernesto sabía lo que ocurría cuando el pacto se rompía. Alberto no dio tiempo a que su hija replicara. La tomó con fuerza del brazo.",
+       "_alvo": "img/p1_5_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "Wide shot, Alberto dragging Lucía towards the open back door, struggle between them, chaotic composition, dark interior lighting",
+       "busca_en": "",
+       "trecho": "Lucía intentó zafarse, pero su padre la arrastró hacia el umbral con una furia desesperada [SFX:pasos].",
+       "_alvo": "img/p1_5_14.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_14.jpg"
+      },
+      {
+       "n": 15,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano detalle",
+       "prompt_en": "door slamming open wind, dark eerie cinematic scene matching: La puerta trasera se abrió de golpe contra el marco de piedra por la ráfaga exterior .",
+       "busca_en": "moon clouds night",
+       "trecho": "La puerta trasera se abrió de golpe contra el marco de piedra por la ráfaga exterior [SFX:puerta_golpe].",
+       "_conferido": true,
+       "_alvo": "img/p1_5_15.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 16,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "purple storm clouds night sky, dark eerie cinematic scene matching: Arriba, sobre las palmeras y las pérgolas, el cielo no era negro ni azul de tormenta: se había teñido de un púrpura espeso, antinatural, como un moretón que se abría en la noche.",
+       "busca_en": "candle flame dark",
+       "trecho": "Arriba, sobre las palmeras y las pérgolas, el cielo no era negro ni azul de tormenta: se había teñido de un púrpura espeso, antinatural, como un moretón que se abría en la noche.",
+       "_conferido": true,
+       "_alvo": "img/p1_5_16.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 17,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": null,
+       "objetos": [],
+       "encuadre": "plano general",
+       "prompt_en": "distant thunder dark ocean night, dark eerie cinematic scene matching: Un trueno sordo rodó a lo lejos sobre el mar sin encender ningún relámpago .",
+       "busca_en": "fog night forest",
+       "trecho": "Un trueno sordo rodó a lo lejos sobre el mar sin encender ningún relámpago [SFX:trueno].",
+       "_conferido": true,
+       "_alvo": "img/p1_5_17.jpg",
+       "_modo": "historia",
+       "_reuso": true
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "punto de vista",
+       "prompt_en": "Point of view looking down into a turquoise tiled pool, surface reflecting a distorted dark shape from the bottom, uncanny and eerie, muted teal palette",
+       "busca_en": "",
+       "trecho": "Alberto la empujaba directo hacia el agua turquesa de los azulejos, donde la superficie ya no reflejaba las estrellas, sino una mancha oscura que parecía retorcerse desde el fondo.",
+       "_alvo": "img/p1_5_18.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_0.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [
+        "p1",
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "plano medio",
+       "prompt_en": "Medium shot, Alberto holding the obsidian knife with the red ribbon, Lucía looking up at him with fear and defiance, high tension, dramatic lighting, cinematic composition",
+       "busca_en": "",
+       "trecho": "¿Iba Alberto a destruir el cuchillo para romper el hechizo, o estaba a punto de entregar a su propia sangre al abismo que él mismo había despertado?",
+       "_alvo": "img/p1_5_19.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_5_19.jpg"
+      }
+     ]
     },
     {
      "titulo": "Sombra bajo el Agua",
@@ -256,7 +2317,429 @@
       "El cuchillo de obsidiana aparece en el fondo de la piscina, emitiendo un brillo blanco que parece fracturar la piedra negra.",
       "Cliffhanger: Mientras Alberto se hunde sin luchar, una mano con un tatuaje de luna creciente se asoma desde el borde del pozo abandonado al fondo del escenario."
      ],
-     "texto": "El agua de la piscina, una superficie de azulejos azules que antes reflejaba el cielo, ahora parecía un espejo negro que rugía. La bruma del mar se mezclaba con el sudor de Alberto, que se aferraba a la orilla con las manos temblorosas. [SFX:agua_gotea] Se escuchó un susurro bajo, como si la propia piscina estuviera respirando. \n\n—No, no lo hago—gritó Alberto, con la voz agrietada por la tensión. Su mano, sin saberlo, se desliza sobre la superficie y, con un chasquido de agua, se hunde. [SFX:grito_lejano] \n\nLucía, de pie a un metro de distancia, se detuvo en seco. Sus ojos se encontraron con la figura que se movía bajo el agua, una sombra alargada que parecía una mano sin carne, que se deslizaba con un ritmo que no seguía la corriente. El pecho de Lucía se hundió, su respiración se volvió una serie de suspiros. \n\n—¡Alberto!—exclamó, pero su voz se perdió entre el estruendo del viento y el crujir de las hojas. \n\nAlberto, sin poder reaccionar, resbala sobre el borde húmedo. El impacto con el agua es como una cañita de madera que golpea la pared. [SFX:golpes_puerta] La ola que se levanta es un murmullo de agua que se desborda, y en ese instante el cuchillo de obsidiana, que había estado oculto bajo la cubierta de la piscina, emerge como un faro de luz blanca. El brillo rompe la oscuridad como si una lámpara de aceite se encendiera en la noche más densa. \n\n—¿Qué es eso?—pregunta Lucía, con la voz temblorosa, pero el silencio que la rodea hace que su pregunta suene más un lamento. \n\nEl cuchillo, con su filo de obsidiana, parece pulsar, como si tuviera vida propia. Se desliza sobre la superficie del agua, dejando una estela de luz que se extiende hasta el borde del pozo abandonado. Al fondo, la piedra se mueve, y una mano con un tatuaje de luna creciente se asoma desde la oscuridad del pozo. \n\n—¡Alberto!—grita otra vez, y su voz se funde con un eco distante, como si el grito se hubiera perdido en la distancia del mar. [SFX:grito] \n\nEl agua se vuelve un espejo que no refleja la luz del día, sino una sombra que se retuerce en la oscuridad. La sensación de claustrofobia se apodera de la sala de baile, donde el olor a café recién colado se mezcla con el perfume de hibisco y la humedad de la vegetación tropical. \n\nEl cuchillo de obsidiana, con su brillo blanco, parece un ojo que todo lo ve. Se afloja en la superficie, y una sensación de frío se desliza por la piel de Lucía. Se siente como si el cuchillo estuviera pidiendo ser destruido, o tal vez, que su propia sangre se entregara al abismo que había despertado. \n\nEl sonido de la puerta de la casa, un golpe seco, se escucha de fondo, como si la misma casa quisiera cerrar la puerta al mundo exterior. [SFX:puerta_golpe] \n\n—¿Y tú, Alberto, qué vas a hacer?—pregunta Lucía, con la mirada fija en el cuchillo, sin saber si está a punto de destruir el hechizo o a entregar su propia sangre al abismo. \n\nEl silencio que sigue es profundo, como si el aire mismo estuviera reteniendo el aliento. Y en esa pausa, la sombra bajo el agua parece más una presencia que una simple ilusión. \n\n—¿Y si el cuchillo no es un arma sino un talismán?—susurra Lucía, como si estuviera leyendo el futuro en la superficie del agua. \n\nY ahí, entre la luz y la oscuridad, la pregunta queda sin respuesta, dejando que el eco del agua y el sonido del mar se conviertan en un susurro que invita a seguir escuchando."
+     "texto": "El agua de la piscina, una superficie de azulejos azules que antes reflejaba el cielo, ahora parecía un espejo negro que rugía. La bruma del mar se mezclaba con el sudor de Alberto, que se aferraba a la orilla con las manos temblorosas. [SFX:agua_gotea] Se escuchó un susurro bajo, como si la propia piscina estuviera respirando. \n\n—No, no lo hago—gritó Alberto, con la voz agrietada por la tensión. Su mano, sin saberlo, se desliza sobre la superficie y, con un chasquido de agua, se hunde. [SFX:grito_lejano] \n\nLucía, de pie a un metro de distancia, se detuvo en seco. Sus ojos se encontraron con la figura que se movía bajo el agua, una sombra alargada que parecía una mano sin carne, que se deslizaba con un ritmo que no seguía la corriente. El pecho de Lucía se hundió, su respiración se volvió una serie de suspiros. \n\n—¡Alberto!—exclamó, pero su voz se perdió entre el estruendo del viento y el crujir de las hojas. \n\nAlberto, sin poder reaccionar, resbala sobre el borde húmedo. El impacto con el agua es como una cañita de madera que golpea la pared. [SFX:golpes_puerta] La ola que se levanta es un murmullo de agua que se desborda, y en ese instante el cuchillo de obsidiana, que había estado oculto bajo la cubierta de la piscina, emerge como un faro de luz blanca. El brillo rompe la oscuridad como si una lámpara de aceite se encendiera en la noche más densa. \n\n—¿Qué es eso?—pregunta Lucía, con la voz temblorosa, pero el silencio que la rodea hace que su pregunta suene más un lamento. \n\nEl cuchillo, con su filo de obsidiana, parece pulsar, como si tuviera vida propia. Se desliza sobre la superficie del agua, dejando una estela de luz que se extiende hasta el borde del pozo abandonado. Al fondo, la piedra se mueve, y una mano con un tatuaje de luna creciente se asoma desde la oscuridad del pozo. \n\n—¡Alberto!—grita otra vez, y su voz se funde con un eco distante, como si el grito se hubiera perdido en la distancia del mar. [SFX:grito] \n\nEl agua se vuelve un espejo que no refleja la luz del día, sino una sombra que se retuerce en la oscuridad. La sensación de claustrofobia se apodera de la sala de baile, donde el olor a café recién colado se mezcla con el perfume de hibisco y la humedad de la vegetación tropical. \n\nEl cuchillo de obsidiana, con su brillo blanco, parece un ojo que todo lo ve. Se afloja en la superficie, y una sensación de frío se desliza por la piel de Lucía. Se siente como si el cuchillo estuviera pidiendo ser destruido, o tal vez, que su propia sangre se entregara al abismo que había despertado. \n\nEl sonido de la puerta de la casa, un golpe seco, se escucha de fondo, como si la misma casa quisiera cerrar la puerta al mundo exterior. [SFX:puerta_golpe] \n\n—¿Y tú, Alberto, qué vas a hacer?—pregunta Lucía, con la mirada fija en el cuchillo, sin saber si está a punto de destruir el hechizo o a entregar su propia sangre al abismo. \n\nEl silencio que sigue es profundo, como si el aire mismo estuviera reteniendo el aliento. Y en esa pausa, la sombra bajo el agua parece más una presencia que una simple ilusión. \n\n—¿Y si el cuchillo no es un arma sino un talismán?—susurra Lucía, como si estuviera leyendo el futuro en la superficie del agua. \n\nY ahí, entre la luz y la oscuridad, la pregunta queda sin respuesta, dejando que el eco del agua y el sonido del mar se conviertan en un susurro que invita a seguir escuchando.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide establishing shot, moonlit: ",
+       "prompt_en": "Moonlit night, wide view of a blue-tiled pool on a tropical estate, dark water reflecting a black sky, muted teal and rust tones, faint crimson ribbon glint on a distant object",
+       "trecho": "El agua de la piscina, una superficie de azulejos azules que antes reflejaba el cielo, ahora parecía un espejo negro que rugía.",
+       "_alvo": "img/p1_6_0.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelight: ",
+       "prompt_en": "Close-up of a trembling man gripping the pool edge, sweat on his forehead, candlelight flickering, teal‑rust palette, his silhouette framed by humid tropical foliage",
+       "trecho": "La bruma del mar se mezclaba con el sudor de Alberto, que se aferraba a la orilla con las manos temblorosas.",
+       "_alvo": "img/p1_6_1.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_14.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, ambient: ",
+       "busca_en": "whispering water pool night",
+       "trecho": "[SFX:agua_gotea] Se escuchó un susurro bajo, como si la propia piscina estuviera respirando. —No, no lo hago—gritó Alberto, con la voz agrietada por la tensión.",
+       "_conferido": true,
+       "_video": {
+        "id": 109786,
+        "url": "https://cdn.pixabay.com/video/2022/03/06/109786-685694695_large.mp4"
+       },
+       "_alvo": "img/p1_6_2.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [
+        "p1"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Point of view shot, over the shoulder: ",
+       "prompt_en": "POV of a hand slipping into the pool, water rippling with a sharp snap, candlelight glinting on the surface, muted teal background",
+       "trecho": "Su mano, sin saberlo, se desliza sobre la superficie y, con un chasquido de agua, se hunde. [SFX:grito_lejano] \n\nLucía, de pie a un metro de distancia, se detuvo en seco.",
+       "_alvo": "img/p1_6_3.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_12.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium close-up, side lighting: ",
+       "prompt_en": "A woman standing a meter away, eyes widened, shadowy elongated hand moving beneath the water, crimson ribbon reflected faintly on the knife handle",
+       "trecho": "Sus ojos se encontraron con la figura que se movía bajo el agua, una sombra alargada que parecía una mano sin carne, que se deslizaba con un ritmo que no seguía la corriente.",
+       "_alvo": "img/p1_6_4.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_18.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close up, ambient: ",
+       "busca_en": "breathing shallow night",
+       "trecho": "El pecho de Lucía se hundió, su respiración se volvió una serie de suspiros.",
+       "_conferido": true,
+       "_video": {
+        "id": 202877,
+        "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4"
+       },
+       "_alvo": "img/p1_6_5.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, wind gust: ",
+       "prompt_en": "Woman shouting, voice lost in wind, palm trees swaying, leaves rustling, candlelight flickering, muted teal and rust colors",
+       "trecho": "—¡Alberto!—exclamó, pero su voz se perdió entre el estruendo del viento y el crujir de las hojas. Alberto, sin poder reaccionar, resbala sobre el borde húmedo.",
+       "_alvo": "img/p1_6_6.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_24.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, ambient: ",
+       "busca_en": "wooden stick hitting wall",
+       "trecho": "El impacto con el agua es como una cañita de madera que golpea la pared.",
+       "_conferido": true,
+       "prompt_en": "wooden stick hitting wall, dark eerie cinematic scene matching: El impacto con el agua es como una cañita de madera que golpea la pared.",
+       "_alvo": "img/p1_6_7.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_1.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Detail shot, backlit: ",
+       "prompt_en": "Obsidian bicolor knife emerging from pool cover, white glow, crimson silk ribbon wrapped around its handle, candlelight halo",
+       "trecho": "[SFX:golpes_puerta] La ola que se levanta es un murmullo de agua que se desborda, y en ese instante el cuchillo de obsidiana, que había estado oculto bajo la cubierta de la piscina, emerge como un faro de luz blanca.",
+       "_alvo": "img/p1_6_8.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_8.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close up, low key: ",
+       "prompt_en": "Knife blade catching light like an oil lamp flame in deep night, shadows stretching across water surface",
+       "trecho": "El brillo rompe la oscuridad como si una lámpara de aceite se encendiera en la noche más densa.",
+       "_alvo": "img/p1_6_9.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_9.jpg"
+      },
+      {
+       "n": 10,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, candlelight: ",
+       "prompt_en": "Woman leaning forward, trembling voice, knife reflected in her eyes, crimson ribbon catching a glint",
+       "trecho": "—¿Qué es eso?—pregunta Lucía, con la voz temblorosa, pero el silencio que la rodea hace que su pregunta suene más un lamento.",
+       "_alvo": "img/p1_6_10.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_10.jpg"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close up, ambient: ",
+       "busca_en": "knife humming water night",
+       "trecho": "El cuchillo, con su filo de obsidiana, parece pulsar, como si tuviera vida propia.",
+       "_conferido": true,
+       "_video": {
+        "id": 108302,
+        "url": "https://cdn.pixabay.com/video/2022/02/20/108302-680195135_large.mp4"
+       },
+       "_alvo": "img/p1_6_11.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 12,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Tracking shot, side view: ",
+       "prompt_en": "Knife sliding across water surface, leaving a luminous trail that leads toward a dark opening of an abandoned well",
+       "trecho": "Se desliza sobre la superficie del agua, dejando una estela de luz que se extiende hasta el borde del pozo abandonado.",
+       "_alvo": "img/p1_6_12.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_12.jpg"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Low angle shot, moonlit: ",
+       "prompt_en": "Stone of an old well shifting, a hand with a crescent‑moon tattoo emerging, rusty key clutched, dim moonlight, crimson ribbon faintly visible on knife in foreground",
+       "trecho": "Al fondo, la piedra se mueve, y una mano con un tatuaje de luna creciente se asoma desde la oscuridad del pozo.",
+       "_alvo": "img/p1_6_13.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_13.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, echo effect: ",
+       "busca_en": "distant shout echo night",
+       "trecho": "—¡Alberto!—grita otra vez, y su voz se funde con un eco distante, como si el grito se hubiera perdido en la distancia del mar.",
+       "_conferido": true,
+       "_video": {
+        "id": 134055,
+        "url": "https://cdn.pixabay.com/video/2022/10/08/134055-758543961_large.mp4"
+       },
+       "_alvo": "img/p1_6_14.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 15,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, surreal lighting: ",
+       "prompt_en": "Pool turned into a black mirror, no daylight reflection, swirling shadow inside, muted teal background, subtle crimson highlights",
+       "trecho": "[SFX:grito] \n\nEl agua se vuelve un espejo que no refleja la luz del día, sino una sombra que se retuerce en la oscuridad.",
+       "_alvo": "img/p1_6_15.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_22.jpg"
+      },
+      {
+       "n": 16,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Establishing shot, candlelit: ",
+       "prompt_en": "Ballroom interior, humid tropical air, coffee steam curling, hibiscus perfume hinted, candlelight casting long shadows, teal‑rust palette",
+       "trecho": "La sensación de claustrofobia se apodera de la sala de baile, donde el olor a café recién colado se mezcla con el perfume de hibisco y la humedad de la vegetación tropical.",
+       "_alvo": "img/p1_6_16.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_16.jpg"
+      },
+      {
+       "n": 17,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close up, ambient: ",
+       "busca_en": "knife eye glow night",
+       "trecho": "El cuchillo de obsidiana, con su brillo blanco, parece un ojo que todo lo ve.",
+       "_conferido": true,
+       "prompt_en": "knife eye glow night, dark eerie cinematic scene matching: El cuchillo de obsidiana, con su brillo blanco, parece un ojo que todo lo ve.",
+       "_alvo": "img/p1_6_17.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_6.jpg"
+      },
+      {
+       "n": 18,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close up, side lighting: ",
+       "prompt_en": "Woman's hand touching the floating knife, cold vapor curling off her skin, crimson ribbon catching a faint gleam",
+       "trecho": "Se afloja en la superficie, y una sensación de frío se desliza por la piel de Lucía.",
+       "_alvo": "img/p1_6_18.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_18.jpg"
+      },
+      {
+       "n": 19,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, ambient: ",
+       "busca_en": "blood offering dark water",
+       "trecho": "Se siente como si el cuchillo estuviera pidiendo ser destruido, o tal vez, que su propia sangre se entregara al abismo que había despertado.",
+       "_conferido": true,
+       "prompt_en": "blood offering dark water, dark eerie cinematic scene matching: Se siente como si el cuchillo estuviera pidiendo ser destruido, o tal vez, que su propia sangre se entregara al abismo que había despertado.",
+       "_alvo": "img/p1_6_19.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "img/p1_1_2.jpg"
+      },
+      {
+       "n": 20,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Detail shot, low key: ",
+       "prompt_en": "Old wooden door slamming shut, dust motes in candlelight, muted teal shadows, crimson ribbon draped on a nearby chair",
+       "trecho": "El sonido de la puerta de la casa, un golpe seco, se escucha de fondo, como si la misma casa quisiera cerrar la puerta al mundo exterior.",
+       "_alvo": "img/p1_6_20.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e1.jpg"
+      },
+      {
+       "n": 21,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium close-up, candlelight: ",
+       "prompt_en": "Woman staring at knife, question in her eyes, crimson ribbon fluttering as if in a draft, tension palpable",
+       "trecho": "[SFX:puerta_golpe] \n\n—¿Y tú, Alberto, qué vas a hacer?—pregunta Lucía, con la mirada fija en el cuchillo, sin saber si está a punto de destruir el hechizo o a entregar su propia sangre al abismo.",
+       "_alvo": "img/p1_6_21.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_21.jpg"
+      },
+      {
+       "n": 22,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Close up, ambient: ",
+       "busca_en": "deep breath silence night",
+       "trecho": "El silencio que sigue es profundo, como si el aire mismo estuviera reteniendo el aliento.",
+       "_conferido": true,
+       "_video": {
+        "id": 130513,
+        "url": "https://cdn.pixabay.com/video/2022/09/07/130513-747472688_large.mp4"
+       },
+       "_alvo": "img/p1_6_22.jpg",
+       "_modo": "historia"
+      },
+      {
+       "n": 23,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle shot, moonlit: ",
+       "prompt_en": "Shadow under water of the well becoming a tangible presence, dark silhouette against the stone, faint red ribbon reflection on water",
+       "trecho": "Y en esa pausa, la sombra bajo el agua parece más una presencia que una simple ilusión.",
+       "_alvo": "img/p1_6_23.jpg",
+       "_modo": "historia",
+       "_reuso": true,
+       "_arquivo": "cenarios/e2.jpg"
+      },
+      {
+       "n": 24,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, soft focus: ",
+       "prompt_en": "Woman whispering to the knife, hand hovering, crimson ribbon catching a soft glint, candlelight creating a hushed atmosphere",
+       "trecho": "—¿Y si el cuchillo no es un arma sino un talismán?—susurra Lucía, como si estuviera leyendo el futuro en la superficie del agua.",
+       "_alvo": "img/p1_6_24.jpg",
+       "_modo": "historia",
+       "_reuso": false,
+       "_arquivo": "img/p1_6_24.jpg"
+      },
+      {
+       "n": 25,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Wide shot, ambient: ",
+       "busca_en": "ocean whisper night",
+       "trecho": "Y ahí, entre la luz y la oscuridad, la pregunta queda sin respuesta, dejando que el eco del agua y el sonido del mar se conviertan en un susurro que invita a seguir escuchando.",
+       "_conferido": true,
+       "_video": {
+        "id": 107663,
+        "url": "https://cdn.pixabay.com/video/2022/02/13/107663-678971129_large.mp4"
+       },
+       "_alvo": "img/p1_6_25.jpg",
+       "_modo": "historia"
+      }
+     ]
     },
     {
      "titulo": "El Archivo Incompleto",
@@ -270,7 +2753,240 @@
       "Plantea la pregunta al público: ¿Fue un accidente provocado por el pánico o el cuchillo activó algo que la familia Marín temía desde hace siglos?",
       "Cierre con intriga: Julián guarda el cuchillo de obsidiana en su caja y nos invita a esperar la Parte 2, donde el contenido del pozo cambiará la historia de la isla."
      ],
-     "texto": "—Bueno, pues aquí estamos, amigos, con la foto del cuerpo de Alberto flotando en la piscina, sin una sola marca de cuchillo. Yo mismo la sostengo, y la luz de la lámpara titila como si la propia sombra tuviera miedo de mirarla. \n\n \nEl diario de Lucía está abierto en esa página que todos tememos leer: “Ella no huyó, ella despertó al guardián”. Ese “guardián” no es otro que la leyenda que la gente susurra entre las ruinas de la capilla, el mismo que el abuelo de Elías guardaba bajo llave. \n\n \nMientras hojeo las cartas, escucho a Don Ernesto murmurar desde el pozo: “Los muertos no duermen”. Su voz se pierde entre el eco de la piedra y el crujido del metal de la llave oxidada que descubrí en el sobre. Esa llave… aún no abre nada, pero ya siente el peso de un secreto que se arrastra bajo la tierra. \n\n \nLucía, en sus propias palabras, nos dice: “No puedo seguir fingiendo”. Y Ana, con esa mirada que siempre buscaba el mar, susurra: “El cuchillo es mi legado”. Dos voces que se cruzan en la pista de baile, bajo la seda roja que envuelve el mango del cuchillo. \n\n \nEl reloj de la sala de baile marcó las diez y cuarenta y dos cuando el cristal de la lámpara parpadeó, y el cuchillo cayó al agua. No hubo sangre, solo el sonido seco del metal contra el azulejo y el chapoteo que siguió. \n\n \nAhora me pregunto, ¿fue todo esto un accidente provocado por el pánico, o el talismán de obsidiana despertó algo que la familia Marín temía desde hace siglos? La deuda de petróleo, la cámara oculta, la rivalidad entre hermanas… todo parece una cadena, pero el eslabón que falta está bajo el agua. \n\n \nGuardo el cuchillo en la caja, lo cierro con el sello de cera roja y lo dejo aquí, esperando la Parte 2, donde el contenido del pozo cambiará la historia de la isla. \n\n—¿Qué creen que se oculta bajo esa sombra alargada que se mueve bajo la superficie? Dejen sus teorías, porque la respuesta está a punto de emerger."
+     "texto": "—Bueno, pues aquí estamos, amigos, con la foto del cuerpo de Alberto flotando en la piscina, sin una sola marca de cuchillo. Yo mismo la sostengo, y la luz de la lámpara titila como si la propia sombra tuviera miedo de mirarla. \n\n \nEl diario de Lucía está abierto en esa página que todos tememos leer: “Ella no huyó, ella despertó al guardián”. Ese “guardián” no es otro que la leyenda que la gente susurra entre las ruinas de la capilla, el mismo que el abuelo de Elías guardaba bajo llave. \n\n \nMientras hojeo las cartas, escucho a Don Ernesto murmurar desde el pozo: “Los muertos no duermen”. Su voz se pierde entre el eco de la piedra y el crujido del metal de la llave oxidada que descubrí en el sobre. Esa llave… aún no abre nada, pero ya siente el peso de un secreto que se arrastra bajo la tierra. \n\n \nLucía, en sus propias palabras, nos dice: “No puedo seguir fingiendo”. Y Ana, con esa mirada que siempre buscaba el mar, susurra: “El cuchillo es mi legado”. Dos voces que se cruzan en la pista de baile, bajo la seda roja que envuelve el mango del cuchillo. \n\n \nEl reloj de la sala de baile marcó las diez y cuarenta y dos cuando el cristal de la lámpara parpadeó, y el cuchillo cayó al agua. No hubo sangre, solo el sonido seco del metal contra el azulejo y el chapoteo que siguió. \n\n \nAhora me pregunto, ¿fue todo esto un accidente provocado por el pánico, o el talismán de obsidiana despertó algo que la familia Marín temía desde hace siglos? La deuda de petróleo, la cámara oculta, la rivalidad entre hermanas… todo parece una cadena, pero el eslabón que falta está bajo el agua. \n\n \nGuardo el cuchillo en la caja, lo cierro con el sello de cera roja y lo dejo aquí, esperando la Parte 2, donde el contenido del pozo cambiará la historia de la isla. \n\n—¿Qué creen que se oculta bajo esa sombra alargada que se mueve bajo la superficie? Dejen sus teorías, porque la respuesta está a punto de emerger.",
+     "planos": [
+      {
+       "n": 0,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, candlelit",
+       "prompt_en": "Photographic scene of a dimly lit ballroom with a pool reflected in the floor, the water surface rippling as a body floats, the pool’s tiles blue with subtle teal undertones, no visible body, the air heavy with salt and damp tropical scent, candlelight casting long shadows on the walls",
+       "trecho": "—Bueno, pues aquí estamos, amigos, con la foto del cuerpo de Alberto flotando en la piscina, sin una sola marca de cuchillo.",
+       "_alvo": "img/p1_7_0.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_5_5.jpg"
+      },
+      {
+       "n": 1,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelit",
+       "prompt_en": "Close-up of a hand holding a photograph, the image of a body floating in a pool, the hand’s fingers trembling, the lamp’s flame flickering, the room bathed in muted teal and rust hues, the soft rustle of fabric from the dance shawls in the background",
+       "trecho": "Yo mismo la sostengo, y la luz de la lámpara titila como si la propia sombra tuviera miedo de mirarla.",
+       "_alvo": "img/p1_7_1.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_4_11.jpg"
+      },
+      {
+       "n": 2,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelit",
+       "prompt_en": "Revealed pages of a diary open in a ballroom, the handwritten text in a delicate script, the page edges slightly crinkled, a faint glow from the candlelight, the air scented with coffee and sea salt, the subtle rustle of the shawl’s fabric heard through the room",
+       "trecho": "El diario de Lucía está abierto en esa página que todos tememos leer: “Ella no huyó, ella despertó al guardián”.",
+       "_alvo": "img/p1_7_2.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "busca_en": "rain window night"
+      },
+      {
+       "n": 3,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Low angle medium shot, candlelit",
+       "prompt_en": "A forgotten well in the western farmland, stone walls weathered by time, a faint glow from a candle at the edge, the surrounding jungle thick with humidity, the sound of distant gulls echoing, the shadow of a figure whispering from within the dark well",
+       "trecho": "Ese “guardián” no es otro que la leyenda que la gente susurra entre las ruinas de la capilla, el mismo que el abuelo de Elías guardaba bajo llave.",
+       "_alvo": "img/p1_7_3.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_6_13.jpg"
+      },
+      {
+       "n": 4,
+       "tipo": "img",
+       "personajes": [
+        "p4"
+       ],
+       "escenario": "e2",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelit",
+       "prompt_en": "Don Ernesto standing beside the well, his back to the camera, his voice low as he murmurs, the candlelight flickering across the stone, the air filled with the scent of sea salt and damp earth, the distant sound of a gull echoing, his silhouette outlined against the dim glow",
+       "trecho": "Mientras hojeo las cartas, escucho a Don Ernesto murmurar desde el pozo: “Los muertos no duermen”.",
+       "_alvo": "img/p1_7_4.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_7_14.jpg"
+      },
+      {
+       "n": 5,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Close-up, candlelit",
+       "prompt_en": "A rusted well key lying on the stone floor, its iron surface corroded, the key’s teeth catching the candlelight, the faint scent of metal and earth, the surrounding darkness of the well’s interior, the soft rustle of a shawl in the background",
+       "trecho": "Su voz se pierde entre el eco de la piedra y el crujido del metal de la llave oxidada que descubrí en el sobre. Esa llave…",
+       "_alvo": "img/p1_7_5.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_17.jpg"
+      },
+      {
+       "n": 6,
+       "tipo": "img",
+       "personajes": [
+        "p2"
+       ],
+       "escenario": "e1",
+       "objetos": [],
+       "encuadre": "Medium shot, candlelit",
+       "prompt_en": "Lucía Marín standing in the ballroom, her back to the camera, a trembling expression on her face, the candlelight casting shadows across her shoulder, the sound of the shawls’ fabric rustling, the faint scent of coffee and sea salt in the air",
+       "trecho": "aún no abre nada, pero ya siente el peso de un secreto que se arrastra bajo la tierra. Lucía, en sus propias palabras, nos dice: “No puedo seguir fingiendo”.",
+       "_alvo": "img/p1_7_6.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_7_6.jpg"
+      },
+      {
+       "n": 7,
+       "tipo": "img",
+       "personajes": [
+        "p3"
+       ],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Close-up, candlelit",
+       "prompt_en": "Ana Castillo holding a black obsidian knife with a bi-colored handle, the knife’s surface reflecting the candle flame, the red silk ribbon wrapped tightly around the handle, the muted teal and rust palette of the ballroom, the subtle rustle of the shawl’s fabric heard faintly",
+       "trecho": "Y Ana, con esa mirada que siempre buscaba el mar, susurra: “El cuchillo es mi legado”.",
+       "_alvo": "img/p1_7_7.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_7_7.jpg"
+      },
+      {
+       "n": 8,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Low angle medium shot, candlelit",
+       "prompt_en": "The ballroom’s dance floor with dancers moving, the red silk ribbon visible on the knife’s handle as it glints in the candlelight, the muted teal and rust tones of the room, the soft rustle of fabric as the shawls spin, the distant sound of gulls echoing in the air",
+       "trecho": "Dos voces que se cruzan en la pista de baile, bajo la seda roja que envuelve el mango del cuchillo.",
+       "_alvo": "img/p1_7_8.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_2_7.jpg"
+      },
+      {
+       "n": 9,
+       "tipo": "vid",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, candlelit",
+       "prompt_en": "The clock on the ballroom wall striking 10:42, a faint glow from a nearby candle, the black obsidian knife dropping into the pool, the water surface rippling, the sound of metal hitting tile, the muted teal and rust palette, the soft rustle of fabric in the background",
+       "trecho": "El reloj de la sala de baile marcó las diez y cuarenta y dos cuando el cristal de la lámpara parpadeó, y el cuchillo cayó al agua.",
+       "_alvo": "img/p1_7_9.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "busca_en": "old stone wall shadows"
+      },
+      {
+       "n": 10,
+       "tipo": "vid",
+       "busca_en": "candle flame flicker, pool rippling",
+       "escuadre": "Medium shot",
+       "prompt_en": "Video of a candle flame flickering in a dim room, water rippling in a pool, the sound of metal striking tile, the ambient hum of a distant gull",
+       "trecho": "No hubo sangre, solo el sonido seco del metal contra el azulejo y el chapoteo que siguió.",
+       "_conferido": true,
+       "_video": {
+        "id": 218906,
+        "url": "https://cdn.pixabay.com/video/2024/06/30/218906_large.mp4"
+       },
+       "_alvo": "img/p1_7_10.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 11,
+       "tipo": "vid",
+       "busca_en": "candlelight, sea salt, forest humidity",
+       "encuadre": "Wide shot",
+       "prompt_en": "Video of a dimly lit ballroom with sea salt scent in the air, faint forest humidity, the muted teal and rust palette, the candlelight casting long shadows",
+       "trecho": "Ahora me pregunto, ¿fue todo esto un accidente provocado por el pánico, o el talismán de obsidiana despertó algo que la familia Marín temía desde hace siglos?",
+       "_conferido": true,
+       "_video": {
+        "id": 93480,
+        "url": "https://cdn.pixabay.com/video/2021/10/27/93480-640562082_large.mp4"
+       },
+       "_alvo": "img/p1_7_11.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 12,
+       "tipo": "vid",
+       "busca_en": "candlelit, dusty archive",
+       "encuadre": "Medium shot",
+       "prompt_en": "Video of a dimly lit archival room, candlelight illuminating dusty shelves, the muted teal and rust palette, the faint sound of a wind chime in the background",
+       "trecho": "La deuda de petróleo, la cámara oculta, la rivalidad entre hermanas… todo parece una cadena, pero el eslabón que falta está bajo el agua.",
+       "_conferido": true,
+       "_video": {
+        "id": 179962,
+        "url": "https://cdn.pixabay.com/video/2023/09/10/179962-862982002_large.mp4"
+       },
+       "_alvo": "img/p1_7_12.jpg",
+       "_modo": "cierre"
+      },
+      {
+       "n": 13,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e1",
+       "objetos": [
+        "o1"
+       ],
+       "encuadre": "Medium shot, candlelit",
+       "prompt_en": "The knife placed in a wooden box, the box sealed with a red wax seal, the muted teal and rust palette of the ballroom, the candlelight flickering, the soft rustle of fabric in the background, the scent of sea salt and coffee lingering",
+       "trecho": "Guardo el cuchillo en la caja, lo cierro con el sello de cera roja y lo dejo aquí, esperando la Parte 2, donde el contenido del pozo cambiará la historia de la isla.",
+       "_alvo": "img/p1_7_13.jpg",
+       "_modo": "cierre",
+       "_reuso": true,
+       "_arquivo": "img/p1_0_6.jpg"
+      },
+      {
+       "n": 14,
+       "tipo": "img",
+       "personajes": [],
+       "escenario": "e2",
+       "objetos": [
+        "o2"
+       ],
+       "encuadre": "Low angle medium shot, candlelit",
+       "prompt_en": "A dark shadow moving beneath the water surface in the well, the silhouette of a hidden object, the muted teal and rust palette, the candlelight casting wavering reflections, the sound of a distant gull echoing",
+       "trecho": "—¿Qué creen que se oculta bajo esa sombra alargada que se mueve bajo la superficie? Dejen sus teorías, porque la respuesta está a punto de emerger.",
+       "_alvo": "img/p1_7_14.jpg",
+       "_modo": "cierre",
+       "_reuso": false,
+       "_arquivo": "img/p1_7_14.jpg"
+      }
+     ]
     }
    ],
    "meta": {
@@ -607,5 +3323,6 @@
  },
  "k": 8,
  "temporada": 1,
- "id": "20261229-marin"
+ "id": "20261229-marin",
+ "status": {}
 }
