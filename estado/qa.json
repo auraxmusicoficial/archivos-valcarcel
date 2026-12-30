@@ -1468,5 +1468,15 @@
   "quando": "2026-12-30T02:17",
   "tipo": "vídeo",
   "msg": "parte1.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-30T10:34",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Márquez. Capítulo 8.; IA cortou: ¿Qué promete la sombra que cuida esta casa? Y el final... so"
+ },
+ {
+  "quando": "2026-12-30T11:24",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
 ]
