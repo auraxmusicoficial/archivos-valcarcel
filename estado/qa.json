@@ -1453,5 +1453,20 @@
   "quando": "2026-12-30T00:18",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2026-12-30T01:02",
+  "tipo": "voz",
+  "msg": "conserto: cortei 10.4s do início (instrução lida em voz alta)"
+ },
+ {
+  "quando": "2026-12-30T02:16",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-30T02:17",
+  "tipo": "vídeo",
+  "msg": "parte1.mp4: APROVADO"
  }
 ]
