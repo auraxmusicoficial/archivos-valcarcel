@@ -1,15 +1,5 @@
 [
  {
-  "quando": "2026-12-09T17:59",
-  "tipo": "texto",
-  "msg": "ainda suspeito (avisado, não cortado): protagonista"
- },
- {
-  "quando": "2026-12-09T18:07",
-  "tipo": "voz",
-  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
- },
- {
   "quando": "2026-12-09T18:08",
   "tipo": "voz",
   "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-tts)"
@@ -1496,6 +1486,16 @@
  },
  {
   "quando": "2026-12-30T18:40",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2026-12-30T20:26",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Ferrero. Capítulo 1. El silencio es oro."
+ },
+ {
+  "quando": "2026-12-30T21:16",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
