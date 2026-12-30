@@ -1,0 +1,218 @@
+{
+ "titulo": "El reflejo en el papel | El Caso Ferrero · Parte 1 · Cap. 2",
+ "texto": "El Caso Ferrero. Capítulo 2. Ayer les mostré el testamento tachado. [SFX:puerta_golpe] Hoy, al fondo del sobre, [SFX:pasos] encontré estas dos fotografías. [SFX:fosforo] Mírenlas bien. Son dos hombres jóvenes, idénticos. Uno viste un traje de lana gris, impecable; el otro, una gorra de trabajo y ropa manchada de tierra. [SFX:susurros] Lo inquietante no es el parecido, sino la mirada. [SFX:latido] Facundo Ferrero siempre creyó ser hijo único, el orgullo de una estirpe noble. Pero en esta imagen, tomada el mismo año, hay alguien que tiene su mismo lunar en la mejilla, su misma sombra en los ojos. [SFX:perro_lejos] En la pampa, los peones hablan de \"la sombra\", un espectro que ronda la casa principal [SFX:trueno] cuando la luna se refleja en los juncos. [SFX:agua_gotea] Si Facundo es el dueño de la estancia, ¿quién es el hombre que lo observa desde el reverso de la historia? Sígueme para el capítulo 3. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close‑up detail shot, candlelit: thick parchment envelope resting on a rough wooden table, red wax seal glinting in the flickering light, shadows of adobe walls in background",
+   "prompt_en": "Close‑up detail shot, candlelit: thick parchment envelope on rough wooden table, red wax seal glinting, adobe walls dimly lit, warm kerosene lamp glow",
+   "trecho": "El Caso Ferrero. Capítulo 2. Ayer les mostré el testamento tachado.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123112_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, soft lamplight: two old photographs spread on a table, edges yellowed, the lamplight catching the paper fibers",
+   "prompt_en": "Medium shot, soft lamplight: two aged photographs laid on a wooden table, yellowed edges, warm kerosene lamp illumination",
+   "trecho": "[SFX:puerta_golpe] Hoy, al fondo del sobre, [SFX:pasos] encontré estas dos fotografías. [SFX:fosforo] Mírenlas bien.",
+   "_reuso": true,
+   "busca_en": "fog night forest"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Two‑shot, side by side: left photo shows a young man in a crisp gray wool suit, right photo a young man in a work‑worn straw hat and earth‑stained clothes, both standing in the same pampa background",
+   "prompt_en": "Two‑shot, side by side: left photo a young man in gray wool suit, right photo a young man in straw hat and earth‑stained clothing, pampa backdrop, sepia tone",
+   "trecho": "Son dos hombres jóvenes, idénticos.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up medium shot, candlelight: the gray suit’s lapels and the workman's mud‑splattered boots, texture of fabric and leather emphasized",
+   "prompt_en": "Close‑up medium shot, candlelight: gray wool suit lapels, mud‑splattered work boots, detailed textures, warm amber glow",
+   "trecho": "Uno viste un traje de lana gris, impecable; el otro, una gorra de trabajo y ropa manchada de tierra.",
+   "_reuso": true,
+   "busca_en": "old stone wall shadows"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Extreme close‑up, low key: the eyes of one photograph, a faint lunar mark reflected in the pupil, the surrounding darkness deepening the stare",
+   "prompt_en": "Extreme close‑up, low key: photograph eye reflecting faint lunar mark, deep shadows, candlelight rim",
+   "trecho": "[SFX:susurros] Lo inquietante no es el parecido, sino la mirada.",
+   "_reuso": true,
+   "busca_en": "storm clouds night"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Medium shot, chiaroscuro: Facundo Ferrero standing tall beside a large oil portrait of Don Rodrigo, his hand resting on a torn, red‑sealed document (the testamento)",
+   "prompt_en": "Medium shot, chiaroscuro: young man standing beside oil portrait, hand on torn parchment with red wax seal, dim lantern light",
+   "trecho": "[SFX:latido] Facundo Ferrero siempre creyó ser hijo único, el orgullo de una estirpe noble.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123112_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Establishing shot, atmospheric: wind whistling through tall reeds, mist curling over the water, low horizon",
+   "busca_en": "wind through reeds",
+   "trecho": "Pero en esta imagen, tomada el mismo año,",
+   "_conferido": true,
+   "_video": {
+    "id": 201778,
+    "url": "https://cdn.pixabay.com/video/2024/02/24/201778-916357988_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Macro detail shot, soft lamp: a close view of the lunar birthmark on the cheek of the young man in the suit, the ink slightly raised on the paper",
+   "prompt_en": "Macro detail shot, soft lamp: close view of lunar birthmark on cheek of young man's portrait, paper texture, amber glow",
+   "trecho": "hay alguien que tiene su mismo lunar en la mejilla,",
+   "_reuso": true,
+   "busca_en": "fog night forest"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Reflection shot, moonlit: the surface of the underground cistern reflecting the pale moon, a faint silhouette of a man's eyes appears in the water",
+   "prompt_en": "Reflection shot, moonlit: cistern water reflecting pale moon, faint silhouette of eyes in surface, cold blue‑grey light",
+   "trecho": "su misma sombra en los ojos.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123112_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Ambient shot, night: a group of peones huddled around a low fire in the courtyard, their silhouettes whispering, wind rustling the adobe walls",
+   "busca_en": "peons whispering night",
+   "trecho": "[SFX:perro_lejos] En la pampa, los peones hablan de \"la sombra\",",
+   "_conferido": true,
+   "_video": {
+    "id": 192687,
+    "url": "https://cdn.pixabay.com/video/2023/12/10/192687-893427276_large.mp4"
+   }
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Mood shot, night: moonlight glinting on the tops of reeds, the water rippling, an eerie hush broken only by the wind",
+   "busca_en": "moonlit reeds night",
+   "trecho": "un espectro que ronda la casa principal [SFX:trueno] cuando la luna se refleja en los juncos.",
+   "_conferido": true,
+   "_video": {
+    "id": 137113,
+    "url": "https://cdn.pixabay.com/video/2022/10/30/137113-766326108_large.mp4"
+   }
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Medium close‑up, candlelight: Facundo holding the torn, red‑sealed testament, his fingers trembling, the wax seal catching a glint",
+   "prompt_en": "Medium close‑up, candlelight: young man holding torn parchment with red wax seal, trembling fingers, warm lamp light",
+   "trecho": "[SFX:agua_gotea] Si Facundo es el dueño de la estancia,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123112_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle shot, chiaroscuro: a dark doorway in the main house, a vague silhouette of a figure standing just beyond the threshold, barely visible in the lamplight",
+   "prompt_en": "Low angle shot, chiaroscuro: dark doorway, vague silhouette beyond threshold, faint lamplight, tension",
+   "trecho": "¿quién es el hombre que lo observa desde el reverso de la historia?",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 13,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up, focus pull: a finger pointing to the words “Sígueme para el capítulo 3” written on the back of the envelope, the ink slightly smudged",
+   "prompt_en": "Close‑up, focus pull: finger pointing to handwritten text on envelope back, ink smudged, soft lamp glow",
+   "trecho": "Sígueme para el capítulo 3.",
+   "_reuso": true,
+   "_arquivo": "sh/short_capitulo_2026123019_9.jpg"
+  },
+  {
+   "n": 14,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Title card shot, dim: an old parchment scroll unfurling with the words “La Parte uno se estrena este viernes en el canal” written in elegant script, candle flame flickering nearby",
+   "busca_en": "old parchment scroll",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 107189,
+    "url": "https://cdn.pixabay.com/video/2022/02/08/107189-678129960_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}
