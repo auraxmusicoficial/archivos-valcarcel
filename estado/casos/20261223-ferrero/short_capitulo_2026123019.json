@@ -36,7 +36,12 @@
    "prompt_en": "Close-up of an old yellowed document with heavy, violent black ink scratches crossing out a name, the paper is brittle and stained, held by a gloved hand or resting on a wooden table, harsh side lighting from a kerosene lamp, atmosphere of secret and erasure.",
    "trecho": "[SFX:trueno] La sangre no se lava.\" Esas palabras abren el expediente de hoy.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_video": {
+    "id": 95631,
+    "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+   }
   },
   {
    "n": 2,
@@ -61,21 +66,26 @@
    "prompt_en": "Wide establishing shot of Estancia La Voz, a large isolated adobe house with clay roof tiles in the middle of the flat pampa, surrounded by reeds, dark blue-grey twilight sky, cold moonlight hitting the facade, sense of absolute isolation, cinematic composition.",
    "trecho": "Estancia La Voz.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_video": {
+    "id": 167434,
+    "url": "https://cdn.pixabay.com/video/2023/06/16/167434-836766462_large.mp4"
+   }
   },
   {
    "n": 4,
-   "tipo": "vid",
-   "personajes": [
-    "p1"
-   ],
+   "tipo": "img",
+   "personajes": [],
    "escenario": "e1",
    "objetos": [],
    "encuadre": "plano medio",
-   "prompt_en": "Medium shot from a low angle, looking up at Don Esteban Ferrero standing in a dimly lit room, back to the camera, staring out a window at the dark night, wearing a heavy 1870s coat, holding a piece of paper, dramatic shadows from a kerosene lamp, conveying finality and weight.",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching:  Don Esteban Ferrero acaba de morir, pero su testamento no es una simple repartición de tierras.",
    "trecho": "[SFX:puerta_golpe] Don Esteban Ferrero acaba de morir, pero su testamento no es una simple repartición de tierras.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2026123019_13.jpg"
   },
   {
    "n": 5,
@@ -86,24 +96,24 @@
     "o2"
    ],
    "encuadre": "plano detalle",
-   "prompt_en": "Macro shot of the scratched-out name on the will, focusing on the ragged edges of the paper where the ink was scrubbed out, revealing faint traces of the original letters, warm amber candlelight illuminating the texture of the old paper, intense detail.",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: Tiene tachaduras violentas, como si alguien hubiera querido borrar un nombre antes de que se secara la tinta.",
    "trecho": "Tiene tachaduras violentas, como si alguien hubiera querido borrar un nombre antes de que se secara la tinta.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "moon clouds night",
+   "_conferido": true
   },
   {
    "n": 6,
    "tipo": "vid",
-   "personajes": [
-    "p5"
-   ],
+   "personajes": [],
    "escenario": "e1",
    "objetos": [],
    "encuadre": "plano medio",
-   "prompt_en": "Medium shot of Don Cipriano Vega, an elderly butler with a stern face, seen from the side, forcefully closing a heavy wooden window with an iron latch, his hand gripping the handle tightly, dust motes dancing in the beam of a kerosene lamp, expression of fear and determination.",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching:  Don Cipriano, el mayordomo, cierra todas las ventanas a las ocho en punto.",
    "trecho": "[SFX:pasos] Don Cipriano, el mayordomo, cierra todas las ventanas a las ocho en punto.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle flame dark",
+   "_conferido": true
   },
   {
    "n": 7,
@@ -125,10 +135,11 @@
    "escenario": "e2",
    "objetos": [],
    "encuadre": "plano general",
-   "prompt_en": "Wide shot of the Junco forest at night, tall reeds swaying violently in the wind, a distant, indistinct shadow moving between the stalks, cold blue moonlight cutting through the dark, eerie and silent atmosphere, high contrast.",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: Es por algo que camina entre los juncos y que el patrón temía más que a la muerte misma.",
    "trecho": "Es por algo que camina entre los juncos y que el patrón temía más que a la muerte misma.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "rain window night",
+   "_conferido": true
   },
   {
    "n": 9,
@@ -167,10 +178,11 @@
    "escenario": "e1",
    "objetos": [],
    "encuadre": "plano detalle",
-   "prompt_en": "Close-up of a dark, still water surface in a cistern or basin, reflecting the distorted shape of a window and a candle flame, ripples disturbing the reflection, dark earth tones, symbolic of hidden truths and duality.",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: ¿Qué se intenta ocultar cuando ya no queda nadie para reclamar?",
    "trecho": "¿Qué se intenta ocultar cuando ya no queda nadie para reclamar?",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "moon clouds night",
+   "_conferido": true
   },
   {
    "n": 12,
