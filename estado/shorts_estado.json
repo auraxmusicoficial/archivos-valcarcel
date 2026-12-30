@@ -37,7 +37,8 @@
   "El titular de mil novecientos cincuenta | El Caso Márquez · Parte 1 · Cap. 3",
   "La amenaza sobre la almohada | El Caso Márquez · Parte 1 · Cap. 4",
   "La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6",
-  "El reflejo en el papel | El Caso Ferrero · Parte 1 · Cap. 2"
+  "El reflejo en el papel | El Caso Ferrero · Parte 1 · Cap. 2",
+  "La carta con tinta corrida | El Caso Ferrero · Parte 1 · Cap. 3"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -71,14 +72,9 @@
    "tipo": "capitulo",
    "caso": "20261223-ferrero",
    "arq": "estado/casos/20261223-ferrero/short_capitulo_2026123019.json"
-  },
-  "2026-12-31T22:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261223-ferrero",
-   "arq": "estado/casos/20261223-ferrero/short_capitulo_2026123119.json"
   }
  },
- "rodizio": 37,
+ "rodizio": 38,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,

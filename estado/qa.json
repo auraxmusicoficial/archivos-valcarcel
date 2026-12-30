@@ -1,15 +1,5 @@
 [
  {
-  "quando": "2026-12-09T18:10",
-  "tipo": "voz",
-  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-lite-tts)"
- },
- {
-  "quando": "2026-12-09T18:11",
-  "tipo": "voz",
-  "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-lite-tts)"
- },
- {
   "quando": "2026-12-09T18:11",
   "tipo": "voz",
   "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-lite-tts)"
@@ -1496,6 +1486,16 @@
  },
  {
   "quando": "2026-12-30T21:24",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-30T22:27",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-30T22:27",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
  }
