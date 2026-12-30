@@ -1,0 +1,211 @@
+{
+ "titulo": "La carta con tinta corrida | El Caso Ferrero · Parte 1 · Cap. 3",
+ "texto": "El Caso Ferrero. Capítulo 3. Una carta de mil ochocientos cincuenta, con la tinta corrida por el agua. [SFX:madera_cruje] Doña Juana Cruz, la comadrona del pueblo, escribió estas líneas con una mano que claramente temblaba. \"El agua lo limpia todo\", dice un margen. [SFX:susurros] Juana asistió al parto de la esposa de Don Esteban Ferrero. Oficialmente, nació un solo niño. Pero este documento sugiere que esa noche, entre los gritos y la tormenta de la pampa, [SFX:golpes_puerta] el patrón tomó una decisión que quebró el destino de dos vidas. [SFX:trueno] ¿Por qué una partera guardaría un secreto durante veinticuatro años bajo llave? [SFX:llave_cerradura] En la estancia, los espejos están cubiertos con telas negras. [SFX:cuervo] Dicen que es por el luto, pero Facundo siente que, si mira su reflejo, alguien más le devolverá la mirada desde el otro lado. Sígueme para el capítulo 4. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 3,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 4 ➜",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, dusk: ",
+   "prompt_en": "Wide establishing shot of the adobe main house of Estancia La Voz at twilight, lantern light glowing from windows, wind stirring dry reeds, muted earth tones, moon barely visible",
+   "trecho": "El Caso Ferrero. Capítulo 3.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123119_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close-up detail, soft focus: ",
+   "prompt_en": "Close-up of a sealed wax-red wax seal on an 1850s parchment letter, candlelight flickering, texture of aged paper, muted earth tones",
+   "trecho": "Una carta de mil ochocientos cincuenta, con la tinta corrida por el agua.",
+   "_reuso": true,
+   "_arquivo": "sh/short_capitulo_2026123019_0.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, side view: ",
+   "prompt_en": "Medium side view of Doña Juana Cruz seated at a wooden table in a dimly lit adobe room, trembling hand writing with a quill, oil lamp casting soft shadows",
+   "trecho": "[SFX:madera_cruje] Doña Juana Cruz, la comadrona del pueblo, escribió estas líneas con una mano que claramente temblaba.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up of handwritten margin, shallow depth: ",
+   "prompt_en": "Close-up of a handwritten marginal note on parchment reading \"El agua lo limpia todo\", ink slightly smudged, candlelight highlighting the ink",
+   "trecho": "\"El agua lo limpia todo\", dice un margen.",
+   "_reuso": true,
+   "busca_en": "old stone wall shadows"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p4",
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Two-shot over the shoulder, low light: ",
+   "prompt_en": "Over‑shoulder view of Doña Juana Cruz assisting Don Esteban Ferrero during a childbirth in a modest adobe bedroom, kerosene lamp casting warm glow, reeds rattling outside",
+   "trecho": "[SFX:susurros] Juana asistió al parto de la esposa de Don Esteban Ferrero.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123119_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, centered: ",
+   "prompt_en": "Medium shot of a newborn swaddled in rough linen lying on a wooden cradle, the room empty except for a single candle, muted earth tones",
+   "trecho": "Oficialmente, nació un solo niño. Pero este documento sugiere que esa noche,",
+   "_reuso": true,
+   "busca_en": "moon clouds night"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Establishing shot, low angle: ",
+   "busca_en": "stormy pampas night",
+   "trecho": "entre los gritos y la tormenta de la pampa,",
+   "_conferido": true,
+   "_video": {
+    "id": 38125,
+    "url": "https://cdn.pixabay.com/video/2020/05/05/38125-417752184_large.mp4"
+   }
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up hand, point‑of‑view: ",
+   "prompt_en": "Point‑of‑view close‑up of Don Esteban Ferrero gripping a kitchen knife, blade glinting in candlelight, his hand trembling slightly",
+   "trecho": "[SFX:golpes_puerta] el patrón tomó una decisión que quebró el destino de dos vidas.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123119_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p4"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Medium shot, profile: ",
+   "prompt_en": "Profile of Doña Juana Cruz holding the sealed letter behind her back, eyes cast down, lantern light creating a narrow beam, shadows on the wall",
+   "trecho": "[SFX:trueno] ¿Por qué una partera guardaría un secreto durante veinticuatro años bajo llave?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2026123119_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Tracking shot, slow pan: ",
+   "busca_en": "old stone wall shadows",
+   "trecho": "[SFX:llave_cerradura] En la estancia, los espejos están cubiertos con telas negras.",
+   "_conferido": true,
+   "prompt_en": "dark hallway covered with black cloth, dark eerie cinematic scene matching:  En la estancia, los espejos están cubiertos con telas negras.",
+   "_reuso": true
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, low angle: ",
+   "prompt_en": "Low‑angle medium shot of Facundo Ferrero standing before a covered mirror, his face partially hidden, candlelight reflecting off the dark fabric",
+   "trecho": "[SFX:cuervo] Dicen que es por el luto, pero Facundo siente que, si mira su reflejo,",
+   "_reuso": true,
+   "busca_en": "storm clouds night"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close-up, over the shoulder: ",
+   "prompt_en": "Over‑the‑shoulder close‑up of Facundo looking into a cracked mirror, a faint, ghostly silhouette appearing behind his reflected image, dim amber glow",
+   "trecho": "alguien más le devolverá la mirada desde el otro lado.",
+   "_reuso": true,
+   "busca_en": "moon clouds night"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Quick cut, text overlay: ",
+   "busca_en": "candle flame dark",
+   "trecho": "Sígueme para el capítulo 4.",
+   "_conferido": true,
+   "prompt_en": "hand writing \"follow me\", dark eerie cinematic scene matching: Sígueme para el capítulo 4.",
+   "_reuso": true
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Closing title card, fade out: ",
+   "busca_en": "old parchment title animation",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 106885,
+    "url": "https://cdn.pixabay.com/video/2022/02/06/106885-674268702_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}
