@@ -1,10 +1,5 @@
 [
  {
-  "quando": "2026-12-10T04:51",
-  "tipo": "texto",
-  "msg": "ainda suspeito (avisado, não cortado): protagonista"
- },
- {
   "quando": "2026-12-10T05:00",
   "tipo": "voz",
   "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
@@ -1498,5 +1493,10 @@
   "quando": "2026-12-31T10:40",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-31T11:31",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
 ]
