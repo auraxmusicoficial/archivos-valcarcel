@@ -1,20 +1,5 @@
 [
  {
-  "quando": "2026-12-09T18:11",
-  "tipo": "voz",
-  "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-lite-tts)"
- },
- {
-  "quando": "2026-12-09T19:49",
-  "tipo": "vídeo",
-  "msg": "picos de som no limite: ajustados com limitador"
- },
- {
-  "quando": "2026-12-09T19:50",
-  "tipo": "vídeo",
-  "msg": "parte1.mp4: REPROVADO — tela preta de 7s (em 502s)"
- },
- {
   "quando": "2026-12-10T04:51",
   "tipo": "texto",
   "msg": "ainda suspeito (avisado, não cortado): protagonista"
@@ -1496,6 +1481,21 @@
  },
  {
   "quando": "2026-12-30T22:27",
+  "tipo": "vídeo",
+  "msg": "short.mp4: APROVADO"
+ },
+ {
+  "quando": "2026-12-31T10:37",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: Sígueme para el capítulo 5. La Parte uno se estrena este vie"
+ },
+ {
+  "quando": "2026-12-31T10:40",
+  "tipo": "vídeo",
+  "msg": "picos de som no limite: ajustados com limitador"
+ },
+ {
+  "quando": "2026-12-31T10:40",
   "tipo": "vídeo",
   "msg": "short.mp4: APROVADO"
  }
