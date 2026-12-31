@@ -1,7 +1,7 @@
 {
  "dia": "2026-12-30",
  "despachos": {
-  "producao.yml": 2
+  "producao.yml": 3
  },
  "tratados": [
   48715341604,
@@ -16,9 +16,7 @@
   49141101961,
   49215311081
  ],
- "faltando": {
-  "falta:Short:2026-12-30T22:00:00+00:00": "2026-12-30T20:40:48.647206+00:00"
- },
+ "faltando": {},
  "assinaturas": {
   "falha:producao.yml": {
    "sig": "{\"message\":\"API rate limit exceeded for N.N.N.N. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more",
