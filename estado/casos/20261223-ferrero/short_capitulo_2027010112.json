@@ -1,0 +1,198 @@
+{
+ "titulo": "La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4",
+ "texto": "El Caso Ferrero. Capítulo 4. Don Esteban Ferrero coleccionaba partituras de iglesia, pero nunca permitió que nadie tocara música en La Voz. [SFX:madera_cruje] En la caja encontré esta hoja amarillenta. Hay una sola nota tachada con tanta fuerza que el papel se rompió. [SFX:susurros] Es una disonancia, un error que el patrón no podía tolerar. Mientras Facundo intenta entender su herencia, el mayordomo Cipriano vigila los pasillos con una rigidez militar. [SFX:pasos] \"El silencio se mantiene\", repite como un mantra. [SFX:reloj] Pero afuera, el viento entre los juncos parece silbar esa nota prohibida. [SFX:respiracion] ¿Qué sonido intentaba ahogar el viejo estanciero? La primera parte de este archivo termina aquí, con Facundo encontrando la carta de Juana y dándose cuenta de que la puerta de su habitación, que juró cerrar con llave, está ahora entreabierta. [SFX:puerta_cruje] Sígueme para el capítulo 5. La Parte uno se estrena este viernes en el canal.",
+ "capitulo": 4,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 5 ➜",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the adobe main house of Estancia La Voz at dusk, lanterns flickering in windows, muted earth tones, wind stirring dry reeds outside",
+   "trecho": "El Caso Ferrero. Capítulo 4.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010112_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Medium shot, side view",
+   "prompt_en": "Medium side view of Don Esteban Ferrero standing in the dimly lit study, hand hovering over a stack of old church sheet music, candlelight casting long shadows",
+   "trecho": "Don Esteban Ferrero coleccionaba partituras de iglesia, pero nunca permitió que nadie tocara música en La Voz.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010112_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close-up of a yellowed sheet of music on a wooden desk, edges frayed, candlelight highlighting a faint red wax seal on the corner",
+   "trecho": "[SFX:madera_cruje] En la caja encontré esta hoja amarillenta.",
+   "_reuso": true,
+   "_arquivo": "sh/short_capitulo_2026123019_10.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Extreme close-up",
+   "prompt_en": "Extreme close-up of a single handwritten note torn and heavily crossed out, the torn paper revealing a jagged red line through the words",
+   "trecho": "Hay una sola nota tachada con tanta fuerza que el papel se rompió.",
+   "_reuso": true,
+   "busca_en": "old stone wall shadows"
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium close-up",
+   "prompt_en": "Medium close-up of Don Esteban's clenched hand gripping the edge of the desk, his knuckles white, candlelight glinting on a brass pocket watch",
+   "trecho": "[SFX:susurros] Es una disonancia, un error que el patrón no podía tolerar.",
+   "_reuso": true,
+   "busca_en": "storm clouds night"
+  },
+  {
+   "n": 5,
+   "tipo": "img",
+   "personajes": [
+    "p2",
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Two-shot medium",
+   "prompt_en": "Two-shot medium of young Facundo Ferrero walking a narrow hallway while the stern butler Cipriano Vega watches from the doorway, oil lamp casting stark shadows",
+   "trecho": "Mientras Facundo intenta entender su herencia, el mayordomo Cipriano vigila los pasillos con una rigidez militar.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010112_5.jpg"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "candle flame dark",
+   "trecho": "[SFX:pasos] \"El silencio se mantiene\", repite como un mantra.",
+   "_conferido": true,
+   "prompt_en": "man whispering mantra, dark eerie cinematic scene matching:  \"El silencio se mantiene\", repite como un mantra.",
+   "_reuso": true
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Long shot",
+   "busca_en": "fog night forest",
+   "trecho": "[SFX:reloj] Pero afuera, el viento entre los juncos parece silbar esa nota prohibida.",
+   "_conferido": true,
+   "prompt_en": "wind through reeds, dark eerie cinematic scene matching:  Pero afuera, el viento entre los juncos parece silbar esa nota prohibida.",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle wide shot",
+   "prompt_en": "Low angle wide shot of the dense reed thicket at night, moonlight filtering through, the wind bending the stalks as an eerie whistling tone seems to rise",
+   "trecho": "[SFX:respiracion] ¿Qué sonido intentaba ahogar el viejo estanciero?",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "busca_en": "old paper rustling",
+   "trecho": "La primera parte de este archivo termina aquí,",
+   "_conferido": true,
+   "_video": {
+    "id": 188807,
+    "url": "https://cdn.pixabay.com/video/2023/11/12/188807-883827737_large.mp4"
+   }
+  },
+  {
+   "n": 10,
+   "tipo": "img",
+   "personajes": [
+    "p2",
+    "p4"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, over the shoulder",
+   "prompt_en": "Over‑the‑shoulder medium shot of Facundo opening a wooden door in his bedroom, the door ajar, a faint light from the hallway spilling in, Doña Juana Cruz's handwritten letter visible on a nearby table",
+   "trecho": "con Facundo encontrando la carta de Juana y dándose cuenta de que la puerta de su habitación,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010112_10.jpg"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close-up of a red wax seal broken on the edge of a letter, the seal imprint of a stylized 'V' visible, candlelight glinting on the wax",
+   "trecho": "que juró cerrar con llave, está ahora entreabierta. [SFX:puerta_cruje] Sígueme para el capítulo 5.",
+   "_reuso": true,
+   "busca_en": "old wooden stairs dark"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "old parchment sliding",
+   "trecho": "La Parte uno se estrena este viernes en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 203449,
+    "url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}
