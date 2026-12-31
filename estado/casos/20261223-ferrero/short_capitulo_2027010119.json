@@ -1,0 +1,178 @@
+{
+ "titulo": "El mango con la montaña tallada | El Caso Ferrero · Parte 2 · Cap. 5",
+ "texto": "El Caso Ferrero. Capítulo 5. Entramos en la segunda mitad del Caso Ferrero. Entre las pruebas hay un objeto que no parece encajar en una herencia noble: un cuchillo de cocina gastado. [SFX:golpe_seco] El mango tiene una marca pequeña, casi invisible: una montaña y un río tallados en la madera. [SFX:susurros] Es la misma marca que aparece en archivos de otros años, en otros países. [SFX:madera_cruje] Pero aquí, en la pampa de mil ochocientos setenta y cuatro, este cuchillo cuenta una historia de desesperación. No se usó para el ganado. Don Esteban Ferrero murió, y aunque el acta dice \"causas naturales\", el libro de cuentas de la estancia tiene entradas borrosas justo en los días previos a su entierro. [SFX:pasos] ¿Quién empuñó este hierro contra la voluntad del patrón? El filo está mellado, como si hubiera chocado contra algo más duro que la carne. [SFX:reloj] Sígueme para el capítulo 6. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 5,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 6 ➜",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, dusk: the weathered adobe façade of La Casa Maina, lantern light flickering in the windows, wind stirring the reeds in the foreground",
+   "prompt_en": "Wide establishing shot, dusk: weathered adobe house of La Casa Maina, lanterns glowing through shutters, wind moving reeds, muted earth tones, candlelight ambience",
+   "trecho": "El Caso Ferrero. Capítulo 5. Entramos en la segunda mitad del Caso Ferrero.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010119_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot, side view: a worn kitchen knife lying on a wooden table, the blade catching the lamplight, the carved handle visible",
+   "prompt_en": "Medium shot, side view: worn kitchen knife on wooden table, lamplight highlighting blade, carved handle with faint mountain and river motif, muted earth tones",
+   "trecho": "Entre las pruebas hay un objeto que no parece encajar en una herencia noble: un cuchillo de cocina gastado.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010119_1.jpg"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail, low angle: the knife handle, focus on the tiny carved mountain and river, shadows deepening around the engraving",
+   "prompt_en": "Close-up detail, low angle: knife handle with tiny carved mountain and river, deep shadows, candlelight warm glow, earth tone palette",
+   "trecho": "[SFX:golpe_seco] El mango tiene una marca pequeña, casi invisible: una montaña y un río tallados en la madera.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, panning: old parchment maps being unrolled on a table",
+   "busca_en": "old parchment maps",
+   "trecho": "[SFX:susurros] Es la misma marca que aparece en archivos de otros años, en otros países.",
+   "_conferido": true,
+   "_video": {
+    "id": 106885,
+    "url": "https://cdn.pixabay.com/video/2022/02/06/106885-674268702_large.mp4"
+   }
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide shot, low angle: the reed thicket at twilight, wind bending the stalks, a faint silhouette of a figure disappearing into the mist",
+   "prompt_en": "Wide low angle shot, twilight reed thicket, wind bending reeds, faint human silhouette fading, muted earth tones, cold moonlight contrast",
+   "trecho": "[SFX:madera_cruje] Pero aquí, en la pampa de mil ochocientos setenta y cuatro, este cuchillo cuenta una historia de desesperación.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close-up, static: horse hooves on dry earth, dust rising",
+   "busca_en": "horse hooves dust",
+   "trecho": "No se usó para el ganado.",
+   "_conferido": true,
+   "_video": {
+    "id": 6574,
+    "url": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, profile: Don Esteban Ferrero seated at a desk, his hand hovering over a ledger, candlelight casting deep shadows on his face",
+   "prompt_en": "Medium profile shot, Don Esteban Ferrero at desk, candlelight, ledger open, shadows across his stern face, muted earth tones",
+   "trecho": "Don Esteban Ferrero murió, y aunque el acta dice \"causas naturales\",",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010119_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "img",
+   "personajes": [
+    "p2",
+    "p4"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Two-shot, over‑the‑shoulder: Facundo Ferrero and Doña Juana Cruz whispering near a fireplace, the flame flickering, tension in their posture",
+   "prompt_en": "Two‑shot over‑the‑shoulder, Facundo Ferrero and Doña Juana Cruz whispering by fireplace, flame flickering, warm amber light, muted earth tones",
+   "trecho": "el libro de cuentas de la estancia tiene entradas borrosas justo en los días previos a su entierro.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010119_7.jpg"
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up, side view: the knife blade, a small dent where it struck something hard, the metal catching a glint of lantern light",
+   "prompt_en": "Close-up side view of knife blade, dented edge, lantern light catching a glint, dark background, earth tone palette",
+   "trecho": "[SFX:pasos] ¿Quién empuñó este hierro contra la voluntad del patrón?",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, tracking: a lone figure walking down a dark dirt road, wind howling",
+   "busca_en": "dark dirt road night",
+   "trecho": "El filo está mellado, como si hubiera chocado contra algo más duro que la carne.",
+   "_conferido": true,
+   "prompt_en": "dark dirt road night, dark eerie cinematic scene matching: El filo está mellado, como si hubiera chocado contra algo más duro que la carne.",
+   "_reuso": true
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Wide shot, interior: the underground cistern illuminated by a single oil lamp, water reflecting the amber glow, shadows looming on stone walls",
+   "prompt_en": "Wide interior shot of underground cistern, single oil lamp, amber reflection on water, stone walls in shadow, muted earth tones",
+   "trecho": "[SFX:reloj] Sígueme para el capítulo 6.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot, front view: a handwritten invitation card pinned to a wall with a red wax seal, the seal glistening faintly",
+   "prompt_en": "Medium shot of handwritten invitation card on wall, red wax seal glistening, candlelight soft, earth tone palette",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}
