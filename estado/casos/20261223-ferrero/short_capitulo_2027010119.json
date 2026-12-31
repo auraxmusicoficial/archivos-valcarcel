@@ -48,7 +48,12 @@
    "prompt_en": "Close-up detail, low angle: knife handle with tiny carved mountain and river, deep shadows, candlelight warm glow, earth tone palette",
    "trecho": "[SFX:golpe_seco] El mango tiene una marca pequeña, casi invisible: una montaña y un río tallados en la madera.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_video": {
+    "id": 95631,
+    "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+   }
   },
   {
    "n": 3,
@@ -75,7 +80,12 @@
    "prompt_en": "Wide low angle shot, twilight reed thicket, wind bending reeds, faint human silhouette fading, muted earth tones, cold moonlight contrast",
    "trecho": "[SFX:madera_cruje] Pero aquí, en la pampa de mil ochocientos setenta y cuatro, este cuchillo cuenta una historia de desesperación.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_video": {
+    "id": 167434,
+    "url": "https://cdn.pixabay.com/video/2023/06/16/167434-836766462_large.mp4"
+   }
   },
   {
    "n": 5,
@@ -123,17 +133,19 @@
   },
   {
    "n": 8,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": "e1",
    "objetos": [
     "o1"
    ],
    "encuadre": "Close-up, side view: the knife blade, a small dent where it struck something hard, the metal catching a glint of lantern light",
-   "prompt_en": "Close-up side view of knife blade, dented edge, lantern light catching a glint, dark background, earth tone palette",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching:  ¿Quién empuñó este hierro contra la voluntad del patrón?",
    "trecho": "[SFX:pasos] ¿Quién empuñó este hierro contra la voluntad del patrón?",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "candle dark room",
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2027010119_1.jpg"
   },
   {
    "n": 9,
@@ -155,10 +167,11 @@
    "escenario": "e3",
    "objetos": [],
    "encuadre": "Wide shot, interior: the underground cistern illuminated by a single oil lamp, water reflecting the amber glow, shadows looming on stone walls",
-   "prompt_en": "Wide interior shot of underground cistern, single oil lamp, amber reflection on water, stone walls in shadow, muted earth tones",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching:  Sígueme para el capítulo 6.",
    "trecho": "[SFX:reloj] Sígueme para el capítulo 6.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "storm clouds night",
+   "_conferido": true
   },
   {
    "n": 11,
@@ -167,10 +180,11 @@
    "escenario": "",
    "objetos": [],
    "encuadre": "Medium shot, front view: a handwritten invitation card pinned to a wall with a red wax seal, the seal glistening faintly",
-   "prompt_en": "Medium shot of handwritten invitation card on wall, red wax seal glistening, candlelight soft, earth tone palette",
+   "prompt_en": "candle dark room, dark eerie cinematic scene matching: La Parte dos se estrena este domingo en el canal.",
    "trecho": "La Parte dos se estrena este domingo en el canal.",
    "_reuso": true,
-   "busca_en": "candle dark room"
+   "busca_en": "moon clouds night",
+   "_conferido": true
   }
  ],
  "tipo": "capitulo",
