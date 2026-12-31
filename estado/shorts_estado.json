@@ -39,7 +39,8 @@
   "La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6",
   "El reflejo en el papel | El Caso Ferrero · Parte 1 · Cap. 2",
   "La carta con tinta corrida | El Caso Ferrero · Parte 1 · Cap. 3",
-  "La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4"
+  "La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4",
+  "El mango con la montaña tallada | El Caso Ferrero · Parte 2 · Cap. 5"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -73,14 +74,9 @@
    "tipo": "capitulo",
    "caso": "20261223-ferrero",
    "arq": "estado/casos/20261223-ferrero/short_capitulo_2026123019.json"
-  },
-  "2027-01-01T22:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261223-ferrero",
-   "arq": "estado/casos/20261223-ferrero/short_capitulo_2027010119.json"
   }
  },
- "rodizio": 39,
+ "rodizio": 40,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,
