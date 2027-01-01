@@ -270,5 +270,46 @@
    "TZl46jMcQPg"
   ],
   "ligado": false
+ },
+ {
+  "numero": 128,
+  "titulo": "El Caso Marín: La Danza del Cuchillo",
+  "epoca": "2023",
+  "lugar": "Isla San Mateo, Venezuela",
+  "personajes": [
+   {
+    "nombre": "Alberto Marín",
+    "rol": "víctima",
+    "destino": "Muere ahogado en la piscina después de caer tras una pelea con Lucía."
+   },
+   {
+    "nombre": "Lucía Marín",
+    "rol": "sospechoso",
+    "destino": "Se entrega a la policía y es internada en una clínica por trauma."
+   },
+   {
+    "nombre": "Ana Castillo",
+    "rol": "culpable",
+    "destino": "Desaparece la noche del asesinato; su cuerpo nunca se encuentra, alimentando la creencia de desaparición hechizada."
+   },
+   {
+    "nombre": "Don Ernesto Valdez",
+    "rol": "testigo",
+    "destino": "Sobrevive, pero queda marcado por la culpa de no haber avisado a tiempo."
+   },
+   {
+    "nombre": "Sofía Marín",
+    "rol": "testigo",
+    "destino": "Escapa de la isla con la evidencia, dejando la hacienda en ruinas."
+   }
+  ],
+  "pruebas": "Sobre grueso de papel kraft, 30x20 cm, etiqueta escrita a mano con caligrafía temblorosa: \"Archivo 17 – Caso Marín – 2023\" y sello de cera roja con un símbolo de luna creciente. Dentro: informe policial digital impreso, 8 fotografías en blanco y negro de la hacienda, 3 cartas manuscritas entre Lucía y Mateo, recortes de periódico local sobre la desaparición de Mateo, el diario personal de Lucía (5 cuadernos), el cuchillo de obsidiana (envuelto en paño negro), una llave oxidada, y una pequeña botella de agua con arena del viejo pozo.",
+  "final": "resuelto",
+  "imagen_final": "La cámara enfoca el pozo al amanecer, el agua refleja la luna creciente y el cuchillo de obsidiana flotando sobre la superficie, brillante como un ojo que todo lo ve.",
+  "videos": [
+   "CXGxrWTXyjQ",
+   "EWnMXt1t6mc"
+  ],
+  "ligado": false
  }
 ]
