@@ -1,15 +1,5 @@
 [
  {
-  "quando": "2026-12-10T12:44",
-  "tipo": "vídeo",
-  "msg": "parte1.mp4: REPROVADO — tela preta de 6s (em 500s)"
- },
- {
-  "quando": "2026-12-10T15:26",
-  "tipo": "texto",
-  "msg": "ainda suspeito (avisado, não cortado): protagonista"
- },
- {
   "quando": "2026-12-10T15:38",
   "tipo": "texto",
   "msg": "corrigido (cierre): IA cortou: Dejo la foto aquí, sobre la mesa, porque me están sudando la; IA cortou: ¿Qué creen que pasó realmente en esa cripta? ¿Por qué Mateo ; IA cortou: En la segunda parte, el eco del campanario finalmente dirá l"
@@ -1496,6 +1486,16 @@
  },
  {
   "quando": "2027-01-01T22:40",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2027-01-01T22:41",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Ferrero. Capítulo 6."
+ },
+ {
+  "quando": "2027-01-01T23:31",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
