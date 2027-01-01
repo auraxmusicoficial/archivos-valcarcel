@@ -30,10 +30,11 @@
    "escenario": "e2",
    "objetos": [],
    "encuadre": "Wide establishing shot, low angle, moonlit reeds",
-   "prompt_en": "Wide night view of a dense reed thicket on the pampas, wind bending the stalks, pale moonlight filtering, mist hovering above the ground",
-   "busca_en": "",
+   "prompt_en": "dark old room, dark eerie cinematic scene matching: Si te pierdes en los juncos de Estancia La Voz, el mundo desaparece.",
+   "busca_en": "fog night forest",
    "trecho": "Si te pierdes en los juncos de Estancia La Voz, el mundo desaparece.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true
   },
   {
    "n": 2,
@@ -62,7 +63,12 @@
    "prompt_en": "Man lying on a bed with silk sheets, half‑covered, candlelight flickering, his hand resting on a nightstand, shadows playing across his face",
    "busca_en": "",
    "trecho": "[SFX:respiracion] Mientras Facundo Ferrero duerme en sábanas de seda,",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 202877,
+    "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4"
+   }
   },
   {
    "n": 4,
@@ -76,7 +82,12 @@
    "prompt_en": "Point‑of‑view of a man trudging through wet mud, his own blurred reflection appearing in a puddle beside the path, reeds swaying, dim lantern light ahead",
    "busca_en": "",
    "trecho": "hay un hombre que camina por el barro con su mismo rostro.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 368458,
+    "url": "https://cdn.pixabay.com/video/2026/08/04/368458_large.mp4"
+   }
   },
   {
    "n": 5,
@@ -88,7 +99,12 @@
    "prompt_en": "Silhouette of a lone figure projected on a reed wall, one shadow duplicated beside it, faint wind‑stirred leaves, night atmosphere",
    "busca_en": "",
    "trecho": "[SFX:pasos] Los testigos dicen haber visto una silueta que no proyecta sombra, o que proyecta dos.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 305,
+    "url": "https://cdn.pixabay.com/video/2015/08/11/305-135918495_large.mp4"
+   }
   },
   {
    "n": 6,
@@ -107,17 +123,17 @@
   },
   {
    "n": 7,
-   "tipo": "vid",
-   "personajes": [
-    "p5"
-   ],
+   "tipo": "img",
+   "personajes": [],
    "escenario": "e1",
    "objetos": [],
    "encuadre": "Medium close‑up, side profile, clenched lips",
-   "prompt_en": "Side profile of an older man with a tight jaw, hand pressed to his mouth, dim oil lamp behind him, the expression tense and secretive",
+   "prompt_en": "dark old room, dark eerie cinematic scene matching: El mayordomo Cipriano sabe quién es, pero prefiere apretar los labios hasta que sangren.",
    "busca_en": "",
    "trecho": "El mayordomo Cipriano sabe quién es, pero prefiere apretar los labios hasta que sangren.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2027010212_0.jpg"
   },
   {
    "n": 8,
@@ -131,7 +147,12 @@
    "prompt_en": "Elderly patriarch standing near a stone hearth, holding a candle, his gaze fixed, warm kerosene glow illuminating his weathered hands",
    "busca_en": "",
    "trecho": "[SFX:llave_cerradura] \"La sangre no se lava\", decía el viejo Esteban.",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_video": {
+    "id": 192687,
+    "url": "https://cdn.pixabay.com/video/2023/12/10/192687-893427276_large.mp4"
+   }
   },
   {
    "n": 9,
@@ -150,15 +171,17 @@
   },
   {
    "n": 10,
-   "tipo": "vid",
+   "tipo": "img",
    "personajes": [],
    "escenario": "e1",
    "objetos": [],
    "encuadre": "Medium shot, mirror reflection",
-   "prompt_en": "Medium shot of an antique wooden mirror on a wall, candlelight reflecting, the reflected image looks slightly out of sync with the real room, subtle tension",
+   "prompt_en": "dark old room, dark eerie cinematic scene matching: ¿Qué pasa cuando el reflejo decide que ya no quiere estar en el espejo?",
    "busca_en": "",
    "trecho": "¿Qué pasa cuando el reflejo decide que ya no quiere estar en el espejo?",
-   "_reuso": true
+   "_reuso": true,
+   "_conferido": true,
+   "_arquivo": "sh/short_capitulo_2027010212_2.jpg"
   },
   {
    "n": 11,
