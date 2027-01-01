@@ -1,6 +1,6 @@
 {
  "inscritos": "6",
- "views_total": "1480",
+ "views_total": "1498",
  "lista": [
   {
    "id": "fzi8BqTTLcU",
@@ -259,7 +259,7 @@
    "titulo": "El cuerno que resonó el llanto eterno | El Caso Mendoza · Parte 1 · Ar",
    "publicado": "2026-12-26T00:00:35Z",
    "status": "public",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "coment": 1
   },
@@ -430,7 +430,7 @@
    "titulo": "La boca del pozo viejo | El Caso Márquez · Parte 2 · Cap. 6 #shorts",
    "publicado": "2026-12-29T15:00:12Z",
    "status": "public",
-   "views": 18,
+   "views": 19,
    "likes": 1,
    "coment": 0
   },
@@ -466,16 +466,16 @@
    "titulo": "La carta con tinta corrida | El Caso Ferrero · Parte 1 · Cap. 3 #short",
    "publicado": "2026-12-31T22:00:04Z",
    "status": "public",
-   "views": 4,
+   "views": 3,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "kjjllbm3lXc",
    "titulo": "La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4 #",
-   "publicado": "2026-12-31T10:41:00Z",
-   "status": "private",
-   "views": 0,
+   "publicado": "2027-01-01T15:00:06Z",
+   "status": "public",
+   "views": 2,
    "likes": 0,
    "coment": 0
   },
@@ -483,6 +483,15 @@
    "id": "leEJOeLeQ9A",
    "titulo": "El mango con la montaña tallada | El Caso Ferrero · Parte 2 · Cap. 5 #",
    "publicado": "2026-12-31T17:14:35Z",
+   "status": "private",
+   "views": 0,
+   "likes": 0,
+   "coment": 0
+  },
+  {
+   "id": "EWnMXt1t6mc",
+   "titulo": "La llave oxidada que abre el abismo | El Caso Marín · Parte 2 · Archiv",
+   "publicado": "2027-01-01T13:57:21Z",
    "status": "private",
    "views": 0,
    "likes": 0,
