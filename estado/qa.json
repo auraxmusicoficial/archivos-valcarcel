@@ -1,10 +1,5 @@
 [
  {
-  "quando": "2026-12-10T05:04",
-  "tipo": "voz",
-  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
- },
- {
   "quando": "2026-12-10T05:06",
   "tipo": "voz",
   "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-lite-tts)"
@@ -1496,6 +1491,11 @@
  },
  {
   "quando": "2027-01-01T11:45",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2027-01-01T12:35",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
