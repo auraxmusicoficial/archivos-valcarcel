@@ -1,0 +1,195 @@
+{
+ "titulo": "El murmullo de los juncos | El Caso Ferrero · Parte 2 · Cap. 6",
+ "texto": "El Caso Ferrero. Capítulo 6. Si te pierdes en los juncos de Estancia La Voz, el mundo desaparece. [SFX:agua_gotea] Eliseo Morales creció allí, bajo la sombra de los peones, mirando la casa grande desde la distancia. [SFX:respiracion] Mientras Facundo Ferrero duerme en sábanas de seda, hay un hombre que camina por el barro con su mismo rostro. [SFX:pasos] Los testigos dicen haber visto una silueta que no proyecta sombra, o que proyecta dos. [SFX:perro_lejos] No es un fantasma, es algo mucho más tangible y peligroso. El mayordomo Cipriano sabe quién es, pero prefiere apretar los labios hasta que sangren. [SFX:llave_cerradura] \"La sangre no se lava\", decía el viejo Esteban. [SFX:susurros] Pero en la oscuridad del juncal, la sangre se reconoce. ¿Qué pasa cuando el reflejo decide que ya no quiere estar en el espejo? [SFX:madera_cruje] Sígueme para el capítulo 7. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 6,
+ "parte_longo": 2,
+ "fim": "CAPÍTULO 7 ➜",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up portrait, oil painting style, candlelight",
+   "prompt_en": "Close‑up of an 17th‑century oil portrait of a stern man in a dark robe, dim kerosene lamp glow, shadows on the wall, no visible face details",
+   "busca_en": "",
+   "trecho": "El Caso Ferrero. Capítulo 6.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010212_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide establishing shot, low angle, moonlit reeds",
+   "prompt_en": "Wide night view of a dense reed thicket on the pampas, wind bending the stalks, pale moonlight filtering, mist hovering above the ground",
+   "busca_en": "",
+   "trecho": "Si te pierdes en los juncos de Estancia La Voz, el mundo desaparece.",
+   "_reuso": true
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, profile, dusty courtyard",
+   "prompt_en": "Young man in simple linen shirt standing in a sun‑worn adobe courtyard, looking toward a large stone house, wind stirring dust, soft amber lamp glow from a nearby window",
+   "busca_en": "",
+   "trecho": "[SFX:agua_gotea] Eliseo Morales creció allí, bajo la sombra de los peones, mirando la casa grande desde la distancia.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010212_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Close‑up medium shot, bed, silk sheets",
+   "prompt_en": "Man lying on a bed with silk sheets, half‑covered, candlelight flickering, his hand resting on a nightstand, shadows playing across his face",
+   "busca_en": "",
+   "trecho": "[SFX:respiracion] Mientras Facundo Ferrero duerme en sábanas de seda,",
+   "_reuso": true
+  },
+  {
+   "n": 4,
+   "tipo": "vid",
+   "personajes": [
+    "p3"
+   ],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Point‑of‑view tracking shot, mud path",
+   "prompt_en": "Point‑of‑view of a man trudging through wet mud, his own blurred reflection appearing in a puddle beside the path, reeds swaying, dim lantern light ahead",
+   "busca_en": "",
+   "trecho": "hay un hombre que camina por el barro con su mismo rostro.",
+   "_reuso": true
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Low angle silhouette shot, double shadow",
+   "prompt_en": "Silhouette of a lone figure projected on a reed wall, one shadow duplicated beside it, faint wind‑stirred leaves, night atmosphere",
+   "busca_en": "",
+   "trecho": "[SFX:pasos] Los testigos dicen haber visto una silueta que no proyecta sombra, o que proyecta dos.",
+   "_reuso": true
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot, kitchen table",
+   "prompt_en": "Close‑up of a rustic kitchen knife lying on a wooden table, candlelight casting a sharp shadow, a faint red wax seal beside it",
+   "busca_en": "",
+   "trecho": "[SFX:perro_lejos] No es un fantasma, es algo mucho más tangible y peligroso.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010212_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium close‑up, side profile, clenched lips",
+   "prompt_en": "Side profile of an older man with a tight jaw, hand pressed to his mouth, dim oil lamp behind him, the expression tense and secretive",
+   "busca_en": "",
+   "trecho": "El mayordomo Cipriano sabe quién es, pero prefiere apretar los labios hasta que sangren.",
+   "_reuso": true
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, hearth, candlelight",
+   "prompt_en": "Elderly patriarch standing near a stone hearth, holding a candle, his gaze fixed, warm kerosene glow illuminating his weathered hands",
+   "busca_en": "",
+   "trecho": "[SFX:llave_cerradura] \"La sangre no se lava\", decía el viejo Esteban.",
+   "_reuso": true
+  },
+  {
+   "n": 9,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [
+    "o3"
+   ],
+   "encuadre": "Close‑up, ground, red wax seal",
+   "prompt_en": "Close‑up of a crimson wax seal stamped on an old envelope lying on wet reeds, faint moonlight catching its edge, a droplet of water nearby",
+   "busca_en": "",
+   "trecho": "[SFX:susurros] Pero en la oscuridad del juncal, la sangre se reconoce.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010212_9.jpg"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, mirror reflection",
+   "prompt_en": "Medium shot of an antique wooden mirror on a wall, candlelight reflecting, the reflected image looks slightly out of sync with the real room, subtle tension",
+   "busca_en": "",
+   "trecho": "¿Qué pasa cuando el reflejo decide que ya no quiere estar en el espejo?",
+   "_reuso": true
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Establishing atmospheric shot",
+   "prompt_en": "wind through reeds night, dark eerie cinematic scene matching:  Sígueme para el capítulo 7.",
+   "busca_en": "wind through reeds night",
+   "trecho": "[SFX:madera_cruje] Sígueme para el capítulo 7.",
+   "_conferido": true,
+   "_reuso": true
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Close‑up atmospheric shot",
+   "prompt_en": "",
+   "busca_en": "flickering candle flame",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 93480,
+    "url": "https://cdn.pixabay.com/video/2021/10/27/93480-640562082_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}
