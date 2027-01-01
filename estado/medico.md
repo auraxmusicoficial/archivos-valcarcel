@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 31/12/2026 23:38 (Brasília)
+Atualizado em 01/01/2027 09:36 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 01/01 12:00 — La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4 #shorts
@@ -11,10 +11,11 @@ Atualizado em 31/12/2026 23:38 (Brasília)
 - 08/01 21:00 — El cuchillo que desaparece bajo el agua | El Caso Marín · Parte 1 · Archivo Nº 1
 
 ## O que eu fiz agora
-- rodei producao.yml de novo — reparar o registro de vídeos já agendados (evita duplicado)
+- nada: estava tudo certo
 
 ## Observações
 - vídeo(s) no YouTube sem registro: El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. , El susurro del inspector | El Caso Carvajal · Parte 2 · Cap.
+- producao.yml já está rodando ou na fila; não disparei de novo (reparar o registro de vídeos já agendados (evita duplicado))
 
 ## Avisos abertos
 - nenhum
