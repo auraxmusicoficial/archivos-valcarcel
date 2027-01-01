@@ -1,10 +1,5 @@
 [
  {
-  "quando": "2026-12-10T12:43",
-  "tipo": "vídeo",
-  "msg": "picos de som no limite: ajustados com limitador"
- },
- {
   "quando": "2026-12-10T12:44",
   "tipo": "vídeo",
   "msg": "parte1.mp4: REPROVADO — tela preta de 6s (em 500s)"
@@ -1496,6 +1491,11 @@
  },
  {
   "quando": "2027-01-01T21:50",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2027-01-01T22:40",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
