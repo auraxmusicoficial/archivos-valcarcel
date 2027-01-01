@@ -1,10 +1,5 @@
 [
  {
-  "quando": "2026-12-10T10:59",
-  "tipo": "texto",
-  "msg": "corrigido (historia): IA cortou: Imaginen el cuadro: una iglesia antigua, neblina afuera y tr"
- },
- {
   "quando": "2026-12-10T11:03",
   "tipo": "texto",
   "msg": "corrigido (cierre): IA cortou: Dejo la foto aquí, sobre la mesa, porque me están sudando la; IA cortou: ¿Qué creen que pasó realmente en esa cripta? ¿Por qué Mateo ; IA cortou: En la segunda parte, el eco del campanario finalmente dirá l"
@@ -1496,6 +1491,11 @@
  },
  {
   "quando": "2027-01-01T18:11",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2027-01-01T19:01",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
