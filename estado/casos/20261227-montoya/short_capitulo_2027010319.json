@@ -1,0 +1,174 @@
+{
+ "titulo": "El frasco de lacre carmesí | El Caso Montoya · Parte 1 · Cap. 2",
+ "texto": "El Caso Montoya. Capítulo 2. Ayer les hablé de la biblioteca cerrada; hoy quiero que observen lo que reposaba sobre la mesilla de caoba. [SFX:madera_cruje] Es un frasco pequeño de vidrio ámbar, sellado con cera roja grabada con una mariposa nocturna. [SFX:golpe_seco] Dentro, solo queda un residuo gris, un sedimento reseco que la familia llamaba el Polvo de la Empatía. [SFX:respiracion] Decían que Doña Emilia lo inhalaba para calmar los dolores de cabeza que la atormentaban desde la muerte de su esposo. [SFX:susurros] Pero la noche del quince de abril, el tapón fue arrancado a la fuerza. [SFX:vidrio_roto] Quien manipuló ese frasco no buscaba aliviar nada. El polvo no tenía magia alguna, sino la marca silenciosa de un vegetal letal que adormece el pulso hasta detenerlo. [SFX:latido] ¿Quién rellenó ese recipiente antes de que la señora cayera sobre la alfombra? Sígueme para el capítulo 3. La Parte uno se estrena este lunes en el canal.",
+ "capitulo": 2,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 3 ➜",
+ "cartela": {
+  "numero": 121,
+  "nome": "El Caso Montoya"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the Montoya house library interior, dusty caoba bookshelves, muted sepia tones, soft gaslight from a wall sconce, distant convent bell echoing, silver-gray powder swirling in the air",
+   "trecho": "El Caso Montoya. Capítulo 2.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010319_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of Doña Emilia Montoya standing by a caoba side table, hand hovering over the surface, gaslight casting gentle amber shadows, the library's heavy curtains slightly drawn",
+   "trecho": "Ayer les hablé de la biblioteca cerrada; hoy quiero que observen lo que reposaba sobre la mesilla de caoba.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close-up detail of an amber glass vial sealed with red wax engraved with a nocturnal moth, placed on the caoba table, soft candlelight reflecting on the glass",
+   "trecho": "[SFX:madera_cruje] Es un frasco pequeño de vidrio ámbar, sellado con cera roja grabada con una mariposa nocturna.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Extreme close-up",
+   "prompt_en": "Extreme close-up of the amber vial opened slightly, showing dry gray sediment inside, faint swirl of powder illuminated by candle flame",
+   "trecho": "[SFX:golpe_seco] Dentro, solo queda un residuo gris, un sedimento reseco que la familia llamaba el Polvo de la Empatía.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Medium shot from behind",
+   "prompt_en": "Medium shot from behind Doña Emilia Montoya as she lifts the vial to her nose, inhaling, the candlelight flickering, her silhouette outlined against the dusty bookshelf",
+   "trecho": "[SFX:respiracion] Decían que Doña Emilia lo inhalaba para calmar los dolores de cabeza que la atormentaban desde la muerte de su esposo.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010319_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "hand pulling cork",
+   "trecho": "[SFX:susurros] Pero la noche del quince de abril, el tapón fue arrancado a la fuerza.",
+   "_conferido": true,
+   "prompt_en": "hand pulling cork, dark eerie cinematic scene matching:  Pero la noche del quince de abril, el tapón fue arrancado a la fuerza.",
+   "_reuso": true
+  },
+  {
+   "n": 6,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Low angle medium shot",
+   "prompt_en": "Low angle medium shot of Arturo Montoya crouched near the table, his hand gripping the opened vial, red wax torn, gaslight casting deep charcoal shadows on his face",
+   "trecho": "[SFX:vidrio_roto] Quien manipuló ese frasco no buscaba aliviar nada. El polvo no tenía magia alguna,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010319_6.jpg"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of the gray powder spilling onto the caoba tabletop, the texture appearing like fine ash, faint whiff of bitter herbal scent hinted by a wisp of smoke",
+   "trecho": "sino la marca silenciosa de un vegetal letal que adormece el pulso hasta detenerlo.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p3",
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Two-shot over the shoulder",
+   "prompt_en": "Two-shot over the shoulder of José Rivera confronting Arturo Montoya near the opened vial, both in period attire, gaslight highlighting tension, shadows deepening",
+   "trecho": "[SFX:latido] ¿Quién rellenó ese recipiente antes de que la señora cayera sobre la alfombra?",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010319_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "old parchment turning",
+   "trecho": "Sígueme para el capítulo 3.",
+   "_conferido": true,
+   "_video": {
+    "id": 106885,
+    "url": "https://cdn.pixabay.com/video/2022/02/06/106885-674268702_large.mp4"
+   }
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "busca_en": "street gaslamp night",
+   "trecho": "La Parte uno se estrena este lunes en el canal.",
+   "_conferido": true,
+   "prompt_en": "street gaslamp night, dark eerie cinematic scene matching: La Parte uno se estrena este lunes en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1927"
+}
