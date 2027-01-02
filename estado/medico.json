@@ -1,6 +1,8 @@
 {
  "dia": "2027-01-01",
- "despachos": {},
+ "despachos": {
+  "producao.yml": 1
+ },
  "tratados": [
   48715341604,
   48842173448,
