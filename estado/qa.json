@@ -1,15 +1,5 @@
 [
  {
-  "quando": "2026-12-10T18:01",
-  "tipo": "texto",
-  "msg": "ainda suspeito (avisado, não cortado): protagonista"
- },
- {
-  "quando": "2026-12-10T18:03",
-  "tipo": "voz",
-  "msg": "o começo do áudio não é o começo do texto — gerando de novo (gemini-3.8-flash-tts)"
- },
- {
   "quando": "2026-12-10T18:05",
   "tipo": "voz",
   "msg": "a voz leu a instrução de estilo — gerando de novo (gemini-3.8-flash-tts)"
@@ -1496,6 +1486,16 @@
  },
  {
   "quando": "2027-01-02T11:00",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2027-01-02T11:00",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Ferrero. Capítulo 6."
+ },
+ {
+  "quando": "2027-01-02T11:50",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
