@@ -1,5 +1,5 @@
 # Boletim do robô médico — archivos-valcarcel
-Atualizado em 02/01/2027 08:17 (Brasília)
+Atualizado em 02/01/2027 15:12 (Brasília)
 
 ## Próximos vídeos agendados no YouTube
 - 03/01 21:00 — El hombre idéntico que espera entre los juncos | El Caso Ferrero · Parte 2 · Arc
@@ -9,10 +9,9 @@ Atualizado em 02/01/2027 08:17 (Brasília)
 - 10/01 21:00 — La llave oxidada que abre el abismo | El Caso Marín · Parte 2 · Archivo Nº 128
 
 ## O que eu fiz agora
-- nada: estava tudo certo
+- rodei producao.yml de novo — falta o Short de 02/01 às 19:00 na agenda do YouTube
 
 ## Observações
-- producao.yml já está rodando ou na fila; não disparei de novo (falta o Short de 02/01 às 12:00 na agenda do YouTube)
 - vídeo(s) no YouTube sem registro: El último grito sin voz | El Caso Carvajal · Parte 2 · Cap. , El susurro del inspector | El Caso Carvajal · Parte 2 · Cap.
 - producao.yml já está rodando ou na fila; não disparei de novo (reparar o registro de vídeos já agendados (evita duplicado))
 
