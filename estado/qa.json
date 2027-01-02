@@ -1,15 +1,5 @@
 [
  {
-  "quando": "2026-12-10T17:10",
-  "tipo": "vídeo",
-  "msg": "picos de som no limite: ajustados com limitador"
- },
- {
-  "quando": "2026-12-10T17:11",
-  "tipo": "vídeo",
-  "msg": "parte1.mp4: REPROVADO — tela preta de 8s (em 511s)"
- },
- {
   "quando": "2026-12-10T18:01",
   "tipo": "texto",
   "msg": "ainda suspeito (avisado, não cortado): protagonista"
@@ -1496,6 +1486,16 @@
  },
  {
   "quando": "2027-01-02T00:21",
+  "tipo": "tempo",
+  "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
+ },
+ {
+  "quando": "2027-01-02T10:10",
+  "tipo": "texto",
+  "msg": "corrigido (short): IA cortou: El Caso Ferrero. Capítulo 6."
+ },
+ {
+  "quando": "2027-01-02T11:00",
   "tipo": "tempo",
   "msg": "short passou de 50 min e foi abandonado (veja estado/travou.txt: onde travou)"
  }
