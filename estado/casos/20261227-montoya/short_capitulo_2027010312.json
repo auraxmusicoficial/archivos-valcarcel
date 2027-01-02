@@ -1,0 +1,214 @@
+{
+ "titulo": "Las sombras de San Juan | El Caso Montoya · Parte 1 · Cap. 1",
+ "texto": "El Caso Montoya. Capítulo 1. Ciudad de México, abril de mil novecientos veintisiete. [SFX:campana] En los callejones empedrados del barrio de San Juan, los faroles de gas apenas cortaban la niebla espesa de la sierra. [SFX:pasos] Dentro de la casona de los Montoya, el aire se sentía espeso, con olor a madera apolillada y un aroma dulce, casi anestesiante, que salía por debajo de la puerta de la biblioteca. [SFX:madera_cruje] Los sirvientes juraban que Doña Emilia jamás recibía visitas a esa hora, cuando el reloj daba las seis. [SFX:reloj] Sin embargo, esa tarde se escuchó el murmullo apagado de dos voces discutiendo entre los libreros. [SFX:susurros] Segundos más tarde, un portazo sacudió los marcos antiguos. [SFX:puerta_golpe] La dama quedó encerrada para iniciar una extraña devoción privada. A la mañana siguiente, nadie lograba despertarla. Algo ocurrió en ese cuarto a puerta cerrada, y no dejó ninguna ventana abierta. Sígueme para el capítulo 2. La Parte uno se estrena este lunes en el canal.",
+ "capitulo": 1,
+ "parte_longo": 1,
+ "fim": "CAPÍTULO 2 ➜",
+ "cartela": {
+  "numero": 121,
+  "nome": "El Caso Montoya"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of Casa Montoya exterior at dusk, gas lanterns flickering, cobblestone street, muted sepia tones, deep charcoal shadows",
+   "trecho": "El Caso Montoya. Capítulo 1. Ciudad de México, abril de mil novecientos veintisiete.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010312_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Medium tracking shot",
+   "busca_en": "cobblestone alley fog",
+   "trecho": "[SFX:campana] En los callejones empedrados del barrio de San Juan,",
+   "_conferido": true,
+   "prompt_en": "cobblestone alley fog, dark eerie cinematic scene matching:  En los callejones empedrados del barrio de San Juan,",
+   "_reuso": true
+  },
+  {
+   "n": 2,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Low angle shot",
+   "busca_en": "gas lantern mist",
+   "trecho": "los faroles de gas apenas cortaban la niebla espesa de la sierra.",
+   "_conferido": true,
+   "_video": {
+    "id": 217981,
+    "url": "https://cdn.pixabay.com/video/2024/06/24/217981_large.mp4"
+   }
+  },
+  {
+   "n": 3,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot inside the Montoya library, dust motes swirling in amber candlelight, shelves of old books, heavy wooden table, muted sepia palette",
+   "trecho": "[SFX:pasos] Dentro de la casona de los Montoya, el aire se sentía espeso,",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of Doña Emilia Montoya inhaling a sweet herbal vapor, hand holding a small glass vial, soft gaslight highlighting her profile, shadows deep",
+   "trecho": "con olor a madera apolillada y un aroma dulce, casi anestesiante,",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010312_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail shot of a glass vial of gray powder on a wooden desk, candle flame reflecting on the glass, dust swirling around it",
+   "trecho": "que salía por debajo de la puerta de la biblioteca.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of Arturo Montoya standing by a grandfather clock, hand hovering over the hour hand as it strikes six, gaslight casting long shadows",
+   "trecho": "[SFX:madera_cruje] Los sirvientes juraban que Doña Emilia jamás recibía visitas a esa hora, cuando el reloj daba las seis.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [
+    "p2",
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Two-shot over the shoulder",
+   "prompt_en": "Two-shot over the shoulder of Arturo Montoya and José Rivera whispering among the bookshelves, candlelight flickering, tension in body language",
+   "trecho": "[SFX:reloj] Sin embargo, esa tarde se escuchó el murmullo apagado de dos voces discutiendo entre los libreros.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 8,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o2"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of Arturo Montoya slamming a heavy wooden door, brass key (o2) caught in the lock, door frame shaking, dust rising",
+   "trecho": "[SFX:susurros] Segundos más tarde, un portazo sacudió los marcos antiguos.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010312_8.jpg"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [
+    "p1"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of Doña Emilia seated alone in the dim library, eyes closed, hands clasped, candlelight creating a halo around her, sense of isolation",
+   "trecho": "[SFX:puerta_golpe] La dama quedó encerrada para iniciar una extraña devoción privada.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "prompt_en": "Wide shot of Inspector Hernández entering the library at dawn, sunlight weak through a small window, dust motes illuminated, the room empty",
+   "trecho": "A la mañana siguiente, nadie lograba despertarla.",
+   "_reuso": true,
+   "busca_en": "candle dark room"
+  },
+  {
+   "n": 11,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [
+    "o1",
+    "o2"
+   ],
+   "encuadre": "Detail shot",
+   "prompt_en": "Detail shot of the opened brass key on the floor beside a spilled vial of gray powder, candle wax drips, shadows forming a faint silhouette of a figure",
+   "trecho": "Algo ocurrió en ese cuarto a puerta cerrada, y no dejó ninguna ventana abierta.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010312_11.jpg"
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Fade out",
+   "busca_en": "slow fade to black",
+   "trecho": "Sígueme para el capítulo 2.",
+   "_conferido": true,
+   "_video": {
+    "id": 8639,
+    "url": "https://cdn.pixabay.com/video/2017/04/11/8639-212794817_large.mp4"
+   }
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "",
+   "objetos": [],
+   "encuadre": "Text overlay shot",
+   "busca_en": "title card fade in",
+   "trecho": "La Parte uno se estrena este lunes en el canal.",
+   "_conferido": true,
+   "prompt_en": "title card fade in, dark eerie cinematic scene matching: La Parte uno se estrena este lunes en el canal.",
+   "_reuso": true
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1927"
+}
