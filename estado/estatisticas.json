@@ -16,7 +16,7 @@
    "titulo": "Heredé la casa de mi tío... y encontré esto en el ático | Los Archivos",
    "publicado": "2026-12-10T00:00:31Z",
    "status": "public",
-   "views": 131,
+   "views": 132,
    "likes": 0,
    "coment": 1
   },
@@ -88,7 +88,7 @@
    "titulo": "Archivo Nº 038 · El Caso Monteverde: El eco del campanario | Parte 2",
    "publicado": "2026-12-17T00:00:39Z",
    "status": "public",
-   "views": 34,
+   "views": 37,
    "likes": 0,
    "coment": 1
   },
@@ -142,7 +142,7 @@
    "titulo": "Cientos de figuras grises caminan hacia el pueblo | El Caso Carvajal ·",
    "publicado": "2026-12-21T00:00:21Z",
    "status": "public",
-   "views": 354,
+   "views": 355,
    "likes": 1,
    "coment": 1
   },
@@ -223,7 +223,7 @@
    "titulo": "La lanza que proyectó una sombra imposible | El Caso Marín · Parte 1 ·",
    "publicado": "2026-12-22T00:00:31Z",
    "status": "public",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "coment": 1
   },
@@ -268,7 +268,7 @@
    "titulo": "El cuerno que vibra antes del derrumbe | El Caso Mendoza · Parte 2 · A",
    "publicado": "2026-12-28T00:00:10Z",
    "status": "public",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "coment": 1
   },
@@ -304,7 +304,7 @@
    "titulo": "La llave oxidada que abrió el pozo sin mano | El Caso Márquez · Parte ",
    "publicado": "2026-12-29T00:00:08Z",
    "status": "public",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "coment": 1
   },
@@ -313,7 +313,7 @@
    "titulo": "La llave que abrió el pozo susurra | El Caso Márquez · Parte 2 · Archi",
    "publicado": "2026-12-31T00:00:25Z",
    "status": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "coment": 1
   },
@@ -347,11 +347,11 @@
   {
    "id": "wdBXasbTTFU",
    "titulo": "La sombra que obligaba a atrancar las ventanas | El Caso Ferrero · Par",
-   "publicado": "2026-12-24T18:13:10Z",
-   "status": "private",
+   "publicado": "2027-01-02T00:00:10Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
-   "coment": 0
+   "coment": 1
   },
   {
    "id": "nStEH7FKds4",
@@ -475,15 +475,15 @@
    "titulo": "La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4 #",
    "publicado": "2027-01-01T15:00:06Z",
    "status": "public",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "coment": 0
   },
   {
    "id": "leEJOeLeQ9A",
    "titulo": "El mango con la montaña tallada | El Caso Ferrero · Parte 2 · Cap. 5 #",
-   "publicado": "2026-12-31T17:14:35Z",
-   "status": "private",
+   "publicado": "2027-01-01T22:00:01Z",
+   "status": "public",
    "views": 0,
    "likes": 0,
    "coment": 0
