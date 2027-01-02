@@ -34,7 +34,12 @@
    "prompt_en": "Medium shot of a young man standing before an ornate wooden mirror in the vestibule, candlelight casting soft shadows, his profile visible, the mirror surface slightly tarnished",
    "trecho": "Facundo Ferrero está de pie frente al espejo del vestíbulo.",
    "_reuso": true,
-   "busca_en": "fog night forest"
+   "busca_en": "fog night forest",
+   "_conferido": true,
+   "_video": {
+    "id": 73290,
+    "url": "https://cdn.pixabay.com/video/2021/05/06/73290-548173296_large.mp4"
+   }
   },
   {
    "n": 2,
@@ -109,7 +114,12 @@
    "prompt_en": "Low angle shot of the heavy wooden doors of the house, wind gusts rattling the shutters, a sense of inevitability in the darkness",
    "trecho": "[SFX:golpes_puerta] Ya no hay vuelta atrás.",
    "_reuso": true,
-   "busca_en": "candle flame dark"
+   "busca_en": "candle flame dark",
+   "_conferido": true,
+   "_video": {
+    "id": 95631,
+    "url": "https://cdn.pixabay.com/video/2021/11/12/95631-645704735_large.mp4"
+   }
   },
   {
    "n": 7,
@@ -133,10 +143,11 @@
    "escenario": "e3",
    "objetos": [],
    "encuadre": "Medium shot, water reflection",
-   "prompt_en": "Medium shot of the underground cistern water surface, dim lantern light reflecting two identical silhouettes, one wearing a hat, the other bareheaded",
+   "prompt_en": "rain window night, dark eerie cinematic scene matching:  En el agua de la cisterna, el reflejo de dos hombres idénticos espera.",
    "trecho": "[SFX:llave_cerradura] En el agua de la cisterna, el reflejo de dos hombres idénticos espera.",
    "_reuso": true,
-   "busca_en": "rain window night"
+   "busca_en": "rain window night",
+   "_conferido": true
   },
   {
    "n": 9,
@@ -148,7 +159,12 @@
    "prompt_en": "Close-up of the reflected silhouettes in the cistern water, focusing on the hat on one figure and the empty head of the other, ripples distorting the image",
    "trecho": "Uno lleva sombrero, el otro no.",
    "_reuso": true,
-   "busca_en": "old stone wall shadows"
+   "busca_en": "old stone wall shadows",
+   "_conferido": true,
+   "_video": {
+    "id": 125254,
+    "url": "https://cdn.pixabay.com/video/2022/07/24/125254-733037590_large.mp4"
+   }
   },
   {
    "n": 10,
@@ -160,7 +176,12 @@
    "prompt_en": "Medium shot of the two reflections side by side, one appearing authoritative, the other shadowed, candlelight from a nearby lantern casting long shadows across the water",
    "trecho": "Uno es el dueño, el otro es la verdad.",
    "_reuso": true,
-   "busca_en": "storm clouds night"
+   "busca_en": "storm clouds night",
+   "_conferido": true,
+   "_video": {
+    "id": 376482,
+    "url": "https://cdn.pixabay.com/video/2026/09/15/376482_large.mp4"
+   }
   },
   {
    "n": 11,
@@ -185,7 +206,12 @@
    "prompt_en": "Dark screen with subtle grain, faint candle flame flickering in the corner, implying the continuation of the story",
    "trecho": "solo en el video completo.",
    "_reuso": true,
-   "busca_en": "candle flame dark"
+   "busca_en": "candle flame dark",
+   "_conferido": true,
+   "_video": {
+    "id": 123824,
+    "url": "https://cdn.pixabay.com/video/2022/07/11/123824-729439888_large.mp4"
+   }
   },
   {
    "n": 13,
