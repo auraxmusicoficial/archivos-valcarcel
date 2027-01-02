@@ -41,7 +41,8 @@
   "La carta con tinta corrida | El Caso Ferrero · Parte 1 · Cap. 3",
   "La partitura de la nota tachada | El Caso Ferrero · Parte 1 · Cap. 4",
   "El mango con la montaña tallada | El Caso Ferrero · Parte 2 · Cap. 5",
-  "Las sombras de San Juan | El Caso Montoya · Parte 1 · Cap. 1"
+  "Las sombras de San Juan | El Caso Montoya · Parte 1 · Cap. 1",
+  "El frasco de lacre carmesí | El Caso Montoya · Parte 1 · Cap. 2"
  ],
  "pendente_tipo": "familia",
  "pendente_arq": "estado/casos/20261207-monteverde/short_familia_20261209.json",
@@ -85,14 +86,9 @@
    "tipo": "capitulo",
    "caso": "20261223-ferrero",
    "arq": "estado/casos/20261223-ferrero/short_capitulo_2027010219.json"
-  },
-  "2027-01-03T22:00:00Z": {
-   "tipo": "capitulo",
-   "caso": "20261227-montoya",
-   "arq": "estado/casos/20261227-montoya/short_capitulo_2027010319.json"
   }
  },
- "rodizio": 41,
+ "rodizio": 42,
  "20261207-monteverde:resumo1": true,
  "20261207-monteverde:cap": 4,
  "20261215-carvajal:cap": 8,
