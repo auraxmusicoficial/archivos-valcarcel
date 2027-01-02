@@ -1,0 +1,208 @@
+{
+ "titulo": "El eco de dos hermanos | El Caso Ferrero · Parte 2 · Cap. 8",
+ "texto": "El Caso Ferrero. Capítulo 8. Llegamos al final del sobre cuatrocientos dos. Facundo Ferrero está de pie frente al espejo del vestíbulo. [SFX:reloj] Tiene la carta de la comadrona en una mano y el cuchillo en la otra. [SFX:madera_cruje] Por un segundo, el cristal no le devuelve su imagen, sino la de Eliseo. [SFX:susurros] Son la misma persona dividida por un muro de dinero y mentiras. [SFX:pasos] Afuera, el viento golpea las ventanas que Cipriano cerró con tanta urgencia. [SFX:golpes_puerta] Ya no hay vuelta atrás. El eco de la pampa no era una repetición sonora, era el reclamo de una vida robada. [SFX:llave_cerradura] En el agua de la cisterna, el reflejo de dos hombres idénticos espera. Uno lleva sombrero, el otro no. Uno es el dueño, el otro es la verdad. [SFX:respiracion] ¿Cuál de los dos quedará en pie cuando amanezca? [SFX:puerta_cruje] Y el final... solo en el video completo. La Parte dos se estrena este domingo en el canal.",
+ "capitulo": 8,
+ "parte_longo": 2,
+ "fim": "EL FINAL\\NEN EL CANAL",
+ "cartela": {
+  "numero": 112,
+  "nome": "El Caso Ferrero"
+ },
+ "planos": [
+  {
+   "n": 0,
+   "tipo": "img",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide establishing shot",
+   "prompt_en": "Wide establishing shot of the adobe main house of Estancia La Voz at dusk, lantern light flickering in windows, muted earth tones, wind stirring dust across the courtyard",
+   "trecho": "El Caso Ferrero. Capítulo 8. Llegamos al final del sobre cuatrocientos dos.",
+   "_capa": true,
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010219_0.jpg"
+  },
+  {
+   "n": 1,
+   "tipo": "vid",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot, mirror reflection",
+   "prompt_en": "Medium shot of a young man standing before an ornate wooden mirror in the vestibule, candlelight casting soft shadows, his profile visible, the mirror surface slightly tarnished",
+   "trecho": "Facundo Ferrero está de pie frente al espejo del vestíbulo.",
+   "_reuso": true,
+   "busca_en": "fog night forest"
+  },
+  {
+   "n": 2,
+   "tipo": "img",
+   "personajes": [
+    "p2"
+   ],
+   "escenario": "e1",
+   "objetos": [
+    "o1"
+   ],
+   "encuadre": "Close-up",
+   "prompt_en": "Close-up of a hand gripping a weathered letter and a kitchen knife, oil lamp glow highlighting the wax seal on the letter and the steel of the blade",
+   "trecho": "[SFX:reloj] Tiene la carta de la comadrona en una mano y el cuchillo en la otra.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010219_2.jpg"
+  },
+  {
+   "n": 3,
+   "tipo": "img",
+   "personajes": [
+    "p2",
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Point of view through mirror",
+   "prompt_en": "POV through the mirror showing the reflection of a different man's face, vague features, candlelight flickering, the reflected figure is Eliseo Morales",
+   "trecho": "[SFX:madera_cruje] Por un segundo, el cristal no le devuelve su imagen, sino la de Eliseo.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010219_3.jpg"
+  },
+  {
+   "n": 4,
+   "tipo": "img",
+   "personajes": [
+    "p2",
+    "p3"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Split-screen composition",
+   "prompt_en": "Split-screen style image showing two half-faces divided by a crack of light, one side belonging to Facundo Ferrero, the other to Eliseo Morales, both eyes fixed on a distant point",
+   "trecho": "[SFX:susurros] Son la misma persona dividida por un muro de dinero y mentiras.",
+   "_reuso": false,
+   "_arquivo": "sh/short_capitulo_2027010219_4.jpg"
+  },
+  {
+   "n": 5,
+   "tipo": "vid",
+   "personajes": [
+    "p5"
+   ],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "busca_en": "butler closing windows",
+   "trecho": "[SFX:pasos] Afuera, el viento golpea las ventanas que Cipriano cerró con tanta urgencia.",
+   "_conferido": true,
+   "_video": {
+    "id": 90447,
+    "url": "https://cdn.pixabay.com/video/2021/10/01/90447-626004877_large.mp4"
+   }
+  },
+  {
+   "n": 6,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Low angle shot",
+   "prompt_en": "Low angle shot of the heavy wooden doors of the house, wind gusts rattling the shutters, a sense of inevitability in the darkness",
+   "trecho": "[SFX:golpes_puerta] Ya no hay vuelta atrás.",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 7,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "busca_en": "wind over reeds",
+   "trecho": "El eco de la pampa no era una repetición sonora, era el reclamo de una vida robada.",
+   "_conferido": true,
+   "_video": {
+    "id": 201778,
+    "url": "https://cdn.pixabay.com/video/2024/02/24/201778-916357988_large.mp4"
+   }
+  },
+  {
+   "n": 8,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot, water reflection",
+   "prompt_en": "Medium shot of the underground cistern water surface, dim lantern light reflecting two identical silhouettes, one wearing a hat, the other bareheaded",
+   "trecho": "[SFX:llave_cerradura] En el agua de la cisterna, el reflejo de dos hombres idénticos espera.",
+   "_reuso": true,
+   "busca_en": "rain window night"
+  },
+  {
+   "n": 9,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Close-up detail",
+   "prompt_en": "Close-up of the reflected silhouettes in the cistern water, focusing on the hat on one figure and the empty head of the other, ripples distorting the image",
+   "trecho": "Uno lleva sombrero, el otro no.",
+   "_reuso": true,
+   "busca_en": "old stone wall shadows"
+  },
+  {
+   "n": 10,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e3",
+   "objetos": [],
+   "encuadre": "Medium shot",
+   "prompt_en": "Medium shot of the two reflections side by side, one appearing authoritative, the other shadowed, candlelight from a nearby lantern casting long shadows across the water",
+   "trecho": "Uno es el dueño, el otro es la verdad.",
+   "_reuso": true,
+   "busca_en": "storm clouds night"
+  },
+  {
+   "n": 11,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e2",
+   "objetos": [],
+   "encuadre": "Close-up",
+   "busca_en": "moon clouds night",
+   "trecho": "[SFX:respiracion] ¿Cuál de los dos quedará en pie cuando amanezca? [SFX:puerta_cruje] Y el final...",
+   "_conferido": true,
+   "prompt_en": "wind howling reeds, dark eerie cinematic scene matching:  ¿Cuál de los dos quedará en pie cuando amanezca?  Y el final...",
+   "_reuso": true
+  },
+  {
+   "n": 12,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Text overlay placeholder",
+   "prompt_en": "Dark screen with subtle grain, faint candle flame flickering in the corner, implying the continuation of the story",
+   "trecho": "solo en el video completo.",
+   "_reuso": true,
+   "busca_en": "candle flame dark"
+  },
+  {
+   "n": 13,
+   "tipo": "vid",
+   "personajes": [],
+   "escenario": "e1",
+   "objetos": [],
+   "encuadre": "Wide shot",
+   "busca_en": "old house exterior night",
+   "trecho": "La Parte dos se estrena este domingo en el canal.",
+   "_conferido": true,
+   "_video": {
+    "id": 152972,
+    "url": "https://cdn.pixabay.com/video/2023/03/03/152972-804514535_large.mp4"
+   }
+  }
+ ],
+ "tipo": "capitulo",
+ "epoca": "1874"
+}

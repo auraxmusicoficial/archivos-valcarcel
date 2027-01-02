@@ -79,6 +79,11 @@
    "tipo": "capitulo",
    "caso": "20261223-ferrero",
    "arq": "estado/casos/20261223-ferrero/short_capitulo_2027010212.json"
+  },
+  "2027-01-02T22:00:00Z": {
+   "tipo": "capitulo",
+   "caso": "20261223-ferrero",
+   "arq": "estado/casos/20261223-ferrero/short_capitulo_2027010219.json"
   }
  },
  "rodizio": 40,
@@ -88,5 +93,5 @@
  "20261217-marin:cap": 4,
  "20261221-mendoza:cap": 8,
  "20261222-marquez:cap": 8,
- "20261223-ferrero:cap": 6
+ "20261223-ferrero:cap": 8
 }
